@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1004) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1005) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-22. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-11-29. No scoring, no ranking.
 
 ## AMR (96)
 
@@ -8256,6 +8256,18 @@
 - Quadruped · Legged · India
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
+
+## Hexapod (1)
+
+### Dobot Hexplorer
+
+- id: `dobot-hexplorer`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dobot-hexplorer
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/dobot-hexplorer.md
+- Hexapod · Legged · Commercial · China · released 2025
+- Summary: Six-legged bionic platform for research, inspection, guided-tour and field work, walking on an 18-DoF tripod gait with a 10 kg rated payload.
+- Specs: Length 863 mm; Width 470 mm; Height 480 mm; Weight 20 kg; Payload 10 kg; Max speed 1.8 m/s (6.5 km/h); Degrees of freedom 18; Runtime 2.5 h; Battery 504 Wh; Released 2025; Status Commercial; API yes; SDK yes; SDK name DOBOT Hexplorer SDK (dobot_hex_sdk); ROS yes; On-board compute yes; Compute x86_64 control platform with an Intel Core i7/i5 (6 cores, 16 threads), a 40 TOPS GPU and Ubuntu 22.04 with ROS 2 Humble; Sensors Livox Mid360 LiDAR, Intel RealSense D435i depth camera, IMU
+- Sources: https://www.inffnitech.com/pages/hexplorer, https://www.inffnitech.com/pages/robot-series, https://github.com/Dobot-Team/dobot_hex_sdk, https://github.com/Dobot-Team/dobot_hex_sdk/blob/main/wiki.md
 
 ## Wheel-legged (32)
 

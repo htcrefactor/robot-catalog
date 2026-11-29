@@ -24,7 +24,7 @@ REPO = "https://github.com/htcrefactor/robot-catalog"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Category order used by the site (assets/app.js CATS).
-CATS = ["AMR", "AGV", "Humanoid", "Quadruped", "Wheel-legged",
+CATS = ["AMR", "AGV", "Humanoid", "Quadruped", "Hexapod", "Wheel-legged",
         "Indoor delivery", "Outdoor delivery", "Mobile platform", "Misc"]
 
 # Full-spec group order used by the site (assets/specs-i18n.js GROUPS), plus the legacy Payload group.

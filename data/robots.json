@@ -1,8 +1,8 @@
 {
  "meta": {
-  "version": "2026.11.22",
-  "updated": "2026-11-22",
-  "count": 1004,
+  "version": "2026.11.29",
+  "updated": "2026-11-29",
+  "count": 1005,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "homepage": "https://htcrefactor.github.io/robot-catalog/data.html"
@@ -5736,6 +5736,67 @@
    ],
    "verification": "official",
    "note": "inVia product page, system overview and blog: 40 lb payload, reach up to 8 ft, hot-swappable batteries >10 h. Speed/dimensions only on aggregators, left null."
+  },
+  {
+   "id": "dobot-hexplorer",
+   "name": "Hexplorer",
+   "manufacturer": "Dobot",
+   "country": "China",
+   "category": "Hexapod",
+   "locomotion": "Legged",
+   "release_year": 2025,
+   "status": "Commercial",
+   "length_mm": 863,
+   "width_mm": 470,
+   "height_mm": 480,
+   "weight_kg": 20,
+   "payload_kg": 10,
+   "max_speed_mps": 1.8,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": 18,
+   "runtime_h": 2.5,
+   "battery_wh": 504,
+   "ip_rating": null,
+   "api_support": true,
+   "sdk_available": true,
+   "sdk_name": "DOBOT Hexplorer SDK (dobot_hex_sdk)",
+   "sdk": {
+    "languages": [
+     "C++",
+     "Python"
+    ],
+    "open_source": true,
+    "license": "MIT",
+    "url": "https://github.com/Dobot-Team/dobot_hex_sdk"
+   },
+   "onboard_compute": true,
+   "compute_detail": "x86_64 control platform with an Intel Core i7/i5 (6 cores, 16 threads), a 40 TOPS GPU and Ubuntu 22.04 with ROS 2 Humble",
+   "compute_soc": "Intel Core i7/i5",
+   "compute_tops": 40,
+   "compute_source": "https://www.inffnitech.com/pages/hexplorer",
+   "ros_support": true,
+   "ros2_support": true,
+   "ros2_url": "https://github.com/Dobot-Team/dobot_hex_sdk/blob/main/wiki.md",
+   "sensors": [
+    "Livox Mid360 LiDAR",
+    "Intel RealSense D435i depth camera",
+    "IMU"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.inffnitech.com/pages/hexplorer",
+   "sources": [
+    "https://www.inffnitech.com/pages/hexplorer",
+    "https://www.inffnitech.com/pages/robot-series",
+    "https://github.com/Dobot-Team/dobot_hex_sdk",
+    "https://github.com/Dobot-Team/dobot_hex_sdk/blob/main/wiki.md"
+   ],
+   "seen_on": [],
+   "verification": "official",
+   "summary": "Six-legged bionic platform for research, inspection, guided-tour and field work, walking on an 18-DoF tripod gait with a 10 kg rated payload.",
+   "note": "Added 2026-11-29 from the maker's own material: DOBOT sells it through INFFNI, its consumer sub-brand (the INFFNI page is the product page; DOBOT launched it on 2025-07-09, recorded in DOBOT's 2025-09-22 prospectus). Standing 863 x 470 x 480 mm, 20 kg net (about 30 kg packaged), 18 DoF = 6 legs x 3 joints, 1.8 m/s, 20 cm obstacle, payload 10 kg rated / 15 kg maximum, 504 Wh, 2.5 h, 33 Nm peak at the knee, <=55 dB. Two pages of the same maker site disagree and the spec-table values are kept: maximum slope is 25 degrees on the Hexplorer page but 40 degrees on the Robot Series comparison table (slope is not a stored field, so nothing is entered); the comparison table prints '50 kWh' for the 504 Wh pack and a 44 cm folded height, where the Hexplorer page gives 73.4 x 47 x 44 cm folded and DOBOT's own brochure gives 24.4 cm. The specification table writes 'Veloz Mid360' for the LiDAR while the comparison table writes Livox Mid360; the sensor names follow the comparison table. The marketing line 'carries up to 5x its weight' is not a measured payload: the spec table's rated 10 kg is recorded. The IP rating is not stated. No price: the maker publishes none, and the USD 20,300 quotes found at RobotShop and BotPop are reseller prices."
   },
   {
    "id": "1x-technologies-eve",
