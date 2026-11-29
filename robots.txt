@@ -1,0 +1,12 @@
+# Robot Catalog — public static catalogue of mobile robots.
+# Everything on this site is meant to be crawled and reused. The data files
+# (data/robots.csv, data/robots.json, data/parts/) are CC BY 4.0 — see DATA-LICENSE.md.
+
+User-agent: *
+Allow: /
+
+# A plain-text index of every record, one line each, written for language models:
+#   https://htcrefactor.github.io/robot-catalog/llms.txt
+# Every record also has a Markdown page: md/<id>.md
+
+Sitemap: https://htcrefactor.github.io/robot-catalog/sitemap.xml
