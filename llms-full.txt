@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1004) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1006) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-22. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-11-29. No scoring, no ranking.
 
 ## AMR (96)
 
@@ -6665,7 +6665,7 @@
 - Summary: Wheeled humanoid for factory sorting, picking, handling and precision sub-assembly work.
 - Sources: https://www.zoomlion.com/content/details20_34088.html
 
-## Quadruped (161)
+## Quadruped (162)
 
 ### Addverb Technologies Trakr 20
 
@@ -7346,6 +7346,16 @@
 - Summary: Taiwan's ITRI-led domestic quadruped platform, built with Teco, Solomon, Compal and Inventec, in large and small prototypes.
 - Specs: Payload 20 kg; Max speed 2 m/s (7.2 km/h); Degrees of freedom 12; Status Research
 - Sources: https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=18_content&MGID=1345233517124301610&MmmID=1036452026061075714&SiteID=1, https://www.taipeitimes.com/News/biz/archives/2026/07/09/2003860433
+
+### INFFNI (Dobot) Rover X1
+
+- id: `inffni-rover-x1`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=inffni-rover-x1
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/inffni-rover-x1.md
+- Quadruped · Legged · Commercial · China · released 2026
+- Summary: Consumer quadruped robot dog for outdoor carrying, visual following and filming, with a wheel-foot version for faster travel on paved ground.
+- Specs: Length 820 mm; Width 480 mm; Height 180 mm; Weight 15.5 kg; Payload 7 kg; Max speed 1.8 m/s (6.5 km/h); Runtime 3 h; Released 2026; Status Commercial; SDK yes; SDK name INFFNI unified SDK (EDU version); Sensors Front and rear 1080p cameras
+- Sources: https://www.inffnitech.com/products/rover-x1, https://www.inffnitech.com/pages/robot-series
 
 ### Istituto Italiano di Tecnologia (IIT) HyQ
 
@@ -9292,7 +9302,7 @@
 - Specs: Width 625 mm; Payload 20 kg; Max speed 2.5 m/s (9.0 km/h); Status Commercial; Price KIRIA outdoor certification: max mass 106.5 kg incl. 20 kg payload, 9 km/h, 15 deg grade (width 625.3 mm)
 - Sources: https://robot.baemin.com, https://www.kiria.org/portal/cert/portalCertEstiStats.do, https://www.mk.co.kr/news/business/10547977
 
-## Mobile platform (53)
+## Mobile platform (54)
 
 ### AgileX Robotics BUNKER PRO 2.0
 
@@ -9363,6 +9373,16 @@
 - Summary: Wheeled mobile manipulator with a vacuum-gripper arm and perception mast that unloads trucks and containers for multiple shifts.
 - Specs: Status Commercial
 - Sources: https://bostondynamics.com/products/stretch/
+
+### Boston Dynamics Stretch Gen 2
+
+- id: `boston-dynamics-stretch-gen-2`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-stretch-gen-2
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/boston-dynamics-stretch-gen-2.md
+- Mobile platform · Wheeled · Commercial · United States · released 2026
+- Summary: Second-generation wheeled mobile manipulator that unloads trailers and containers, rebuilt for uptime with fewer cables, continuous-rotation joints and faster service swaps.
+- Specs: Released 2026; Status Commercial
+- Sources: https://bostondynamics.com/news/boston-dynamics-launches-next-generation-stretch-robot/, https://bostondynamics.com/products/stretch/
 
 ### Bracket Bot BracketBot Gen 2.5
 
