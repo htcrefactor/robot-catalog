@@ -4,7 +4,7 @@
   "name": "Go2 Pro",
   "manufacturer": "Unitree Robotics",
   "country": "China",                  // manufacturer HQ country
-  "category": "Quadruped",             // one of: AMR, AGV, Humanoid, Quadruped, Wheel-legged, Indoor delivery, Outdoor delivery, Mobile platform
+  "category": "Quadruped",             // one of: AMR, AGV, Humanoid, Quadruped, Hexapod, Wheel-legged, Indoor delivery, Outdoor delivery, Mobile platform
   "locomotion": "Legged",              // one of: Wheeled, Tracked, Legged, Wheel-legged
   "release_year": 2023,
   "status": "Commercial",              // Commercial, Pre-order, Pilot, Research, Discontinued
@@ -67,6 +67,9 @@
   "summary": ""                        // one plain sentence, what it is for
 }
 Rules: never guess; unknown = null. Prefer manufacturer spec pages/datasheets. Numbers as numbers.
+`Hexapod` holds a legged mobile robot with more than four legs — the six-legged platforms their makers sell as
+"hexapod" or "six-legged" robots — and its records live in `data/parts/hexapod.json`. A four-legged robot stays
+`Quadruped`, a leg that ends in a wheel stays `Wheel-legged`, and `locomotion` stays `Legged` for a hexapod.
 
 ## Dated price observations (`price_observations`)
 A price is a dated observation, not a standing fact: maker prices change, and a number without the

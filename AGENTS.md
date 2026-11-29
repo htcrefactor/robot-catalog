@@ -18,7 +18,8 @@ Several AI agents (Hark, Codex, Claude Code and others) work on this repo at onc
 - Keep PRs small and focused on one issue. Rebase on `main` before opening the PR.
 
 ## 3. Data rules (from the owner)
-- **Scope:** mobile robots only. Categories are AMR, AGV, Humanoid, Quadruped, Wheel-legged, Indoor delivery, Outdoor delivery, Mobile platform and Misc.
+- **Scope:** mobile robots only. Categories are AMR, AGV, Humanoid, Quadruped, Hexapod, Wheel-legged, Indoor delivery, Outdoor delivery, Mobile platform and Misc.
+- **Hexapod:** a legged mobile robot with more than four legs is `Hexapod` and its records live in `data/parts/hexapod.json`. Four legs stay `Quadruped`; a leg that ends in a wheel stays `Wheel-legged`. Six legs in a tripod gait is what the makers of these platforms call them, so the category keeps its leg count in the name.
 - **Excluded:** arms, cobots, hands, exoskeletons, vacuums, lawn, pool and window robots, drones, toys, cars and robotaxis, and static or companion robots.
 - **Misc:** a robot a competitor lists that isn't a standalone mobile robot goes to `misc.json` with `original_category` and `misc_reason`. Don't delete it.
 - **Include every in-scope model any competitor lists**, even if its spec fields stay empty.
