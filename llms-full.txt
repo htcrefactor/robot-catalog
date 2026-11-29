@@ -5,7 +5,7 @@
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-22. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-11-29. No scoring, no ranking.
 
 ## AMR (96)
 
@@ -94,8 +94,10 @@
 - id: `anseboo-fd05`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-fd05
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/anseboo-fd05.md
-- AMR · Wheeled · China
-- Sources: none recorded
+- AMR · Wheeled · Commercial · China
+- Summary: Advertising-screen serving robot that carries four trays of dishes between kitchen and tables in restaurants.
+- Specs: Width 530 mm; Height 1,380 mm; Weight 60 kg; Payload 15 kg; Max speed 1 m/s (3.6 km/h); Runtime 10 h; Battery 537.6 Wh; Status Commercial; API yes; SDK yes
+- Sources: https://www.anseboo.com/en/products/source-factory-food-service-robot-app-control-commercial-delivery-robots-with-marking-screen-robot-waiters-for-restauran, https://www.anseboo.com/en/collections/delivery-robots
 
 ### Anseboo FD06
 
@@ -864,8 +866,10 @@
 - id: `star-robotics-watchbot`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=star-robotics-watchbot
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/star-robotics-watchbot.md
-- AMR · Wheeled · Spain
-- Sources: none recorded
+- AMR · Wheeled · Commercial · Spain
+- Summary: Wheeled all-terrain security and inspection robot that runs scheduled indoor and outdoor patrol rounds and reports AI-detected incidents through Star Robotics' AUROS fleet platform.
+- Specs: Runtime 16 h; IP rating IP66; Status Commercial; Sensors PTZ camera with 30x optical zoom, 360° night-vision camera module, Radiometric thermal camera, Two LiDAR units, Navigation cameras on the chassis, Speaker and microphone for two-way audio, LED spotlight and 360° RGB signalling light
+- Sources: https://star-robotics.com/en/watchbot/, https://star-robotics.com/en/watchbot-2/, https://star-robotics.com/proyectos/
 
 ### Syrius Robotics FlexSwift MAX
 
@@ -2101,16 +2105,20 @@
 - id: `csjbot-fairy`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-fairy
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/csjbot-fairy.md
-- Humanoid · China
-- Sources: none recorded
+- Humanoid · Commercial · China
+- Summary: Large-screen mobile digital service robot for exhibition halls, airports, hotels and government service centres.
+- Specs: Length 540 mm; Width 470 mm; Height 1,405 mm; Weight 40 kg; Max speed 1.2 m/s (4.3 km/h); Min speed 0 m/s; Runtime 10 h; Status Commercial; API yes; Sensors 40 m LiDAR navigation
+- Sources: https://www.alpharobotics.ai/product-detail1/fairy-mobile-digital-service-robot.html, https://www.alpharobotics.ai/products
 
 ### CSJBot (Alpha Robotics) Snow
 
 - id: `csjbot-snow`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-snow
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/csjbot-snow.md
-- Humanoid · China
-- Sources: none recorded
+- Humanoid · Commercial · China
+- Summary: Short, child-height reception robot for kindergartens, play centres and showrooms with a 13.3-inch screen.
+- Specs: Length 550 mm; Width 600 mm; Height 1,120 mm; Weight 30 kg; Max speed 1.2 m/s (4.3 km/h); Min speed 0 m/s; Degrees of freedom 4; Runtime 10 h; Status Commercial; Sensors 40 m LiDAR navigation
+- Sources: https://www.alpharobotics.ai/product-detail1/snow-ai-service-robot.html, https://www.alpharobotics.ai/products
 
 ### CSJBot (Alpha Robotics) SpecOpsBot T1
 
@@ -2125,8 +2133,10 @@
 - id: `csjbot-timo`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-timo
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/csjbot-timo.md
-- Humanoid · China
-- Sources: none recorded
+- Humanoid · Commercial · China
+- Summary: Wheeled reception robot that greets visitors, answers questions and guides them to a destination with a 13.3-inch chest screen.
+- Specs: Length 460 mm; Width 460 mm; Height 1,200 mm; Weight 19 kg; Max speed 1.2 m/s (4.3 km/h); Min speed 0 m/s; Degrees of freedom 6; Runtime 8 h; Status Commercial; Sensors LiDAR (laser navigation), Depth camera for face recognition
+- Sources: https://www.alpharobotics.ai/product-detail1/timo-ai-service-robot.html, https://www.alpharobotics.ai/products
 
 ### CSJBot (Alpha Robotics) Wenda
 
@@ -4958,8 +4968,10 @@
 - id: `roboparty-roboto-origin`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=roboparty-roboto-origin
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/roboparty-roboto-origin.md
-- Humanoid · Legged · China
-- Sources: none recorded
+- Humanoid · Legged · Research · China
+- Summary: Fully open-source biped humanoid prototype platform for makers, teaching and motion-control research, released with CAD, firmware, training code and simulation assets.
+- Specs: Height 1,250 mm; Weight 34 kg; Max speed 3 m/s (10.8 km/h); Degrees of freedom 23; Runtime 2 h; Battery 720 Wh; Status Research; SDK yes; ROS ROS 2
+- Sources: https://www.roboparty.com/products/RPO, https://roboparty.com/documents/roboto-origin?doc=introduction&lang=en, https://github.com/roboparty/roboto_origin
 
 ### RoboScience REX G1
 
@@ -8588,13 +8600,15 @@
 - Specs: Payload 45 kg; Max speed 0.76 m/s (2.7 km/h); Runtime 10 h; Status Commercial; Sensors LiDAR, Side-curtain LiDAR, 3D sensors, Sonar
 - Sources: https://aethon.com/hospitality-robot-zena/, https://aethon.com/wp-content/uploads/2025/06/Aethon_SpecSheet_Zena-1.pdf
 
-### AI Robotics UGO Runner
+### AI Robotics UGO
 
 - id: `ai-robotics-ugo`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ai-robotics-ugo
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/ai-robotics-ugo.md
-- Indoor delivery · Wheeled · France
-- Sources: none recorded
+- Indoor delivery · Wheeled · Commercial · France
+- Summary: French-built serving robot that carries plates from the kitchen to the table and clears tables in restaurants, hotels and care homes.
+- Specs: Length 520 mm; Width 520 mm; Height 1,400 mm; Weight 60 kg; Max speed 1.5 m/s (5.4 km/h); Runtime 8 h; Battery 1036.8 Wh; Status Commercial; ROS ROS 2; Sensors 2D/3D LiDAR, 3 depth cameras
+- Sources: https://airobotics.fr/robots/ugo, https://airobotics.fr/robots
 
 ### Aldebaran Plato
 
@@ -8609,8 +8623,10 @@
 - id: `anseboo-as07`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-as07
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/anseboo-as07.md
-- Indoor delivery · Wheeled · China
-- Sources: none recorded
+- Indoor delivery · Wheeled · Commercial · China
+- Summary: Humanoid-shaped serving robot for restaurants and hotels with an 8-inch screen and automatic charging.
+- Specs: Weight 56 kg; Max speed 0.7 m/s (2.5 km/h); Runtime 10 h; Battery 640 Wh; Status Commercial; API yes; SDK yes; Sensors LiDAR SLAM navigation
+- Sources: https://www.anseboo.com/en/products/food-delivery-robot-humanoid-ai-robot-restaurant-food-truck-waiter-robot, https://www.anseboo.com/en/collections/delivery-robots
 
 ### Anseboo AS09
 
@@ -8637,24 +8653,30 @@
 - id: `anseboo-ca01`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-ca01
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/anseboo-ca01.md
-- Indoor delivery · Wheeled · China
-- Sources: none recorded
+- Indoor delivery · Wheeled · Commercial · China
+- Summary: Three-tray restaurant serving robot that runs food from the pass to the table without floor tape.
+- Specs: Length 500 mm; Width 500 mm; Height 1,300 mm; Weight 48.5 kg; Runtime 10 h; Battery 640 Wh; Status Commercial; API yes; SDK yes; Sensors 25 m LiDAR (SLAM navigation, autonomous obstacle avoidance)
+- Sources: https://www.anseboo.com/en/products/anseboo_ca01_restaurant_delivery_robot_service_waiter, https://www.anseboo.com/en/collections/delivery-robots
 
 ### Anseboo CA02
 
 - id: `anseboo-ca02`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-ca02
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/anseboo-ca02.md
-- Indoor delivery · Wheeled · China
-- Sources: none recorded
+- Indoor delivery · Wheeled · Commercial · China
+- Summary: Wider-tray restaurant serving robot with a 10.1-inch screen for three 500 × 450 mm tray loads.
+- Specs: Length 570 mm; Width 500 mm; Height 1,400 mm; Weight 60 kg; Runtime 10 h; Status Commercial; API yes; SDK yes; Sensors 25 m LiDAR (SLAM navigation, autonomous obstacle avoidance)
+- Sources: https://www.anseboo.com/en/products/restaurant-delivery-robot-service-waiter-food-delivery-robots, https://www.anseboo.com/en/collections/delivery-robots
 
 ### Anseboo FD09
 
 - id: `anseboo-fd09`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-fd09
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/anseboo-fd09.md
-- Indoor delivery · Wheeled · China
-- Sources: none recorded
+- Indoor delivery · Wheeled · Commercial · China
+- Summary: Four-tray indoor serving robot rated for 40 kg of dishes with a Linux controller.
+- Specs: Length 530 mm; Width 530 mm; Height 1,280 mm; Weight 55 kg; Payload 40 kg; Max speed 1.2 m/s (4.3 km/h); Runtime 10 h; Status Commercial; API yes; SDK yes
+- Sources: https://www.anseboo.com/en/products/intelligent-restaurant-delivery-robot-waiter-robot-indoor-delivery40kg-service-roboter, https://www.anseboo.com/en/collections/delivery-robots
 
 ### Bear Robotics Servi
 
@@ -8730,7 +8752,7 @@
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=future-robot-furo-s
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/future-robot-furo-s.md
 - Indoor delivery · Wheeled · South Korea
-- Sources: none recorded
+- Sources: http://www.futurerobot.com/, http://www.futurerobot.co.kr/
 
 ### Gausium Delivery X1
 
