@@ -2651,19 +2651,19 @@
     "category": "Indoor delivery",
     "locomotion": "Wheeled",
     "release_year": null,
-    "status": null,
-    "length_mm": null,
-    "width_mm": null,
-    "height_mm": null,
+    "status": "Commercial",
+    "length_mm": 650,
+    "width_mm": 650,
+    "height_mm": 1000,
     "weight_kg": null,
-    "payload_kg": null,
+    "payload_kg": 60,
     "max_speed_mps": null,
     "min_speed_mps": null,
     "wheel_diameter_mm": null,
     "wheel_count": null,
     "dof": null,
     "runtime_h": null,
-    "battery_wh": null,
+    "battery_wh": 800,
     "ip_rating": null,
     "api_support": null,
     "sdk_available": null,
@@ -2671,19 +2671,28 @@
     "onboard_compute": null,
     "compute_detail": null,
     "ros_support": null,
-    "sensors": [],
+    "sensors": [
+      "2x 3D camera (navigation)",
+      "3D camera (head)",
+      "3D camera at each arm end",
+      "SICK safety LiDAR"
+    ],
     "price_usd": null,
     "price_note": null,
-    "official_url": null,
-    "sources": [],
-    "summary": "",
+    "official_url": "https://ipsumtek.com/onyro",
+    "sources": [
+      "https://ipsumtek.com/onyro",
+      "https://ipsumtek.com/brochures/onyro/onyro_product_en.pdf?direct=1"
+    ],
+    "summary": "Modular wheeled industrial humanoid from Ipsum Tek: a mobile base with 0, 1 or 2 seven-axis arms, transport trays or microphone arrays, and batteries it swaps itself for 24/7 work.",
     "image_url": null,
     "image_source": null,
     "videos": [],
     "seen_on": [
       "https://botupyourlife.com/en/robots/ipsum-tek-onyro/"
     ],
-    "verification": null
+    "verification": "official",
+    "note": "Maker brochure (ONYRO, third generation): fits a cylinder 650 mm in diameter and 1,000 mm high in the lowered position; 0, 1 or 2 industrial 7-axis arms with 1,000 mm reach and 5 kg payload each; up to 60 kg on the trays; 2 DOF head; 800 Wh / 24 V Li-ion battery, 3-12 h depending on configuration; automatic charging or self-swapping batteries; SICK safety LiDAR with PLd, CE and ISO EN 13849-1, IEC 62133; 10-inch removable touchscreen; four integrator networks (Ethernet, local Wi-Fi, CAN, I2C) and documented APIs including ROS 2; NVIDIA onboard computer, multilingual conversation, face recognition and tracking. Arms grip from floor level to 2 m. The maker page calls it a wheeled humanoid for industry and retail; the payload figure is the tray capacity, not the arm capacity."
   },
   {
     "id": "reeman-deligo",
@@ -2693,7 +2702,7 @@
     "category": "Indoor delivery",
     "locomotion": "Wheeled",
     "release_year": null,
-    "status": null,
+    "status": "Commercial",
     "length_mm": null,
     "width_mm": null,
     "height_mm": null,
@@ -2716,16 +2725,20 @@
     "sensors": [],
     "price_usd": null,
     "price_note": null,
-    "official_url": null,
-    "sources": [],
-    "summary": "",
+    "official_url": "https://www.reeman.net/en/products/de5f2d98-8069-4b53-b4fa-8bf21a253b35",
+    "sources": [
+      "https://www.reeman.net/en/products/de5f2d98-8069-4b53-b4fa-8bf21a253b35",
+      "https://www.reemanrobot.com/news/deligo-food-delivery-robot-the-perfect-combi-67256897.html"
+    ],
+    "summary": "Deligo (REEMAN-04) restaurant delivery robot with Reeman's SLAM 3.0 laser navigation, dual 3D cameras, independent suspension and a LiFePO4 battery.",
     "image_url": null,
     "image_source": null,
     "videos": [],
     "seen_on": [
       "https://botupyourlife.com/en/robots/reeman-deligo/"
     ],
-    "verification": null
+    "verification": "official",
+    "note": "Maker product page (REEMAN-04, commercial delivery robots) and the maker's own product article describe SLAM 3.0 laser navigation with +/-1 cm positioning, dual 3D cameras plus LiDAR, a car-type independent suspension, voice prompts and tray lighting, multi-robot dispatch, a lithium iron phosphate battery with automatic return to the charging station, and passages as narrow as 55 cm. Reeman publishes no datasheet numbers on its own site (dimensions, mass, payload, speed, battery capacity, runtime), so those fields stay empty; figures that appear only on reseller pages are not used."
   },
   {
     "id": "bear-robotics-servi",
