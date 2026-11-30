@@ -27094,14 +27094,14 @@
     "manufacturer": "CSJBot (Alpha Robotics)",
     "country": "China",
     "category": "Humanoid",
-    "locomotion": null,
+    "locomotion": "Wheeled",
     "release_year": null,
-    "status": null,
+    "status": "Commercial",
     "length_mm": null,
     "width_mm": null,
-    "height_mm": null,
+    "height_mm": 1300,
     "weight_kg": null,
-    "payload_kg": null,
+    "payload_kg": 30,
     "max_speed_mps": null,
     "min_speed_mps": null,
     "wheel_diameter_mm": null,
@@ -27116,19 +27116,24 @@
     "onboard_compute": null,
     "compute_detail": null,
     "ros_support": null,
-    "sensors": [],
+    "sensors": [
+      "LiDAR"
+    ],
     "price_usd": null,
     "price_note": null,
-    "official_url": null,
-    "sources": [],
-    "summary": "",
+    "official_url": "https://www.alpharobotics.com.cn/news/drainage-food-delivery-wenda-robot-into-lishui-roman-impression-restaurant/",
+    "sources": [
+      "https://www.alpharobotics.com.cn/news/drainage-food-delivery-wenda-robot-into-lishui-roman-impression-restaurant/"
+    ],
+    "summary": "Wenda restaurant delivery robot from CSJBot (Suzhou Pangolin / Alpha Robotics): a slim tray carrier about 130 cm tall with four storage levels, laser navigation and advertising playback.",
     "image_url": null,
     "image_source": null,
     "videos": [],
     "seen_on": [
       "https://botupyourlife.com/en/robots/csjbot-wenda/"
     ],
-    "verification": null
+    "verification": "official",
+    "note": "Maker news page (2022-07-02): about 130 cm tall with its own tray, four storage levels, carries 30 kg, laser navigation and obstacle avoidance, plays advertisements while delivering, returns to its charging pile by itself. A competitor listing gives 50 kg payload, 570 x 465 x 1,280 mm, 45 kg and 0.1-1.2 m/s; the maker figure (30 kg) is kept and the other is recorded here. No maker datasheet or product page for Wenda was found on csjbot.com or alpharobotics.ai today. The record sits in humanoid.json but Wenda is a wheeled tray carrier, not a humanoid."
   },
   {
     "id": "cyberdroid-aria",
@@ -27170,7 +27175,8 @@
     "seen_on": [
       "https://botupyourlife.com/en/robots/cyberdroid-aria/"
     ],
-    "verification": null
+    "verification": "unconfirmed",
+    "note": "No maker source exists any more: cybedroid.com (Cybedroid, Limoges) now serves a consumer-technology blog with no robot pages. Contemporaneous press describes ERS-102 Aria as a static event-hostess humanoid of 1.65 m from 2013-2015, and the competitor listing that carried this record gives the same height and a navigation type of 'Statique' (static). No spec field is filled, because none of those figures comes from the maker. If the static form factor holds, the record belongs in misc.json rather than in Humanoid."
   },
   {
     "id": "jaka-lumi",
@@ -27380,7 +27386,8 @@
     "seen_on": [
       "https://botupyourlife.com/en/robots/zeroth-bot/"
     ],
-    "verification": null
+    "verification": "unconfirmed",
+    "note": "Zeroth (Suzhou JoyIn Intelligent Technology) sells the M1 EDU Combo, W1 and Jupiter on zeroth0.com today; no 'Zeroth Bot' product page exists and the name does not appear on the maker site, so nothing could be checked against a maker source. The competitor listing behind this record reports 18 DoF, bipedal locomotion, an NVIDIA Jetson Nano with 4 GB, an LCD and a Python/Rust SDK; none of that is used here. The record is kept unchecked rather than dropped."
   },
   {
     "id": "agibot-c5",
@@ -27640,7 +27647,7 @@
     "manufacturer": "CSJBot (Alpha Robotics)",
     "country": "China",
     "category": "Humanoid",
-    "locomotion": null,
+    "locomotion": "Wheeled",
     "release_year": null,
     "status": null,
     "length_mm": null,
@@ -27662,19 +27669,27 @@
     "onboard_compute": null,
     "compute_detail": null,
     "ros_support": null,
-    "sensors": [],
+    "sensors": [
+      "360-degree HD camera",
+      "Infrared thermal camera",
+      "Starlight camera"
+    ],
     "price_usd": null,
     "price_note": null,
-    "official_url": null,
-    "sources": [],
-    "summary": "",
+    "official_url": "https://www.alpharobotics.ai/product-detail2/specopsbot.html",
+    "sources": [
+      "https://www.alpharobotics.ai/product-detail2/specopsbot.html",
+      "https://cn.alpharobotics.ai/product-detail2/specopsbot.html"
+    ],
+    "summary": "Wheeled security patrol robot with an advanced telescopic camera mast, 360-degree HD / infrared / starlight cameras and a 13.3-inch touchscreen, from CSJBot (Alpha Robotics).",
     "image_url": null,
     "image_source": null,
     "videos": [],
     "seen_on": [
       "https://botupyourlife.com/en/robots/csjbot-specopsbot-t1/"
     ],
-    "verification": null
+    "verification": "official",
+    "note": "Maker product page lists face recognition, voice intercom, autonomous patrol, early-warning handling, video promotion, infrared thermal detection and 360-degree monitoring, an advanced telescopic mast, L4 autonomous driving, 360-degree HD, infrared and starlight cameras, and a 13.3-inch touchscreen; the same text appears on the maker's Chinese page. The maker's English and Chinese pages carry no spec table (dimensions, mass, speed, battery, runtime, IP rating), so those fields stay empty; competitor figures such as 135 cm / 85 kg / 5.4 km/h / 600 min / IP54 / 20,000 mAh are not used. Wheels are from the maker's product images. The maker files SpecOpsBot under security patrol robots, not humanoid robots."
   },
   {
     "id": "isento-pib-pro",
