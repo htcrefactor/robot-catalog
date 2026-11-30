@@ -1,8 +1,8 @@
 {
  "meta": {
-  "version": "2026.11.24",
-  "updated": "2026-11-24",
-  "count": 1003,
+  "version": "2026.11.30",
+  "updated": "2026-11-30",
+  "count": 1006,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "homepage": "https://htcrefactor.github.io/robot-catalog/data.html"
@@ -25762,6 +25762,84 @@
    "note": "Maker page (sber.ru/robocenter/green) gives 180 cm, 75 kg and 41 degrees of freedom, and lists the demonstrated skills (spatial orientation, simple tasks, self-correction, natural-language speech through GigaChat) and target work (kitting and packing, test tubes and biological samples). Additional maker-disclosed figures from Sber's own technical presentation, reported 2025-11-21: 0.9 m/s, 8 RGB cameras + 2 LiDAR, 48 V battery, 1 CPU + 2 GPU compute, Ethernet and CAN-FD onboard network, force-torque fingers and inertial modules; the maker page's speed tile does not render a value for us, so the 0.9 m/s comes from that disclosure report. Presented at AI Journey on 2025-11-20/21; Sber said Green would be integrated into business processes soon, hence Pilot. No DOF breakdown, payload or runtime is published."
   },
   {
+   "id": "sber-green-2",
+   "name": "Green 2.0",
+   "manufacturer": "Sber",
+   "country": "Russia",
+   "category": "Humanoid",
+   "locomotion": "Legged",
+   "release_year": 2026,
+   "status": "In development",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": null,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS",
+   "sources": [
+    "https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS"
+   ],
+   "summary": "Second-generation Sber humanoid, built for work that combines moving through a space with handling objects and controlled by the GreenVLA 2.0 model.",
+   "verification": "official",
+   "note": "Sber press release for AI Journey 2026 (Moscow, 26-28 Nov 2026): compared with the first-generation Green, Green 2.0 has more degrees of freedom, a higher arm payload and is generally more flexible; it coordinates arms, legs and torso to carry out multi-step actions, and it runs on Sber's GreenVLA 2.0 model together with Yuni and the courier robot. Sber publishes no height, mass, DoF count, speed, payload, runtime or price, and no product page for Green 2.0 exists yet (sber.ru/robocenter lists only Green and Worker), so no spec field is filled. Figures reported by news outlets (for example 'more than 30 DoF') are not maker values and are not used."
+  },
+  {
+   "id": "sber-yuni",
+   "name": "Yuni",
+   "manufacturer": "Sber",
+   "country": "Russia",
+   "category": "Humanoid",
+   "locomotion": null,
+   "release_year": 2026,
+   "status": "Research",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": null,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS",
+   "sources": [
+    "https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS"
+   ],
+   "summary": "Sber's athletic robot, used by its engineers to develop body control, movement coordination and balance through choreographic and acrobatic routines.",
+   "verification": "official",
+   "note": "Sber press release for AI Journey 2026: Yuni performs complex dynamic movements including choreographic and acrobatic elements, and Sber uses the platform to work on precision of body control, movement coordination and balance, skills it says robots need in environments shared with people. At the conference it appeared in a ballet staged with the Boris Eifman Dance Academy and on ice with figure skater Anna Shcherbakova. The release does not give a form factor, height, mass, DoF, speed or runtime, and Sber has no product page for Yuni; the record is filed as a humanoid because Sber's own footage shows a bipedal machine. Locomotion is left empty because the maker states none."
+  },
+  {
    "id": "senad-iloabot-x",
    "name": "iLoabot-X",
    "manufacturer": "Senad",
@@ -49851,7 +49929,7 @@
    "category": "Wheel-legged",
    "locomotion": "Wheel-legged",
    "release_year": 2025,
-   "status": "Pre-order",
+   "status": "Commercial",
    "length_mm": 1150,
    "width_mm": 750,
    "height_mm": 430,
@@ -49877,10 +49955,11 @@
    "official_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
    "sources": [
     "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
-    "https://robotics.hyundai.com/story/log/view.do?seq=181"
+    "https://robotics.hyundai.com/story/log/view.do?seq=181",
+    "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery"
    ],
    "summary": "R&D version of MobED without pre-installed autonomy (manual drive, RS422 API) built on the eccentric Drive-and-Lift wheel modules; sales scheduled H1 2026.",
-   "note": "Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Basic up to 750 x 1150 x 430 mm, tare weight up to 78 kg, maximum payload up to 57 kg, manual drive only (Basic/Freestyle/Zigzag, no autonomous mode), up to 2.8 m/s outside the inward posture, battery rated capacity 1.47 kWh at 36-49.2 V, operating time >=4 h (BMS 90->10 %), charge <=2 h 30 min, IP54, 0-40 C, RS422 API, no pre-installed autonomy. No degrees of freedom are published.",
+   "note": "Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Basic up to 750 x 1150 x 430 mm, tare weight up to 78 kg, maximum payload up to 57 kg, manual drive only (Basic/Freestyle/Zigzag, no autonomous mode), up to 2.8 m/s outside the inward posture, battery rated capacity 1.47 kWh at 36-49.2 V, operating time >=4 h (BMS 90->10 %), charge <=2 h 30 min, IP54, 0-40 C, RS422 API, no pre-installed autonomy. No degrees of freedom are published. On 2026-11-30 Hyundai Motor and Kia handed over the first mass-production MobED to KORAD (Korea Radioactive Waste Agency) in Gyeongju, under a multi-robot safety demonstration led by Clobot with support from the Korea Robot Industry Promotion Institute; the robot patrols the site, checks exterior cracks and hazardous gas and monitors fire, air pollution and accidents indoors. A-PRO and dver corp. have also decided to adopt MobED. HMG does not state which variant the first mass-production unit delivered on 2026-11-30 was.",
    "verification": "official",
    "name_ko": "모베드 베이직",
    "kr_distributors": [
@@ -49890,7 +49969,7 @@
      "url": "https://robotics.hyundai.com/"
     }
    ],
-   "kr_note": "2026년 1분기부터 고객 판매 예정입니다.",
+   "kr_note": "2026년 11월 30일 한국원자력환경공단에 양산 1호 제품이 인도되었습니다.",
    "manufacturer_ko": "현대자동차그룹 로보틱스랩"
   },
   {
@@ -49901,7 +49980,7 @@
    "category": "Wheel-legged",
    "locomotion": "Wheel-legged",
    "release_year": 2025,
-   "status": "Pre-order",
+   "status": "Commercial",
    "length_mm": 1150,
    "width_mm": 750,
    "height_mm": 650,
@@ -49932,10 +50011,11 @@
    "sources": [
     "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
     "https://www.hyundaimotorgroup.com/en/story/mobed-next-gen-mobility-robot-platform",
-    "https://robotics.hyundai.com/story/log/view.do?seq=181"
+    "https://robotics.hyundai.com/story/log/view.do?seq=181",
+    "https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery"
    ],
    "summary": "Production autonomous mobility platform using eccentric Drive-and-Lift wheel modules for posture control over curbs (100–200 mm) and slopes; Ethernet API, follow-me; unveiled iREX Dec 2025 with sales scheduled H1 2026.",
-   "note": "Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Pro up to 750 x 1150 x 650 mm incl. antenna, tare weight up to 88 kg, maximum payload up to 47 kg, autonomous (Autonomous/Smart Assist) plus manual modes, up to 0.3 m/s in inward posture and up to 2.8 m/s otherwise, 1.47 kWh at 36-49.2 V, >=4 h, charge <=2 h 30 min, IP54, 0-40 C, Ethernet API. Sensor set from the HMG Journal piece: GPS, two 3D LiDARs, three cameras, eight radars and an IMU.",
+   "note": "Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Pro up to 750 x 1150 x 650 mm incl. antenna, tare weight up to 88 kg, maximum payload up to 47 kg, autonomous (Autonomous/Smart Assist) plus manual modes, up to 0.3 m/s in inward posture and up to 2.8 m/s otherwise, 1.47 kWh at 36-49.2 V, >=4 h, charge <=2 h 30 min, IP54, 0-40 C, Ethernet API. Sensor set from the HMG Journal piece: GPS, two 3D LiDARs, three cameras, eight radars and an IMU. On 2026-11-30 Hyundai Motor and Kia handed over the first mass-production MobED to KORAD (Korea Radioactive Waste Agency) in Gyeongju, under a multi-robot safety demonstration led by Clobot with support from the Korea Robot Industry Promotion Institute; the robot patrols the site, checks exterior cracks and hazardous gas and monitors fire, air pollution and accidents indoors. A-PRO and dver corp. have also decided to adopt MobED. The first mass-production unit, delivered 2026-11-30, carried a Roas top module with a thermal camera and an air-quality sensor and went to KORAD's ground support facility; HMG does not say which variant it was.",
    "verification": "official",
    "name_ko": "모베드 프로",
    "kr_distributors": [
@@ -49945,7 +50025,7 @@
      "url": "https://robotics.hyundai.com/"
     }
    ],
-   "kr_note": "2026년 1분기부터 고객 판매 예정입니다.",
+   "kr_note": "2026년 11월 30일 한국원자력환경공단에 양산 1호 제품이 인도되었습니다.",
    "manufacturer_ko": "현대자동차그룹 로보틱스랩"
   },
   {
@@ -50393,6 +50473,45 @@
    ],
    "verification": "official",
    "note": "SVT Robot product page (checked 2026-11-17): 820 x 430 x 570 mm, 33 kg with battery, effective payload 20-30 kg (20 kg recorded as the lower bound), 3 h / 15 km unloaded and 2.5 h / 12 km loaded, 5 m/s limit and 2 m/s working speed, 25 cm stair height, 80 cm step, 45 degree slope, dual 96-line LiDAR and wide-angle camera, dual battery pack with BMS, octa-core industrial controller, CAN/RS485/USB, 1.5 h charge per battery. The maker gives no battery capacity, DoF or IP rating."
+  },
+  {
+   "id": "sber-courier",
+   "name": "Courier Robot",
+   "manufacturer": "Sber",
+   "country": "Russia",
+   "category": "Wheel-legged",
+   "locomotion": "Wheeled-legged",
+   "release_year": 2026,
+   "status": "Pilot",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": null,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": 4,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS",
+   "sources": [
+    "https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS"
+   ],
+   "summary": "Sber's last-mile delivery robot: a wheeled-legged platform that climbs curbs and stairs, built to work in rain and snow, in pilot testing in Moscow.",
+   "verification": "official",
+   "note": "Sber press release for AI Journey 2026: the courier robot for last-mile delivery is in pilot testing in one of Moscow's districts; its wheeled-legged platform negotiates curbs, stairs and other urban obstacles, and the design is meant for rain and snow. Sber describes door-to-door delivery as a future goal. The release gives no name, dimensions, mass, payload, speed, battery or runtime ('robot-courier' is how Sber refers to it, hence the record name), and there is no product page; four wheels are counted from Sber's images of the platform. Filed under Wheel-legged because that is the platform Sber describes."
   },
   {
    "id": "yobotics-y20-w",
