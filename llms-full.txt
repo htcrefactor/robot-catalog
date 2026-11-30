@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1003) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1006) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-24. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-11-30. No scoring, no ranking.
 
 ## AMR (96)
 
@@ -1105,7 +1105,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (564)
+## Humanoid (566)
 
 ### 1X Technologies EVE
 
@@ -5157,6 +5157,26 @@
 - Specs: Height 1,800 mm; Weight 75 kg; Max speed 0.9 m/s (3.2 km/h); Degrees of freedom 41; Released 2025; Status Pilot; On-board compute 1 CPU + 2 GPU (maker-disclosed); Sensors 8x RGB cameras, 2x LiDAR, Force/torque fingers, Inertial modules
 - Sources: https://sber.ru/robocenter/green, https://habr.com/ru/articles/968920/
 
+### Sber Green 2.0
+
+- id: `sber-green-2`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sber-green-2
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/sber-green-2.md
+- Humanoid · Legged · In development · Russia · released 2026
+- Summary: Second-generation Sber humanoid, built for work that combines moving through a space with handling objects and controlled by the GreenVLA 2.0 model.
+- Specs: Released 2026; Status In development
+- Sources: https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS
+
+### Sber Yuni
+
+- id: `sber-yuni`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sber-yuni
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/sber-yuni.md
+- Humanoid · Research · Russia · released 2026
+- Summary: Sber's athletic robot, used by its engineers to develop body control, movement coordination and balance through choreographic and acrobatic routines.
+- Specs: Released 2026; Status Research
+- Sources: https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS
+
 ### Senad iLoabot-X
 
 - id: `senad-iloabot-x`
@@ -8263,7 +8283,7 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (32)
+## Wheel-legged (33)
 
 ### Ascento Ascento Guard
 
@@ -8410,20 +8430,20 @@
 - id: `hyundai-mobed-basic`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hyundai-mobed-basic
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/hyundai-mobed-basic.md
-- Wheel-legged · Wheel-legged · Pre-order · South Korea · released 2025
+- Wheel-legged · Wheel-legged · Commercial · South Korea · released 2025
 - Summary: R&D version of MobED without pre-installed autonomy (manual drive, RS422 API) built on the eccentric Drive-and-Lift wheel modules; sales scheduled H1 2026.
-- Specs: Length 1,150 mm; Width 750 mm; Height 430 mm; Weight 78 kg; Payload 57 kg; Max speed 2.8 m/s (10.1 km/h); Wheels 4; Runtime 4 h; Battery 1,470 Wh; IP rating IP54; Released 2025; Status Pre-order; API yes
-- Sources: https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082, https://robotics.hyundai.com/story/log/view.do?seq=181
+- Specs: Length 1,150 mm; Width 750 mm; Height 430 mm; Weight 78 kg; Payload 57 kg; Max speed 2.8 m/s (10.1 km/h); Wheels 4; Runtime 4 h; Battery 1,470 Wh; IP rating IP54; Released 2025; Status Commercial; API yes
+- Sources: https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082, https://robotics.hyundai.com/story/log/view.do?seq=181, https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery
 
 ### Hyundai Motor Group (Robotics LAB) MobED Pro
 
 - id: `hyundai-mobed-pro`
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hyundai-mobed-pro
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/hyundai-mobed-pro.md
-- Wheel-legged · Wheel-legged · Pre-order · South Korea · released 2025
+- Wheel-legged · Wheel-legged · Commercial · South Korea · released 2025
 - Summary: Production autonomous mobility platform using eccentric Drive-and-Lift wheel modules for posture control over curbs (100–200 mm) and slopes; Ethernet API, follow-me; unveiled iREX Dec 2025 with sales scheduled H1 2026.
-- Specs: Length 1,150 mm; Width 750 mm; Height 650 mm; Weight 88 kg; Payload 47 kg; Max speed 2.8 m/s (10.1 km/h); Wheels 4; Runtime 4 h; Battery 1,470 Wh; IP rating IP54; Released 2025; Status Pre-order; API yes; Sensors LiDAR, Camera, Radar
-- Sources: https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082, https://www.hyundaimotorgroup.com/en/story/mobed-next-gen-mobility-robot-platform, https://robotics.hyundai.com/story/log/view.do?seq=181
+- Specs: Length 1,150 mm; Width 750 mm; Height 650 mm; Weight 88 kg; Payload 47 kg; Max speed 2.8 m/s (10.1 km/h); Wheels 4; Runtime 4 h; Battery 1,470 Wh; IP rating IP54; Released 2025; Status Commercial; API yes; Sensors LiDAR, Camera, Radar
+- Sources: https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082, https://www.hyundaimotorgroup.com/en/story/mobed-next-gen-mobility-robot-platform, https://robotics.hyundai.com/story/log/view.do?seq=181, https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery
 
 ### Kawasaki Heavy Industries RHP Bex
 
@@ -8502,6 +8522,16 @@
 - Summary: Second-generation wheeled-legged robot that delivers parcels and food autonomously to the doorstep, climbing curbs and steps.
 - Specs: Released 2026; Status Pilot
 - Sources: https://www.rivr.ai/rivr-two
+
+### Sber Courier Robot
+
+- id: `sber-courier`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sber-courier
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/sber-courier.md
+- Wheel-legged · Wheeled-legged · Pilot · Russia · released 2026
+- Summary: Sber's last-mile delivery robot: a wheeled-legged platform that climbs curbs and stairs, built to work in rain and snow, in pilot testing in Moscow.
+- Specs: Wheels 4; Released 2026; Status Pilot
+- Sources: https://digital.sber.ru/ru/sberpress/vazhnoe/article?blockID=8a5ea25e-318c-4d17-a60d-e806c4b0bc07&lang=ru&newsID=113cd664-9c82-44b0-bd75-65a06328c2cb&regionID=77&type=NEWS
 
 ### Shandong Youbaote Intelligent Robot (Yobotics) Y20-W
 

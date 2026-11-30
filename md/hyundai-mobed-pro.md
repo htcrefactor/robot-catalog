@@ -23,7 +23,7 @@
 | Battery | 1,470 Wh |
 | IP rating | IP54 |
 | Released | 2025 |
-| Status | Pre-order |
+| Status | Commercial |
 | API | yes |
 | Sensors | LiDAR, Camera, Radar |
 
@@ -157,14 +157,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Pro up to 750 x 1150 x 650 mm incl. antenna, tare weight up to 88 kg, maximum payload up to 47 kg, autonomous (Autonomous/Smart Assist) plus manual modes, up to 0.3 m/s in inward posture and up to 2.8 m/s otherwise, 1.47 kWh at 36-49.2 V, >=4 h, charge <=2 h 30 min, IP54, 0-40 C, Ethernet API. Sensor set from the HMG Journal piece: GPS, two 3D LiDARs, three cameras, eight radars and an IMU.
+Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Pro up to 750 x 1150 x 650 mm incl. antenna, tare weight up to 88 kg, maximum payload up to 47 kg, autonomous (Autonomous/Smart Assist) plus manual modes, up to 0.3 m/s in inward posture and up to 2.8 m/s otherwise, 1.47 kWh at 36-49.2 V, >=4 h, charge <=2 h 30 min, IP54, 0-40 C, Ethernet API. Sensor set from the HMG Journal piece: GPS, two 3D LiDARs, three cameras, eight radars and an IMU. On 2026-11-30 Hyundai Motor and Kia handed over the first mass-production MobED to KORAD (Korea Radioactive Waste Agency) in Gyeongju, under a multi-robot safety demonstration led by Clobot with support from the Korea Robot Industry Promotion Institute; the robot patrols the site, checks exterior cracks and hazardous gas and monitors fire, air pollution and accidents indoors. A-PRO and dver corp. have also decided to adopt MobED. The first mass-production unit, delivered 2026-11-30, carried a Roas top module with a thermal camera and an air-quality sensor and went to KORAD's ground support facility; HMG does not say which variant it was.
 
 ## Sources
 
 - Official page: [hyundai.com](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082)
 - [hyundaimotorgroup.com](https://www.hyundaimotorgroup.com/en/story/mobed-next-gen-mobility-robot-platform)
 - [robotics.hyundai.com](https://robotics.hyundai.com/story/log/view.do?seq=181)
+- [hyundaimotorgroup.com](https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-11-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-11-30). Source repository: https://github.com/htcrefactor/robot-catalog*
