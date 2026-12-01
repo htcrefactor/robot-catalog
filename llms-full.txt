@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1003) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1008) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-24. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-01. No scoring, no ranking.
 
 ## AMR (96)
 
@@ -495,7 +495,7 @@
 - AMR · Wheeled · Pre-order · Japan · released 2026
 - Summary: Compact 150 kg AMR in a 500 mm-wide footprint for narrow aisles, with wireless charging and OMRON FLOW Core fleet management.
 - Specs: Length 700 mm; Width 500 mm; Height 320 mm; Weight 91 kg; Payload 150 kg; Max speed 2.1 m/s (7.6 km/h); Runtime 7 h; Battery 1,074 Wh; IP rating IP22; Released 2026; Status Pre-order; Sensors Safety laser scanner (240° front field of view), Rear low LiDAR (front low laser optional)
-- Sources: https://robotics.omron.com/new-ld-series/, https://robotics.omron.com/news/new-ld-series-amr-launch/, https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
+- Sources: https://robotics.omron.com/new-ld-series/, https://robotics.omron.com/news/new-ld-series-amr-launch/, https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf, https://industrial.omron.eu/en/news-discover/news/new-ld-series-autonomous-mobile-robots
 
 ### OMRON LD-250
 
@@ -515,7 +515,7 @@
 - AMR · Wheeled · Pre-order · Japan · released 2026
 - Summary: Compact 300 kg AMR in a 580 mm-wide footprint with dual safety scanners, wireless charging and OMRON FLOW Core fleet management.
 - Specs: Length 800 mm; Width 580 mm; Height 320 mm; Weight 117 kg; Payload 300 kg; Max speed 2.1 m/s (7.6 km/h); Runtime 6.5 h; Battery 1,074 Wh; IP rating IP22; Released 2026; Status Pre-order; Sensors Two safety laser scanners (360° coverage), Rear low LiDAR (front low laser optional)
-- Sources: https://robotics.omron.com/new-ld-series/, https://robotics.omron.com/news/new-ld-series-amr-launch/, https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
+- Sources: https://robotics.omron.com/new-ld-series/, https://robotics.omron.com/news/new-ld-series-amr-launch/, https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf, https://industrial.omron.eu/en/news-discover/news/new-ld-series-autonomous-mobile-robots
 
 ### OrionStar CarryBot
 
@@ -1105,7 +1105,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (564)
+## Humanoid (567)
 
 ### 1X Technologies EVE
 
@@ -3877,7 +3877,17 @@
 - Humanoid · Wheeled · Announced · South Korea
 - Summary: LG's wheeled home robot: two 7-DoF arms with five-fingered hands on a self-driving base, torso height adjustable from 1.05 to 1.43 m, with a head unit that doubles as an AI home hub. Shown at CES 2026.
 - Specs: Height 1,430 mm; Status Announced
-- Sources: https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/, https://humanoidstore.co/robots/lg-cloid, https://humanoid.pub/en/robots/lg-cloid, https://www.lge.co.kr/story/newsroom/234937, https://www.lge.co.kr/story/newsroom/225625
+- Sources: https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/, https://humanoidstore.co/robots/lg-cloid, https://humanoid.pub/en/robots/lg-cloid, https://www.lge.co.kr/story/newsroom/234937, https://www.lge.co.kr/story/newsroom/225625, https://www.lg.com/global/newsroom/news/corporate/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027/
+
+### LG Electronics CLOiD (bipedal)
+
+- id: `lg-cloid-bipedal`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lg-cloid-bipedal
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/lg-cloid-bipedal.md
+- Humanoid · Legged · Announced · South Korea
+- Summary: Bipedal form of LG's CLOiD humanoid, shown for the first time in the CES 2027 invitation to walk into a living space; LG reveals it at LG World Premiere on 5 January 2027.
+- Specs: Status Announced
+- Sources: https://www.lg.com/global/newsroom/news/corporate/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027/
 
 ### LG Electronics / KIST KAPEX
 
@@ -5794,6 +5804,16 @@
 - Specs: Height 1,760 mm; Weight 70 kg; Payload 15 kg; Degrees of freedom 52; Runtime 2.5 h; Released 2025; Status Commercial; API yes; SDK yes; SDK name UBTECH Walker S2 ROS 2 SDK; ROS yes; On-board compute yes; Compute x86 (Intel i7 class) + NVIDIA Jetson Orin; Ubuntu + ROSA 2.0; Sensors Depth camera, Six-axis force/torque sensor, IMU, Fisheye camera, 4-microphone array and 4-inch circular display
 - Sources: https://www.ubtrobot.com/en/humanoid/products/walker-s2, https://a.storyblok.com/f/298593/x/1329253096/ubtech-walker-s2-sdk-secondary-development-document-external.pdf, https://www.ubtrobot.com/cn/humanoid/products/walker-s2, https://cdn.robotshop.com/media/U/Ubt/RB-Ubt-37/pdf/ubtech-walker-s2-product%20manual.pdf, https://humanoidstore.co/robots/ubtech-walker-s2
 
+### UBTECH Robotics Walker S3
+
+- id: `ubtech-walker-s3`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-walker-s3
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/ubtech-walker-s3.md
+- Humanoid · Legged · Announced · China · released 2026
+- Summary: UBTECH's third-generation Walker industrial humanoid, launched on 29 November 2026 at 174 cm and 59.3 kg with 51 degrees of freedom and a 332-degree waist, aimed at sorting, handling, machine loading and inspection with up to eight hours per shift on hot-swappable batteries.
+- Specs: Height 1,740 mm; Weight 59.3 kg; Max speed 2 m/s (7.2 km/h); Degrees of freedom 51; Runtime 8 h; Released 2026; Status Announced; On-board compute yes; Compute 2,070 TOPS onboard compute (chip, precision and baseline not named by UBTECH) running a vision-language-action model with Thinker-RSI and Co-Agent 3.0 multi-robot coordination; Sensors Nine-camera panoramic vision array, 3-megapixel stereo cameras
+- Sources: https://interestingengineering.com/ai-robotics/ubtechs-walker-s3-humanoid, https://roboticaguide.com/ubtech-walker-s3-specs-8-hour-battery-2070-tops/, https://www.techtimes.com/articles/331807/20261130/ubtech-walker-s3-humanoid-lists-2070-tops-ai-compute-nvidia-thors-peak-rating-no-chip-named.htm, https://mekawire.com/news/ubtech-walker-s3-industrial-humanoid-59-kg-51-dof-2070-tops-30-second-battery-swap-20261129, https://global.hk01.com/%E6%95%B0%E7%A0%81%E7%94%9F%E6%B4%BB/60416477/%E4%BC%98%E5%BF%85%E9%80%89ubtech%E5%8F%91%E5%B8%83walker-s3%E4%BA%BA%E5%BD%A2%E6%9C%BA%E6%A2%B0%E4%BA%BA-8%E5%B0%8F%E6%97%B6%E7%BB%AD%E8%88%AA30%E7%A7%92%E6%9E%81%E9%80%9F%E6%8D%A2%E7%94%B5
+
 ### UBTech Robotics Walker Tienkung
 
 - id: `tien-kung-xingzhe`
@@ -6142,6 +6162,16 @@
 - Humanoid · Wheeled · China
 - Summary: Omnidirectional wheeled dual-arm robot for precision manipulation and embodied-AI development.
 - Sources: https://vlai.cn/
+
+### Vstone AirZero
+
+- id: `vstone-airzero`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vstone-airzero
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/vstone-airzero.md
+- Humanoid · Wheeled · Commercial · Japan · released 2026
+- Summary: Vstone's cart-type dual-arm robot: a humanoid upper body with two 7-motor arms and a lift column on a four-wheel independently steered base, sold for physical-AI work from floor level up to cupboard height.
+- Specs: Length 616 mm; Width 530 mm; Height 1,522 mm; Weight 97 kg; Wheel diameter 203 mm; Wheels 4; Battery 1,440 Wh; Released 2026; Status Commercial; ROS yes; On-board compute yes; Compute YUAN Pandora or ARC6N0 NX, both with an NVIDIA Jetson Orin NX 16GB; the mobile build adds a separate ROS PC for the cart; Sensors Intel RealSense D435i RGB-D camera, Livox Mid-360 3D LiDAR (two in the mobile example build), RGB camera in each gripper, Microphone and speaker
+- Sources: https://www.vstone.co.jp/products/vs_mpr_01/index.html, https://prtimes.jp/main/html/rd/p/000000116.000038478.html
 
 ### Vstone Robovie-nano
 
@@ -6671,7 +6701,7 @@
 - Summary: Wheeled humanoid for factory sorting, picking, handling and precision sub-assembly work.
 - Sources: https://www.zoomlion.com/content/details20_34088.html
 
-## Quadruped (161)
+## Quadruped (162)
 
 ### Addverb Technologies Trakr 20
 
@@ -8207,6 +8237,16 @@
 - Specs: Length 562 mm; Width 339 mm; Height 481 mm; Weight 8.9 kg; Payload 1 kg; Max speed 1.6 m/s (5.8 km/h); Degrees of freedom 12; Runtime 1.5 h; Battery 97.2 Wh; Released 2023; Status Commercial; Price CNY 12,999 at China launch (about US$1,785 per New Atlas); ROS yes; On-board compute yes; Compute NVIDIA Jetson NX chip with dual co-processors, 8 GB RAM, 16 GB storage; Ubuntu + ROS 2; Sensors Intel RealSense depth camera, AI interaction camera, RGB camera, Fisheye camera, ToF sensor, Laser (LiDAR) sensor, 4-mic array, Touch sensor
 - Sources: https://www.mi.com/cyberdog2/specs, https://agreement.cyberdog.xiaomi.com/guide.html
 
+### XNOVA Robo Buddy Crew
+
+- id: `xnova-robo-buddy-crew`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xnova-robo-buddy-crew
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/xnova-robo-buddy-crew.md
+- Quadruped · Legged · Pilot · Japan · released 2026
+- Summary: Four-legged autonomous patrol robot for construction sites, built by XNOVA with Shimizu Construction to walk a route from drawings and report worker counts, progress and material positions from its 360-degree camera.
+- Specs: Runtime 4 h; Released 2026; Status Pilot; Sensors 360-degree camera on the back, LiDAR, Inertial sensor
+- Sources: https://prtimes.jp/main/html/rd/p/000000009.000086773.html, https://www.shimz.co.jp/company/about/news-release/2026/2026050.html
+
 ### xTerra Robotics Svan M2
 
 - id: `xterra-svan-m2`
@@ -9298,7 +9338,7 @@
 - Specs: Width 625 mm; Payload 20 kg; Max speed 2.5 m/s (9.0 km/h); Status Commercial; Price KIRIA outdoor certification: max mass 106.5 kg incl. 20 kg payload, 9 km/h, 15 deg grade (width 625.3 mm)
 - Sources: https://robot.baemin.com, https://www.kiria.org/portal/cert/portalCertEstiStats.do, https://www.mk.co.kr/news/business/10547977
 
-## Mobile platform (53)
+## Mobile platform (54)
 
 ### AgileX Robotics BUNKER PRO 2.0
 
@@ -9759,6 +9799,16 @@
 - Summary: Outdoor autonomous security patrol robot with onboard Jetson Orin NX for running third-party video analytics and AI applications.
 - Specs: Max speed 1.67 m/s (6.0 km/h); IP rating IP65; Released 2026; Status Commercial; API yes; On-board compute yes; Compute NVIDIA Jetson Orin NX; Sensors PTZ camera, Panoramic cameras
 - Sources: https://smprobotics.com/usa/argus-s5-4-nvidia-jetson-orin-third-party-ai-software, https://smprobotics.com/, https://smprobotics.com/security_robot/security-patrol-robot/
+
+### Suzuki MITRA
+
+- id: `suzuki-mitra`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=suzuki-mitra
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/suzuki-mitra.md
+- Mobile platform · Wheeled · Announced · Japan · released 2026
+- Summary: Suzuki's multi-purpose electric cart, sold as a 'robot's foot': a four-wheel platform rated for a 100 kg load and 6 km/h, which partners fit with their own autonomy, sensors and top modules.
+- Specs: Payload 100 kg; Max speed 1.67 m/s (6.0 km/h); Wheels 4; Released 2026; Status Announced; API yes
+- Sources: https://www.suzuki.co.jp/release/d/2026/1130/, https://www.suzuki.co.jp/release/d/2026/1130/pdf/1130.pdf, https://pr.mono.ipros.com/suzuki/product/detail/2001558926/, https://pr.mono.ipros.com/suzuki/product/detail/2001624018/
 
 ### Toyota Human Support Robot (HSR)
 
