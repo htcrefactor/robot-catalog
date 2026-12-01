@@ -96,6 +96,51 @@ def load_ours():
     return ours
 
 
+def load_fx():
+    """The same rate table the site converts with (data/fx.json), so a comparison here and the
+    figure on a robot page move together."""
+    try:
+        return json.load(open(os.path.join(ROOT, "data", "fx.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+# newest observation wins; on one date a "from" price first, then a list price, then a rental, then an
+# education price — the order assets/price.js uses for the headline price on a robot page.
+PRICE_KINDS = ["from", "list", "rental", "edu"]
+
+
+def our_price(r, fx):
+    """Our price in USD, or (None, None).
+
+    A record priced with dated observations carries no price_usd, so comparing a competitor's price
+    against r["price_usd"] alone reports a price we do hold as missing. The latest observation is
+    converted at data/fx.json and returned with the note that says so: the converted figure is a
+    comparison aid for this page, never a value stored in data/.
+    """
+    if isinstance(r.get("price_usd"), (int, float)):
+        return r["price_usd"], None
+    obs = [o for o in (r.get("price_observations") or [])
+           if isinstance(o.get("amount"), (int, float)) and o.get("currency") and o.get("date")]
+    if not obs or not fx or not fx.get("rates"):
+        return None, None
+    latest = max(o["date"] for o in obs)
+    same = sorted((o for o in obs if o["date"] == latest),
+                  key=lambda o: (PRICE_KINDS.index(o.get("kind")) if o.get("kind") in PRICE_KINDS else 9,
+                                 o["amount"]))
+    o = same[0]
+    rates = fx["rates"]
+    cur, usd = o["currency"], rates.get("USD")
+    rate = 1 if cur == "KRW" else rates.get(cur)
+    if not usd or rate is None:
+        return None, None
+    value = round(o["amount"] * rate / usd, 2)
+    src = f"{cur} {o['amount']:,} observed {o['date']}" + (f" ({o['note']})" if o.get("note") else "")
+    note = (f"from the dated price {src}" if cur == "USD"
+            else f"from the dated price {src}, converted at the ECB rate of {fx.get('date')}")
+    return value, note
+
+
 # ---------------------------------------------------------------- review signals from our own records
 CONFLICT_WORDS = re.compile(r"conflict|disagree|differ|inconsisten|varies|varie[sd]|two values|"
                             r"mislabe|incorrect|wrong|typo|not maker-stated|aggregator", re.I)
@@ -498,6 +543,7 @@ def main():
     args = ap.parse_args()
 
     ours = load_ours()
+    fx = load_fx()
     have_seen = {rid: r for rid, r in ours.items() if r.get("seen_on")}
     pages = [(rid, u) for rid, r in have_seen.items() for u in r["seen_on"]]
     hosts = sorted({urllib.parse.urlsplit(u).netloc for _, u in pages})
@@ -564,13 +610,16 @@ def main():
         diffs = []
         for host, got in per_robot[rid].items():
             for field, theirs in got["values"].items():
-                res = compare_field(field, r.get(field), theirs)
+                mine, our_note = (our_price(r, fx) if field == "price_usd" else (r.get(field), None))
+                res = compare_field(field, mine, theirs)
                 if not res:
                     continue
                 d = {"catalog": host, "field": field, "kind": res["kind"],
                      "ours": res.get("ours"), "theirs": res.get("theirs"),
                      "their_text": theirs.get("text"), "unit": theirs.get("unit", ""),
                      "source": theirs.get("source"), "url": got["url"]}
+                if our_note:
+                    d["ours_note"] = our_note
                 if d["theirs"] is None and res["kind"] == "ours_missing":
                     d["theirs"] = theirs.get("text")
                 diffs.append(d)
