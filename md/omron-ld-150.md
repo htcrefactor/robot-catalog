@@ -178,14 +178,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Announced and opened for orders 2026-11-18 (Americas and Europe first); shipments begin January 2027. Weight 91 kg is without battery or accessories. Battery (64090-330, 1,074 Wh nominal) is ordered separately. Runtime is 7 h at full payload (7.5 h no payload). Rear safety FOV accessory planned for 2027.
+Announced and opened for orders 2026-11-18 (Americas and Europe first); shipments begin January 2027. Weight 91 kg is without battery or accessories. Battery (64090-330, 1,074 Wh nominal) is ordered separately. Runtime is 7 h at full payload (7.5 h no payload). Rear safety FOV accessory planned for 2027. | OMRON Europe release (2026-11-30): orders are open in the Americas and Europe, other regions follow, shipments begin January 2027. Adds wireless inductive charging in 18 minutes, charge-to-runtime 1:17 (LD-150) and 1:16 (LD-300), ramps up to 5 degrees, ESD protection as standard, ISO Class 5 cleanroom compatibility, and 2.5x the payload of the previous LD generation in the same or a smaller footprint; FLOW Core manages mixed fleets up to 100 AMRs.
 
 ## Sources
 
 - Official page: [robotics.omron.com](https://robotics.omron.com/new-ld-series/)
 - [robotics.omron.com](https://robotics.omron.com/news/new-ld-series-amr-launch/)
 - [robotics.omron.com](https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf)
+- [industrial.omron.eu](https://industrial.omron.eu/en/news-discover/news/new-ld-series-autonomous-mobile-robots)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-11-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-01). Source repository: https://github.com/htcrefactor/robot-catalog*

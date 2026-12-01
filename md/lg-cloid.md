@@ -56,7 +56,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Media (2026-11-17): press photo of CLOiD folding laundry from LG's own CES 2026 release (4 Jan 2026). That release states height adjusts from 105 to 143 cm, 7-DoF arms and a wheeled base; it carries no video asset. | LG newsroom (checked 2026-11-17): a head unit, torso with two arms and a wheeled autonomous base; torso height adjustable from 1,050 to 1,430 mm, arms about 87 cm long, 7 DoF per arm (shoulder 3, elbow 1, wrist 3) and five independently actuated fingers per hand. Total DoF, weight, speed and battery are not published. Shown at CES 2026; no sale price or order route.
+Media (2026-11-17): press photo of CLOiD folding laundry from LG's own CES 2026 release (4 Jan 2026). That release states height adjusts from 105 to 143 cm, 7-DoF arms and a wheeled base; it carries no video asset. | LG newsroom (checked 2026-11-17): a head unit, torso with two arms and a wheeled autonomous base; torso height adjustable from 1,050 to 1,430 mm, arms about 87 cm long, 7 DoF per arm (shoulder 3, elbow 1, wrist 3) and five independently actuated fingers per hand. Total DoF, weight, speed and battery are not published. Shown at CES 2026; no sale price or order route. | LG newsroom (2026-12-01): LG says it will show CLOiD in a bipedal form for the first time at LG World Premiere on 2027-01-05 (CES 2027). That form is recorded separately as lg-cloid-bipedal; this record stays the wheeled CES 2026 home robot.
 
 ## Sources
 
@@ -65,7 +65,8 @@ Media (2026-11-17): press photo of CLOiD folding laundry from LG's own CES 2026 
 - [humanoid.pub](https://humanoid.pub/en/robots/lg-cloid)
 - [lge.co.kr](https://www.lge.co.kr/story/newsroom/234937)
 - [lge.co.kr](https://www.lge.co.kr/story/newsroom/225625)
+- [lg.com](https://www.lg.com/global/newsroom/news/corporate/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-11-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-01). Source repository: https://github.com/htcrefactor/robot-catalog*
