@@ -1214,11 +1214,23 @@
     "official_url": null,
     "sources": [
       "https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-Specification.pdf",
-      "https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-User-Manual.pdf"
+      "https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-User-Manual.pdf",
+      "https://www.piagroup.com/en/automation/embodied-ai-humanoid-robotics/",
+      "https://www.piagroup.com/fileadmin/media/downloads/neu/Datasheet_I-BOT_20_web.pdf",
+      "https://www.piagroup.com/en/news/2026-11-26-humanoid-robots-make-their-way-onto-the-factory-floor/"
     ],
     "summary": "Wheeled (bimanual torso on a wheeled base) humanoid from AgiBot; b2b only, sold to businesses.",
     "verification": "official",
-    "notes": "Issue #17 (2026-11-17): AgiBot G2 spec sheet - height 1225-1795 mm (leg lift), 185 kg, 26 DoF (neck 3, arms 7x2, waist+legs 5, chassis 4), 5 kg per arm, chassis 1.5 m/s, 1652 Wh, ~4 h, IP42. HumanoidStore's 25 DoF corrected to 26. [replaced height_mm: 1800 -> 1795; dof: 25 -> 26; battery_wh: None -> 1652; ip_rating: None -> IP42]"
+    "notes": "Issue #17 (2026-11-17): AgiBot G2 spec sheet - height 1225-1795 mm (leg lift), 185 kg, 26 DoF (neck 3, arms 7x2, waist+legs 5, chassis 4), 5 kg per arm, chassis 1.5 m/s, 1652 Wh, ~4 h, IP42. HumanoidStore's 25 DoF corrected to 26. [replaced height_mm: 1800 -> 1795; dof: 25 -> 26; battery_wh: None -> 1652; ip_rating: None -> IP42]",
+    "variants": [
+      {
+        "id": "pia-i-bot-2-0",
+        "name": "I-Bot 2.0 (PIA Automation)",
+        "note": "PIA Automation sells AGIBOT's G2 as the industrial I-Bot 2.0, jointly launched with AGIBOT on 2025-10-16 and tested on a Siemens relay line in Amberg from 2026-11-26. PIA's own portfolio and datasheet give 123-180 cm, 185 kg, 26+ DoF (7 per arm), 5 kg per arm, 1.5 m/s chassis, 1,652 Wh, 4+ h and 5 RGB cameras with 2 LiDAR — the same hardware as this record, so it is a rebrand rather than a separate model. PIA's sibling A-Bot (131 cm, 39 kg, 500 Wh, 30+ DoF, 3 kg per arm) mirrors AGIBOT X2 Ultra in the same way.",
+        "note_ko": "PIA Automation이 AGIBOT G2를 산업용 'I-Bot 2.0'으로 판매합니다(2025-10-16 AGIBOT과 공동 출시, 2026-11-26부터 지멘스 암베르크 릴레이 라인 실증). PIA 자체 포트폴리오·데이터시트의 123-180 cm, 185 kg, 26+ DoF(암당 7), 암당 5 kg, 1.5 m/s, 1,652 Wh, 4시간 이상, RGB 5대·LiDAR 2대는 이 레코드와 같은 하드웨어라 별도 모델이 아닌 리브랜딩으로 봤습니다. PIA의 자매 모델 A-Bot(131 cm, 39 kg, 500 Wh, 30+ DoF, 암당 3 kg)도 같은 방식으로 AGIBOT X2 Ultra에 대응합니다.",
+        "url": "https://www.piagroup.com/en/automation/embodied-ai-humanoid-robotics/"
+      }
+    ]
   },
   {
     "id": "agibot-x1",

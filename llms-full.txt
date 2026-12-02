@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1003) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1005) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-24. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-02. No scoring, no ranking.
 
 ## AMR (96)
 
@@ -1279,7 +1279,7 @@
 - Humanoid · Wheeled · Commercial · China
 - Summary: Wheeled (bimanual torso on a wheeled base) humanoid from AgiBot; b2b only, sold to businesses.
 - Specs: Height 1,795 mm; Weight 185 kg; Payload 5 kg; Max speed 1.5 m/s (5.4 km/h); Degrees of freedom 26; Runtime 4 h; Battery 1,652 Wh; IP rating IP42; Status Commercial
-- Sources: https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-Specification.pdf, https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-User-Manual.pdf
+- Sources: https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-Specification.pdf, https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-User-Manual.pdf, https://www.piagroup.com/en/automation/embodied-ai-humanoid-robotics/, https://www.piagroup.com/fileadmin/media/downloads/neu/Datasheet_I-BOT_20_web.pdf, https://www.piagroup.com/en/news/2026-11-26-humanoid-robots-make-their-way-onto-the-factory-floor/
 
 ### AgiBot Lingxi X1
 
@@ -8263,7 +8263,7 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (32)
+## Wheel-legged (34)
 
 ### Ascento Ascento Guard
 
@@ -8454,6 +8454,26 @@
 - Summary: Wheel-legged quadruped from LimX Dynamics that rolls, steps and climbs stairs and can stand up to move on two wheeled legs, aimed at inspection, logistics and research.
 - Specs: Height 550 mm; Released 2023; Status Discontinued
 - Sources: https://www.limxdynamics.com/en/news/BK000028, https://www.limxdynamics.com/en/news/BK000034
+
+### LINXAI Robotics D30W
+
+- id: `linxai-d30w`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=linxai-d30w
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/linxai-d30w.md
+- Wheel-legged · Wheel-legged · Commercial · China
+- Summary: Mid-size wheel-legged quadruped (long-leg version of the D30) for light industrial inspection, emergency response and security patrol, with a hot-swap 936 Wh pack.
+- Specs: Length 930 mm; Width 560 mm; Height 670 mm; Weight 43.5 kg; Payload 30 kg; Max speed 5 m/s (18.0 km/h); Min speed 0 m/s; Wheel diameter 190 mm; Wheels 4; Runtime 6 h; Battery 936 Wh; IP rating IP66; Status Commercial; API yes; SDK yes; On-board compute yes; Compute Rockchip RK3588, 8 GB RAM / 64 GB storage (6 TOPS); Pro option NVIDIA Jetson Orin NX 8 GB / 128 GB (70 TOPS); Sensors 130° wide-angle camera, 2 ultrasonic sensors (DYP-A21), 2 × 96-line LiDAR (Pro option)
+- Sources: https://linxairobotics.com/products/d30-series, https://www.globenewswire.com/news-release/2026/11/30/3411905/0/en/a-1-5-meter-drop-and-a-100-kilogram-passenger-linxai-robotics-at-the-2026-chtf.html
+
+### LINXAI Robotics D50WS
+
+- id: `linxai-d50ws`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=linxai-d50ws
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/linxai-d50ws.md
+- Wheel-legged · Wheel-legged · Commercial · China
+- Summary: Heavy-duty short-leg wheel-legged quadruped for heavy transport, emergency response and long-range industrial patrol, with a 2,081 Wh hot-swap pack and 100 kg continuous payload.
+- Specs: Length 1,090 mm; Width 570 mm; Height 830 mm; Weight 79 kg; Payload 100 kg; Max speed 5 m/s (18.0 km/h); Min speed 0 m/s; Wheel diameter 200 mm; Wheels 4; Runtime 7.5 h; Battery 2,081 Wh; IP rating IP67; Status Commercial; API yes; SDK yes; On-board compute yes; Compute Rockchip RK3588 (standard); option NVIDIA Jetson Orin NX 8 GB / 128 GB (70 TOPS); Sensors LiDAR, 2 × wide-angle camera
+- Sources: https://linxairobotics.com/products/d50-series, https://www.globenewswire.com/news-release/2026/11/30/3411905/0/en/a-1-5-meter-drop-and-a-100-kilogram-passenger-linxai-robotics-at-the-2026-chtf.html
 
 ### MagicLab MagicDog-W
 
