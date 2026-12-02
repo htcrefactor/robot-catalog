@@ -1,5 +1,6 @@
-"""Validate catalog data. Fails on bad JSON, duplicate ids, missing required fields, unknown categories, a stale robots.json or robots.csv, bad dated price observations, a missing FX table, or an unexplained drop in robot count."""
+"""Validate catalog data. Fails on bad JSON, duplicate ids, missing required fields, unknown categories, a stale robots.json, robots.csv, feed.xml, sitemap.xml or md/ layer, bad dated price observations, a missing FX table, or an unexplained drop in robot count."""
 import csv, json, glob, os, re, sys, datetime
+from urllib.parse import unquote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalog_data import CSV_COLUMNS, csv_row  # noqa: E402
@@ -87,6 +88,19 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
             if not r.get(k): err.append(f"{i}: missing {k}")
         if r.get("category") and r["category"] not in CATS: err.append(f"{i}: unknown category {r['category']}")
         if r.get("verification") not in (None, "official", "unconfirmed"): err.append(f"{i}: bad verification {r.get('verification')}")
+        # every record lists its URLs in sources (AGENTS.md 2), and "official" means a maker source was read
+        srcs = r.get("sources")
+        if srcs is not None and not isinstance(srcs, list):
+            err.append(f"{i}: sources must be a list of http(s) URLs")
+            srcs = None
+        if srcs is not None:
+            for s in srcs:
+                if not is_url(s): err.append(f"{i}: source is not an http(s) URL: {s!r}")
+            if len(set(srcs)) != len(srcs): err.append(f"{i}: sources lists the same URL more than once")
+        if r.get("verification") == "official" and not srcs:
+            err.append(f"{i}: verification is official but sources is empty — list the maker source that was read")
+        ou = r.get("official_url")
+        if ou is not None and not is_url(ou): err.append(f"{i}: official_url must be an http(s) URL or null")
         check_dev(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
@@ -227,6 +241,33 @@ else:
     except Exception as e: err.append(f"feed.xml is not valid XML ({e})")
     if open(feed_path, encoding="utf-8").read() != build_feed.build():
         err.append("feed.xml is out of date: run scripts/merge.py (or scripts/build_feed.py)")
+# The generated layer must follow the same records: sitemap.xml and one md/<id>.md per robot.
+SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+def robot_ids_in_sitemap(path):
+    found = set()
+    for url in ElementTree.parse(path).getroot().findall(f"{SITEMAP_NS}url"):
+        loc = url.findtext(f"{SITEMAP_NS}loc") or ""
+        m = re.search(r"robot\.html\?id=([^&]+)", loc)
+        if m: found.add(unquote(m.group(1)))
+    return found
+def report_set_gap(label, generated, script):
+    missing = sorted(set(ids) - generated)
+    extra = sorted(generated - set(ids))
+    if missing:
+        err.append(f"{label} has no entry for {len(missing)} robot(s): {', '.join(missing[:5])}{' …' if len(missing) > 5 else ''} — run python3 scripts/{script}")
+    if extra:
+        err.append(f"{label} lists {len(extra)} id(s) that are not in data/parts: {', '.join(extra[:5])}{' …' if len(extra) > 5 else ''} — run python3 scripts/{script}")
+sitemap_path = os.path.join(root, "sitemap.xml")
+if not os.path.exists(sitemap_path):
+    err.append("sitemap.xml is missing: run python3 scripts/build_sitemap.py")
+else:
+    try: report_set_gap("sitemap.xml", robot_ids_in_sitemap(sitemap_path), "build_sitemap.py")
+    except Exception as e: err.append(f"sitemap.xml is not valid XML ({e})")
+md_dir = os.path.join(root, "md")
+if not os.path.isdir(md_dir):
+    err.append("md/ is missing: run python3 scripts/build_llms.py")
+else:
+    report_set_gap("md/", {f[:-3] for f in os.listdir(md_dir) if f.endswith(".md")}, "build_llms.py")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
