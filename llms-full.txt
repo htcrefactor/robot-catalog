@@ -1,13 +1,13 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1003) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1007) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-24. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-04. No scoring, no ranking.
 
-## AMR (96)
+## AMR (97)
 
 ### 6 River Systems (Ocado Intelligent Automation) Chuck
 
@@ -184,6 +184,16 @@
 - Summary: Autonomous tow tractor (Motrec MT-160 with Cyngn DriveMod) that hauls cart trains up to 12,000 lb through live plant traffic with auto-unhitch.
 - Specs: Length 1,651 mm; Width 762 mm; Height 1,397 mm; Weight 567 kg; Payload 226.8 kg; Max speed 1.79 m/s (6.4 km/h); Runtime 12 h; Released 2024; Status Commercial; Sensors 360° 3D LiDAR, 2D safety LiDAR, Virtual Bumper
 - Sources: https://www.cyngn.com/vehicles/autonomous-tugger, https://www.cyngn.com/hubfs/3.5.26%20DriveMod%20Tugger%20Specifications.pdf
+
+### Dane Technologies Dane AiR DC
+
+- id: `dane-air-dc`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dane-air-dc
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/dane-air-dc.md
+- AMR · Wheeled · Commercial · United States · released 2025
+- Summary: Dane Technologies' autonomous inventory-scanning AMR for distribution centres: a BrainOS-driven tower about 4.3 m tall that reads barcodes and RFID tags up to 38 ft up, self-charges and reports pallet, slot and exception data into the warehouse system.
+- Specs: Width 1,066 mm; Height 4,267 mm; Weight 132 kg; Runtime 8 h; Released 2025; Status Commercial; Sensors Cognex barcode and RFID readers (up to 38 ft / 11.5 m), 3D LiDAR, Planar LiDAR, Cameras (5 × 12 MP)
+- Sources: https://danetechnologies.com/autonomous-mobile-robots/autonomous-inventory-robot/, https://danetechnologies.com/wp-content/uploads/Dane-AIR%E2%84%A2-DC-Flyer.pdf, https://theportjournal.com/article/amr-software-upgrade-scales-inventory-management
 
 ### DOGU IROI
 
@@ -1105,7 +1115,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (564)
+## Humanoid (565)
 
 ### 1X Technologies EVE
 
@@ -1993,6 +2003,16 @@
 - Summary: Changan Automobile's humanoid prototype 'Xiaoan' (169 cm, 40 DOF) that walks autonomously, chats via Changan's Tianshu model and demos martial arts; mass production targeted for 2028.
 - Specs: Height 1,690 mm; Weight 69 kg; Max speed 0.8 m/s (2.9 km/h); Degrees of freedom 40; Runtime 2 h; Released 2025; Status Prototype
 - Sources: http://static.cninfo.com.cn/finalpage/2025-11-23/1224821559.PDF, http://static.cninfo.com.cn/finalpage/2025-11-20/1224817438.PDF
+
+### Changhong Honghu (虹鹄)
+
+- id: `changhong-honghu`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=changhong-honghu
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/changhong-honghu.md
+- Humanoid · Legged · Concept · China · released 2026
+- Summary: Changhong's full-size bipedal humanoid, shown as the company's 'technical flagship' concept model for home and everyday-life service: 174 cm, 56 kg, a working range from the floor to 2.1 m, over 2,000 TFLOPS of on-device compute running an embodied model offline and a self-developed semi-solid-state battery.
+- Specs: Height 1,740 mm; Weight 56 kg; Runtime 4 h; Released 2026; Status Concept; On-board compute yes; Compute Over 2,000 TFLOPS on-device (maker figure as reported; a TFLOPS figure, not converted to TOPS)
+- Sources: https://sichuan.scol.com.cn/ggxw/202612/83367326.html, https://cbgc.scol.com.cn/news/8191567, https://www.itbear.com.cn/html/2026-12/1610226.html, https://m.rccaijing.com/news-7534159552876050367.html
 
 ### Chengdu Humanoid Robot Innovation Center J-PANDA
 
@@ -6671,7 +6691,7 @@
 - Summary: Wheeled humanoid for factory sorting, picking, handling and precision sub-assembly work.
 - Sources: https://www.zoomlion.com/content/details20_34088.html
 
-## Quadruped (161)
+## Quadruped (162)
 
 ### Addverb Technologies Trakr 20
 
@@ -6792,6 +6812,16 @@
 - Summary: Fully autonomous open-environment quadruped guide robot for visually impaired users, also targeting tours, shopping, inspection and delivery.
 - Specs: Released 2026; Status Commercial
 - Sources: https://abot.amap.com/, https://www.alibabagroup.com/en-US/document-1985777930214572032
+
+### AMC Robotics Kyro
+
+- id: `amc-robotics-kyro`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=amc-robotics-kyro
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/amc-robotics-kyro.md
+- Quadruped · Wheel-legged · United States · released 2026
+- Summary: AMC Robotics' wheeled-legged quadruped for autonomous security, surveillance and inspection patrols; the design was finalised and production started in December 2026, with US sales targeted for Q1 2027 after FCC authorisation.
+- Specs: Released 2026; Sensors Cameras (live video)
+- Sources: https://amcx.ai/products/kyro, https://amcx.ai/, https://www.globenewswire.com/news-release/2026/12/03/3414676/0/en/amc-robotics-commences-production-of-kyro-its-first-quadruped-robot.html
 
 ### ANYbotics ANYmal (Gen D)
 
@@ -9116,7 +9146,7 @@
 - Indoor delivery · Wheeled · Belgium
 - Sources: none recorded
 
-## Outdoor delivery (18)
+## Outdoor delivery (19)
 
 ### Anseboo Alout Outdoor Delivery Robot
 
@@ -9297,6 +9327,16 @@
 - Summary: Baemin's in-house indoor-outdoor autonomous delivery robot, certified for sidewalk operation in Korea.
 - Specs: Width 625 mm; Payload 20 kg; Max speed 2.5 m/s (9.0 km/h); Status Commercial; Price KIRIA outdoor certification: max mass 106.5 kg incl. 20 kg payload, 9 km/h, 15 deg grade (width 625.3 mm)
 - Sources: https://robot.baemin.com, https://www.kiria.org/portal/cert/portalCertEstiStats.do, https://www.mk.co.kr/news/business/10547977
+
+### Yandex Rover R4
+
+- id: `yandex-rover-r4`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yandex-rover-r4
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/yandex-rover-r4.md
+- Outdoor delivery · Wheeled · Commercial · Russia · released 2025
+- Summary: Yandex's fourth-generation sidewalk delivery rover, the first built for series production: six driven wheels with independent suspension, a 61 L cargo bay split into two lockers carrying up to 25 kg, about 70 km or 10 h per charge and a swappable battery.
+- Specs: Payload 25 kg; Wheels 6; Runtime 10 h; Released 2025; Status Commercial; Sensors LiDAR (updated generation), Cameras
+- Sources: https://autonomy.yandex.ru/blog/ot-prototipa-iz-fanery-do-dvuh-millionov-uspeshnyh-dostavok-kak-za-sem-let-izmenilis-rovery-yandeksa, https://www.yandex.ru/company/news/23-10-2025-02, https://www.yandex.ru/company/news/26-11-2026-02
 
 ## Mobile platform (53)
 
