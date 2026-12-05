@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1003) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1006) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-24. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-05. No scoring, no ranking.
 
 ## AMR (96)
 
@@ -1105,7 +1105,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (564)
+## Humanoid (566)
 
 ### 1X Technologies EVE
 
@@ -2346,6 +2346,16 @@
 - Summary: Donut Robotics' Japanese-brand bipedal humanoid running the company's own VLM/VLA AI with patented 'Silent Gesture Control', aimed first at construction sites and factories.
 - Specs: Height 1,700 mm; Weight 70 kg; Released 2026; Status Commercial
 - Sources: https://www.donutrobotics.com/en/blank-2, https://www.donutrobotics.com/en/team, https://prtimes.jp/main/html/rd/p/000000041.000057944.html
+
+### Donut Robotics cinnamon 2
+
+- id: `donut-robotics-cinnamon-2`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=donut-robotics-cinnamon-2
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/donut-robotics-cinnamon-2.md
+- Humanoid · Legged · Announced · Japan · released 2026
+- Summary: Second-generation Donut Robotics bipedal humanoid, unveiled on Japanese soil on 2 December 2026 for security, inspection, elderly care and construction work, running the company's own VLM/VLA.
+- Specs: Released 2026; Status Announced
+- Sources: https://www.donutrobotics.com/en, https://www.donutrobotics.com/en/post/the-new-humanoid-robot-cinnamon-2-is-scheduled-to-be-unveiled-in-the-fall, https://www.donutrobotics.com/en/blank-2
 
 ### Dreame Technology Universal Humanoid Robot
 
@@ -5673,6 +5683,16 @@
 - Summary: Semi-humanoid caregiving robot from Two Labs (San Francisco) for nursing homes and senior living: feeding, dressing, medication reminders, mobility support, fetching objects and conversation.
 - Specs: Released 2026; Status Prototype
 - Sources: https://www.twolabs.ai/, https://www.ycombinator.com/companies/twolabs
+
+### TWOWIN Technology TR2501
+
+- id: `twowin-tr2501`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=twowin-tr2501
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/twowin-tr2501.md
+- Humanoid · Wheeled · Commercial · China · released 2026
+- Summary: Wheeled humanoid research platform with a 27-DoF body, two 7-DoF arms, a 1,000 mm lift and a four-wheel omnidirectional base, sold to universities and labs for VLA and embodied-AI work.
+- Specs: Weight 180 kg; Payload 12 kg; Wheels 4; Degrees of freedom 27; Released 2026; Status Commercial; ROS yes; On-board compute yes; Compute T1508 'brain plus cerebellum' controller (AI inference and motion control in one unit) on NVIDIA Jetson Thor, up to 2,070 TFLOPS FP4, 128 GB unified memory; Sensors Hybrid solid-state LiDAR, 4 depth cameras (head, wrists, chassis)
+- Sources: https://www.twowinit.com/web/index.php?classid=22&id=638&lanstr=zh_cn&topclassid=19, https://www.twowinit.com/
 
 ### UBTECH Robotics Alpha 1S
 
@@ -9116,7 +9136,7 @@
 - Indoor delivery · Wheeled · Belgium
 - Sources: none recorded
 
-## Outdoor delivery (18)
+## Outdoor delivery (19)
 
 ### Anseboo Alout Outdoor Delivery Robot
 
@@ -9177,6 +9197,16 @@
 - Summary: Indoor/outdoor last-mile delivery robot with L4 autonomous driving, 100 kg payload, elevator and gate integration, about 40 km range.
 - Specs: Length 700 mm; Width 560 mm; Height 715 mm; Weight 65 kg; Payload 100 kg; Max speed 2 m/s (7.2 km/h); Runtime 8 h; Battery 960 Wh; Status Commercial; Sensors Multi-line 3D LiDAR (60 m)
 - Sources: https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html
+
+### Minimal Bot
+
+- id: `minimal-bot`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=minimal-bot
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/minimal-bot.md
+- Outdoor delivery · Wheeled · Announced · United Kingdom · released 2026
+- Summary: Compact road-going autonomous electric delivery vehicle built in west London for food, grocery, medical and parcel runs, with a modular cargo hold and a separate safety controller.
+- Specs: Payload 200 kg; Released 2026; Status Announced
+- Sources: https://www.minimal.tech/vehicles, https://www.minimal.tech/blog/introducing-bot, https://www.minimal.tech/
 
 ### Neubility Neubie
 
