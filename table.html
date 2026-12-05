@@ -77,7 +77,7 @@ li.setAttribute("role","option");li.id="mkO"+i;li.dataset.v=v;li.setAttribute("a
 li.className=i===makerActive?"active":"";
 const label=v||t("all_makers"),at=q?label.toLowerCase().indexOf(q):-1;
 if(at>=0){nm.appendChild(document.createTextNode(label.slice(0,at)));const m=document.createElement("mark");m.textContent=label.slice(at,at+q.length);nm.appendChild(m);nm.appendChild(document.createTextNode(label.slice(at+q.length)));}else nm.textContent=label;
-cnt.className="c";cnt.textContent=String(n);li.appendChild(nm);li.appendChild(cnt);
+cnt.className="c";cnt.textContent=v?String(n):t("maker_total",{n});li.appendChild(nm);li.appendChild(cnt);
 li.onmousedown=ev=>{if(ev&&ev.preventDefault)ev.preventDefault();};li.onclick=ev=>{if(ev&&ev.stopPropagation)ev.stopPropagation();makerPick(v);};makerList.appendChild(li);});
 if(!makerHits.length){const li=document.createElement("li");li.className="none";li.textContent=t("maker_none");makerList.appendChild(li);}
 if(makerActive>=0&&makerRows[makerActive]){makerEl.setAttribute("aria-activedescendant","mkO"+makerActive);const a=makerList.children[makerActive];if(a&&a.scrollIntoView)a.scrollIntoView({block:"nearest"});}else makerEl.removeAttribute("aria-activedescendant");}
