@@ -2,7 +2,7 @@
 <body><script>nav("table.html")</script>
 <main style="max-width:none">
 <h1 data-i18n="table_title"></h1><p class="muted" data-i18n="table_sub"></p>
-<div class="controls"><input type="search" id="q" data-i18n-ph="filter"><select id="cat"></select><select id="chip"></select><select id="price"></select><select id="sf"></select><select id="pc"></select><label class="small chk" id="verL"><input type="checkbox" id="ver"> <span id="verT"></span></label><button class="btn" id="csv" data-i18n="csv"></button><span class="small muted" id="n"></span></div>
+<div class="controls"><input type="search" id="q" data-i18n-ph="filter"><select id="cat"></select><select id="country"></select><select id="maker"></select><select id="chip"></select><select id="price"></select><select id="sf"></select><select id="pc"></select><label class="small chk" id="verL"><input type="checkbox" id="ver"> <span id="verT"></span></label><button class="btn" id="csv" data-i18n="csv"></button><span class="small muted" id="n"></span></div>
 <div class="controls reqbar" id="reqf"></div>
 <p class="small muted" id="fx"></p>
 <div class="tablewrap"><table class="mega" id="t"></table></div>
@@ -17,12 +17,13 @@ const P0=new URLSearchParams(location.search); // filter state is read from the 
 // write this page's filter state back to the query, leaving other keys (requirement minimums) as they are
 function writeURL(){const p=new URLSearchParams(location.search);const set=(k,v)=>{if(v)p.set(k,v);else p.delete(k);};
 set("q",document.getElementById("q").value.trim());set("cat",document.getElementById("cat").value==="All"?"":document.getElementById("cat").value);
+set("country",document.getElementById("country").value);set("maker",document.getElementById("maker").value);
 set("chip",document.getElementById("chip").value);set("price",document.getElementById("price").value==="all"?"":document.getElementById("price").value);
 set("sf",document.getElementById("sf").value);set("pc",document.getElementById("pc").value);set("ver",document.getElementById("ver").checked?"1":"");
 set("sort",key!=="manufacturer"?key:"");set("dir",asc?"":"desc");
 history.replaceState(null,"",location.pathname+(p.toString()?"?"+p:"")+location.hash);}
-function rows(){const q=document.getElementById("q").value.toLowerCase(),c=document.getElementById("cat").value,ch=document.getElementById("chip").value,pf=document.getElementById("price").value,vo=document.getElementById("ver").checked,sf=document.getElementById("sf").value,pc=document.getElementById("pc").value;
-return all.filter(r=>req.match(r)&&(!vo||makerVerified(r))&&(c==="All"||r.category===c)&&(!ch||chipIds(r).includes(ch))&&safetyMatch(r,sf)&&(!pc||payloadClassOf(r.payload_kg)===pc)&&(!q||JSON.stringify(r).toLowerCase().includes(q))&&inBand(r._krw,pf)).sort((a,b)=>{let x=a[key],y=b[key];if(key==="kr_distributors"){x=(x||[]).map(d=>d.name).join(", ");y=(y||[]).map(d=>d.name).join(", ")}if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;if(typeof x==="string")return asc?x.localeCompare(y):y.localeCompare(x);return asc?(x>y)-(x<y):(y>x)-(y<x)});}
+function rows(){const q=document.getElementById("q").value.toLowerCase(),c=document.getElementById("cat").value,co=document.getElementById("country").value,mk=document.getElementById("maker").value,ch=document.getElementById("chip").value,pf=document.getElementById("price").value,vo=document.getElementById("ver").checked,sf=document.getElementById("sf").value,pc=document.getElementById("pc").value;
+return all.filter(r=>req.match(r)&&(!vo||makerVerified(r))&&(c==="All"||r.category===c)&&(!co||r.country===co)&&(!mk||r.manufacturer===mk)&&(!ch||chipIds(r).includes(ch))&&safetyMatch(r,sf)&&(!pc||payloadClassOf(r.payload_kg)===pc)&&(!q||JSON.stringify(r).toLowerCase().includes(q))&&inBand(r._krw,pf)).sort((a,b)=>{let x=a[key],y=b[key];if(key==="kr_distributors"){x=(x||[]).map(d=>d.name).join(", ");y=(y||[]).map(d=>d.name).join(", ")}if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;if(typeof x==="string")return asc?x.localeCompare(y):y.localeCompare(x);return asc?(x>y)-(x<y):(y>x)-(y<x)});}
 function inBand(v,pf){if(pf==="all")return true;if(pf==="has")return v!=null;if(pf==="none")return v==null;if(v==null)return false;if(pf==="b1")return v<5e6;if(pf==="b2")return v>=5e6&&v<2e7;if(pf==="b3")return v>=2e7&&v<5e7;if(pf==="b4")return v>=5e7;return true;}
 function cell(r,[k,,ty,tr]){const v=r[k];if(k==="_krw")return `<td class="num">${v==null?"—":krwText(v)}</td>`;if(k==="_dated")return `<td>${v?`${esc(v)}<div class="small muted">${esc(r._date||"")}</div>`:"—"}</td>`;if(k==="payload_class")return `<td>${esc(payloadClassLabel(r.payload_kg))||"—"}</td>`;if(k==="name")return `<td><a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(v)}</a></td>`;if(ty==="b")return `<td>${yn(v)}</td>`;if(Array.isArray(v)){const s=v.map(x=>typeof x==="object"&&x?(x.name??""):x).filter(Boolean).join(", ");return `<td>${esc(s)||"—"}</td>`}return `<td class="${ty?"num":""}">${fmt(tr?tv(v):v)}</td>`}
 function render(){const R=rows();const vo=document.getElementById("ver").checked;req.note(R.length,all.length);document.getElementById("n").textContent=vo?t("verified_n",{n:R.length,m:all.length}):`${R.length} ${t("robots")}`;
@@ -36,6 +37,13 @@ req=makeReqFilters({el:document.getElementById("reqf"),robots:all,onChange:()=>r
 document.getElementById("foot").innerHTML=footer(d.meta);document.getElementById("fx").textContent=fxNote(fx);
 document.getElementById("verT").textContent=t("verified_only");document.getElementById("verL").title=t("verified_only_t");document.getElementById("ver").onchange=()=>{writeURL();render();};
 const sel=document.getElementById("cat");sel.add(new Option(t("all_cats"),"All"));CATS.filter(c=>all.some(r=>r.category===c)).forEach(c=>sel.add(new Option(tv(c),c)));if([...sel.options].some(o=>o.value===P0.get("cat")))sel.value=P0.get("cat");sel.onchange=()=>{writeURL();render();};
+const facet=(el,field,urlKey,labelKey)=>{el.setAttribute("aria-label",t(labelKey));el.add(new Option(t(labelKey),""));
+const counts=new Map();all.forEach(r=>{const v=r[field];if(v)counts.set(v,(counts.get(v)||0)+1)});
+[...counts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).forEach(([v,n])=>el.add(new Option(`${v} (${n})`,v)));
+if([...el.options].some(o=>o.value===P0.get(urlKey)))el.value=P0.get(urlKey);
+el.onchange=()=>{writeURL();render();};};
+facet(document.getElementById("country"),"country","country","all_countries");
+facet(document.getElementById("maker"),"manufacturer","maker","all_makers");
 const ps=document.getElementById("price");[["all","price_all"],["has","price_has"],["none","price_none"],["b1","price_band_1"],["b2","price_band_2"],["b3","price_band_3"],["b4","price_band_4"]].forEach(([v,k])=>ps.add(new Option(t(k),v)));if([...ps.options].some(o=>o.value===P0.get("price")))ps.value=P0.get("price");ps.onchange=()=>{writeURL();render();};
 const sf=document.getElementById("sf"),pc=document.getElementById("pc");safetyOptions(sf,"sf_any");payloadOptions(pc);
 const pick=(el,v)=>{if(v&&[...el.options].some(o=>o.value===v))el.value=v;};pick(sf,P0.get("sf"));pick(pc,P0.get("pc"));
