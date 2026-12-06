@@ -3,7 +3,9 @@
 <main>
 <h1 data-i18n="changelog_title"></h1><p class="muted" data-i18n="changelog_sub"></p>
 <p class="small"><a href="feed.xml" data-i18n="ch_feed"></a></p>
-<div id="log"><p class="muted">…</p></div>
+<h2 data-i18n="cl_live_title" style="margin-top:32px"></h2><p class="muted small" data-i18n="cl_live_sub"></p>
+<p class="small muted" id="liven"></p>
+<div id="live"><p class="muted">…</p></div>
 </main><div id="foot"></div>
 <script>
 document.title=t("changelog_title")+" — "+t("brand");
@@ -18,5 +20,28 @@ el.innerHTML=log.length?[...log].reverse().map(e=>`<div class="panel"><h2>v${esc
 ${list("yes","cl_added",e.added,e)}${list("unk","cl_updated",e.updated,e)}${list("no","cl_removed",e.removed,e)}
 ${!(e.added||[]).length&&!(e.updated||[]).length&&!(e.removed||[]).length?`<p class="small muted">${t("cl_nochange")}</p>`:""}</div>`).join(""):`<p class="muted">${t("cl_none")}</p>`;
 el.addEventListener("click",ev=>{const b=ev.target.closest("button.more");if(!b)return;b.previousElementSibling.querySelectorAll("li.hide").forEach(li=>li.classList.remove("hide"));b.remove();});
+// ---- live change log: the field-level events in feed.xml, so every merge shows up here ----
+// The import versions above come from data/CHANGELOG.json and only exist for catalogue-wide
+// imports; feed.xml is rebuilt by merge.py on every change, so this is what a daily update looks
+// like on the site. The feed keeps the latest 100 events.
+const KIND=[['added','cl_added','yes'],['updated','cl_updated','unk'],['removed','cl_removed','no']];
+const KIND_OF=Object.fromEntries(KIND.map(k=>[k[0],k]));
+function feedEntries(txt){const out=[];const dec=s=>s.replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,"&");
+ txt.split("<entry>").slice(1).forEach(b=>{const pick=re=>{const m=b.match(re);return m?m[1]:""};
+  const title=dec(pick(/<title>([^<]*)<\/title>/)),updated=pick(/<updated>([^<]*)<\/updated>/);
+  const link=pick(/<link[^>]*href="([^"]*)"/),kind=pick(/<category term="([^"]*)"/);
+  if(!title&&!link)return;out.push({title:title,date:updated.slice(0,10),link:link,kind:kind});});
+ return out.sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title));}
+let feed=[];try{const r=await fetch("feed.xml",{cache:"no-cache"});if(r.ok)feed=feedEntries(await r.text());}catch(e){}
+const live=document.getElementById("live"),liven=document.getElementById("liven");
+if(!feed.length){live.innerHTML=`<p class="muted">${t("cl_live_none")}</p>`;}
+else{const cnt=k=>feed.filter(e=>e.kind===k).length;
+ liven.textContent=t("cl_live_count",{a:cnt("added"),u:cnt("updated"),r:cnt("removed")});
+ const days=[...new Set(feed.map(e=>e.date))];
+ live.innerHTML=days.map(day=>{const rows=feed.filter(e=>e.date===day);
+  return `<div class="panel"><h2>${esc(day)} <span class="muted small">${rows.length}</span></h2><ul class="small cl">${rows.map(e=>{const k=KIND_OF[e.kind]||[e.kind,e.kind,"unk"];
+   const label=k[0]==="added"||k[0]==="updated"||k[0]==="removed"?t(k[1]):esc(e.kind||"—");
+   const body=e.link?`<a href="${esc(e.link)}">${esc(e.title)}</a>`:esc(e.title);
+   return `<li><span class="badge ${k[2]}">${label}</span> ${body}</li>`;}).join("")}</ul></div>`;}).join("");}
 })();
 </script></body></html>
