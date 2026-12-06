@@ -2,7 +2,7 @@
  "meta": {
   "version": "2026.12.06",
   "updated": "2026-12-06",
-  "count": 1007,
+  "count": 1009,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "homepage": "https://htcrefactor.github.io/robot-catalog/data.html"
@@ -5599,6 +5599,59 @@
    "note": "Scope review (#16, 2026-11-17): kept as an in-scope AMR. Maker page titles it 'VNK15 autonomous mobile robot platform' / 'Platform AMR' with 3D SLAM positioning and a 3,306.93 lb rated load. Two maker pages differ: older page 1.8 m/s max driving speed; newer page 3.34 mph (1.5 m/s) under load."
   },
   {
+   "id": "zio-robot-mw-1k",
+   "name": "Mobile Worker MW-1K",
+   "manufacturer": "ZIO Robot (지오로봇)",
+   "country": "South Korea",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 1200,
+   "width_mm": 1200,
+   "height_mm": 607.5,
+   "weight_kg": null,
+   "payload_kg": 1000,
+   "max_speed_mps": 1.0,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "official_url": "http://www.ziorobot.com/page/21",
+   "sources": [
+    "http://www.ziorobot.com/page/21",
+    "https://kr.aving.net/news/articleView.html?idxno=1817657"
+   ],
+   "summary": "High-capacity Mobile Worker unit built on a heavy-load frame for moving large equipment parts in big logistics warehouses, part of the same coupling platform as the smaller units.",
+   "verification": "official",
+   "note": "Korean maker ZIO Robot (지오로봇, Daegu). Maker spec page: 1,000 kgf payload, 1.0 m/s, 1,200 (W) x 1,200 (L) x 607.5 (H) mm, listed with the MW-3K under the same 'heavy-load frame structure' description for large logistics warehouses and large equipment-part transport. It shares the platform features described for the series: units couple and separate automatically under the maker's fleet software (FMS) so several robots carry one long or heavy load, cobots and robot arms mount on top, the system calls elevators and controls automatic doors, and it integrates with MES/ERP. The maker's page prints KC/CE certification against the MW-200 line only, so certifications stay empty here; no weight, battery, runtime, sensor list or release year is published.",
+   "name_ko": "모바일 워커 MW-1K",
+   "manufacturer_ko": "지오로봇",
+   "kr_distributors": [
+    {
+     "name": "ZIO Robot (지오로봇)",
+     "kind": "direct",
+     "url": "http://www.ziorobot.com/"
+    }
+   ],
+   "kr_note": "Maker-direct sales from Daegu, same Mobile Worker platform as MW-200."
+  },
+  {
    "id": "zio-robot-mw-200",
    "name": "Mobile Worker MW-200",
    "manufacturer": "ZIO Robot (지오로봇)",
@@ -5656,6 +5709,59 @@
    "kr_note": "Maker-direct sales from Daegu; designated a Public Procurement Service innovative product (2025-12) and supplied to the Korean Army through the 2026 pilot purchase.",
    "safety_source": "http://www.ziorobot.com/page/21",
    "safety_note": "KC and CE certification as stated on the maker product page (the maker announced the MW-200 CE certificate in 2025-10); no certificate document is linked."
+  },
+  {
+   "id": "zio-robot-mw-3k",
+   "name": "Mobile Worker MW-3K",
+   "manufacturer": "ZIO Robot (지오로봇)",
+   "country": "South Korea",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 1774,
+   "width_mm": 1327,
+   "height_mm": 448.6,
+   "weight_kg": null,
+   "payload_kg": 3000,
+   "max_speed_mps": 0.8,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "official_url": "http://www.ziorobot.com/page/21",
+   "sources": [
+    "http://www.ziorobot.com/page/21",
+    "https://kr.aving.net/news/articleView.html?idxno=1817657"
+   ],
+   "summary": "Heaviest Mobile Worker unit, a heavy-load frame platform for transporting very large equipment parts in big logistics warehouses, part of the same coupling platform as the smaller units.",
+   "verification": "official",
+   "note": "Korean maker ZIO Robot (지오로봇, Daegu). Maker spec page: 3,000 kgf payload, 0.8 m/s, 1,327 (W) x 1,774 (L) x 448.6 (H) mm, listed with the MW-1K under the same 'heavy-load frame structure' description for large logistics warehouses and large equipment-part transport. It shares the platform features described for the series: units couple and separate automatically under the maker's fleet software (FMS) so several robots carry one long or heavy load, cobots and robot arms mount on top, the system calls elevators and controls automatic doors, and it integrates with MES/ERP. The maker's page prints KC/CE certification against the MW-200 line only, so certifications stay empty here; no weight, battery, runtime, sensor list or release year is published.",
+   "name_ko": "모바일 워커 MW-3K",
+   "manufacturer_ko": "지오로봇",
+   "kr_distributors": [
+    {
+     "name": "ZIO Robot (지오로봇)",
+     "kind": "direct",
+     "url": "http://www.ziorobot.com/"
+    }
+   ],
+   "kr_note": "Maker-direct sales from Daegu, same Mobile Worker platform as MW-200."
   },
   {
    "id": "zio-robot-mw-50",
