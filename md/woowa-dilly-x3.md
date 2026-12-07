@@ -111,4 +111,4 @@ Woowa Brothers' own robot site (robot.baemin.com) describes Dilly only in servic
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-11-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-07). Source repository: https://github.com/htcrefactor/robot-catalog*
