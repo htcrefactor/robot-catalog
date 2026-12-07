@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1003) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1006) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-11-24. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-07. No scoring, no ranking.
 
 ## AMR (96)
 
@@ -1105,7 +1105,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (564)
+## Humanoid (565)
 
 ### 1X Technologies EVE
 
@@ -2003,6 +2003,16 @@
 - Summary: The panda-themed J-PANDA (锦宝) humanoid from Chengdu's Humanoid Robot Innovation Center, built for cultural performances, guided tours and event interaction.
 - Specs: Height 1,520 mm; Degrees of freedom 21; Runtime 2.5 h; Status Pilot; Sensors Dual 5-inch face/interaction displays
 - Sources: https://wrc.cie.org.cn/expo/product/1267.html, https://wrc.cie.org.cn/expo/company/772.html, https://www.worldrobotconference.com/profile/robot/download/2026/07/26/20260726231917000363_20260726231917A468.pdf
+
+### China North Industries Group (Norinco) Dasheng
+
+- id: `norinco-dasheng`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=norinco-dasheng
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/norinco-dasheng.md
+- Humanoid · Legged · In development · China · released 2026
+- Summary: Military humanoid prototype for combat-engineering, reconnaissance and chemical-defence roles, teleoperated through a motion-capture suit and working with quadruped robot wolves.
+- Specs: Height 1,730 mm; Weight 70 kg; Released 2026; Status In development
+- Sources: https://robottoday.com/industry-briefing/china-north-industries-group-debuts-dasheng-military-humanoid-robot-alongside-robot-wolves/19741, https://economictimes.indiatimes.com/news/defence/china-unveils-life-size-military-humanoid-robot-that-works-with-explosive-carrying-robot-wolves-watch-video/articleshow/136439905.cms
 
 ### Clone Robotics Clone Alpha (Protoclone)
 
@@ -6671,7 +6681,7 @@
 - Summary: Wheeled humanoid for factory sorting, picking, handling and precision sub-assembly work.
 - Sources: https://www.zoomlion.com/content/details20_34088.html
 
-## Quadruped (161)
+## Quadruped (162)
 
 ### Addverb Technologies Trakr 20
 
@@ -7623,6 +7633,16 @@
 - Specs: Length 900 mm; Width 600 mm; Height 650 mm; Weight 77 kg; Payload 200 kg; Max speed 3 m/s (10.8 km/h); Wheel diameter 210 mm; Wheels 4; Runtime 8 h; Battery 3,200 Wh; IP rating IP67; Status Commercial; SDK yes; Sensors 96-line LiDAR x2, Depth camera, IMU
 - Sources: https://www.micbotics.cn/list_12/95.html
 
+### MICBOT (Hangzhou Juwei Technology) MOVENEW P3S
+
+- id: `microrobotech-movenew-p3s`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=microrobotech-movenew-p3s
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/microrobotech-movenew-p3s.md
+- Quadruped · Wheel-legged · China · released 2026
+- Summary: Heavy-duty industrial wheel-legged mobile base for high-risk special operations, rated to carry 100 kg while walking and climbing stairs and up to 300 kg in heavy-load mode.
+- Specs: Payload 100 kg; Max speed 5 m/s (18.0 km/h); Wheels 4; Degrees of freedom 16; Runtime 8 h; IP rating IP67; Released 2026; On-board compute yes; Compute 100 TOPS standard, expandable to 1000 TOPS (exact module not stated)
+- Sources: https://www.micbotics.cn/, https://www.stdaily.com/web/gdxw/2026-11/20/content_616328.html, https://www.qbitai.com/2026/11/512972.html, https://www.bjnews.com.cn/detail/1795935121129169.html
+
 ### MICBOT (Hangzhou Juwei Technology) MOVENEW T1
 
 - id: `microrobotech-movenew-t1`
@@ -8263,7 +8283,7 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (32)
+## Wheel-legged (33)
 
 ### Ascento Ascento Guard
 
@@ -8394,6 +8414,16 @@
 - Summary: 27 kg wheel-legged variant of the Gangben L2 quadruped: IP66, 16 kg payload, up to 5.5 h runtime, LiDAR+GNSS navigation.
 - Specs: Length 760 mm; Width 450 mm; Height 500 mm; Weight 27 kg; Payload 16 kg; Max speed 3.7 m/s (13.3 km/h); Degrees of freedom 12; Runtime 5.5 h; Battery 756 Wh; IP rating IP66; Status Commercial; SDK yes; Compute 8-core high-performance CPU; Sensors Stereo camera (2.07 MP x2), IMU, UWB (GLUE omnidirectional following)
 - Sources: https://www.genisomai.com/product-robot/L2
+
+### Huriot Robotics P1-Hybrid (KEEPVi)
+
+- id: `huriot-robotics-p1-hybrid`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=huriot-robotics-p1-hybrid
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/huriot-robotics-p1-hybrid.md
+- Wheel-legged · Wheel-legged · Commercial · South Korea · released 2026
+- Summary: Wheel-leg hybrid security patrol robot for power plants and industrial sites: wheels for fast flat-ground patrol, four legs for stairs, steps and rough outdoor ground, with AI detection and on-site warning as part of the maker's patrol lineup.
+- Specs: Max speed 5 m/s (18.0 km/h); Wheels 4; Released 2026; Status Commercial
+- Sources: https://huriot.ai/#/security-safety, https://www.irobotnews.com/news/articleView.html?idxno=49930, https://www.sentv.co.kr/article/view/senv202612040031
 
 ### Hyundai Motor Group TIGER X-1
 
