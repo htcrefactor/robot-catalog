@@ -10,6 +10,12 @@
 </div>
 
 <div class="panel">
+<h2 data-i18n="data_agents_h"></h2><p class="small muted" data-i18n="data_agents_sub"></p>
+<div class="dlgrid" id="agents"></div>
+<p class="small muted" data-i18n="data_agents_md"></p>
+</div>
+
+<div class="panel">
 <h2 data-i18n="data_snapshot"></h2>
 <dl class="snap" id="snap"></dl>
 <p class="small muted" data-i18n="snap_note"></p>
@@ -73,6 +79,13 @@ const files=[["data/robots.csv","data_file_csv",t("data_rows_cols",{r:m.count??r
  ["data/SCHEMA.md","data_file_schema","Markdown",""],
  ["DATA-LICENSE.md","data_file_license","CC BY 4.0",""]];
 document.getElementById("dl").innerHTML=files.map(([href,k,note,dlattr])=>`<a class="dl" href="${href}"${dlattr}><span class="f">${href.split("/").pop()}</span><b>${t(k)}</b><span class="small">${esc(note)}</span></a>`).join("");
+
+// For AI agents and crawlers: the same catalogue written for machines.
+const agents=[["llms.txt","data_file_llms","llms.txt"],
+ ["llms-full.txt","data_file_llmsfull",t("data_rows_plain",{r:m.count??robots.length})],
+ ["feed.xml","data_file_feed","Atom"],
+ ["robots.txt","data_file_robots","robots.txt"]];
+document.getElementById("agents").innerHTML=agents.map(([href,k,note])=>`<a class="dl" href="${href}"><span class="f">${href}</span><b>${t(k)}</b><span class="small">${esc(note)}</span></a>`).join("");
 
 // This snapshot.
 const snap=[["snap_version",esc(m.version||m.updated||"—")],["snap_updated",esc(m.updated||"—")],
