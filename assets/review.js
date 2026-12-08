@@ -53,7 +53,7 @@ function diffBlock(rb, rows, open) {
   return `<details class="panel rv"${open ? " open" : ""}>${robotHead(rb, counts)}
  <table class="fs">${rows.map(d => `<tr>
   <td>${esc(fieldLabel(d.field))}</td>
-  <td class="num">${ourValue(d.field, d.ours)}</td>
+  <td class="num">${ourValue(d.field, d.ours)}${d.ours_note ? `<div class="small muted">${esc(d.ours_note)}</div>` : ""}</td>
   <td>${d.kind === "differs" ? '<span class="badge no">≠</span> ' : ""}${theirValue(d)}
    <div class="small"><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.catalog)} ${t("review_page_link")}</a>
    ${d.source ? ` · <a href="${esc(d.source)}" target="_blank" rel="noopener">${t("review_source")}</a>` : ""}</div></td>
