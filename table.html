@@ -1,8 +1,23 @@
-<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/reqfilter.js"></script><script src="assets/price.js"></script><script src="assets/safety.js"></script><script src="assets/compute.js"></script><meta name="description" content="Side-by-side table of mobile robot specs: humanoids, quadrupeds, AMRs and more."><title>Mega table — Robot Catalog</title></head>
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><style>
+/* Maker filter: type-ahead combobox (searchable list instead of a 453-option select) */
+.combo{position:relative;display:inline-block;vertical-align:middle}
+.combo>input{min-width:220px;padding:9px 34px 9px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--input);color:var(--ink)}
+.combo>input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.comboX{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--muted);font:inherit;font-size:17px;line-height:1;padding:4px 7px;border-radius:6px;cursor:pointer}
+.comboX:hover{background:var(--th);color:var(--ink)}
+.comboList{position:absolute;left:0;top:calc(100% + 4px);min-width:100%;max-width:min(420px,calc(100vw - 28px));max-height:min(320px,60vh);overflow:auto;margin:0;padding:4px;list-style:none;background:var(--input);border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 28px rgba(0,0,0,.18);z-index:30}
+.comboList li{padding:7px 10px;border-radius:6px;cursor:pointer;display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:14px}
+.comboList li .c{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;flex:none}
+.comboList li[aria-selected=true]{background:var(--th);font-weight:600}
+.comboList li.active{outline:2px solid var(--accent);outline-offset:-2px}
+.comboList li.none{color:var(--muted);cursor:default;justify-content:flex-start}
+.comboList mark{background:transparent;color:inherit;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.combo{width:100%}.combo>input{width:100%}.comboList{max-width:100%}}
+</style><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/reqfilter.js"></script><script src="assets/price.js"></script><script src="assets/safety.js"></script><script src="assets/compute.js"></script><meta name="description" content="Side-by-side table of mobile robot specs: humanoids, quadrupeds, AMRs and more."><title>Mega table — Robot Catalog</title></head>
 <body><script>nav("table.html")</script>
 <main style="max-width:none">
 <h1 data-i18n="table_title"></h1><p class="muted" data-i18n="table_sub"></p>
-<div class="controls"><input type="search" id="q" data-i18n-ph="filter"><select id="cat"></select><select id="chip"></select><select id="price"></select><select id="sf"></select><select id="pc"></select><label class="small chk" id="verL"><input type="checkbox" id="ver"> <span id="verT"></span></label><button class="btn" id="csv" data-i18n="csv"></button><span class="small muted" id="n"></span></div>
+<div class="controls"><input type="search" id="q" data-i18n-ph="filter"><select id="cat"></select><select id="country"></select><span class="combo" id="makerWrap"><input type="text" id="maker" role="combobox" autocomplete="off" spellcheck="false" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false" aria-controls="makerList"><button type="button" class="comboX" id="makerX" tabindex="-1" hidden>×</button><ul class="comboList" id="makerList" role="listbox" hidden></ul></span><select id="chip"></select><select id="price"></select><select id="sf"></select><select id="pc"></select><label class="small chk" id="verL"><input type="checkbox" id="ver"> <span id="verT"></span></label><button class="btn" id="csv" data-i18n="csv"></button><span class="small muted" id="n"></span></div>
 <div class="controls reqbar" id="reqf"></div>
 <p class="small muted" id="fx"></p>
 <div class="tablewrap"><table class="mega" id="t"></table></div>
@@ -12,17 +27,20 @@ document.title=t("table_title")+" — "+t("brand");
 const COLS=[["name","robot"],["name_ko","col_name_ko"],["manufacturer","col_maker"],["country","col_country",0,1],["kr_distributors","col_kr"],["category","category",0,1],["locomotion","col_loco",0,1],["status","col_status",0,1],["release_year","col_year",1],["length_mm","L mm",1],["width_mm","W mm",1],["height_mm","H mm",1],["weight_kg","weight",1,0,"kg"],["payload_kg","payload",1,0,"kg"],["payload_class","payload_class"],["max_speed_mps","max_speed",1,0,"m/s"],["min_speed_mps","min_speed",1,0,"m/s"],["wheel_diameter_mm","wheel_d",1,0,"mm"],["wheel_count","wheels",1],["dof","dof",1],["runtime_h","runtime",1,0,"h"],["battery_wh","battery",1,0,"Wh"],["ip_rating","ip"],["certifications","certifications"],["safety_standards","standards"],["safety_pl","perf_level"],["api_support","api","b"],["sdk_available","sdk","b"],["sdk_name","col_sdkname"],["ros_support","ros","b"],["onboard_compute","onboard","b"],["compute_detail","compute"],["compute_soc","compute_soc"],["compute_tops","compute_tops",1,0,"TOPS"],["compute_memory_gb","compute_memory",1,0,"GB"],["sensors","sensors"],["price_usd","price",1,0,"USD"],["price_note","col_pricenote"],["_krw","col_price_krw",1],["_dated","col_price_dated"]];
 const head=([k,l,,,u])=>t(l)+(u?` (${u})`:"");
 let all=[],key="manufacturer",asc=true;
+let mkSel=""; // selected maker; the visible input (#maker) is a type-ahead combobox over the makers of the selected country
+function makerValue(){return mkSel;}
 let req={match:()=>true,note:()=>{}}; // requirement minimums (assets/reqfilter.js)
 const P0=new URLSearchParams(location.search); // filter state is read from the URL, so a filtered view can be shared
 // write this page's filter state back to the query, leaving other keys (requirement minimums) as they are
 function writeURL(){const p=new URLSearchParams(location.search);const set=(k,v)=>{if(v)p.set(k,v);else p.delete(k);};
 set("q",document.getElementById("q").value.trim());set("cat",document.getElementById("cat").value==="All"?"":document.getElementById("cat").value);
+set("country",document.getElementById("country").value);set("maker",makerValue());
 set("chip",document.getElementById("chip").value);set("price",document.getElementById("price").value==="all"?"":document.getElementById("price").value);
 set("sf",document.getElementById("sf").value);set("pc",document.getElementById("pc").value);set("ver",document.getElementById("ver").checked?"1":"");
 set("sort",key!=="manufacturer"?key:"");set("dir",asc?"":"desc");
 history.replaceState(null,"",location.pathname+(p.toString()?"?"+p:"")+location.hash);}
-function rows(){const q=document.getElementById("q").value.toLowerCase(),c=document.getElementById("cat").value,ch=document.getElementById("chip").value,pf=document.getElementById("price").value,vo=document.getElementById("ver").checked,sf=document.getElementById("sf").value,pc=document.getElementById("pc").value;
-return all.filter(r=>req.match(r)&&(!vo||makerVerified(r))&&(c==="All"||r.category===c)&&(!ch||chipIds(r).includes(ch))&&safetyMatch(r,sf)&&(!pc||payloadClassOf(r.payload_kg)===pc)&&(!q||JSON.stringify(r).toLowerCase().includes(q))&&inBand(r._krw,pf)).sort((a,b)=>{let x=a[key],y=b[key];if(key==="kr_distributors"){x=(x||[]).map(d=>d.name).join(", ");y=(y||[]).map(d=>d.name).join(", ")}if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;if(typeof x==="string")return asc?x.localeCompare(y):y.localeCompare(x);return asc?(x>y)-(x<y):(y>x)-(y<x)});}
+function rows(){const q=document.getElementById("q").value.toLowerCase(),c=document.getElementById("cat").value,co=document.getElementById("country").value,mk=makerValue(),ch=document.getElementById("chip").value,pf=document.getElementById("price").value,vo=document.getElementById("ver").checked,sf=document.getElementById("sf").value,pc=document.getElementById("pc").value;
+return all.filter(r=>req.match(r)&&(!vo||makerVerified(r))&&(c==="All"||r.category===c)&&(!co||r.country===co)&&(!mk||r.manufacturer===mk)&&(!ch||chipIds(r).includes(ch))&&safetyMatch(r,sf)&&(!pc||payloadClassOf(r.payload_kg)===pc)&&(!q||JSON.stringify(r).toLowerCase().includes(q))&&inBand(r._krw,pf)).sort((a,b)=>{let x=a[key],y=b[key];if(key==="kr_distributors"){x=(x||[]).map(d=>d.name).join(", ");y=(y||[]).map(d=>d.name).join(", ")}if(x==null&&y==null)return 0;if(x==null)return 1;if(y==null)return -1;if(typeof x==="string")return asc?x.localeCompare(y):y.localeCompare(x);return asc?(x>y)-(x<y):(y>x)-(y<x)});}
 function inBand(v,pf){if(pf==="all")return true;if(pf==="has")return v!=null;if(pf==="none")return v==null;if(v==null)return false;if(pf==="b1")return v<5e6;if(pf==="b2")return v>=5e6&&v<2e7;if(pf==="b3")return v>=2e7&&v<5e7;if(pf==="b4")return v>=5e7;return true;}
 function cell(r,[k,,ty,tr]){const v=r[k];if(k==="_krw")return `<td class="num">${v==null?"—":krwText(v)}</td>`;if(k==="_dated")return `<td>${v?`${esc(v)}<div class="small muted">${esc(r._date||"")}</div>`:"—"}</td>`;if(k==="payload_class")return `<td>${esc(payloadClassLabel(r.payload_kg))||"—"}</td>`;if(k==="name")return `<td><a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(v)}</a></td>`;if(ty==="b")return `<td>${yn(v)}</td>`;if(Array.isArray(v)){const s=v.map(x=>typeof x==="object"&&x?(x.name??""):x).filter(Boolean).join(", ");return `<td>${esc(s)||"—"}</td>`}return `<td class="${ty?"num":""}">${fmt(tr?tv(v):v)}</td>`}
 function render(){const R=rows();const vo=document.getElementById("ver").checked;req.note(R.length,all.length);document.getElementById("n").textContent=vo?t("verified_n",{n:R.length,m:all.length}):`${R.length} ${t("robots")}`;
@@ -36,6 +54,55 @@ req=makeReqFilters({el:document.getElementById("reqf"),robots:all,onChange:()=>r
 document.getElementById("foot").innerHTML=footer(d.meta);document.getElementById("fx").textContent=fxNote(fx);
 document.getElementById("verT").textContent=t("verified_only");document.getElementById("verL").title=t("verified_only_t");document.getElementById("ver").onchange=()=>{writeURL();render();};
 const sel=document.getElementById("cat");sel.add(new Option(t("all_cats"),"All"));CATS.filter(c=>all.some(r=>r.category===c)).forEach(c=>sel.add(new Option(tv(c),c)));if([...sel.options].some(o=>o.value===P0.get("cat")))sel.value=P0.get("cat");sel.onchange=()=>{writeURL();render();};
+const facet=(el,field,urlKey,labelKey)=>{el.setAttribute("aria-label",t(labelKey));el.add(new Option(t(labelKey),""));
+const counts=new Map();all.forEach(r=>{const v=r[field];if(v)counts.set(v,(counts.get(v)||0)+1)});
+[...counts.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).forEach(([v,n])=>el.add(new Option(`${v} (${n})`,v)));
+if([...el.options].some(o=>o.value===P0.get(urlKey)))el.value=P0.get(urlKey);
+el.onchange=()=>{writeURL();render();};};
+const countrySel=document.getElementById("country");
+facet(countrySel,"country","country","all_countries");
+// Maker filter: a type-ahead combobox. Its candidates and counts follow the selected country,
+// so a country narrows the list to that country's makers (all 453 when no country is picked).
+const makerEl=document.getElementById("maker"),makerList=document.getElementById("makerList"),makerX=document.getElementById("makerX"),makerWrap=document.getElementById("makerWrap");
+let makerOpts=[],makerRows=[],makerHits=[],makerActive=-1,makerOpen=false;
+function makerCandidates(){const co=countrySel.value,m=new Map();all.forEach(r=>{const v=r.manufacturer;if(v&&(!co||r.country===co))m.set(v,(m.get(v)||0)+1)});return [...m.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));}
+function makerQuery(){const v=makerEl.value.trim();return mkSel&&v===mkSel?"":v.toLowerCase();}
+function makerPh(){makerEl.placeholder=`${t("maker_search")} (${makerOpts.length})`;}
+function makerSyncX(){makerX.hidden=!(mkSel||makerEl.value);}
+function makerDraw(){const q=makerQuery();makerHits=q?makerOpts.filter(o=>o[0].toLowerCase().includes(q)):makerOpts;
+makerRows=[["",makerOpts.length]].concat(makerHits);if(makerActive>=makerRows.length)makerActive=makerRows.length-1;
+makerList.innerHTML="";makerList.hidden=false;
+makerRows.forEach(([v,n],i)=>{const li=document.createElement("li"),nm=document.createElement("span"),cnt=document.createElement("span");
+li.setAttribute("role","option");li.id="mkO"+i;li.dataset.v=v;li.setAttribute("aria-selected",v===mkSel?"true":"false");
+li.className=i===makerActive?"active":"";
+const label=v||t("all_makers"),at=q?label.toLowerCase().indexOf(q):-1;
+if(at>=0){nm.appendChild(document.createTextNode(label.slice(0,at)));const m=document.createElement("mark");m.textContent=label.slice(at,at+q.length);nm.appendChild(m);nm.appendChild(document.createTextNode(label.slice(at+q.length)));}else nm.textContent=label;
+cnt.className="c";cnt.textContent=v?String(n):t("maker_total",{n});li.appendChild(nm);li.appendChild(cnt);
+li.onmousedown=ev=>{if(ev&&ev.preventDefault)ev.preventDefault();};li.onclick=ev=>{if(ev&&ev.stopPropagation)ev.stopPropagation();makerPick(v);};makerList.appendChild(li);});
+if(!makerHits.length){const li=document.createElement("li");li.className="none";li.textContent=t("maker_none");makerList.appendChild(li);}
+if(makerActive>=0&&makerRows[makerActive]){makerEl.setAttribute("aria-activedescendant","mkO"+makerActive);const a=makerList.children[makerActive];if(a&&a.scrollIntoView)a.scrollIntoView({block:"nearest"});}else makerEl.removeAttribute("aria-activedescendant");}
+function makerPick(v){mkSel=v;makerEl.value=v;makerClose();makerSyncX();writeURL();render();}
+function makerOpenList(){if(makerOpen)return;makerOpen=true;makerEl.setAttribute("aria-expanded","true");makerActive=-1;makerDraw();}
+function makerClose(){makerOpen=false;makerActive=-1;makerList.hidden=true;makerList.innerHTML="";makerEl.setAttribute("aria-expanded","false");makerEl.removeAttribute("aria-activedescendant");makerEl.value=mkSel;makerSyncX();}
+makerEl.setAttribute("aria-label",t("col_maker"));makerX.setAttribute("aria-label",t("maker_clear"));
+makerEl.addEventListener("focus",()=>makerOpenList());
+makerEl.addEventListener("click",()=>makerOpenList());
+makerEl.addEventListener("input",()=>{if(mkSel&&!makerEl.value.trim()){mkSel="";writeURL();render();}makerActive=-1;
+if(!makerOpen){makerOpen=true;makerList.hidden=false;makerEl.setAttribute("aria-expanded","true");}makerDraw();makerSyncX();});
+makerEl.addEventListener("keydown",e=>{const k=e.key;
+if(k==="ArrowDown"||k==="ArrowUp"){e.preventDefault();if(!makerOpen){makerOpenList();makerActive=k==="ArrowDown"?0:makerRows.length-1;makerDraw();return;}
+if(makerRows.length){makerActive=k==="ArrowDown"?Math.min(makerActive+1,makerRows.length-1):Math.max(makerActive-1,0);makerDraw();}return;}
+if(k==="Home"&&makerOpen){e.preventDefault();makerActive=0;makerDraw();return;}
+if(k==="End"&&makerOpen){e.preventDefault();makerActive=makerRows.length-1;makerDraw();return;}
+if(k==="Enter"&&makerOpen){e.preventDefault();if(makerActive>=0&&makerRows[makerActive])makerPick(makerRows[makerActive][0]);else if(makerHits.length===1)makerPick(makerHits[0][0]);return;}
+if(k==="Escape"&&makerOpen){e.preventDefault();makerClose();return;}
+if(k==="Tab"&&makerOpen){makerClose();}});
+makerX.onclick=()=>{mkSel="";makerClose();makerSyncX();writeURL();render();};
+document.addEventListener("click",e=>{if(makerOpen&&!makerWrap.contains(e.target))makerClose();});
+countrySel.onchange=()=>{makerOpts=makerCandidates();if(mkSel&&!makerOpts.some(o=>o[0]===mkSel)){mkSel="";makerEl.value="";}makerPh();makerSyncX();if(makerOpen)makerDraw();writeURL();render();};
+makerOpts=makerCandidates();
+if(P0.get("maker")&&makerOpts.some(o=>o[0]===P0.get("maker"))){mkSel=P0.get("maker");makerEl.value=mkSel;}
+makerPh();makerSyncX();
 const ps=document.getElementById("price");[["all","price_all"],["has","price_has"],["none","price_none"],["b1","price_band_1"],["b2","price_band_2"],["b3","price_band_3"],["b4","price_band_4"]].forEach(([v,k])=>ps.add(new Option(t(k),v)));if([...ps.options].some(o=>o.value===P0.get("price")))ps.value=P0.get("price");ps.onchange=()=>{writeURL();render();};
 const sf=document.getElementById("sf"),pc=document.getElementById("pc");safetyOptions(sf,"sf_any");payloadOptions(pc);
 const pick=(el,v)=>{if(v&&[...el.options].some(o=>o.value===v))el.value=v;};pick(sf,P0.get("sf"));pick(pc,P0.get("pc"));
