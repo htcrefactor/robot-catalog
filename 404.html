@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><base href="/robot-catalog/"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><script src="assets/i18n.js"></script><script src="assets/app.js"></script><meta name="description" content="This address does not match any page of the Robot Catalog — search a robot or maker instead."><title>404 — Robot Catalog</title></head>
+<body><script>nav("")</script>
+<main>
+<h1 data-i18n="nf_title"></h1>
+<p class="muted" data-i18n="nf_sub"></p>
+<p class="small muted"><span data-i18n="nf_path"></span>: <code id="path"></code></p>
+<div class="controls"><input type="search" id="q" data-i18n-ph="search" autofocus></div>
+<div class="grid" id="res"></div>
+<p class="small"><a href="index.html" data-i18n="nf_see_all"></a> · <a href="table.html" data-i18n="nav_table"></a> · <a href="data.html" data-i18n="nav_data"></a></p>
+</main><div id="foot"></div>
+<script>
+// Custom 404 for the GitHub Pages project site: /robot-catalog/404.html answers every unknown path.
+// <base> above keeps assets and links anchored to the catalog root whatever depth the bad URL had.
+(async()=>{
+const pathBox=document.getElementById("path");
+if(pathBox)pathBox.textContent=location.pathname+location.search;
+let all=[];
+try{const d=await loadData();all=(d&&d.robots)||[];}catch(e){all=[];}
+const foot=document.getElementById("foot");if(foot)foot.innerHTML=footer(null);
+const res=document.getElementById("res");
+const card=r=>`<a class="card" href="robot.html?id=${encodeURIComponent(r.id)}"><div class="mk">${esc(LANG==="ko"&&r.manufacturer_ko?r.manufacturer_ko:r.manufacturer)}</div><div class="nm">${esc(LANG==="ko"&&r.name_ko?r.name_ko:r.name)}</div><div><span class="tag" style="background:${CAT_COLORS[r.category]}22;color:${CAT_COLORS[r.category]}">${esc(tv(r.category))}</span><span class="tag plain">${esc(tv(r.locomotion))}</span>${r.release_year?`<span class="tag plain">${esc(String(r.release_year))}</span>`:""}</div></a>`;
+const hay=r=>[r.name,r.manufacturer,r.name_ko,r.manufacturer_ko,r.id].filter(Boolean).join(" ").toLowerCase();
+function draw(q){
+ if(!res)return;
+ q=(q||"").trim().toLowerCase();
+ const list=(q?all.filter(r=>hay(r).includes(q)):all.slice().sort((a,b)=>a.name.localeCompare(b.name))).slice(0,12);
+ res.innerHTML=list.length?list.map(card).join(""):`<p class="muted">${t("no_match")}</p>`;
+}
+draw("");
+const box=document.getElementById("q");
+if(box)box.addEventListener("input",e=>draw(e.target.value));
+})();
+</script>
+</body></html>
