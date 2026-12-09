@@ -319,6 +319,8 @@ def build_llms(data, specs):
     a("")
     a("- [All robots](%sindex.html): every robot as a card, filterable by category and searchable by "
       "name or maker." % BASE)
+    a("- [Korean market](%skorea.html): the robots from South Korean makers, with a Korean sales "
+      "channel or with a Korean name, with counts and a link to each maker's page." % BASE)
     a("- [Mega table](%stable.html): every robot and every field in one sortable table, with CSV download."
       % BASE)
     a("- [Dashboard](%sdashboard.html): speed, payload, wheel diameter, IP rating and feature coverage "

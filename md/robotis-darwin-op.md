@@ -37,6 +37,7 @@ Maker product page and e-manual: 20 actuator modules (6 DOF leg x 2, 3 DOF arm x
 
 - Official page: [en.robotis.com](https://en.robotis.com/model/page.php?co_id=prd_op)
 - [emanual.robotis.com](https://emanual.robotis.com/docs/en/platform/op/getting_started/)
+- [robotis.com](https://www.robotis.com/ko/about.php)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -44,4 +45,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-08). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-09). Source repository: https://github.com/htcrefactor/robot-catalog*

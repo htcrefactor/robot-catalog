@@ -97,4 +97,4 @@ Maker product page, launch release (27 Jan 2026) and the team's arXiv paper: 107
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-08). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-09). Source repository: https://github.com/htcrefactor/robot-catalog*
