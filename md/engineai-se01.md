@@ -89,4 +89,4 @@ Maker product page exists and describes SE01 as a full-size general-purpose bipe
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-08). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-09). Source repository: https://github.com/htcrefactor/robot-catalog*

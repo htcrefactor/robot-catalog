@@ -38,6 +38,7 @@ Maker page: 1,300 mm height, 34 kg, 23 DOF (5 per arm, 6 per leg, 1 waist), max 
 
 - Official page: [ai.robotis.com](https://ai.robotis.com/ai_sapiens/introduction_ai_sapiens.html)
 - [robotis.us](https://robotis.us/blogs/robotis-ir-pr-blog/k0-dynamixel-q)
+- [robotis.com](https://www.robotis.com/ko/about.php)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +46,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-08). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-09). Source repository: https://github.com/htcrefactor/robot-catalog*

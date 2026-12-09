@@ -117,4 +117,4 @@ Vita Dynamics (维他动力) released the DEV Geek Edition on 10 November 2026 f
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-08). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-09). Source repository: https://github.com/htcrefactor/robot-catalog*

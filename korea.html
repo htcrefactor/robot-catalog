@@ -1,0 +1,70 @@
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/price.js"></script><meta name="description" content="Korean-market view of the robot catalog: robots from South Korean makers, robots with a Korean sales channel, and robots with a Korean name — read from data/robots.json."><title>Korean market — Robot Catalog</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/korea.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="Korean market — Robot Catalog"><meta property="og:description" content="Korean-market view of the robot catalog: robots from South Korean makers, robots with a Korean sales channel, and robots with a Korean name — read from data/robots.json."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/korea.html"><meta name="twitter:card" content="summary"></head>
+<body><script>nav("korea.html")</script>
+<main>
+<h1 data-i18n="korea_title"></h1>
+<p class="muted" data-i18n="korea_sub"></p>
+<div class="stats" id="stats"></div>
+<div class="controls"><input type="search" id="q" data-i18n-ph="search"><select id="cat"></select><span class="small muted" id="n"></span></div>
+<div class="controls"><span class="small muted" id="rlabel"></span><div class="chiprow" id="reasons"></div></div>
+<div class="grid" id="grid"></div>
+<p class="small muted" id="fx"></p>
+</main><div id="foot"></div>
+<script>
+document.title=t("korea_title")+" — "+t("brand");
+// Korean-market view (issue #154). A robot is in this view when the record says one of these:
+// the maker's country is South Korea, a Korean sales channel is recorded, a Korean name is
+// published, or a price was observed in KRW. Nothing is inferred beyond the record's own fields,
+// and the list is sorted by maker then name only — no score, no ranking.
+const madeKR=r=>r.country==="South Korea";
+const hasChan=r=>(r.kr_distributors||[]).length>0;
+const hasKRW=r=>(r.price_observations||[]).some(o=>o.currency==="KRW");
+const inKR=r=>madeKR(r)||hasChan(r)||!!r.name_ko||hasKRW(r);
+const REASONS=[["maker",madeKR,"korean_makers"],["chan",hasChan,"kr_channels"],["krw",hasKRW,"korea_f_krw"]];
+const P0=new URLSearchParams(location.search); // filter state is read from the URL, so a view can be shared
+let all=[],cat="All",picked=new Set(),fx=null;
+// A picked reason narrows the list to robots that match at least one of the picked reasons.
+const passReason=r=>!picked.size||REASONS.some(([k,f])=>picked.has(k)&&f(r));
+const makerText=r=>LANG==="ko"?(r.manufacturer_ko||r.manufacturer):r.manufacturer;
+const makerSub=r=>LANG==="ko"?(r.manufacturer_ko?r.manufacturer:""):(r.manufacturer_ko||"");
+const nameText=r=>LANG==="ko"?(r.name_ko||r.name):r.name;
+const nameSub=r=>LANG==="ko"?(r.name_ko?r.name:""):(r.name_ko||"");
+function writeURL(){const p=new URLSearchParams(location.search);const set=(k,v)=>{if(v)p.set(k,v);else p.delete(k);};
+set("q",document.getElementById("q").value.trim());set("cat",cat==="All"?"":cat);set("only",[...picked].join(","));
+history.replaceState(null,"",location.pathname+(p.toString()?"?"+p:"")+location.hash);}
+function rows(){const q=document.getElementById("q").value.toLowerCase();
+return all.filter(r=>(cat==="All"||r.category===cat)&&passReason(r)&&(!q||[r.name,r.manufacturer,r.name_ko,r.manufacturer_ko,...(r.kr_distributors||[]).map(d=>d.name)].filter(Boolean).join(" ").toLowerCase().includes(q)))
+.sort((a,b)=>a.manufacturer.localeCompare(b.manufacturer)||a.name.localeCompare(b.name));}
+// Korean sales channels: the names the record lists, first three, with the rest counted.
+function chanLine(r){const d=r.kr_distributors||[];if(!d.length)return "";
+const names=d.slice(0,3).map(x=>esc(x.name)).join(", ");
+return `<div class="small muted">${t("kr_channels")}: ${names}${d.length>3?" "+t("korea_more",{n:d.length-3}):""}</div>`;}
+// The latest dated observation in KRW (converted at the ECB rate the site already uses); a record
+// with no dated observation shows no price here rather than an undated or estimated figure.
+function priceLine(r){const o=latestObs(r);if(!o)return "";
+return `<div class="small">${t("korea_price_line")}: ${priceText(o,fx)}</div>`;}
+function render(){const list=rows();
+document.getElementById("n").textContent=t("n_of",{n:list.length,m:all.length});
+document.getElementById("grid").innerHTML=list.map(r=>`<a class="card" href="robot.html?id=${encodeURIComponent(r.id)}">
+<div class="mk">${esc(makerText(r))}${makerSub(r)?` <span class="muted small">${esc(makerSub(r))}</span>`:""}</div>
+<div class="nm">${esc(nameText(r))}${nameSub(r)?` <span class="muted small">${esc(nameSub(r))}</span>`:""}</div>
+<div><span class="tag" style="background:${CAT_COLORS[r.category]}22;color:${CAT_COLORS[r.category]}">${esc(tv(r.category))}</span>${madeKR(r)?`<span class="tag plain">${t("korea_made_tag")}</span>`:""}${hasChan(r)?`<span class="tag plain">🇰🇷 ${t("kr_market")}</span>`:""}${r.verification!=="official"?`<span class="tag plain" title="${esc(r.verification==="unconfirmed"?t("pv_unconfirmed_t"):t("pv_unchecked_t"))}">${t("pv_unconfirmed")}</span>`:""}</div>
+<div class="kv"><span>${t("max_speed")}</span><span>${fmt(r.max_speed_mps,"m/s")}</span><span>${t("payload")}</span><span>${fmt(r.payload_kg,"kg")}</span></div>
+${priceLine(r)}${chanLine(r)}</a>`).join("")||`<p class="muted">${t("no_match")}</p>`;}
+// Only the reasons that actually apply to a record are offered as filters, each with its count.
+function renderReasons(){const on=REASONS.filter(([k,f])=>all.some(f));
+document.getElementById("reasons").innerHTML=on.map(([k,f,lk])=>`<button class="chip ${picked.has(k)?"on":""}" data-r="${k}" aria-pressed="${picked.has(k)}">${t(lk)} <span class="muted">${all.filter(f).length}</span></button>`).join(" ");}
+document.getElementById("reasons").onclick=e=>{const b=e.target.closest?e.target.closest("[data-r]"):null;if(!b)return;
+const k=b.dataset.r;if(picked.has(k))picked.delete(k);else picked.add(k);writeURL();renderReasons();render();};
+(async()=>{const d=await loadData();all=d.robots.filter(inKR);fx=await loadFx();
+document.getElementById("rlabel").textContent=t("korea_filter_group");
+document.getElementById("stats").innerHTML=`<div class="stat"><b>${all.length}</b>${t("robots")}</div><div class="stat"><b>${new Set(all.map(r=>r.manufacturer)).size}</b>${t("manufacturers")}</div><div class="stat"><b>${new Set(all.filter(madeKR).map(r=>r.manufacturer)).size}</b>${t("korean_makers")}</div><div class="stat"><b>${all.filter(hasChan).length}</b>${t("korea_stat_chan")}</div>`;
+const sel=document.getElementById("cat");sel.setAttribute("aria-label",t("category"));sel.add(new Option(t("all_cats"),"All"));
+CATS.filter(c=>all.some(r=>r.category===c)).forEach(c=>sel.add(new Option(tv(c),c)));
+if([...sel.options].some(o=>o.value===P0.get("cat"))){cat=P0.get("cat");sel.value=cat;}
+sel.onchange=()=>{cat=sel.value;writeURL();render();};
+(P0.get("only")||"").split(",").filter(k=>REASONS.some(([r])=>r===k)).forEach(k=>picked.add(k));
+document.getElementById("q").value=P0.get("q")||"";document.getElementById("q").oninput=()=>{writeURL();render();};
+document.getElementById("foot").innerHTML=footer(d.meta);
+document.getElementById("fx").textContent=all.some(r=>latestObs(r))?`${fxNote(fx)} ${t("price_rules")}`:"";
+renderReasons();render();})();
+</script></body></html>

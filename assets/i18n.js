@@ -2,7 +2,7 @@
 const LANGS={en:"EN",ko:"KR"};
 const I18N={
 en:{
- brand:"Robot Catalog",nav_robots:"Robots",nav_dash:"Dashboard",nav_table:"Mega table",nav_data:"Open data",nav_chips:"Chips",
+ brand:"Robot Catalog",nav_robots:"Robots",nav_korea:"Korean market",nav_dash:"Dashboard",nav_table:"Mega table",nav_data:"Open data",nav_chips:"Chips",
  home_title:"Mobile robot catalog",home_sub:"Wheeled, wheel-legged and legged robots: AMRs, AGVs, humanoids, quadrupeds, delivery robots and development platforms, with sourced specs.",
  robots:"robots",manufacturers:"manufacturers",categories:"categories",search:"Search name or maker…",all:"All",no_match:"No robots match.",
  max_speed:"Max speed",min_speed:"Min speed",payload:"Payload",ip:"IP rating",
@@ -45,7 +45,9 @@ en:{
  col_price_krw:"Latest price (KRW)",col_price_dated:"Dated price",
  price_all:"All prices",price_has:"With a dated price",price_none:"Without a dated price",
  price_band_1:"Under ₩5M",price_band_2:"₩5M–₩20M",price_band_3:"₩20M–₩50M",price_band_4:"₩50M and over",
- kr_market:"Korean market",korean_market_count:"in the Korean market",korean_makers:"Korean makers",kr_channels:"Korean sales channels",kr_channel_direct:"Maker direct",kr_channel_distributor:"Official distributor",kr_channel_reseller:"Reseller",kr_no_channels:"No Korean sales channel recorded yet.",kr_note_label:"Korean market note",name_ko_label:"Korean name",manufacturer_ko_label:"Korean maker name",
+ kr_market:"Korean market",korean_market_count:"in the Korean market",korean_makers:"Korean makers",
+ korea_title:"Korean market robots",korea_sub:"Robots from South Korean makers, sold through a Korean sales channel, or carrying a Korean name. Maker names are in Hangul where the maker publishes one. Every value comes from the maker's own page, and nothing is estimated, scored or ranked.",
+ korea_filter_group:"Show only",korea_f_krw:"KRW price",korea_stat_chan:"with a Korean sales channel",korea_made_tag:"Korea-based maker",korea_more:"+{n} more",korea_price_line:"KRW price",kr_channels:"Korean sales channels",kr_channel_direct:"Maker direct",kr_channel_distributor:"Official distributor",kr_channel_reseller:"Reseller",kr_no_channels:"No Korean sales channel recorded yet.",kr_note_label:"Korean market note",name_ko_label:"Korean name",manufacturer_ko_label:"Korean maker name",
  footer:"Specs come from manufacturer pages and datasheets linked on each robot's page. \"N/S\" = not stated by the source.",updated:"Last updated {d}.",
  theme_dark:"Dark mode",theme_light:"Light mode",yes:"YES",no:"NO",ns:"N/S",
  completeness:"Data completeness",cmp_note:"{n} of {d} core fields published",cmp_how_title:"What counts as a core field",
@@ -66,7 +68,7 @@ en:{
  f_name:"Name",f_length:"Length",f_width:"Width",f_height:"Height",f_summary:"Summary",f_official:"Official page",f_origcat:"Original category",f_verification:"Verification",f_note:"Note",f_datasource:"Data source",f_image:"Image",f_imagesrc:"Image source",f_videos:"Videos",f_seenon:"Also listed on"
 },
 ko:{
- brand:"로봇 카탈로그",nav_robots:"로봇",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",
+ brand:"로봇 카탈로그",nav_robots:"로봇",nav_korea:"한국 시장",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",
  home_title:"모바일 로봇 카탈로그",home_sub:"바퀴형, 바퀴-다리형, 보행형 로봇: AMR, AGV, 휴머노이드, 4족 보행, 배송 로봇, 개발용 플랫폼의 출처 있는 사양.",
  robots:"대",manufacturers:"제조사",categories:"카테고리",search:"이름 또는 제조사 검색…",all:"전체",no_match:"조건에 맞는 로봇이 없습니다.",
  max_speed:"최고 속도",min_speed:"최저 속도",payload:"가반하중",ip:"IP 등급",
@@ -109,7 +111,9 @@ ko:{
  col_price_krw:"최근 가격 (원화)",col_price_dated:"날짜 있는 가격",
  price_all:"전체 가격",price_has:"날짜 있는 가격만",price_none:"날짜 없는 가격만",
  price_band_1:"500만 원 미만",price_band_2:"500만~2,000만 원",price_band_3:"2,000만~5,000만 원",price_band_4:"5,000만 원 이상",
- kr_market:"한국 시장",korean_market_count:"국내 시장",korean_makers:"한국 제조사",kr_channels:"국내 구매·유통",kr_channel_direct:"제조사 직판",kr_channel_distributor:"공식 유통사",kr_channel_reseller:"판매점",kr_no_channels:"등록된 국내 구매·유통 정보가 없습니다.",kr_note_label:"국내 시장 메모",name_ko_label:"한국어 이름",manufacturer_ko_label:"제조사 한국어명",
+ kr_market:"한국 시장",korean_market_count:"국내 시장",korean_makers:"한국 제조사",
+ korea_title:"국내 시장 로봇",korea_sub:"국내 제조사의 로봇, 국내 판매·유통 채널이 있는 로봇, 한국어 이름이 있는 로봇을 모았습니다. 제조사가 한국어 이름을 공개한 경우 한국어로 표시합니다. 값은 제조사가 공개한 자료만 사용하며 추정·점수·순위는 넣지 않았습니다.",
+ korea_filter_group:"조건",korea_f_krw:"원화 가격",korea_stat_chan:"국내 유통 있음",korea_made_tag:"국내 제조",korea_more:"외 {n}곳",korea_price_line:"원화 가격",kr_channels:"국내 구매·유통",kr_channel_direct:"제조사 직판",kr_channel_distributor:"공식 유통사",kr_channel_reseller:"판매점",kr_no_channels:"등록된 국내 구매·유통 정보가 없습니다.",kr_note_label:"국내 시장 메모",name_ko_label:"한국어 이름",manufacturer_ko_label:"제조사 한국어명",
  footer:"사양은 각 로봇 페이지에 링크된 제조사 페이지와 데이터시트에서 가져왔습니다. \"N/S\" = 출처에 명시되지 않음.",updated:"최종 업데이트 {d}.",
  theme_dark:"다크 모드",theme_light:"라이트 모드",yes:"YES",no:"NO",ns:"N/S",
  completeness:"데이터 완성도",cmp_note:"핵심 항목 {d}개 중 {n}개 공개",cmp_how_title:"핵심 항목 기준",
