@@ -40,6 +40,14 @@ const rcard=(x,showMaker)=>`<a class="card" href="robot.html?id=${encodeURICompo
 const moreTxt=(n,k)=>n>0?`<p class="small muted" style="margin:10px 0 0">${t(k,{n})}</p>`:"";
 const lineupHtml=lineupAll.length?`<div class="panel"><h2>${t("lineup_title",{maker:esc(r.manufacturer)})}</h2><p class="muted small">${t("lineup_sub")}</p><div class="grid">${lineupAll.slice(0,MAX_REL).map(x=>rcard(x,false)).join("")}</div>${moreTxt(lineupAll.length-MAX_REL,"lineup_more")}</div>`:"";
 const relatedHtml=relatedAll.length?`<div class="panel"><h2>${t("related_title")}</h2><p class="muted small">${t("related_sub")}</p><div class="grid">${relatedAll.slice(0,MAX_REL).map(x=>rcard(x,true)).join("")}</div>${moreTxt(relatedAll.length-MAX_REL,"related_more")}</div>`:"";
+// Similar by category and spec band (issue #153): same category and locomotion, payload within ±25% of this
+// robot's published payload. Alphabetical order only, no score or rank; robots that do not publish a payload
+// or that share none of the three fields are left out, and the panel stays hidden when nothing matches.
+const ALTS_MAX=8,ALTS_BAND=0.25;
+const altsAll=(()=>{const pay=nn(r.payload_kg);if(!r.category||!r.locomotion||pay===null||pay<=0||!(r.category in CAT_COLORS))return [];
+ return d.robots.filter(x=>x.id!==r.id&&x.category===r.category&&x.locomotion===r.locomotion&&nn(x.payload_kg)!==null&&Math.abs(nn(x.payload_kg)-pay)<=pay*ALTS_BAND).sort((a,b)=>cmpKeys([a.name.toLowerCase(),a.manufacturer.toLowerCase(),a.id],[b.name.toLowerCase(),b.manufacturer.toLowerCase(),b.id]));})();
+const altItem=x=>`<li><a href="robot.html?id=${encodeURIComponent(x.id)}">${esc(x.manufacturer)} ${esc(x.name)}</a><span class="tag" style="background:${CAT_COLORS[x.category]}22;color:${CAT_COLORS[x.category]}">${esc(tv(x.category))}</span><span>${t("payload")} ${fmt(x.payload_kg,"kg")}</span>${nn(x.runtime_h)!==null?`<span class="muted">${t("runtime")} ${fmt(x.runtime_h,"h")}</span>`:""}</li>`;
+const altsHtml=altsAll.length?`<div class="panel"><h2>${t("alts_title")}</h2><p class="muted small">${t("alts_sub")}</p><ul class="altlist small">${altsAll.slice(0,ALTS_MAX).map(altItem).join("")}</ul>${moreTxt(altsAll.length-ALTS_MAX,"alts_more")}</div>`:"";
 const price=(()=>{const o=latestObs(r);if(o)return priceText(o,fx);return r.price_usd==null?(r.price_note?esc(r.price_note):"—"):`$${r.price_usd.toLocaleString()}${r.price_note?` <span class="muted small">(${esc(r.price_note)})</span>`:""}`;})();
 const cm=completeness(r);
 const short=u=>{const s=u.replace(/^https?:\/\/(www\.)?/,"");const p=s.split("/");if(p[0]==="github.com"&&p.length>=3){const f=p[p.length-1];return p[1]+"/"+p[2]+(p.length>3?` · ${f}`:"")}return s.length>58?s.slice(0,55)+"…":s};
@@ -80,7 +88,7 @@ ${r.misc_reason?`<div class="panel small"><b>${t("misc_why")}</b> ${esc(r.misc_r
 <div id="full"></div>
 <div class="panel"><h2>${t("sources")}</h2>${r.official_url?`<p><a data-lt="official" href="${esc(r.official_url)}" target="_blank" rel="noopener">${t("official")}</a></p>`:""}<ul class="small">${(r.sources||[]).map(s=>`<li><a data-lt="source" href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a></li>`).join("")}</ul></div>
 <div class="panel" id="hist"><h2>${t("ch_title")}</h2><p class="muted small">${t("ch_sub")}</p></div>
-${lineupHtml}${relatedHtml}${peers.length?`<details class="panel"><summary><b>${t("other_in")}: ${esc(tv(r.category))}</b> <span class="muted small">${peers.length}</span></summary><p class="small">${peers.map(p=>`<a href="robot.html?id=${encodeURIComponent(p.id)}">${esc(p.manufacturer)} ${esc(p.name)}</a>`).join(" · ")}</p></details>`:""}`;
+${lineupHtml}${relatedHtml}${altsHtml}${peers.length?`<details class="panel"><summary><b>${t("other_in")}: ${esc(tv(r.category))}</b> <span class="muted small">${peers.length}</span></summary><p class="small">${peers.map(p=>`<a href="robot.html?id=${encodeURIComponent(p.id)}">${esc(p.manufacturer)} ${esc(p.name)}</a>`).join(" · ")}</p></details>`:""}`;
 // Per-robot change history: data/history/<id>.json, written by scripts/merge.py; rendered by changeListHTML().
 const histBox=document.getElementById("hist");
 if(histBox)(async()=>{let h=null;try{const res=await fetch(`data/history/${encodeURIComponent(r.id)}.json`,{cache:"no-cache"});if(res.ok)h=await res.json();}catch(e){}
