@@ -79,8 +79,10 @@
    }
   },
   "queue_length": 1003,
+  "dead_source": 0,
+  "dead_after": 2,
   "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
-  "note": "last_verified records the date a record was checked against a maker source. It is never backfilled: a record without a date has simply not been dated yet."
+  "note": "last_verified records the date a record was checked against a maker source. It is never backfilled: a record without a date has simply not been dated yet. dead_source marks a record whose own link has been dead on two checks in a row (data/link_health.json); the link is shown, never replaced here."
  },
  "queue": [
   {

@@ -200,3 +200,20 @@ oldest check date, ties by id. It also counts records by age bucket (`<30`, `30�
 `never`) overall and per category. It is a work queue, not a scoring or ranking of robots, and ages
 are measured from the merge date in `robots.json` so the file is reproducible.
 
+## Link health (`data/link_health.json`)
+
+`scripts/check_links.py` (run weekly by `.github/workflows/links.yml`, checked by
+`scripts/validate.py`) writes `data/link_health.json`: for each record, every URL it publishes in
+`sources`, `image_url` and `videos`, and what the host answered on the last check — `ok`,
+`dead` (404/410), `blocked` (the host refuses a non-browser client), `error` (no usable answer) or
+`skipped` (robots.txt disallows it) — with the date of that check.
+
+- The check is polite: one request per second per host, a 10 s timeout, one retry, robots.txt read
+  first and honoured. It is a report, not an edit: no URL is replaced or deleted, because a source
+  changes only to the maker's own new page, and a record with no replacement stays, unconfirmed.
+- A link is `dead` only after two 404/410 answers in a row (`consecutive_failures >= 2`), so a
+  flaky network or a bot-blocking CDN never marks a record. A host that blocks or does not answer
+  is recorded as such and is not counted as dead.
+- `build_stale_queue.py` tags a record with a dead link `reason: dead_source` and lists the links
+  in `dead_links`; freshness.html shows that as a badge.
+
