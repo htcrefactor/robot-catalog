@@ -71,7 +71,7 @@ m.innerHTML=`<p class="small"><a href="index.html">${t("back")}</a></p>
 <h1>${esc(titleName)}${titleSub?` <span class="muted" style="font-size:.55em;letter-spacing:0">${esc(titleSub)}</span>`:""}</h1>
 <p><span class="tag" style="background:${CAT_COLORS[r.category]}22;color:${CAT_COLORS[r.category]}">${esc(tv(r.category))}</span><span class="tag plain">${esc(tv(r.locomotion))}</span><span class="tag plain">${esc(tv(r.status))}</span></p>
 <p>${esc(LANG==="ko"&&r.summary_ko?r.summary_ko:r.summary)}${LANG==="ko"&&!r.summary_ko&&r.summary?` <span class="muted small">(${t("summary_lang_note")})</span>`:""}</p>
-<p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("suggest_correction")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a></p>
+<p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("suggest_correction")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button></p>
 <div class="panel"><div class="cmphead"><h2>${t("completeness")}</h2><span class="cmpnum">${cm.pct}%</span><span class="small muted">${t("cmp_note",{n:cm.n,d:cm.d})}</span></div>
 <div class="cmpbar"><i style="width:${cm.pct}%"></i></div>
 <p class="small muted" style="margin:0 0 4px">${t("pv_legend")}</p>${pvLegend()}
@@ -93,6 +93,30 @@ ${lineupHtml}${relatedHtml}${altsHtml}${peers.length?`<details class="panel"><su
 const histBox=document.getElementById("hist");
 if(histBox)(async()=>{let h=null;try{const res=await fetch(`data/history/${encodeURIComponent(r.id)}.json`,{cache:"no-cache"});if(res.ok)h=await res.json();}catch(e){}
 histBox.innerHTML=changeListHTML(h&&h.events);})();
+// Embed / cite (issue #159): the iframe snippet for the compact card (embed.html) plus a BibTeX and an
+// APA-style citation of this record. id and URL come from the record and the site; the access date is
+// today on the reader's machine. Nothing here changes the record or the data.
+const CITE_SITE=new URL(".",location.href).href,CITE_URL=CITE_SITE+"robot.html?id="+encodeURIComponent(r.id);
+const CITE_EMBED=CITE_SITE+"embed.html?id="+encodeURIComponent(r.id)+(LANG==="ko"?"&amp;lang=ko":"");
+const pad2=v=>String(v).padStart(2,"0");const nowD=new Date();const CITE_TODAY=`${nowD.getFullYear()}-${pad2(nowD.getMonth()+1)}-${pad2(nowD.getDate())}`;
+const CITE_MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const citeDate=s=>{const p=String(s||"").split("-");return p.length===3?(LANG==="ko"?`${p[0]}년 ${+p[1]}월 ${+p[2]}일`:`${CITE_MON[+p[1]-1]||p[1]} ${+p[2]}, ${p[0]}`):String(s||"");};
+const CITE_UPDATED=(d.meta&&d.meta.updated)||CITE_TODAY;
+const citeName=`${r.manufacturer} ${r.name}`;
+const citeVer=r.verification==="official"?t("pv_official"):t("pv_unconfirmed");
+const citeIframe=`<iframe src="${CITE_EMBED}" width="360" height="360" title="Robot Catalog — ${esc(citeName)}" loading="lazy" style="border:1px solid #e4e4e0;border-radius:12px;max-width:100%"></iframe>`;
+const citeBib=`@misc{robotcatalog:${r.id},\n  author       = {{Robot Catalog}},\n  title        = {${citeName}},\n  year         = {${String(CITE_UPDATED).slice(0,4)}},\n  howpublished = {\\url{${CITE_URL}}},\n  note         = {${t("cite_bib_note",{id:r.id,m:r.manufacturer,v:citeVer,a:CITE_TODAY})}}\n}`;
+const citeApa=t("cite_apa_form",{d:citeDate(CITE_UPDATED),n:citeName,a:citeDate(CITE_TODAY),u:CITE_URL});
+const citeDlg=document.createElement("dialog");citeDlg.className="citedlg";
+citeDlg.innerHTML=`<h2>${t("cite_title")}</h2><p class="small muted">${t("cite_intro")}</p>`+
+ [["citeIframe","cite_iframe",citeIframe],["citeBib","cite_bibtex",citeBib],["citeApa","cite_apa",citeApa]].map(([pid,k,v])=>`<h3>${t(k)}</h3><pre class="citebox" id="${pid}">${esc(v)}</pre><button class="btn" data-copy="${pid}">${t("cite_copy")}</button>`).join("")+
+ `<form method="dialog" style="margin-top:16px"><button class="btn">${t("cite_close")}</button></form>`;
+document.body.appendChild(citeDlg);
+const citeBtn=document.getElementById("citeBtn");
+if(citeBtn)citeBtn.onclick=()=>{citeDlg.showModal?citeDlg.showModal():citeDlg.setAttribute("open","")};
+citeDlg.addEventListener("click",async e=>{const b=e.target.closest&&e.target.closest("[data-copy]");if(!b)return;const pre=document.getElementById(b.dataset.copy);if(!pre)return;
+ try{await navigator.clipboard.writeText(pre.textContent);}catch(_){const rg=document.createRange();rg.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(rg);b.textContent=t("cite_copy_fail");return;}
+ b.textContent=t("cite_copied");setTimeout(()=>{b.textContent=t("cite_copy")},1800);});
 const full=document.getElementById("full");
 let sp=null,keys=null;
 try{const [a,b]=await Promise.all([fetch(`data/specs/${encodeURIComponent(r.id)}.json`,{cache:"no-cache"}),fetch("data/spec_keys.json",{cache:"no-cache"})]);if(a.ok)sp=await a.json();if(b.ok)keys=await b.json();}catch(e){}

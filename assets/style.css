@@ -105,3 +105,17 @@ table.mega.fields code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;f
 .reqbar select{min-width:0;padding:7px 10px;font-size:13px}
 .reqbar [hidden]{display:none!important}
 .reqbar .btn{padding:6px 11px}
+
+/* embeddable spec card (issue #159): a compact self-contained card for an iframe, no site chrome */
+body.embedbody{background:transparent}
+body.embedbody main.embedwrap{max-width:none;margin:0;padding:10px}
+.card.embedcard{gap:5px;padding:12px 14px}
+.card.embedcard .cn{font-size:18px;font-weight:650;line-height:1.25;color:var(--ink)}
+.card.embedcard .kv{gap:2px 12px;line-height:1.35}
+.card.embedcard .foot{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;border-top:1px solid var(--line);margin-top:2px;padding-top:7px;font-size:12px;line-height:1.4}
+/* embed / cite dialog on the robot page (issue #159): the snippets, each one copyable */
+.btn.inline{padding:3px 9px;font-size:12px;vertical-align:1px}
+dialog.citedlg{max-width:740px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--ink);padding:20px}
+dialog.citedlg::backdrop{background:rgba(0,0,0,.45)}
+dialog.citedlg h3{font-size:14px;margin:16px 0 6px}
+dialog.citedlg pre.citebox{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin:0 0 8px;font-size:12px;white-space:pre-wrap;word-break:break-word}
