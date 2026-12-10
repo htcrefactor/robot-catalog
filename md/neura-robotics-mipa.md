@@ -76,4 +76,4 @@ NEURA MiPA datasheet V5 (2026-06-05) gives 17 DoF for the base robot without end
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-09). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-10). Source repository: https://github.com/htcrefactor/robot-catalog*
