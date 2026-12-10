@@ -12,7 +12,7 @@ en:{
  fresh_b_lt30:"Under 30 days",fresh_b_30_90:"30–90 days",fresh_b_gt90:"Over 90 days",fresh_b_never:"Never checked",fresh_b_total:"Total",
  fresh_queue_h:"Re-check queue: oldest first",
  fresh_queue_sub:"A work list, not a ranking: records that have never been dated come first, then the oldest check date. Open a record's maker source, read the published specs, and set last_verified when the check is done. No robot is scored or ranked here.",
- fresh_queue_n:"Showing the first {m} of {n} records in the queue.",fresh_queue_one:"{n} record in the queue.",fresh_queue_none:"No records in the queue.",
+ fresh_queue_n:"Showing the first {m} of {n} records in the queue.",fresh_queue_one:"{n} records in the queue.",fresh_queue_none:"No records in the queue.",
  fresh_col_robot:"Robot",fresh_col_maker:"Maker",fresh_col_checked:"Last checked",fresh_col_age:"Days since check",fresh_col_source:"Maker source",
  fresh_never:"Never",fresh_no_date:"No date yet",fresh_source_open:"maker page ↗",fresh_error:"Could not load the check-date queue (data/stale_queue.json).",
  fresh_none_yet:"No record carries a check date yet, so the whole catalog is listed as never checked. Dates are written from now on, as records are checked against maker sources; nothing is backfilled.",
