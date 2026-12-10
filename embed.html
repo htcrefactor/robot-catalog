@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><link rel="stylesheet" href="assets/style.css"><script src="assets/i18n.js"></script><script src="assets/app.js"></script><meta name="description" content="Embeddable spec card for one robot in Robot Catalog: maker, category, key specs, the record's official or unconfirmed label, the date the record was checked and a link to the full record."><title>Robot Catalog</title></head>
+<body class="embedbody"><main class="embedwrap"><div id="card"><p class="muted small">…</p></div></main>
+<script>
+// Embeddable spec card (issue #159). One robot from data/robots.json drawn as a compact card for an
+// iframe: maker, category, key specs, the record's official / unconfirmed label, the day the record
+// was checked (data/specs/<id>.json "checked") when the data carries one, and a link to the full
+// record. Only recorded values are shown — a field the maker does not state stays "—" here just as it
+// does on the record page: nothing is derived, scored or ranked. ?lang=ko draws the card in Korean.
+// The page is noindex and not in the sitemap: it exists to be embedded, and the record page stays the
+// indexed document. GitHub Pages sends no X-Frame-Options, so the card can be framed anywhere.
+(async()=>{
+const P=new URLSearchParams(location.search);
+const ql=P.get("lang");if(ql&&I18N[ql]){LANG=ql;document.documentElement.lang=LANG;}
+document.title=t("embed_title")+" — "+t("brand");
+const box=document.getElementById("card");const id=P.get("id")||"";
+const SITE=new URL(".",location.href).href;
+const d=await loadData();
+const r=id?d.robots.find(x=>x.id===id):null;
+if(!r){box.innerHTML=`<div class="card embedcard"><div class="cn">${t("embed_not_found")}</div><p class="small muted">${id?esc(id):t("embed_no_id")}</p><p class="small"><a href="index.html" target="_blank" rel="noopener">${t("back")} ↗</a></p></div>`;return;}
+// Checked date: data/specs/<id>.json records the day the record was researched. Shown only when the
+// file exists and carries that date; a record without one shows no date rather than a guessed one.
+let checked=null;try{const s=await fetch(`data/specs/${encodeURIComponent(r.id)}.json`,{cache:"no-cache"});if(s.ok){const j=await s.json();if(j&&typeof j.checked==="string"&&j.checked)checked=j.checked;}}catch(e){}
+const recUrl=SITE+"robot.html?id="+encodeURIComponent(r.id);
+const maker=LANG==="ko"&&r.manufacturer_ko?r.manufacturer_ko:r.manufacturer;
+const makerSub=LANG==="ko"?(r.manufacturer_ko?r.manufacturer:""):(r.manufacturer_ko||"");
+const name=LANG==="ko"&&r.name_ko?r.name_ko:r.name;
+const nameSub=LANG==="ko"?(r.name_ko?r.name:""):(r.name_ko||"");
+const dims=[r.length_mm,r.width_mm,r.height_mm].some(v=>v!=null)?[r.length_mm,r.width_mm,r.height_mm].map(v=>v??"?").join(" × ")+" mm":"—";
+const pv=r.verification==="official"?["official",t("pv_official_t")]:["unconfirmed",r.verification==="unconfirmed"?t("pv_unconfirmed_t"):t("pv_unchecked_t")];
+const col=CAT_COLORS[r.category]||"#667085";
+const kv=(k,v)=>`<span>${t(k)}</span><span>${v}</span>`;
+box.innerHTML=`<div class="card embedcard">
+<div class="mk">${esc(maker)}${makerSub?` · ${esc(makerSub)}`:""} · ${esc(tv(r.country))}</div>
+<div class="cn">${esc(name)}${nameSub?` <span class="muted small">${esc(nameSub)}</span>`:""}</div>
+<div><span class="tag" style="background:${col}22;color:${col}">${esc(tv(r.category))}</span><span class="tag plain">${esc(tv(r.locomotion))}</span><span class="pv ${pv[0]}" title="${esc(pv[1])}" style="margin-left:0">${t("pv_"+pv[0])}</span></div>
+<div class="kv">${kv("dims",esc(dims))}${kv("weight",fmt(r.weight_kg,"kg"))}${kv("payload",fmt(r.payload_kg,"kg"))}${kv("max_speed",fmt(r.max_speed_mps,"m/s"))}${kv("runtime",fmt(r.runtime_h,"h"))}${kv("ip",fmt(r.ip_rating))}${kv("released",fmt(r.release_year))}</div>
+<div class="foot"><a href="${esc(recUrl)}" target="_blank" rel="noopener">${t("embed_data_link")} ↗</a>${checked?`<span class="muted">${t("embed_checked",{d:esc(checked)})}</span>`:""}</div>
+</div>`;
+})();
+</script></body></html>
