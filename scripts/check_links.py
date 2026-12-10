@@ -387,7 +387,8 @@ def run(args):
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    print(f"data/link_health.json: {urls_checked} links on {len(checked)} of {total_records} records "
+    label = os.path.relpath(out, ROOT) if out.startswith(ROOT) else out
+    print(f"{label}: {urls_checked} links on {len(checked)} of {total_records} records "
           f"-> {counts[OK]} ok, {counts[DEAD]} dead, {counts[BLOCKED]} blocked, "
           f"{counts[ERROR]} unreachable, {counts[SKIPPED]} skipped; {len(dead)} record(s) with a "
           f"dead link", file=sys.stderr if args.report else sys.stdout)
