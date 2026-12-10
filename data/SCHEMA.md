@@ -60,6 +60,7 @@
   "price_note": null,                  // free-text price note; only kept where the legacy price is still the only one
   "official_url": null,
   "sources": [],                       // URLs actually opened that support the numbers
+  "last_verified": null,               // ISO date (YYYY-MM-DD) the record was last checked against a maker source; absent until a check happens
   "kr_distributors": [],               // Korean sales channels: [{name, kind, url}], kind = "direct" (maker's own Korean sales), "distributor" (official Korean distributor), "reseller"; url = the page that shows the channel
   "kr_note": null,                     // one short Korean-market note (sales model, availability, Korean naming)
   "name_ko": null,                     // official Korean product name from the maker's Korean page; null when the maker has none
@@ -177,3 +178,25 @@ part of it. `scripts/build_feed.py` turns them into `feed.xml` (Atom).
 - `source` is the record's `official_url`, else its first `sources` entry: the page behind the change.
 - A second merge on the same day folds into that day's `updated` event instead of adding a new one,
   so a day of work reads as one entry.
+
+## Check dates (`last_verified`) and the stale queue (issue #158)
+
+`last_verified` is the day a record was last checked against a maker source — the maker's page,
+datasheet, manual or press release listed in that record's `sources`. It answers a question the
+`verification` field cannot: not *whether* a record was checked, but *when*.
+
+- Format `YYYY-MM-DD`. `scripts/validate.py` fails on any other format and warns (does not fail) on a
+  date in the future, which is a typo rather than new data.
+- **Never backfill.** The field is written only when a check actually happened; a record without it has
+  simply not been dated yet, and stays without a date. Nothing is inferred from `verification: official`,
+  from an import date or from `data/history/<id>.json` — those say a record was sourced, not when it was
+  last looked at.
+- A record can be dated while `verification` is `unconfirmed`: a check that found no maker source is
+  still a check.
+
+`scripts/build_stale_queue.py` (run by `scripts/merge.py`, checked by `scripts/validate.py`) writes
+`data/stale_queue.json`, the queue a verify agent works from: never-dated records first, then the
+oldest check date, ties by id. It also counts records by age bucket (`<30`, `30–90`, `>90` days,
+`never`) overall and per category. It is a work queue, not a scoring or ranking of robots, and ages
+are measured from the merge date in `robots.json` so the file is reproducible.
+

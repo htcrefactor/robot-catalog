@@ -327,6 +327,9 @@ def build_llms(data, specs):
       "across the catalog." % BASE)
     a("- [All specs](%sspecs.html): every spec field in the catalog, with the robots that publish it."
       % BASE)
+    a("- [Data freshness](%sfreshness.html): when each record was last checked against a maker source, "
+      "by age bucket per category, with the oldest records to re-check first — a work queue, not a ranking."
+      % BASE)
     a("- [Full catalog in one file](%sllms-full.txt): every robot's core specs and sources in a single "
       "text file." % BASE)
     a("- [Full spec sheets as JSON](%sdata/specs/): one file per robot, keyed by the same id."
@@ -349,6 +352,9 @@ def build_llms(data, specs):
     a("- [Data schema](%sdata/SCHEMA.md): what each record field means, and how unknown values are "
       "recorded." % BASE)
     a("- [Raw records](%sdata/robots.json): every robot as JSON — the file the site reads."
+      % BASE)
+    a("- [Re-verification queue](%sdata/stale_queue.json): every record in the order a verify agent "
+      "should work it — never-dated records first, then the oldest check date (last_verified)."
       % BASE)
     a("- [Contributor and agent rules](%sAGENTS.md): scope, source rules and the per-issue workflow."
       % BASE)

@@ -83,6 +83,7 @@ document.getElementById("dl").innerHTML=files.map(([href,k,note,dlattr])=>`<a cl
 // For AI agents and crawlers: the same catalogue written for machines.
 const agents=[["llms.txt","data_file_llms","llms.txt"],
  ["llms-full.txt","data_file_llmsfull",t("data_rows_plain",{r:m.count??robots.length})],
+ ["data/stale_queue.json","data_file_stale","JSON"],
  ["feed.xml","data_file_feed","Atom"],
  ["robots.txt","data_file_robots","robots.txt"]];
 document.getElementById("agents").innerHTML=agents.map(([href,k,note])=>`<a class="dl" href="${href}"><span class="f">${href}</span><b>${t(k)}</b><span class="small">${esc(note)}</span></a>`).join("");

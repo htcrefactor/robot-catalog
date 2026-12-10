@@ -15,7 +15,7 @@ CSV_COLUMNS = [
     "api_support", "sdk_available", "sdk_name", "onboard_compute",
     "compute_detail", "ros_support", "sensors",
     "price_usd", "price_note", "official_url", "summary",
-    "sources", "verification", "data_source",
+    "sources", "verification", "last_verified", "data_source",
 ]
 
 

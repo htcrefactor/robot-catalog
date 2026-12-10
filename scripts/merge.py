@@ -141,7 +141,10 @@ def main(argv):
             w.writerow(csv_row(r))
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
     import build_feed
+    import build_stale_queue
     build_feed.write()
+    # the re-verification queue is read from the file just written above
+    build_stale_queue.write()
     print(f"{len(robots)} robots -> data/robots.json, data/robots.csv ({len(CSV_COLUMNS)} columns); {len(changed)} changed, history and feed.xml updated")
 
 

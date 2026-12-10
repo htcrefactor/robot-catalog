@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Build data/stale_queue.json: the records that need re-checking, oldest first (issue #158).
+
+A record's `last_verified` is the ISO date it was last checked against a maker source. The queue is
+a work list, not a ranking: a record with no date has never been dated, so it comes before every
+dated record, and the dated ones follow oldest first. Nothing is scored, and a record is never given
+a date it was not checked on.
+
+The date the ages are measured from is the merge date already in data/robots.json (meta.updated), so
+re-running on unchanged data produces the same file.
+
+  data/stale_queue.json
+    meta   reference date, bucket counts overall and per category, the ordering rule
+    queue  every record in queue order: id, name, manufacturer, category, last_verified, age_days,
+           and the maker source a checker should open
+
+Usage: python3 scripts/build_stale_queue.py
+"""
+import datetime
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "data", "stale_queue.json")
+
+# Age buckets the site shows. <30 days is recent, 30-90 is due, >90 is overdue; a record with no
+# date has never been checked against a maker source and is counted separately.
+BUCKETS = [("lt30", "under 30 days"), ("d30_90", "30 to 90 days"), ("gt90", "over 90 days"),
+           ("never", "never checked")]
+ORDER_RULE = ("Work queue, not a ranking: records with no last_verified date come first (they have "
+              "never been dated), then the oldest check date; ties are broken by id so the file is "
+              "stable. No score and no rating.")
+
+
+def load():
+    with open(os.path.join(ROOT, "data", "robots.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def bucket(age_days):
+    if age_days is None:
+        return "never"
+    if age_days < 30:
+        return "lt30"
+    if age_days <= 90:
+        return "d30_90"
+    return "gt90"
+
+
+def age_on(reference, last_verified):
+    """Days between the reference date and a record's check date; None when it has no date."""
+    if not last_verified:
+        return None
+    try:
+        days = (datetime.date.fromisoformat(reference) - datetime.date.fromisoformat(last_verified)).days
+    except (TypeError, ValueError):
+        return None
+    return max(days, 0)
+
+
+def maker_source(record):
+    """The maker link a verifier should open: the record's own page, else its first source."""
+    if record.get("official_url"):
+        return record["official_url"]
+    sources = record.get("sources") or []
+    return sources[0] if sources else None
+
+
+def build(data):
+    """The whole stale_queue.json document for a data/robots.json payload."""
+    robots = data.get("robots") or []
+    reference = (data.get("meta") or {}).get("updated") or datetime.date.today().isoformat()
+
+    queue = []
+    totals = {k: 0 for k, _ in BUCKETS}
+    by_category = {}
+    for r in robots:
+        days = age_on(reference, r.get("last_verified"))
+        b = bucket(days)
+        totals[b] += 1
+        cat = r.get("category") or "Misc"
+        c = by_category.setdefault(cat, dict({k: 0 for k, _ in BUCKETS}, total=0))
+        c[b] += 1
+        c["total"] += 1
+        queue.append({
+            "id": r.get("id"),
+            "name": r.get("name"),
+            "manufacturer": r.get("manufacturer"),
+            "category": cat,
+            "last_verified": r.get("last_verified"),
+            "age_days": days,
+            "source": maker_source(r),
+        })
+
+    # Never-dated first (oldest by definition), then oldest check date; id keeps the order stable.
+    queue.sort(key=lambda e: (0 if e["age_days"] is None else 1,
+                              e["age_days"] if e["age_days"] is not None else 0,
+                              e["id"] or ""))
+
+    dated = [e["last_verified"] for e in queue if e["last_verified"]]
+    return {
+        "meta": {
+            "generated": reference,
+            "reference_date": reference,
+            "total": len(queue),
+            "buckets": totals,
+            "never_checked": totals["never"],
+            "dated": len(dated),
+            "oldest_verified": min(dated) if dated else None,
+            "newest_verified": max(dated) if dated else None,
+            "by_category": {k: by_category[k] for k in sorted(by_category)},
+            "queue_length": len(queue),
+            "order": ORDER_RULE,
+            "note": ("last_verified records the date a record was checked against a maker source. "
+                     "It is never backfilled: a record without a date has simply not been dated yet."),
+        },
+        "queue": queue,
+    }
+
+
+def write():
+    doc = build(load())
+    with open(OUT, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    m = doc["meta"]
+    print(f"data/stale_queue.json: {m['total']} records ({m['dated']} dated, "
+          f"{m['never_checked']} never checked) -> {m['buckets']}")
+    return doc
+
+
+if __name__ == "__main__":
+    sys.exit(0 if write() else 0)
