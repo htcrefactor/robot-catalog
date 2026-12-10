@@ -31,6 +31,19 @@
 </div>
 
 <div class="panel">
+<h2 data-i18n="data_cite_h"></h2><p class="small muted" data-i18n="data_cite_sub"></p>
+<pre class="code" id="bibtex"></pre>
+<button class="btn" id="copyBib"></button>
+<p class="small" id="citerel"></p>
+</div>
+
+<div class="panel">
+<h2 data-i18n="data_snap_h"></h2><p class="small muted" data-i18n="data_snap_sub"></p>
+<div class="tablewrap"><table class="mega" id="releases"><thead><tr><th data-i18n="data_snap_col_release"></th><th data-i18n="data_snap_col_date"></th><th data-i18n="data_snap_col_count"></th><th data-i18n="data_snap_col_size"></th><th></th></tr></thead><tbody id="relbody"></tbody></table></div>
+<p class="small muted" data-i18n="data_snap_note"></p>
+</div>
+
+<div class="panel">
 <h2 data-i18n="data_fields_h"></h2><p class="small muted" data-i18n="data_fields_sub"></p>
 <div class="tablewrap"><table class="mega fields" id="fields"></table></div>
 <p class="small muted" data-i18n="use_notes"></p>
@@ -98,6 +111,41 @@ const snap=[["snap_version",esc(m.version||m.updated||"—")],["snap_updated",es
 document.getElementById("snap").innerHTML=snap.map(([k,v])=>`<dt>${t(k)}</dt><dd>${v}</dd>`).join("");
 document.getElementById("cite").textContent=`Robot Catalog — ${DATA_BASE}\nSnapshot ${m.version||m.updated||""} · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/`;
 
+// Cite this dataset (issue #163). The BibTeX carries this build's date, so a reader can say which
+// version of the catalogue a number came from; CITATION.cff holds the same citation for tools.
+const CATVER=String(m.version||m.updated||"");
+const bib=`@misc{robotcatalog${CATVER.replace(/[^0-9A-Za-z]+/g,"_")},
+  author  = {{Robot Catalog contributors}},
+  title   = {Robot Catalog: mobile robot specifications},
+  year    = {${CATVER.slice(0,4)}},
+  version = {${CATVER}},
+  note    = {Dataset, CC BY 4.0},
+  url     = {${DATA_BASE}}
+}`;
+document.getElementById("bibtex").textContent=bib;
+const copyBib=document.getElementById("copyBib");
+copyBib.textContent=t("cite_copy");
+copyBib.onclick=async()=>{try{await navigator.clipboard.writeText(bib);}catch(_){copyBib.textContent=t("cite_copy_fail");return;}
+ copyBib.textContent=t("cite_copied");setTimeout(()=>{copyBib.textContent=t("cite_copy")},1800);};
+const RELS=`${REPO}/releases`;
+document.getElementById("citerel").innerHTML=`<a href="${RELS}/latest" target="_blank" rel="noopener">${t("data_snap_latest")} ↗</a> · <a href="${RELS}" target="_blank" rel="noopener">${t("data_snap_all")} ↗</a> · <a href="${REPO}/blob/main/CITATION.cff" target="_blank" rel="noopener">CITATION.cff</a>`;
+
+// Past monthly snapshots: each is a GitHub Release (tag vYYYY.MM) with the zip attached, so the
+// list comes from the releases API. A rate limit or a blocked request leaves the link to the
+// releases page, which always works (issue #163).
+const relBody=document.getElementById("relbody");
+const sizeOf=b=>!b?"—":b>=1e6?`${(b/1e6).toFixed(1)} MB`:b>=1e3?`${Math.round(b/1e3)} KB`:`${b} B`;
+relBody.innerHTML=`<tr><td colspan="5" class="muted">${t("data_snap_loading")}</td></tr>`;
+fetch("https://api.github.com/repos/htcrefactor/robot-catalog/releases?per_page=24",{headers:{Accept:"application/vnd.github+json"}})
+ .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
+ .then(rels=>{
+  const rows=(rels||[]).map(rel=>({rel,zip:(rel.assets||[]).find(a=>/^robot-catalog-.+\.zip$/.test(a.name))})).filter(x=>x.zip);
+  if(!rows.length){relBody.innerHTML=`<tr><td colspan="5" class="muted">${t("data_snap_none")}</td></tr>`;return;}
+  relBody.innerHTML=rows.map(({rel,zip})=>{const n=(/^\s*Records:\s*([\d,]+)/m.exec(rel.body||"")||[])[1];
+   return `<tr><td><a href="${esc(rel.html_url)}" target="_blank" rel="noopener">${esc(rel.tag_name)}</a></td><td class="small">${esc((rel.published_at||rel.created_at||"").slice(0,10))}</td><td class="num">${n?Number(n.replace(/,/g,"")).toLocaleString():t("ns")}</td><td class="small">${esc(sizeOf(zip.size))}</td><td><a class="btn" href="${esc(zip.browser_download_url)}" download>${t("data_snap_download")}</a></td></tr>`}).join("");
+ })
+ .catch(()=>{relBody.innerHTML=`<tr><td colspan="5" class="muted">${t("data_snap_fail")} <a href="${RELS}" target="_blank" rel="noopener">${t("data_snap_all")} ↗</a></td></tr>`;});
+
 // Fields and units, with how many robots publish each one.
 const present=f=>robots.filter(r=>{const v=r[f.k];return Array.isArray(v)?v.length>0:!(v===null||v===undefined||v==="")}).length;
 const body=Object.entries(DATA_GROUPS).map(([g,gg])=>`<tr class="grp"><th colspan="5">${esc(gg[LANG]||gg.en)}</th></tr>`+
@@ -109,6 +157,7 @@ document.getElementById("links").innerHTML=[["changelog.html",t("lnk_changelog")
  ["data/CHANGELOG.json","CHANGELOG.json"],
  [`${REPO}/blob/main/data/SCHEMA.md`,"SCHEMA.md"],
  [`${REPO}/blob/main/README.md`,t("lnk_readme")],
+ [`${REPO}/blob/main/CITATION.cff`,"CITATION.cff"],
  [`${REPO}/blob/main/AGENTS.md`,t("lnk_agents")],
  [`${REPO}`,t("lnk_repo")],
  [`${REPO}/issues/new?template=correction.yml`,t("lnk_issue")]]

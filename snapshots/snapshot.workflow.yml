@@ -1,0 +1,114 @@
+# This file belongs at .github/workflows/snapshot.yml — GitHub only runs workflows from that path.
+# It lives here because the GitHub App that maintains this repository has no `workflows`
+# permission, so a push that creates .github/workflows/snapshot.yml is refused ("refusing to allow
+# a GitHub App to create or update workflow … without `workflows` permission"). To turn the job on,
+# copy this file to .github/workflows/snapshot.yml — either after granting the app the Workflows
+# permission, or in the web editor. Nothing below needs to change.
+name: Monthly dataset snapshot
+
+# Issue #163: the catalogue changes daily, so a paper cannot say which build it read. This job
+# writes one dated snapshot a month — snapshots/robot-catalog-YYYY-MM.zip — verifies it against
+# data/robots.json (record count and SHA-256), and publishes it as a GitHub Release whose tag is
+# vYYYY.MM. A GitHub account connected to Zenodo mints a DOI for each release; connecting it is
+# the repository owner's step, written down in README.md.
+
+on:
+  schedule:
+    - cron: "17 0 1 * *" # 09:17 KST on the 1st of each month
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry_run builds and verifies the zip only; publish also tags and releases it"
+        type: choice
+        options: [dry_run, publish]
+        default: dry_run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Data files are current
+        run: python3 scripts/validate.py
+
+      - name: Build snapshot
+        id: build
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          python3 scripts/make_snapshot.py --out dist --json | tee dist/snapshot.json
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          d = json.load(open("dist/snapshot.json"))
+          for key in ("file", "snapshot", "release_tag", "catalog_version", "record_count", "bytes", "sha256"):
+              print(f"{key}={d[key]}")
+          PY
+
+      - name: Verify snapshot against data/robots.json
+        run: python3 scripts/make_snapshot.py --verify "${{ steps.build.outputs.file }}"
+
+      - name: Step summary
+        run: |
+          MODE="${{ github.event_name == 'schedule' && 'publish' || inputs.mode }}"
+          {
+            echo "### Snapshot ${{ steps.build.outputs.release_tag }} ($MODE)"
+            echo
+            echo "| | |"
+            echo "|---|---|"
+            echo "| Records | ${{ steps.build.outputs.record_count }} |"
+            echo "| Catalogue version | ${{ steps.build.outputs.catalog_version }} |"
+            echo "| File | \`${{ steps.build.outputs.file }}\` |"
+            echo "| SHA-256 | \`${{ steps.build.outputs.sha256 }}\` |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish release
+        if: github.event_name == 'schedule' || inputs.mode == 'publish'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="${{ steps.build.outputs.release_tag }}"
+          FILE="${{ steps.build.outputs.file }}"
+          SHA="${{ steps.build.outputs.sha256 }}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists — leaving it as it is."
+            exit 0
+          fi
+          if git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
+            TARGET=""
+          else
+            TARGET="--target $GITHUB_SHA"
+          fi
+          {
+            echo "Dated snapshot of the Robot Catalog, built from catalogue ${{ steps.build.outputs.catalog_version }}."
+            echo
+            echo "Records: ${{ steps.build.outputs.record_count }}"
+            echo "SHA-256: $SHA"
+            echo "Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+            echo
+            echo "The zip holds \`robots.json\`, \`robots.csv\`, \`SCHEMA.md\`, \`DATA-LICENSE.md\`,"
+            echo "\`CITATION.cff\` and \`MANIFEST.json\` (record count and a SHA-256 for every file)."
+            echo "It is the catalogue data only: no photos, no scores or rankings."
+            echo
+            echo "Cite: Robot Catalog (https://htcrefactor.github.io/robot-catalog/), snapshot ${{ steps.build.outputs.catalog_version }}, CC BY 4.0"
+          } > notes.md
+          # shellcheck disable=SC2086
+          gh release create "$TAG" "$FILE" \
+            --title "Robot Catalog snapshot $TAG" \
+            --notes-file notes.md \
+            $TARGET
+          echo "Published $(gh release view "$TAG" --json url --jq .url)"
