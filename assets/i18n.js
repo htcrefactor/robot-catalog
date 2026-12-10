@@ -2,7 +2,21 @@
 const LANGS={en:"EN",ko:"KR"};
 const I18N={
 en:{
- brand:"Robot Catalog",nav_robots:"Robots",nav_korea:"Korean market",nav_dash:"Dashboard",nav_table:"Mega table",nav_data:"Open data",nav_chips:"Chips",
+ brand:"Robot Catalog",nav_robots:"Robots",nav_korea:"Korean market",nav_dash:"Dashboard",nav_table:"Mega table",nav_data:"Open data",nav_chips:"Chips",nav_fresh:"Data freshness",
+ checked_on:"Checked {d}",
+ fresh_title:"Data freshness",
+ fresh_sub:"When each record was last checked against a maker source, and which records a verify agent should open first. A check date is written only when someone actually read the maker's own page, datasheet or manual, so a record with no date has not been dated yet — it is not stale by itself, and no past date is ever filled in.",
+ fresh_stats_total:"records",fresh_stats_dated:"with a check date",fresh_stats_never:"never dated",fresh_stats_oldest:"oldest check date",
+ fresh_buckets_h:"Checks by age and category",
+ fresh_buckets_sub:"How long ago each record was last checked against a maker source, counted per category. These are counts of records, not a rating of robots; a smaller age means the record was looked at more recently.",
+ fresh_b_lt30:"Under 30 days",fresh_b_30_90:"30–90 days",fresh_b_gt90:"Over 90 days",fresh_b_never:"Never checked",fresh_b_total:"Total",
+ fresh_queue_h:"Re-check queue: oldest first",
+ fresh_queue_sub:"A work list, not a ranking: records that have never been dated come first, then the oldest check date. Open a record's maker source, read the published specs, and set last_verified when the check is done. No robot is scored or ranked here.",
+ fresh_queue_n:"Showing the first {m} of {n} records in the queue.",fresh_queue_one:"{n} records in the queue.",fresh_queue_none:"No records in the queue.",
+ fresh_col_robot:"Robot",fresh_col_maker:"Maker",fresh_col_checked:"Last checked",fresh_col_age:"Days since check",fresh_col_source:"Maker source",
+ fresh_never:"Never",fresh_no_date:"No date yet",fresh_source_open:"maker page ↗",fresh_error:"Could not load the check-date queue (data/stale_queue.json).",
+ fresh_none_yet:"No record carries a check date yet, so the whole catalog is listed as never checked. Dates are written from now on, as records are checked against maker sources; nothing is backfilled.",
+ fresh_rules:"A check date records one thing only: that the record was checked against an official maker source on that day. Whether a maker source was ever found is the verification field, shown on each robot's page.",
  home_title:"Mobile robot catalog",home_sub:"Wheeled, wheel-legged and legged robots: AMRs, AGVs, humanoids, quadrupeds, delivery robots and development platforms, with sourced specs.",
  robots:"robots",manufacturers:"manufacturers",categories:"categories",search:"Search name or maker…",all:"All",no_match:"No robots match.",
  max_speed:"Max speed",min_speed:"Min speed",payload:"Payload",ip:"IP rating",
@@ -66,10 +80,24 @@ en:{
  cl_live_title:"Recent data changes",cl_live_sub:"Field-level changes from every merge, newest first — read from the change feed (its latest 100 events).",cl_live_count:"{a} added · {u} updated · {r} removed in this feed",cl_live_none:"No change events in the feed yet.",
  ch_title:"Changes",ch_sub:"Field-level changes recorded for this robot: old value → new value, with the source.",
  ch_none:"No changes recorded for this robot yet. Updates to this record are listed here from now on.",ch_source:"Source",ch_feed:"Change feed (Atom)",ch_all:"All catalog changes",
- f_name:"Name",f_length:"Length",f_width:"Width",f_height:"Height",f_summary:"Summary",f_official:"Official page",f_origcat:"Original category",f_verification:"Verification",f_note:"Note",f_datasource:"Data source",f_image:"Image",f_imagesrc:"Image source",f_videos:"Videos",f_seenon:"Also listed on"
+ f_name:"Name",f_length:"Length",f_width:"Width",f_height:"Height",f_summary:"Summary",f_official:"Official page",f_origcat:"Original category",f_verification:"Verification",f_last_verified:"Last verified",f_note:"Note",f_datasource:"Data source",f_image:"Image",f_imagesrc:"Image source",f_videos:"Videos",f_seenon:"Also listed on"
 },
 ko:{
- brand:"로봇 카탈로그",nav_robots:"로봇",nav_korea:"한국 시장",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",
+ brand:"로봇 카탈로그",nav_robots:"로봇",nav_korea:"한국 시장",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",nav_fresh:"데이터 신선도",
+ checked_on:"확인일 {d}",
+ fresh_title:"데이터 신선도",
+ fresh_sub:"각 레코드를 제조사 출처로 마지막 확인한 날짜와, 검증 에이전트가 먼저 열어야 할 레코드를 보여줍니다. 확인 날짜는 실제로 제조사 자체 페이지·데이터시트·매뉴얼을 읽었을 때만 기록하므로, 날짜가 없는 레코드는 아직 날짜를 매기지 않은 것이며 그 자체로 오래된 것은 아닙니다. 지난 날짜를 나중에 채우지는 않습니다.",
+ fresh_stats_total:"레코드",fresh_stats_dated:"확인 날짜 있음",fresh_stats_never:"날짜 없음",fresh_stats_oldest:"가장 오래된 확인일",
+ fresh_buckets_h:"카테고리별 확인 경과",
+ fresh_buckets_sub:"각 레코드를 제조사 출처로 마지막 확인한 뒤 얼마나 지났는지를 카테고리별로 센 것입니다. 로봇을 평가한 점수가 아니라 레코드 수이며, 경과가 짧을수록 최근에 확인한 레코드입니다.",
+ fresh_b_lt30:"30일 미만",fresh_b_30_90:"30~90일",fresh_b_gt90:"90일 초과",fresh_b_never:"확인 기록 없음",fresh_b_total:"합계",
+ fresh_queue_h:"재확인 대기열: 오래된 순",
+ fresh_queue_sub:"순위가 아니라 작업 목록입니다. 날짜가 한 번도 없는 레코드가 먼저 오고, 그다음 확인 날짜가 오래된 순서입니다. 레코드의 제조사 출처를 열어 공개 사양을 확인한 뒤 확인을 마치면 last_verified를 기록하세요. 이 화면에서 로봇에 점수나 순위를 매기지 않습니다.",
+ fresh_queue_n:"대기열 {n}건 중 처음 {m}건을 보여줍니다.",fresh_queue_one:"대기열 {n}건.",fresh_queue_none:"대기열이 비어 있습니다.",
+ fresh_col_robot:"로봇",fresh_col_maker:"제조사",fresh_col_checked:"마지막 확인",fresh_col_age:"확인 후 경과일",fresh_col_source:"제조사 출처",
+ fresh_never:"확인 기록 없음",fresh_no_date:"날짜 없음",fresh_source_open:"제조사 페이지 ↗",fresh_error:"확인 날짜 대기열(data/stale_queue.json)을 불러오지 못했습니다.",
+ fresh_none_yet:"아직 확인 날짜가 기록된 레코드가 없어 카탈로그 전체가 '확인 기록 없음'으로 표시됩니다. 지금부터 제조사 출처로 확인한 레코드에 날짜가 기록되며, 지난 날짜를 채우지는 않습니다.",
+ fresh_rules:"확인 날짜는 한 가지만 뜻합니다: 그날 그 레코드를 제조사 공식 출처로 확인했다는 사실입니다. 제조사 출처를 찾았는지 여부는 검증(verification) 항목으로 각 로봇 페이지에 표시됩니다.",
  home_title:"모바일 로봇 카탈로그",home_sub:"바퀴형, 바퀴-다리형, 보행형 로봇: AMR, AGV, 휴머노이드, 4족 보행, 배송 로봇, 개발용 플랫폼의 출처 있는 사양.",
  robots:"대",manufacturers:"제조사",categories:"카테고리",search:"이름 또는 제조사 검색…",all:"전체",no_match:"조건에 맞는 로봇이 없습니다.",
  max_speed:"최고 속도",min_speed:"최저 속도",payload:"가반하중",ip:"IP 등급",
@@ -133,7 +161,7 @@ ko:{
  cl_live_title:"최근 데이터 변경",cl_live_sub:"머지할 때마다 기록된 필드 단위 변경입니다. 최신순이며 변경 피드의 최근 100건을 읽습니다.",cl_live_count:"이 피드에서 추가 {a}건 · 변경 {u}건 · 제외 {r}건",cl_live_none:"아직 피드에 변경 기록이 없습니다.",
  ch_title:"변경 이력",ch_sub:"이 로봇에 기록된 항목별 변경 내역입니다. 이전 값 → 새 값과 출처를 함께 보여줍니다.",
  ch_none:"이 로봇에 아직 기록된 변경 내역이 없습니다. 이후 갱신부터 이 레코드의 변경이 여기에 쌓입니다.",ch_source:"출처",ch_feed:"변경 피드 (Atom)",ch_all:"전체 변경 기록",
- f_name:"이름",f_length:"길이",f_width:"너비",f_height:"높이",f_summary:"설명",f_official:"공식 페이지",f_origcat:"원래 카테고리",f_verification:"검증 상태",f_note:"비고",f_datasource:"데이터 출처",f_image:"이미지",f_imagesrc:"이미지 출처",f_videos:"영상",f_seenon:"경쟁 카탈로그 게재"
+ f_name:"이름",f_length:"길이",f_width:"너비",f_height:"높이",f_summary:"설명",f_official:"공식 페이지",f_origcat:"원래 카테고리",f_verification:"검증 상태",f_last_verified:"마지막 확인일",f_note:"비고",f_datasource:"데이터 출처",f_image:"이미지",f_imagesrc:"이미지 출처",f_videos:"영상",f_seenon:"경쟁 카탈로그 게재"
 }
 };
 const VALUE_KO={"AMR":"AMR","AGV":"AGV","Humanoid":"휴머노이드","Quadruped":"4족 보행","Wheel-legged":"바퀴-다리형","Indoor delivery":"실내 배송","Outdoor delivery":"실외 배송","Mobile platform":"모바일 플랫폼","Misc":"기타",
@@ -145,7 +173,7 @@ const FIELD_LABEL={name:"f_name",manufacturer:"col_maker",country:"col_country",
  wheel_diameter_mm:"wheel_d",wheel_count:"wheels",dof:"dof",runtime_h:"runtime",battery_wh:"battery",ip_rating:"ip",release_year:"released",
  price_usd:"price",price_note:"col_pricenote",api_support:"api",sdk_available:"sdk",sdk_name:"col_sdkname",ros_support:"ros",onboard_compute:"onboard",
  compute_detail:"compute",sensors:"sensors",summary:"f_summary",official_url:"f_official",sources:"sources",variants:"variants",misc_reason:"misc_why",
- original_category:"f_origcat",verification:"f_verification",note:"f_note",data_source:"f_datasource",image_url:"f_image",image_source:"f_imagesrc",
+ original_category:"f_origcat",verification:"f_verification",last_verified:"f_last_verified",note:"f_note",data_source:"f_datasource",image_url:"f_image",image_source:"f_imagesrc",
  videos:"f_videos",seen_on:"f_seenon",id:"f_name"};
 // Units shown next to a changed value in the change lists.
 const FIELD_UNIT={length_mm:"mm",width_mm:"mm",height_mm:"mm",wheel_diameter_mm:"mm",weight_kg:"kg",payload_kg:"kg",max_speed_mps:"m/s",min_speed_mps:"m/s",runtime_h:"h",battery_wh:"Wh",price_usd:"USD"};

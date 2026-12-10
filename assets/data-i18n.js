@@ -8,6 +8,7 @@ data_file_changelog:"What changed in each version",data_file_schema:"Field defin
 data_agents_h:"For AI agents and crawlers",data_agents_sub:"The same catalogue is published as text written for machines: a plain-text index with one line per robot, one file holding every record, and a Markdown page for each robot at md/<id>.md. robots.txt lets search engines and AI agents that fetch pages for people crawl the site, keeps AI model-training crawlers out, and points at the sitemap and at this index.",
 data_file_llms:"Plain-text index — one line per robot, written for language models",data_file_llmsfull:"Every record in one plain-text file",
 data_file_feed:"Change feed: new robots and spec changes (Atom)",data_file_robots:"Crawling rules: search engines and AI agents allowed, model-training crawlers not",
+data_file_stale:"Re-verification queue: every record, never-dated first, then the oldest check date",
 data_agents_md:"Each robot page links its record as Markdown at md/<id>.md. Those files are regenerated with the data, so they always match this snapshot.",data_rows_plain:"{r} records",
 data_rows_cols:"{r} rows × {c} columns",data_size:"{s}",
 data_snapshot:"This snapshot",snap_version:"Version",snap_updated:"Built",snap_count:"Robots",snap_makers:"Makers",
@@ -34,6 +35,7 @@ data_file_changelog:"버전별 변경 내역",data_file_schema:"항목 정의와
 data_agents_h:"AI 에이전트와 크롤러용",data_agents_sub:"같은 카탈로그를 기계가 읽기 쉬운 텍스트로도 제공합니다. 로봇 한 대당 한 줄인 평문 인덱스, 전체 레코드를 담은 파일 하나, 그리고 로봇마다 md/<id>.md Markdown 페이지입니다. robots.txt는 검색 엔진과 사람을 위해 페이지를 가져오는 AI 에이전트의 크롤링은 허용하고, AI 모델 학습용 크롤러는 막으며, sitemap과 이 인덱스를 알려 줍니다.",
 data_file_llms:"평문 인덱스 — 로봇 한 대당 한 줄, 언어 모델용",data_file_llmsfull:"전체 레코드를 한 파일에 담은 평문",
 data_file_feed:"변경 피드: 신규 로봇과 사양 변경(Atom)",data_file_robots:"크롤링 규칙: 검색 엔진·AI 에이전트 허용, 모델 학습용 크롤러 차단",
+data_file_stale:"재확인 대기열: 날짜 없는 레코드 먼저, 그다음 확인 날짜가 오래된 순",
 data_agents_md:"각 로봇 페이지는 해당 레코드를 md/<id>.md Markdown으로 연결합니다. 이 파일들은 데이터와 함께 다시 생성되므로 항상 이 스냅샷과 같습니다.",data_rows_plain:"{r}건",
 data_rows_cols:"{r}행 × {c}열",data_size:"{s}",
 data_snapshot:"이 스냅샷",snap_version:"버전",snap_updated:"생성",snap_count:"로봇",snap_makers:"제조사",
@@ -92,5 +94,6 @@ const DATA_FIELDS=[
 {k:"summary",t:"text",u:"",g:"provenance",en:"One plain sentence on what the robot is for (English).",ko:"이 로봇이 무엇에 쓰이는지 한 문장(영어)."},
 {k:"sources",t:"list",u:"",g:"provenance",en:"URLs actually opened for the numbers. In the CSV: separated by \"; \".",ko:"값을 확인하려 실제로 연 URL. CSV에서는 \"; \"로 구분."},
 {k:"verification",t:"enum",u:"",g:"provenance",en:"official = checked against a maker source; unconfirmed = no maker source found; empty = not checked yet.",ko:"official은 제조사 출처로 확인, unconfirmed는 제조사 출처를 찾지 못함, 빈 값은 아직 미확인."},
+{k:"last_verified",t:"text",u:"",g:"provenance",en:"ISO date (YYYY-MM-DD) the record was last checked against a maker source. Empty when it has not been dated yet — the date is never backfilled, and it does not by itself mean a maker source was found (that is verification).",ko:"레코드를 제조사 출처로 마지막 확인한 날짜(YYYY-MM-DD). 아직 날짜를 매기지 않았으면 빈 값이며, 지난 날짜를 채우지 않습니다. 이 값만으로 제조사 출처를 찾았다는 뜻은 아닙니다(그것은 verification)."},
 {k:"data_source",t:"text",u:"",g:"provenance",en:"Set when the whole record comes from a third-party open dataset, with that dataset's attribution (e.g. HumanoidStore, CC BY 4.0).",ko:"레코드 전체가 제3자 오픈 데이터에서 온 경우 그 출처 표기를 적습니다(예: HumanoidStore, CC BY 4.0)."}
 ];

@@ -18,6 +18,7 @@ Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots b
 - [Mega table](https://htcrefactor.github.io/robot-catalog/table.html): every robot and every field in one sortable table, with CSV download.
 - [Dashboard](https://htcrefactor.github.io/robot-catalog/dashboard.html): speed, payload, wheel diameter, IP rating and feature coverage across the catalog.
 - [All specs](https://htcrefactor.github.io/robot-catalog/specs.html): every spec field in the catalog, with the robots that publish it.
+- [Data freshness](https://htcrefactor.github.io/robot-catalog/freshness.html): when each record was last checked against a maker source, by age bucket per category, with the oldest records to re-check first — a work queue, not a ranking.
 - [Full catalog in one file](https://htcrefactor.github.io/robot-catalog/llms-full.txt): every robot's core specs and sources in a single text file.
 - [Full spec sheets as JSON](https://htcrefactor.github.io/robot-catalog/data/specs/): one file per robot, keyed by the same id.
 
@@ -1057,5 +1058,6 @@ Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots b
 
 - [Data schema](https://htcrefactor.github.io/robot-catalog/data/SCHEMA.md): what each record field means, and how unknown values are recorded.
 - [Raw records](https://htcrefactor.github.io/robot-catalog/data/robots.json): every robot as JSON — the file the site reads.
+- [Re-verification queue](https://htcrefactor.github.io/robot-catalog/data/stale_queue.json): every record in the order a verify agent should work it — never-dated records first, then the oldest check date (last_verified).
 - [Contributor and agent rules](https://htcrefactor.github.io/robot-catalog/AGENTS.md): scope, source rules and the per-issue workflow.
 - [Changelog](https://htcrefactor.github.io/robot-catalog/changelog.html): what changed in the data and when.

@@ -88,6 +88,19 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
             if not r.get(k): err.append(f"{i}: missing {k}")
         if r.get("category") and r["category"] not in CATS: err.append(f"{i}: unknown category {r['category']}")
         if r.get("verification") not in (None, "official", "unconfirmed"): err.append(f"{i}: bad verification {r.get('verification')}")
+        # last_verified (issue #158): the ISO date the record was last checked against a maker source.
+        # Absent means it has not been dated yet, which is not an error; a date the catalog never
+        # checked is, so no date is backfilled. A future date is a typo, so it only warns.
+        lv = r.get("last_verified")
+        if lv is not None:
+            if not isinstance(lv, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", lv):
+                err.append(f"{i}: last_verified must be YYYY-MM-DD, got {lv!r}")
+            else:
+                try:
+                    if datetime.date.fromisoformat(lv) > today:
+                        warn.append(f"{i}: last_verified {lv} is in the future")
+                except ValueError:
+                    err.append(f"{i}: last_verified {lv!r} is not a real date")
         # every record lists its URLs in sources (AGENTS.md 2), and "official" means a maker source was read
         srcs = r.get("sources")
         if srcs is not None and not isinstance(srcs, list):
@@ -193,7 +206,8 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
             key = (d, a, c, k, s)
             if key in seen: err.append(f"{at}: duplicate observation {key}")
             seen.add(key)
-built = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))["robots"]
+robots_json = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))
+built = robots_json["robots"]
 if len(built) != len(ids): err.append(f"data/robots.json has {len(built)} robots but parts have {len(ids)}: run scripts/merge.py")
 # data/robots.csv is generated from the same parts: it must be present and match them cell for cell.
 csv_path = os.path.join(root, "data/robots.csv")
@@ -241,6 +255,18 @@ else:
     except Exception as e: err.append(f"feed.xml is not valid XML ({e})")
     if open(feed_path, encoding="utf-8").read() != build_feed.build():
         err.append("feed.xml is out of date: run scripts/merge.py (or scripts/build_feed.py)")
+# The re-verification queue must follow the same records and the same check dates.
+import build_stale_queue  # noqa: E402
+queue_path = os.path.join(root, "data", "stale_queue.json")
+if not os.path.exists(queue_path):
+    err.append("data/stale_queue.json is missing: run scripts/build_stale_queue.py")
+else:
+    try: committed_queue = json.load(open(queue_path, encoding="utf-8"))
+    except Exception as e: err.append(f"data/stale_queue.json is not valid JSON ({e})")
+    else:
+        expected_queue = json.loads(json.dumps(build_stale_queue.build(robots_json)))
+        if committed_queue != expected_queue:
+            err.append("data/stale_queue.json is out of date: run python3 scripts/build_stale_queue.py")
 # The generated layer must follow the same records: sitemap.xml and one md/<id>.md per robot.
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 def robot_ids_in_sitemap(path):

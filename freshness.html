@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><script src="assets/i18n.js"></script><script src="assets/app.js"></script><meta name="description" content="When each robot record was last checked against a maker source, counted by age bucket per category, with the oldest records to re-check first — a work queue, not a ranking."><title>Data freshness — Robot Catalog</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/freshness.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="Data freshness — Robot Catalog"><meta property="og:description" content="When each robot record was last checked against a maker source, counted by age bucket per category, with the oldest records to re-check first — a work queue, not a ranking."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/freshness.html"><meta name="twitter:card" content="summary"></head>
+<body><script>nav("freshness.html")</script>
+<main>
+<h1 data-i18n="fresh_title"></h1>
+<p class="muted" data-i18n="fresh_sub"></p>
+<div id="note"></div>
+<div class="stats" id="stats"></div>
+
+<div class="panel">
+<h2 data-i18n="fresh_buckets_h"></h2><p class="small muted" data-i18n="fresh_buckets_sub"></p>
+<div class="tablewrap"><table class="mega" id="buckets"></table></div>
+</div>
+
+<div class="panel">
+<h2 data-i18n="fresh_queue_h"></h2><p class="small muted" data-i18n="fresh_queue_sub"></p>
+<div class="controls"><select id="cat"></select><span class="small muted" id="qn"></span></div>
+<div class="tablewrap"><table class="mega" id="queue"></table></div>
+<p class="small"><a href="data/stale_queue.json">data/stale_queue.json</a> · <a href="data/robots.csv">data/robots.csv</a></p>
+</div>
+
+<p class="small muted" data-i18n="fresh_rules"></p>
+</main><div id="foot"></div>
+<script>
+document.title=t("fresh_title")+" — "+t("brand");
+// Data freshness (issue #158). This page reads data/stale_queue.json, which scripts/build_stale_queue.py
+// writes from the records' last_verified dates: a date is the day a record was checked against a maker
+// source, and a record without one has not been dated yet. The queue is a work list — never-dated records
+// first, then the oldest check date — and nothing here scores or ranks a robot.
+const LIMIT=100;
+const BK=[["lt30","fresh_b_lt30"],["d30_90","fresh_b_30_90"],["gt90","fresh_b_gt90"],["never","fresh_b_never"]];
+let doc=null,cat="All";
+const catRank=c=>{const i=CATS.indexOf(c);return i<0?99:i;};
+const catColor=c=>CAT_COLORS[c]||"#667085";
+const srcHost=u=>{try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return String(u).replace(/^https?:\/\//,"").split("/")[0];}};
+function drawStats(){const m=doc.meta;
+ const box=[[m.total,t("fresh_stats_total")],[m.dated,t("fresh_stats_dated")],[m.never_checked,t("fresh_stats_never")],[m.oldest_verified?esc(m.oldest_verified):"—",t("fresh_stats_oldest")]];
+ document.getElementById("stats").innerHTML=box.map(([a,b])=>`<div class="stat"><b>${a}</b>${b}</div>`).join("");
+ if(!m.dated)document.getElementById("note").innerHTML=`<p class="small">${t("fresh_none_yet")}</p>`;}
+function drawBuckets(){const m=doc.meta,cats=Object.keys(m.by_category||{}).sort((a,b)=>catRank(a)-catRank(b)||a.localeCompare(b));
+ const head=`<thead><tr><th>${t("category")}</th>${BK.map(([k,l])=>`<th class="num">${t(l)}</th>`).join("")}<th class="num">${t("fresh_b_total")}</th></tr></thead>`;
+ const row=(label,c)=>`<tr><td>${label}</td>${BK.map(([k])=>`<td class="num">${c[k]||0}</td>`).join("")}<td class="num">${c.total||0}</td></tr>`;
+ const tot={total:m.total};BK.forEach(([k])=>tot[k]=(m.buckets||{})[k]||0);
+ document.getElementById("buckets").innerHTML=head+"<tbody>"+cats.map(c=>row(esc(tv(c)),m.by_category[c])).join("")+row(`<b>${t("fresh_b_total")}</b>`,tot)+"</tbody>";}
+function drawQueue(){const rows=doc.queue.filter(e=>cat==="All"||e.category===cat),shown=rows.slice(0,LIMIT);
+ document.getElementById("qn").textContent=!rows.length?t("fresh_queue_none"):(rows.length>LIMIT?t("fresh_queue_n",{n:rows.length,m:shown.length}):t("fresh_queue_one",{n:rows.length}));
+ const head=`<thead><tr><th>${t("fresh_col_robot")}</th><th>${t("fresh_col_maker")}</th><th>${t("category")}</th><th>${t("fresh_col_checked")}</th><th class="num">${t("fresh_col_age")}</th><th>${t("fresh_col_source")}</th></tr></thead>`;
+ const row=e=>`<tr><td><a href="robot.html?id=${encodeURIComponent(e.id)}">${esc(e.name)}</a></td><td class="small">${esc(e.manufacturer)}</td><td><span class="tag" style="background:${catColor(e.category)}22;color:${catColor(e.category)}">${esc(tv(e.category))}</span></td>`+
+  `<td class="small">${e.last_verified?esc(e.last_verified):`<span class="muted">${t("fresh_never")}</span>`}</td><td class="num">${e.age_days==null?"—":e.age_days}</td>`+
+  `<td class="small">${e.source?`<a href="${esc(e.source)}" target="_blank" rel="noopener" title="${esc(e.source)}">${esc(srcHost(e.source))} ↗</a>`:`<span class="muted">—</span>`}</td></tr>`;
+ document.getElementById("queue").innerHTML=shown.length?head+"<tbody>"+shown.map(row).join("")+"</tbody>":`<tbody><tr><td colspan="6" class="muted">${t("fresh_queue_none")}</td></tr></tbody>`;}
+(async()=>{try{const res=await fetch("data/stale_queue.json",{cache:"no-cache"});if(!res.ok)throw new Error(res.status);doc=await res.json();}catch(e){document.getElementById("note").innerHTML=`<p class="muted">${t("fresh_error")}</p>`;return;}
+ const want=new URLSearchParams(location.search).get("cat");
+ if(want&&doc.meta.by_category&&doc.meta.by_category[want])cat=want;
+ const sel=document.getElementById("cat");sel.innerHTML="";sel.add(new Option(t("all_cats"),"All"));
+ Object.keys(doc.meta.by_category||{}).sort((a,b)=>catRank(a)-catRank(b)||a.localeCompare(b)).forEach(c=>sel.add(new Option(tv(c),c)));
+ sel.value=cat;sel.setAttribute("aria-label",t("category"));
+ sel.onchange=()=>{cat=sel.value;const p=new URLSearchParams(location.search);if(cat==="All")p.delete("cat");else p.set("cat",cat);history.replaceState(null,"","?"+p.toString());drawQueue();};
+ drawStats();drawBuckets();drawQueue();
+ document.getElementById("foot").innerHTML=footer({updated:doc.meta.generated});
+})();
+</script></body></html>
