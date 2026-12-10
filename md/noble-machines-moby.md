@@ -19,7 +19,7 @@
 | Max speed | 0.8 m/s (2.9 km/h) |
 | Degrees of freedom | 34 |
 | Runtime | 5 h |
-| Status | Commercial |
+| Status | Pre-order |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
@@ -82,12 +82,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Maker homepage (checked 2026-11-17): 23 kg payload, 5 h battery life, 0.8 m/s walking speed, modular end-effectors, remote and autonomous operation for industrial work. Height, weight, DoF and price are not published, so those stay empty.
+Maker homepage (checked 2026-11-17): 23 kg payload, 5 h battery life, 0.8 m/s walking speed, modular end-effectors, remote and autonomous operation for industrial work. Height, weight, DoF and price are not published, so those stay empty. Maker press release (2026-12-09): next-generation Moby opened early-access pre-orders; customer shipments start Q2 2027; public debut at CES 2027 (Jan 6-9). No new specs published; the figures above are unchanged and unconfirmed.
 
 ## Sources
 
 - Official page: [noblemachines.ai](https://www.noblemachines.ai/)
+- [noblemachines.ai](https://www.noblemachines.ai/blog/noble-machines-launches-next-generation-moby)
+- [moby.noblemachines.ai](https://moby.noblemachines.ai/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-09). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-10). Source repository: https://github.com/htcrefactor/robot-catalog*
