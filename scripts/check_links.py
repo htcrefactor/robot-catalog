@@ -59,7 +59,6 @@ OUT = os.path.join(ROOT, "data", "link_health.json")
 UA = ("RobotCatalogLinkChecker/1.0 (+https://github.com/htcrefactor/robot-catalog; "
       "weekly link health check; one request per second per host)")
 DEAD_AFTER = 2          # consecutive dead checks before a link is reported as dead
-FIELDS = ("sources", "image_url", "videos")
 OK, DEAD, BLOCKED, ERROR, SKIPPED = "ok", "dead", "blocked", "error", "skipped"
 DEAD_CODES = (404, 410)
 BLOCKED_CODES = (401, 403, 407, 429, 451)
