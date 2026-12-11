@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "2026.12.11",
-  "updated": "2026-12-11",
+  "version": "2026.12.12",
+  "updated": "2026-12-12",
   "count": 1004,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -30,6 +30,8 @@
    "runtime_h": null,
    "battery_wh": 1426,
    "ip_rating": null,
+   "max_step_height_mm": 2,
+   "terrain_source": "https://www.geekplus.com/hubfs/P-series.pdf",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -2663,6 +2665,8 @@
    "runtime_h": 9.8,
    "battery_wh": null,
    "ip_rating": "IP52",
+   "ground_clearance_mm": 25,
+   "terrain_source": "https://mobile-industrial-robots.com/products/robots/mir1350/specifications",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -2690,7 +2694,7 @@
     "https://data.robo2u.com/robots/mobile-industrial-robots-mir-mir1350"
    ],
    "verification": "official",
-   "note": "Runtime 9 h 50 min with no payload (6 h 45 min at max payload); 'up to 10 h' headline. Lithium-ion battery, capacity not stated on page. MiR (Denmark) is part of Teradyne Robotics.",
+   "note": "Runtime 9 h 50 min with no payload (6 h 45 min at max payload); 'up to 10 h' headline. Lithium-ion battery, capacity not stated on page. MiR (Denmark) is part of Teradyne Robotics. Terrain (issue #166): ground clearance 25–27 mm, kept at the lower bound.",
    "safety_note": "ISO 3691-4 except Clause 4.4, 4.9.4, 5.1, 5.2, 6 and Annex A. 13 safety functions per ISO 13849-1, certified by TÜV Rheinland.",
    "safety_standards": [
     "ISO 13849-1",
@@ -2736,6 +2740,9 @@
    "runtime_h": 13,
    "battery_wh": 1630,
    "ip_rating": "IP21",
+   "max_slope_deg": 2.86,
+   "ground_clearance_mm": 25,
+   "terrain_source": "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -2780,7 +2787,7 @@
     }
    ],
    "verification": "official",
-   "note": "Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 250 kg, 2.0 m/s, 13 h at full payload, IP21 all match."
+   "note": "Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 250 kg, 2.0 m/s, 13 h at full payload, IP21 all match. Terrain (issue #166): ground clearance 25–28 mm, kept at the lower bound; maximum incline ±5% at 0.5 m/s (2.86°)."
   },
   {
    "id": "mir-mir600",
@@ -2804,6 +2811,8 @@
    "runtime_h": 8.5,
    "battery_wh": 1631,
    "ip_rating": "IP52",
+   "ground_clearance_mm": 25,
+   "terrain_source": "https://mobile-industrial-robots.com/products/robots/mir600/specifications",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -2848,7 +2857,7 @@
     }
    ],
    "verification": "official",
-   "note": "Checked 2026-11-19 against the MiR specification page: 1350x910x322 mm, 240 kg, 600 kg, 2.0 m/s, IP52 match. Runtime updated from 8.33 h to 8.5 h (maker now states up to 8 h 30 min at maximum payload; 11 h with no payload)."
+   "note": "Checked 2026-11-19 against the MiR specification page: 1350x910x322 mm, 240 kg, 600 kg, 2.0 m/s, IP52 match. Runtime updated from 8.33 h to 8.5 h (maker now states up to 8 h 30 min at maximum payload; 11 h with no payload). Terrain (issue #166): ground clearance 25–27 mm, kept at the lower bound."
   },
   {
    "id": "mushiny-f15x2",
@@ -3159,6 +3168,10 @@
    "runtime_h": 9,
    "battery_wh": 3590,
    "ip_rating": "IP20",
+   "max_slope_deg": 5,
+   "max_step_height_mm": 10,
+   "min_turning_radius_mm": 0,
+   "terrain_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -3240,6 +3253,10 @@
    "runtime_h": 7,
    "battery_wh": 1074,
    "ip_rating": "IP22",
+   "max_slope_deg": 5,
+   "max_step_height_mm": 15,
+   "min_turning_radius_mm": 0,
+   "terrain_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -3307,6 +3324,9 @@
    "runtime_h": 10,
    "battery_wh": 1843,
    "ip_rating": "IP20",
+   "max_slope_deg": 1.7,
+   "max_step_height_mm": 10,
+   "terrain_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -3359,7 +3379,7 @@
     }
    ],
    "verification": "official",
-   "note": "Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 match. Successor models LD-150 and LD-300 were announced 2026-11-18."
+   "note": "Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 match. Successor models LD-150 and LD-300 were announced 2026-11-18. Terrain (issue #166): slope stated as 1.7° / 3%."
   },
   {
    "id": "omron-ld-300",
@@ -3383,6 +3403,10 @@
    "runtime_h": 6.5,
    "battery_wh": 1074,
    "ip_rating": "IP22",
+   "max_slope_deg": 5,
+   "max_step_height_mm": 10,
+   "min_turning_radius_mm": 0,
+   "terrain_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -3644,6 +3668,10 @@
    "runtime_h": 6,
    "battery_wh": 924,
    "ip_rating": "IP20",
+   "max_step_height_mm": 13,
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 6,
+   "terrain_source": "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -3661,7 +3689,8 @@
    "official_url": "https://ottomotors.com/100/",
    "sources": [
     "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf",
-    "https://ottomotors.com/100/"
+    "https://ottomotors.com/100/",
+    "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl="
    ],
    "summary": "Compact all-metal AMR with an integrated lift for moving boxes, bins and carts up to 150 kg in manufacturing.",
    "safety_note": "Maker's “Standards compliance” list for OTTO 100.",
@@ -3707,6 +3736,9 @@
    "runtime_h": 10,
    "battery_wh": 4224,
    "ip_rating": "IP20",
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 16,
+   "terrain_source": "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -3724,7 +3756,8 @@
    "sources": [
     "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-1500-data-sheet.pdf",
     "https://ottomotors.com/1500",
-    "https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf"
+    "https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf",
+    "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl="
    ],
    "summary": "Heavy-duty AMR for pallet-sized loads up to 1,900 kg (capacity includes attachment) in demanding plants.",
    "safety_note": "Maker's “Standards compliance” list for OTTO 1500.",
@@ -4004,6 +4037,9 @@
    "runtime_h": 12,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 3,
+   "max_step_height_mm": 10,
+   "terrain_source": "https://www.pudurobotics.com/en/products/mp2000",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -4031,7 +4067,7 @@
     "https://droid.monster/robots/pudu-robotics/mp2000"
    ],
    "verification": "official",
-   "note": "Scope review (#16, 2026-11-17): kept as an in-scope AMR - the maker page describes an autonomous pallet-handling robot with 3D LiDAR-SLAM + VSLAM navigation and autonomous/manual dual mode (1585x910x1870 mm, 2000 kg, 1.6 m/s empty / 1.2 m/s loaded, 12 h no load / 6 h at max load). Launched Aug 18, 2026; Pudu's first industrial pallet robot (autonomous low-lift forklift)."
+   "note": "Scope review (#16, 2026-11-17): kept as an in-scope AMR - the maker page describes an autonomous pallet-handling robot with 3D LiDAR-SLAM + VSLAM navigation and autonomous/manual dual mode (1585x910x1870 mm, 2000 kg, 1.6 m/s empty / 1.2 m/s loaded, 12 h no load / 6 h at max load). Launched Aug 18, 2026; Pudu's first industrial pallet robot (autonomous low-lift forklift). Terrain (issue #166): gradeability 3° at full load, 8° unloaded; surmountable height 10 mm and gap 35 mm."
   },
   {
    "id": "pudu-t150",
@@ -4114,6 +4150,8 @@
    "runtime_h": 8,
    "battery_wh": null,
    "ip_rating": null,
+   "max_step_height_mm": 20,
+   "terrain_source": "https://www.pudurobotics.com/en/products/pudut300",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -4142,7 +4180,7 @@
     "https://droid.monster/robots/pudu-robotics/t300"
    ],
    "verification": "official",
-   "note": "Official Pudu product page (T300 Standard, model WTID01): 835 x 500 x 1350 mm, 65 kg (Lifting version WTIDL1: 81 kg, 60 mm lift), 300 kg max load, 1.2 m/s, run-time 12 h no load / 8 h full load (older flyers said 6 h loaded), 2 h charge to 90%, VSLAM + LiDAR SLAM, LiDAR + depth cameras + collision sensors, ISO 3691-4. Wheeled (dual-wheel differential). Skeleton official_url pointed to a news listing - replaced with product page.",
+   "note": "Official Pudu product page (T300 Standard, model WTID01): 835 x 500 x 1350 mm, 65 kg (Lifting version WTIDL1: 81 kg, 60 mm lift), 300 kg max load, 1.2 m/s, run-time 12 h no load / 8 h full load (older flyers said 6 h loaded), 2 h charge to 90%, VSLAM + LiDAR SLAM, LiDAR + depth cameras + collision sensors, ISO 3691-4. Wheeled (dual-wheel differential). Skeleton official_url pointed to a news listing - replaced with product page. Terrain (issue #166): threshold overcoming height 20 mm, groove crossing width 35 mm.",
    "safety_note": "Maker: “Compliant with the ISO 3691-4 standard”.",
    "safety_standards": [
     "ISO 3691-4"
@@ -4621,6 +4659,8 @@
    "runtime_h": null,
    "battery_wh": null,
    "ip_rating": null,
+   "min_turning_radius_mm": 1130,
+   "terrain_source": "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -4898,6 +4938,8 @@
    "runtime_h": null,
    "battery_wh": null,
    "ip_rating": null,
+   "min_turning_radius_mm": 1448,
+   "terrain_source": "https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -5040,6 +5082,8 @@
    "runtime_h": null,
    "battery_wh": null,
    "ip_rating": "IP67",
+   "max_slope_deg": 7,
+   "terrain_source": "https://www.samhyun.co.kr/our-up/robot-industry/view?category_code=1210&code=164&tpf=product%2Fview",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -5069,7 +5113,7 @@
    ],
    "manufacturer_ko": "주식회사 삼현",
    "verification": "official",
-   "note": "Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 m/s), 7° slope, ±20 mm positioning, IP67, -20 to 50 °C. A high-power option (20 km/h, 10° slope) and 5/7/10 t models (planned for 2026) are mentioned but have no full spec table."
+   "note": "Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 m/s), 7° slope, ±20 mm positioning, IP67, -20 to 50 °C. A high-power option (20 km/h, 10° slope) and 5/7/10 t models (planned for 2026) are mentioned but have no full spec table. Terrain (issue #166): 7° standard, 10° with the high-output option."
   },
   {
    "id": "seegrid-lift-cr1",
@@ -7111,6 +7155,8 @@
    "runtime_h": 1.5,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 10,
+   "terrain_source": "https://www.agibot.com/products/A2_Ultra",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -13647,6 +13693,8 @@
    "runtime_h": 3,
    "battery_wh": 936,
    "ip_rating": null,
+   "max_slope_deg": 15,
+   "terrain_source": "https://support.fftai.com/en/gr3/getting-started/general-information",
    "api_support": null,
    "sdk_available": true,
    "sdk_name": null,
@@ -13728,6 +13776,9 @@
    "runtime_h": null,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 15,
+   "max_step_height_mm": 200,
+   "terrain_source": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -13757,7 +13808,7 @@
    "note": "Media (2026-11-17): product render images/n1/robot.png and the hero film videos/n1/banner-video.mp4 come from the official N1 page (fftai.com/ecosystem/n1).",
    "image_source": "https://www.fftai.com/ecosystem/n1",
    "verification": "official",
-   "notes": "Issue #17 (2026-11-17): N1 - 1.3 m, 38 kg from Fourier's N1 documentation. HumanoidStore's US$40,000 removed: Fourier publishes no price. [emptied (no maker value) price_usd=40000; price_note=list 40000 USD (maker), per HumanoidStore, checked 2026-10]"
+   "notes": "Issue #17 (2026-11-17): N1 - 1.3 m, 38 kg from Fourier's N1 documentation. HumanoidStore's US$40,000 removed: Fourier publishes no price. [emptied (no maker value) price_usd=40000; price_note=list 40000 USD (maker), per HumanoidStore, checked 2026-10] Terrain (issue #166): slope stated as 15–20°, kept at the lower bound."
   },
   {
    "id": "foxtech-xtron-roban",
@@ -34114,6 +34165,9 @@
    "runtime_h": 10,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 7,
+   "max_step_height_mm": 12,
+   "terrain_source": "https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -34539,6 +34593,8 @@
    "runtime_h": 12,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 7,
+   "terrain_source": "https://www.keenon.com/en/product/W3",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -34578,6 +34634,8 @@
    "runtime_h": 9,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 5,
+   "terrain_source": "https://www.keenon.com/en/product/T10",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -34771,6 +34829,8 @@
    "runtime_h": 15,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 5,
+   "terrain_source": "https://www.keenon.com/en/product/T8",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -35260,6 +35320,9 @@
    "runtime_h": 13,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 5,
+   "max_step_height_mm": 10,
+   "terrain_source": "https://academy.pudutech.com/en/docs/chan-pin-jie-shao",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -35277,7 +35340,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/bellabot",
    "sources": [
     "https://www.pudurobotics.com/products/bellabot",
-    "https://www.pudurobotics.com/en/products/bellabot"
+    "https://www.pudurobotics.com/en/products/bellabot",
+    "https://academy.pudutech.com/en/docs/chan-pin-jie-shao"
    ],
    "summary": "Cat-faced restaurant and retail tray-delivery robot with four trays (10 kg each), dual LiDAR/visual SLAM and swappable battery.",
    "verification": "official",
@@ -35555,6 +35619,9 @@
    "runtime_h": 8,
    "battery_wh": 512,
    "ip_rating": "IP20",
+   "max_slope_deg": 5,
+   "max_step_height_mm": 5,
+   "terrain_source": "https://academy.pudutech.com/en/docs/chan-pin-jian-jie",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -36640,6 +36707,11 @@
    "runtime_h": 2.5,
    "battery_wh": null,
    "ip_rating": "IP67",
+   "max_slope_deg": 25,
+   "max_step_height_mm": 150,
+   "stairs": "yes",
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 120,
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "AgileX UGV SDK (C++) + CAN protocol",
@@ -36654,11 +36726,12 @@
     "https://global.agilex.ai/products/bunker-pro",
     "https://github.com/agilexrobotics/ugv_sdk",
     "https://github.com/agilexrobotics/bunker_ros2",
-    "https://github.com/agilexrobotics/pyagxrobots"
+    "https://github.com/agilexrobotics/pyagxrobots",
+    "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826"
    ],
    "summary": "Heavy-duty IP67 tracked chassis for industrial inspection, emergency response and material transport over rugged terrain.",
    "verification": "official",
-   "notes": "Maker page: 1080 x 785 x 470 mm, 225 kg, 120 kg rated payload, 1.5 m/s, 2.5 h at full load, IP67, 25 deg climb, 150 mm obstacle clearance, 120 mm ground clearance, -20 to 60 C, dual 1800 W brushless servos. CAN, SDK and ROS development resources.",
+   "notes": "Maker page: 1080 x 785 x 470 mm, 225 kg, 120 kg rated payload, 1.5 m/s, 2.5 h at full load, IP67, 25 deg climb, 150 mm obstacle clearance, 120 mm ground clearance, -20 to 60 C, dual 1800 W brushless servos. CAN, SDK and ROS development resources. Terrain (issue #166): the user manual states a 30° slope and a 180 mm obstacle height; the product page's 25°/150 mm are kept.",
    "ros2_support": true,
    "sdk": {
     "languages": [
@@ -36757,6 +36830,10 @@
    "runtime_h": 3,
    "battery_wh": 1152,
    "ip_rating": "IP54",
+   "max_slope_deg": 15,
+   "max_step_height_mm": 75,
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 105,
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "AgileX UGV SDK (C++) + CAN protocol",
@@ -36772,11 +36849,12 @@
     "https://www.agilex.ai/products/ranger-mini",
     "https://github.com/agilexrobotics/ugv_sdk",
     "https://github.com/agilexrobotics/ranger_ros2",
-    "https://github.com/agilexrobotics/pyagxrobots"
+    "https://github.com/agilexrobotics/pyagxrobots",
+    "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/RANGER_MINI_3.0_USER_MANUAL_56669f58-ac26-4984-8aed-4ab40f7b6c74.pdf?v=1792566920"
    ],
    "summary": "Four-wheel-drive, four-wheel-steer omnidirectional base for delivery, logistics and indoor-outdoor AMR development.",
    "verification": "official",
-   "notes": "Maker page: 720 x 500 x 345 mm, 73 kg, 120 kg rated payload, 2 m/s, 3 h at full load, IP54, 20 deg climb, 75 mm obstacle clearance, four-wheel drive and four-wheel steering with independent suspension. Battery capacity is not on the page; the 1152 Wh figure comes from the user manual. AgileX UGV SDK, CAN and ROS 1/ROS 2 resources.",
+   "notes": "Maker page: 720 x 500 x 345 mm, 73 kg, 120 kg rated payload, 2 m/s, 3 h at full load, IP54, 20 deg climb, 75 mm obstacle clearance, four-wheel drive and four-wheel steering with independent suspension. Battery capacity is not on the page; the 1152 Wh figure comes from the user manual. AgileX UGV SDK, CAN and ROS 1/ROS 2 resources. Terrain (issue #166): slope 15° with a 25 kg load from the user manual (product page: 20°); turning radius 0 mm in spin mode, 810 mm in Ackermann mode.",
    "ros2_support": true,
    "sdk": {
     "languages": [
@@ -36822,6 +36900,10 @@
    "runtime_h": 2.5,
    "battery_wh": 720,
    "ip_rating": "IP22",
+   "max_slope_deg": 30,
+   "max_step_height_mm": 110,
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 115,
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "AgileX UGV SDK (C++) + CAN protocol",
@@ -36842,7 +36924,7 @@
    ],
    "summary": "Heavy-duty four-wheel-differential off-road UGV chassis for outdoor patrol, inspection, agriculture and field research builds.",
    "verification": "official",
-   "notes": "Maker page: 930 x 699 x 337 mm, 67 kg, 50 kg payload, 1.67 m/s, 2.5 h at full load, IP22, 30 deg climb, 115 mm ground clearance, differential drive with double-wishbone suspension. Battery capacity is not on the page; the 720 Wh figure comes from the user manual.",
+   "notes": "Maker page: 930 x 699 x 337 mm, 67 kg, 50 kg payload, 1.67 m/s, 2.5 h at full load, IP22, 30 deg climb, 115 mm ground clearance, differential drive with double-wishbone suspension. Battery capacity is not on the page; the 720 Wh figure comes from the user manual. Terrain (issue #166): ground clearance 115 mm from the product page (user manual: 135 mm).",
    "ros2_support": true,
    "sdk": {
     "languages": [
@@ -36894,6 +36976,10 @@
    "runtime_h": 1,
    "battery_wh": 360,
    "ip_rating": "IP22",
+   "max_slope_deg": 15,
+   "max_step_height_mm": 40,
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 115,
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "AgileX UGV SDK (C++) + CAN protocol",
@@ -36913,7 +36999,7 @@
    ],
    "summary": "Compact 4WD hub-motor differential base for outdoor navigation research, sensor integration and mobile manipulation.",
    "verification": "official",
-   "notes": "Maker page: 612 x 580 x 245 mm, 23 kg, 10 kg payload, 1.5 m/s, 1 h at full load, IP22, 20 deg climb, 115 mm ground clearance, four-wheel differential drive. Battery capacity is not on the page; the 360 Wh figure comes from the user manual.",
+   "notes": "Maker page: 612 x 580 x 245 mm, 23 kg, 10 kg payload, 1.5 m/s, 1 h at full load, IP22, 20 deg climb, 115 mm ground clearance, four-wheel differential drive. Battery capacity is not on the page; the 360 Wh figure comes from the user manual. Terrain (issue #166): slope 15° from the user manual (product page: 20°).",
    "sdk": {
     "languages": [
      "C++"
@@ -36952,6 +37038,10 @@
    "runtime_h": 3.5,
    "battery_wh": null,
    "ip_rating": "IP22",
+   "max_slope_deg": 8,
+   "max_step_height_mm": 10,
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 27,
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "AgileX UGV SDK (C++) + CAN protocol",
@@ -36966,7 +37056,8 @@
     "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot",
     "https://github.com/agilexrobotics/ugv_sdk",
     "https://github.com/agilexrobotics/tracer_ros2",
-    "https://github.com/agilexrobotics/pyagxrobots"
+    "https://github.com/agilexrobotics/pyagxrobots",
+    "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/TRACER_2.0_User_Manual_AgileX.pdf?v=1792611905"
    ],
    "summary": "Low-profile two-wheel-differential indoor base (54–56 kg) for AGV/AMR material transport and line-side delivery development.",
    "verification": "official",
@@ -37107,6 +37198,8 @@
    "runtime_h": null,
    "battery_wh": null,
    "ip_rating": null,
+   "ground_clearance_mm": 16,
+   "terrain_source": "https://storage.pardot.com/92812/1784208851BERynha7/DINGO_Datasheet_07162026.pdf",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "ROS 2 Jazzy (Clearpath packages)",
@@ -37120,7 +37213,8 @@
    "sources": [
     "https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
     "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
-    "https://github.com/clearpathrobotics/clearpath_robot"
+    "https://github.com/clearpathrobotics/clearpath_robot",
+    "https://storage.pardot.com/92812/1784208851BERynha7/DINGO_Datasheet_07162026.pdf"
    ],
    "summary": "Lightweight, low-profile indoor omnidirectional (mecanum) base for robotics research and education; a differential Dingo-D variant also exists.",
    "verification": "official",
@@ -37166,6 +37260,10 @@
    "runtime_h": 4,
    "battery_wh": 1024,
    "ip_rating": "IP54",
+   "max_slope_deg": 30,
+   "max_step_height_mm": 150,
+   "ground_clearance_mm": 130,
+   "terrain_source": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "ROS 2 Jazzy (Clearpath packages)",
@@ -37187,7 +37285,7 @@
    ],
    "summary": "Rugged all-terrain 4-wheel skid-steer UGV for outdoor robotics research and field prototyping, shipped with ROS 2.",
    "verification": "official",
-   "notes": "Maker page: 990 x 698 x 381 mm, 80 kg, 100 kg payload, 2 m/s, IP54, 30 deg climb, four in-wheel brushless motors, ROS 2 Jazzy. Page runtime is 8 h typical, 16 h upgraded and 24 h extended, while the October 2024 datasheet gives 4 h with the 1.02 kWh standard pack, so 4 h is kept. Page height is 381 mm including the rear e-ink display; the datasheet gives 372 mm.",
+   "notes": "Maker page: 990 x 698 x 381 mm, 80 kg, 100 kg payload, 2 m/s, IP54, 30 deg climb, four in-wheel brushless motors, ROS 2 Jazzy. Page runtime is 8 h typical, 16 h upgraded and 24 h extended, while the October 2024 datasheet gives 4 h with the 1.02 kWh standard pack, so 4 h is kept. Page height is 381 mm including the rear e-ink display; the datasheet gives 372 mm. Terrain (issue #166): 150 mm is the maximum obstacle at 0.1 m/s; 13 mm is cleared without lowering speed or payload, and the manual advises operating in environments free of grades above 15°.",
    "ros2_support": true,
    "sdk": {
     "languages": [
@@ -37256,6 +37354,8 @@
    "runtime_h": 4,
    "battery_wh": 332,
    "ip_rating": "IP62",
+   "ground_clearance_mm": 65,
+   "terrain_source": "https://storage.pardot.com/92812/1748526832JH1SIJ41/JACKAL_DATA_SHEET_May2025.pdf",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "ROS 2 Jazzy (Clearpath packages)",
@@ -37333,6 +37433,8 @@
    "runtime_h": 15,
    "battery_wh": 2400,
    "ip_rating": null,
+   "ground_clearance_mm": 18,
+   "min_door_width_mm": 800,
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "ROS 2 Jazzy; MoveIt / MoveIt Pro",
@@ -37355,7 +37457,7 @@
    ],
    "summary": "Indoor omnidirectional mecanum-wheel base for carrying manipulators and heavy payloads in mobile-manipulation research.",
    "verification": "official",
-   "notes": "Maker page: 960 x 793 x 311 mm, 135 kg, 100 kg payload, 1.1 m/s, mecanum omnidirectional drive with 35840 pulses-per-revolution encoders, front LIDAR with optional rear unit, IMU, ROS 2 Jazzy with MoveIt and MoveIt Pro. The 15 h runtime and 2.4 kWh battery come from the May 2025 datasheet.",
+   "notes": "Maker page: 960 x 793 x 311 mm, 135 kg, 100 kg payload, 1.1 m/s, mecanum omnidirectional drive with 35840 pulses-per-revolution encoders, front LIDAR with optional rear unit, IMU, ROS 2 Jazzy with MoveIt and MoveIt Pro. The 15 h runtime and 2.4 kWh battery come from the May 2025 datasheet. Terrain (issue #166): ground clearance from the data sheet; door width from the product page's standard 32 in (80 cm) door.",
    "ros2_support": true,
    "sdk": {
     "languages": [
@@ -37397,6 +37499,8 @@
    "runtime_h": 2.5,
    "battery_wh": 26,
    "ip_rating": null,
+   "ground_clearance_mm": 4.5,
+   "terrain_source": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "ROS 2 (TurtleBot 4 packages)",
@@ -39344,6 +39448,11 @@
    "runtime_h": 10,
    "battery_wh": 1152,
    "ip_rating": "IP65",
+   "max_slope_deg": 8,
+   "max_step_height_mm": 50,
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 69,
+   "terrain_source": "https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "Segway RMP SDK (C/C++, ROS; UART/CAN)",
@@ -39358,11 +39467,12 @@
    "price_note": null,
    "official_url": "https://robotics.segway.com/rmp",
    "sources": [
-    "https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf"
+    "https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf",
+    "https://robotics.segway.com/wp-content/uploads/2023/10/RMP220-User-Manual-v1.0.pdf"
    ],
    "summary": "IP65 differential hub-motor chassis for indoor/outdoor delivery, patrol and AGV builds; base of NVIDIA's Carter reference robot.",
    "verification": "official",
-   "notes": "Maker datasheet: 730 x 499 x 280 mm, 33 kg, 50 kg payload, 3 m/s, 48 V 20 Ah or 24 Ah battery (1152 Wh at 24 Ah, derived), 10 h operation and 80 km range, IP65, 280 mm hub-motor wheels, front-wheel differential drive, 5 cm obstacle and 8 deg slope, UART/CAN with C/C++ and ROS support, Gazebo and RViz models."
+   "notes": "Maker datasheet: 730 x 499 x 280 mm, 33 kg, 50 kg payload, 3 m/s, 48 V 20 Ah or 24 Ah battery (1152 Wh at 24 Ah, derived), 10 h operation and 80 km range, IP65, 280 mm hub-motor wheels, front-wheel differential drive, 5 cm obstacle and 8 deg slope, UART/CAN with C/C++ and ROS support, Gazebo and RViz models. Terrain (issue #166): the user manual gives 68 mm clearance and a 4 cm obstacle."
   },
   {
    "id": "toyota-hsr",
@@ -39954,6 +40064,8 @@
    "runtime_h": null,
    "battery_wh": null,
    "ip_rating": null,
+   "min_turning_radius_mm": 0,
+   "terrain_source": "https://www.cocodelivery.com/coco2",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -40045,6 +40157,8 @@
    "runtime_h": 8,
    "battery_wh": 1500,
    "ip_rating": null,
+   "max_slope_deg": 15,
+   "terrain_source": "https://www.neubility.ai/en/product",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -40727,6 +40841,11 @@
    "runtime_h": 1.5,
    "battery_wh": 932.4,
    "ip_rating": "IP67",
+   "max_slope_deg": 30,
+   "max_step_height_mm": 250,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 230,
+   "terrain_source": "https://www.anybotics.com/anymal-technical-specifications.pdf",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -40902,6 +41021,11 @@
    "runtime_h": 3,
    "battery_wh": null,
    "ip_rating": "IP65",
+   "max_slope_deg": 20,
+   "max_step_height_mm": 250,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 230,
+   "terrain_source": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -40919,7 +41043,8 @@
    "price_note": null,
    "official_url": "https://www.anybotics.com/robotics/anymal-x/",
    "sources": [
-    "https://www.anybotics.com/robotics/anymal-x/"
+    "https://www.anybotics.com/robotics/anymal-x/",
+    "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
    ],
    "summary": "ATEX Zone 1/2 explosion-protected version of ANYmal for autonomous inspection in oil, gas and chemical plants.",
    "verification": "official",
@@ -41789,6 +41914,10 @@
    "runtime_h": 1.5,
    "battery_wh": 564,
    "ip_rating": "IP54",
+   "max_slope_deg": 30,
+   "max_step_height_mm": 300,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 220,
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "Spot SDK (Python client + gRPC/protobuf API)",
@@ -41806,11 +41935,12 @@
     "https://dev.bostondynamics.com/",
     "https://github.com/boston-dynamics/spot-sdk",
     "https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
-    "https://spot.clobot.co.kr/"
+    "https://spot.clobot.co.kr/",
+    "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf"
    ],
    "summary": "Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.",
    "verification": "official",
-   "note": "Maker product page specifications: length 1100 mm, width 500 mm, walking height 610 mm, 33.8 kg with battery, 1.6 m/s, +/-30 deg slope, 300 mm step, IP54, -20 to 55 C, 564 Wh battery, 90 min average runtime and 60 min recharge, 360 deg perception. Payload is not stated on the page (its 20.43 kg figure is the Spot Arm's max lift), so the catalogue's 14 kg payload is cleared rather than asserted.",
+   "note": "Maker product page specifications: length 1100 mm, width 500 mm, walking height 610 mm, 33.8 kg with battery, 1.6 m/s, +/-30 deg slope, 300 mm step, IP54, -20 to 55 C, 564 Wh battery, 90 min average runtime and 60 min recharge, 360 deg perception. Payload is not stated on the page (its 20.43 kg figure is the Spot Arm's max lift), so the catalogue's 14 kg payload is cleared rather than asserted. Terrain (issue #166): step height 300 mm from the product page; the user manual states 35 cm on elevated ground.",
    "sdk": {
     "languages": [
      "Python"
@@ -42430,6 +42560,10 @@
    "runtime_h": 1.5,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 40,
+   "max_step_height_mm": 150,
+   "stairs": "yes",
+   "terrain_source": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "Lite3 Motion SDK",
@@ -42453,11 +42587,13 @@
     "https://github.com/DeepRoboticsLab/rl_training",
     "https://github.com/DeepRoboticsLab/deep_robotics_model",
     "https://github.com/DeepRoboticsLab/Lite3_ROS",
-    "https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/"
+    "https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/",
+    "https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf",
+    "https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf"
    ],
    "summary": "Compact quadruped for robotics education, reinforcement-learning research and entertainment.",
    "verification": "official",
-   "note": "Maker page: Basic 610 x 370 x 406 mm, 12 kg, 5 kg payload, 1.5-2 h operation (1.5 recorded), 40 deg slope, RK3588 motion host plus Jetson Xavier NX perception host on Pro/LiDAR versions, Ubuntu 20.04, ROS 1 Noetic / ROS 2 Foxy and a Motion SDK. Other editions: Venture 445 mm/12.2 kg/4.5 kg, Pro 450 mm/12.9 kg/4 kg, LiDAR 496 mm/13.5 kg/2.5 kg.",
+   "note": "Maker page: Basic 610 x 370 x 406 mm, 12 kg, 5 kg payload, 1.5-2 h operation (1.5 recorded), 40 deg slope, RK3588 motion host plus Jetson Xavier NX perception host on Pro/LiDAR versions, Ubuntu 20.04, ROS 1 Noetic / ROS 2 Foxy and a Motion SDK. Other editions: Venture 445 mm/12.2 kg/4.5 kg, Pro 450 mm/12.9 kg/4 kg, LiDAR 496 mm/13.5 kg/2.5 kg. Terrain (issue #166): the product datasheet states an 18 cm obstacle height.",
    "sdk": {
     "languages": [
      "C++"
@@ -42528,6 +42664,10 @@
    "runtime_h": 2.5,
    "battery_wh": 1612.8,
    "ip_rating": "IP67",
+   "max_slope_deg": 30,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 200,
+   "terrain_source": "https://www.deeprobotics.cn/en/index/product3.html",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -43835,6 +43975,9 @@
    "runtime_h": 3.15,
    "battery_wh": null,
    "ip_rating": "IP67",
+   "stairs": "yes",
+   "ground_clearance_mm": 419,
+   "terrain_source": "https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -43850,11 +43993,12 @@
    "price_note": null,
    "official_url": "https://www.ghostrobotics.io/vision-60",
    "sources": [
-    "https://www.ghostrobotics.io/vision-60"
+    "https://www.ghostrobotics.io/vision-60",
+    "https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf"
    ],
    "summary": "Rugged all-weather quadruped UGV for defense, public safety and industrial inspection with modular payloads.",
    "verification": "official",
-   "note": "Ghost Robotics' own technical specifications on the Vision 60 page: 51 kg tare, 950 x 570 x 685 mm standing (250 mm body width, 419 mm ride height), 10 kg payload, standard walk 0.9 m/s with 1.2 m/s fast-walk and 2.4 m/s sprint (target 3.0), 3.15 h continuous walking at 0.9 m/s or 21 h standby, IP67, -40 to 55 C, 4G/LTE and Wi-Fi with a GigE switch. The Jetson Xavier 32 GB / 2 TB NVMe compute entry comes from the maker's spec sheet v3.3.",
+   "note": "Ghost Robotics' own technical specifications on the Vision 60 page: 51 kg tare, 950 x 570 x 685 mm standing (250 mm body width, 419 mm ride height), 10 kg payload, standard walk 0.9 m/s with 1.2 m/s fast-walk and 2.4 m/s sprint (target 3.0), 3.15 h continuous walking at 0.9 m/s or 21 h standby, IP67, -40 to 55 C, 4G/LTE and Wi-Fi with a GigE switch. The Jetson Xavier 32 GB / 2 TB NVMe compute entry comes from the maker's spec sheet v3.3. Terrain (issue #166): 16.5 in ground clearance; stair climbing with steering assistance.",
    "compute_memory_gb": 32,
    "compute_source": "https://www.ghostrobotics.io/vision-60",
    "compute_tops": null,
@@ -46444,6 +46588,9 @@
    "runtime_h": 2,
    "battery_wh": null,
    "ip_rating": "IP54",
+   "stairs": "yes",
+   "stairs_max_riser_mm": 250,
+   "terrain_source": "https://rainbowrobotics.github.io/RBQ/manual/product-descriptions/general-specification.html",
    "api_support": null,
    "sdk_available": true,
    "sdk_name": null,
@@ -47371,6 +47518,11 @@
    "runtime_h": 3,
    "battery_wh": 907.2,
    "ip_rating": "IP56",
+   "max_slope_deg": 45,
+   "max_step_height_mm": 300,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 300,
+   "terrain_source": "https://www.unitree.com/A2",
    "api_support": null,
    "sdk_available": true,
    "sdk_name": null,
@@ -47397,7 +47549,7 @@
     "https://www.younginmobility.com/"
    ],
    "summary": "Mid-size industrial quadruped with hot-swappable dual batteries for inspection, logistics and rescue.",
-   "note": "Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with battery (35 kg without), 12 joint motors, single battery 9000 mAh (453.6 Wh) and dual 18000 mAh (907.2 Wh) - the 907.2 Wh recorded is the dual-battery figure; walking load about 25 kg (ideally ~35 kg), standing load about 100 kg; battery life >5 h without load / >3 h with 25 kg (the 3 h recorded is the loaded figure); speed 0-3.7 m/s (up to ~5 m/s in special configuration); IP56 on A2, IP56-IP67 on A2 Pro. A2 Pro adds a second LiDAR and wireless-vector follow module.",
+   "note": "Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with battery (35 kg without), 12 joint motors, single battery 9000 mAh (453.6 Wh) and dual 18000 mAh (907.2 Wh) - the 907.2 Wh recorded is the dual-battery figure; walking load about 25 kg (ideally ~35 kg), standing load about 100 kg; battery life >5 h without load / >3 h with 25 kg (the 3 h recorded is the loaded figure); speed 0-3.7 m/s (up to ~5 m/s in special configuration); IP56 on A2, IP56-IP67 on A2 Pro. A2 Pro adds a second LiDAR and wireless-vector follow module. Terrain (issue #166): stair step height 30 cm; the page also states a maximum climb height of 0.5–1 m for platform climbing.",
    "verification": "official",
    "sdk": {
     "languages": [
@@ -47464,6 +47616,9 @@
    "runtime_h": 2.5,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 25,
+   "stairs": "yes",
+   "terrain_source": "https://www.unitree.com/aliengo/",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": null,
@@ -47551,6 +47706,11 @@
    "runtime_h": 4,
    "battery_wh": 648,
    "ip_rating": "IP54",
+   "max_slope_deg": 40,
+   "max_step_height_mm": 500,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 250,
+   "terrain_source": "https://www.unitree.com/As2",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": null,
@@ -47667,6 +47827,9 @@
    "runtime_h": 2,
    "battery_wh": 932.4,
    "ip_rating": "IP68",
+   "stairs": "yes",
+   "stairs_max_riser_mm": 200,
+   "terrain_source": "https://www.unitree.com/b1/",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -47730,6 +47893,11 @@
    "runtime_h": 4,
    "battery_wh": 2250,
    "ip_rating": "IP67",
+   "max_slope_deg": 45,
+   "max_step_height_mm": 400,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 200,
+   "terrain_source": "https://www.unitree.com/b2",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -47756,7 +47924,7 @@
     "https://www.younginmobility.com/"
    ],
    "summary": "Heavy industrial quadruped for power inspection, emergency rescue and logistics with 40 kg walking load.",
-   "note": "Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom.",
+   "note": "Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.",
    "verification": "official",
    "ros2_support": true,
    "sdk": {
@@ -47941,6 +48109,9 @@
    "runtime_h": 1,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 30,
+   "max_step_height_mm": 150,
+   "terrain_source": "https://www.unitree.com/go2",
    "api_support": null,
    "sdk_available": false,
    "sdk_name": null,
@@ -47963,7 +48134,7 @@
     "https://www.younginmobility.com/"
    ],
    "summary": "Entry consumer quadruped robot dog with 4D LiDAR for hobby and companionship use.",
-   "note": "Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 x 31 x 40 cm, about 15 kg, payload about 7 kg (max ~10 kg), 0-2.5 m/s, 12 joint motors, battery 8000 mAh at 28-33.6 V, battery life about 1-2 h, max climb 30 deg, $1,600 tax and freight excluded. No IP rating is given for any Go2 version and no battery Wh figure is published, so both stay empty.",
+   "note": "Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 x 31 x 40 cm, about 15 kg, payload about 7 kg (max ~10 kg), 0-2.5 m/s, 12 joint motors, battery 8000 mAh at 28-33.6 V, battery life about 1-2 h, max climb 30 deg, $1,600 tax and freight excluded. No IP rating is given for any Go2 version and no battery Wh figure is published, so both stay empty. Terrain (issue #166): maximum climb drop height about 15 cm.",
    "verification": "official",
    "sim_models": {
     "urdf": {
@@ -48027,6 +48198,9 @@
    "runtime_h": 2,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 40,
+   "max_step_height_mm": 160,
+   "terrain_source": "https://www.unitree.com/go2",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": "unitree_sdk2",
@@ -48128,6 +48302,9 @@
    "runtime_h": 1,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 40,
+   "max_step_height_mm": 160,
+   "terrain_source": "https://www.unitree.com/go2",
    "api_support": null,
    "sdk_available": false,
    "sdk_name": null,
@@ -49278,6 +49455,11 @@
    "runtime_h": 3,
    "battery_wh": null,
    "ip_rating": "IP66",
+   "max_slope_deg": 45,
+   "max_step_height_mm": 800,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 250,
+   "terrain_source": "https://www.deeprobotics.cn/en/index/lynx.html",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -49296,7 +49478,8 @@
     "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
     "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf",
     "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml",
-    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd"
+    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd",
+    "https://www.deeprobotics.cn/en/index/lynx.html"
    ],
    "summary": "Industrial wheel-legged quadruped for power inspection, emergency response and field work; 5 m/s lab-tested max (2 m/s operating), 80 cm single step, hot-swap batteries; M20 Pro manual lists 35 kg.",
    "note": "DEEP Robotics Lynx M20 product page (checked 2026-11-17): standing 820 x 430 x 570 mm, 33 kg with battery, payload 15 kg (maximum load 50 kg), 3 h / 15 km unloaded and 2.5 h / 12 km at 15 kg, 5 m/s lab-tested with 2 m/s safe operational speed, 25 cm continuous stair height, 80 cm single step, 45 deg slope, dual 96-line LiDAR and dual wide-angle cameras, dual octa-core processors, IP66, -20 to 55 C, 72 V input, 1.5 h single-battery charge. DoF (16) comes from the M20 Pro user manual, not the product page; battery capacity is not published.",
@@ -49342,6 +49525,11 @@
    "runtime_h": 3,
    "battery_wh": null,
    "ip_rating": "IP66",
+   "max_slope_deg": 40,
+   "max_step_height_mm": 500,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 200,
+   "terrain_source": "https://www.deeprobotics.cn/en/products/detail/2.html",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -49464,6 +49652,8 @@
    "runtime_h": 1.5,
    "battery_wh": 178,
    "ip_rating": null,
+   "max_step_height_mm": 80,
+   "terrain_source": "https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform",
    "api_support": null,
    "sdk_available": true,
    "sdk_name": null,
@@ -49475,10 +49665,11 @@
    "price_note": null,
    "official_url": "https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306",
    "sources": [
-    "https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306"
+    "https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306",
+    "https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform"
    ],
    "summary": "Self-balancing two-wheel-legged open development platform with six direct-drive joints; 4 kg payload standing, 80 kg in crouched mode, near-silent operation.",
-   "note": "Direct Drive Technology Diablo product page (checked 2026-11-17): standing 540 x 371 x 491 mm (crouched 540 x 371 x 270 mm), 22.9 kg incl. docking mechanism, 6 DoF, battery 0.178 kWh (178 Wh), runtime about 1.5 h, charge about 1 h, payload 4 kg standing / 80 kg crouched, 2 m/s, 80 mm jump, Raspberry Pi 4 Model B, Ubuntu 20.04.",
+   "note": "Direct Drive Technology Diablo product page (checked 2026-11-17): standing 540 x 371 x 491 mm (crouched 540 x 371 x 270 mm), 22.9 kg incl. docking mechanism, 6 DoF, battery 0.178 kWh (178 Wh), runtime about 1.5 h, charge about 1 h, payload 4 kg standing / 80 kg crouched, 2 m/s, 80 mm jump, Raspberry Pi 4 Model B, Ubuntu 20.04. Terrain (issue #166): 8 cm obstacles on flat ground.",
    "verification": "official",
    "compute_memory_gb": null,
    "compute_source": "https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306",
@@ -49569,6 +49760,9 @@
    "runtime_h": 3,
    "battery_wh": null,
    "ip_rating": "IP67",
+   "max_slope_deg": 30,
+   "max_step_height_mm": 200,
+   "terrain_source": "https://www.kellyrobot.com/news/kelly-c1-w-wheeled-legged-quadruped-robot/",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -49589,7 +49783,7 @@
    "image_url": "https://ecdn6.globalso.com/upload/p/6032/image_other/2026-11/1-21.jpg",
    "image_source": "https://www.kellyrobot.com/news/kelly-c1-w-wheeled-legged-quadruped-robot/",
    "verification": "official",
-   "note": "Launched 2026-11-18 (maker news post). Payload 12 kg continuous, 15 kg peak. Runtime up to 5 h unloaded, about 3 h under load (3 h used). Maker publishes no size, weight, DoF or price; availability not stated.",
+   "note": "Launched 2026-11-18 (maker news post). Payload 12 kg continuous, 15 kg peak. Runtime up to 5 h unloaded, about 3 h under load (3 h used). Maker publishes no size, weight, DoF or price; availability not stated. Terrain (issue #166): the maker states slopes steeper than 30°, so 30° is the floor.",
    "safety_standards": [],
    "certifications": [],
    "safety_note": null,
@@ -49927,6 +50121,9 @@
    "runtime_h": 4,
    "battery_wh": 1470,
    "ip_rating": "IP54",
+   "max_slope_deg": 10,
+   "max_step_height_mm": 100,
+   "terrain_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -49942,7 +50139,7 @@
     "https://robotics.hyundai.com/story/log/view.do?seq=181"
    ],
    "summary": "R&D version of MobED without pre-installed autonomy (manual drive, RS422 API) built on the eccentric Drive-and-Lift wheel modules; sales scheduled H1 2026.",
-   "note": "Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Basic up to 750 x 1150 x 430 mm, tare weight up to 78 kg, maximum payload up to 57 kg, manual drive only (Basic/Freestyle/Zigzag, no autonomous mode), up to 2.8 m/s outside the inward posture, battery rated capacity 1.47 kWh at 36-49.2 V, operating time >=4 h (BMS 90->10 %), charge <=2 h 30 min, IP54, 0-40 C, RS422 API, no pre-installed autonomy. No degrees of freedom are published.",
+   "note": "Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Basic up to 750 x 1150 x 430 mm, tare weight up to 78 kg, maximum payload up to 57 kg, manual drive only (Basic/Freestyle/Zigzag, no autonomous mode), up to 2.8 m/s outside the inward posture, battery rated capacity 1.47 kWh at 36-49.2 V, operating time >=4 h (BMS 90->10 %), charge <=2 h 30 min, IP54, 0-40 C, RS422 API, no pre-installed autonomy. No degrees of freedom are published. Terrain (issue #166): obstacle height stated as 100–200 mm, kept at the lower bound.",
    "verification": "official",
    "name_ko": "모베드 베이직",
    "kr_distributors": [
@@ -49977,6 +50174,9 @@
    "runtime_h": 4,
    "battery_wh": 1470,
    "ip_rating": "IP54",
+   "max_slope_deg": 8,
+   "max_step_height_mm": 100,
+   "terrain_source": "https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do",
    "api_support": true,
    "sdk_available": null,
    "sdk_name": null,
@@ -49994,10 +50194,11 @@
    "sources": [
     "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
     "https://www.hyundaimotorgroup.com/en/story/mobed-next-gen-mobility-robot-platform",
-    "https://robotics.hyundai.com/story/log/view.do?seq=181"
+    "https://robotics.hyundai.com/story/log/view.do?seq=181",
+    "https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do"
    ],
    "summary": "Production autonomous mobility platform using eccentric Drive-and-Lift wheel modules for posture control over curbs (100–200 mm) and slopes; Ethernet API, follow-me; unveiled iREX Dec 2025 with sales scheduled H1 2026.",
-   "note": "Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Pro up to 750 x 1150 x 650 mm incl. antenna, tare weight up to 88 kg, maximum payload up to 47 kg, autonomous (Autonomous/Smart Assist) plus manual modes, up to 0.3 m/s in inward posture and up to 2.8 m/s otherwise, 1.47 kWh at 36-49.2 V, >=4 h, charge <=2 h 30 min, IP54, 0-40 C, Ethernet API. Sensor set from the HMG Journal piece: GPS, two 3D LiDARs, three cameras, eight radars and an IMU.",
+   "note": "Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Pro up to 750 x 1150 x 650 mm incl. antenna, tare weight up to 88 kg, maximum payload up to 47 kg, autonomous (Autonomous/Smart Assist) plus manual modes, up to 0.3 m/s in inward posture and up to 2.8 m/s otherwise, 1.47 kWh at 36-49.2 V, >=4 h, charge <=2 h 30 min, IP54, 0-40 C, Ethernet API. Sensor set from the HMG Journal piece: GPS, two 3D LiDARs, three cameras, eight radars and an IMU. Terrain (issue #166): the newsroom states ±10°; the product page's ±8° is kept. Obstacle height stated as 100–200 mm, kept at the lower bound.",
    "verification": "official",
    "name_ko": "모베드 프로",
    "kr_distributors": [
@@ -50078,6 +50279,9 @@
    "runtime_h": 2,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 30,
+   "max_step_height_mm": 200,
+   "terrain_source": "https://www.limxdynamics.com/en/products/tron1/spec",
    "api_support": null,
    "sdk_available": true,
    "sdk_name": null,
@@ -50099,7 +50303,7 @@
     "https://shop.limxdynamics.com/products/tron-1-edu"
    ],
    "summary": "Multi-modal biped research robot with swappable point-foot, sole and wheeled feet for RL and embodied-AI research; ≤3 m/s in wheeled mode, open SDK with Isaac/MuJoCo/Gazebo support.",
-   "note": "LimX TRON 1 spec page (checked 2026-11-17): dimensions <=392 x 420 x 845 mm, net weight <=20 kg, payload 10 kg, speed 1 m/s point-foot / 1 m/s sole / 3 m/s wheeled, 30 deg climb, 20 cm obstacle, 2 h battery life, 4.5 Ah at 46.8 V (about 210.6 Wh, derived - the maker gives no Wh figure), 12th-gen Intel i3 / 16 GB / 512 GB computer, -5 to 40 C, RGBD camera optional, IMU standard. Degrees of freedom are not stated.",
+   "note": "LimX TRON 1 spec page (checked 2026-11-17): dimensions <=392 x 420 x 845 mm, net weight <=20 kg, payload 10 kg, speed 1 m/s point-foot / 1 m/s sole / 3 m/s wheeled, 30 deg climb, 20 cm obstacle, 2 h battery life, 4.5 Ah at 46.8 V (about 210.6 Wh, derived - the maker gives no Wh figure), 12th-gen Intel i3 / 16 GB / 512 GB computer, -5 to 40 C, RGBD camera optional, IMU standard. Degrees of freedom are not stated. Terrain (issue #166): wheeled state.",
    "verification": "official",
    "price_observations": [
     {
@@ -50572,6 +50776,11 @@
    "runtime_h": 3.5,
    "battery_wh": 907.2,
    "ip_rating": "IP56",
+   "max_slope_deg": 45,
+   "max_step_height_mm": 300,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 300,
+   "terrain_source": "https://www.unitree.com/A2-W",
    "api_support": null,
    "sdk_available": true,
    "sdk_name": null,
@@ -50591,7 +50800,7 @@
     "https://www.younginmobility.com/"
    ],
    "summary": "Industrial wheel-legged quadruped for inspection, park logistics and rescue with hot-swappable dual batteries; 0–3 m/s normal, up to ~6 m/s; Pro variant adds a second LiDAR and IP56–IP67.",
-   "note": "Unitree A2-W page (checked 2026-11-17): standing 900 x 440 x 625 mm, 52 kg with battery (45 kg without), tyre 190 mm diameter, 16 joint motors, single 9000 mAh (453.6 Wh) / dual (907.2 Wh) battery, 0-3 m/s up to ~6 m/s, battery life >3.5 h unloaded and >1.5 h with 25 kg, 25 kg walking load, IP56 (A2-W Pro IP56-IP67).",
+   "note": "Unitree A2-W page (checked 2026-11-17): standing 900 x 440 x 625 mm, 52 kg with battery (45 kg without), tyre 190 mm diameter, 16 joint motors, single 9000 mAh (453.6 Wh) / dual (907.2 Wh) battery, 0-3 m/s up to ~6 m/s, battery life >3.5 h unloaded and >1.5 h with 25 kg, 25 kg walking load, IP56 (A2-W Pro IP56-IP67). Terrain (issue #166): stair step height 30 cm; the page also states a maximum climb height of 0.5–1 m for platform climbing.",
    "verification": "official",
    "kr_distributors": [
     {
@@ -50627,6 +50836,11 @@
    "runtime_h": 3,
    "battery_wh": 648,
    "ip_rating": "IP54",
+   "max_slope_deg": 45,
+   "max_step_height_mm": 400,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 300,
+   "terrain_source": "https://www.unitree.com/As2-W",
    "api_support": true,
    "sdk_available": true,
    "sdk_name": null,
@@ -50648,7 +50862,7 @@
     "https://www.younginmobility.com/"
    ],
    "summary": "Compact wheel-legged quadruped with 7-inch wheels, side-follow mode and SDK/APIs for security, inspection and outdoor carrying; 0–3.7 m/s normal, ~6 m/s max.",
-   "note": "Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with battery, 7-inch wheels (178 mm), 16 joint motors, 95 N.m peak joint torque, 648 Wh (15000 mAh) battery, 0-3.7 m/s (max ~6 m/s), about 3 h unloaded / >2 h with 16 kg, IP54, 64-128-line LiDAR, 36-50.4 V supply. The 150 TOPS figure in the summary is the optional expansion module, not standard compute.",
+   "note": "Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with battery, 7-inch wheels (178 mm), 16 joint motors, 95 N.m peak joint torque, 648 Wh (15000 mAh) battery, 0-3.7 m/s (max ~6 m/s), about 3 h unloaded / >2 h with 16 kg, IP54, 64-128-line LiDAR, 36-50.4 V supply. The 150 TOPS figure in the summary is the optional expansion module, not standard compute. Terrain (issue #166): maximum climb height stated as 0.4–0.8 m, kept at the lower bound.",
    "verification": "official",
    "sim_models": {
     "urdf": {
@@ -50690,6 +50904,11 @@
    "runtime_h": null,
    "battery_wh": null,
    "ip_rating": "IP67",
+   "max_slope_deg": 45,
+   "max_step_height_mm": 400,
+   "stairs": "yes",
+   "stairs_max_riser_mm": 200,
+   "terrain_source": "https://www.unitree.com/b2-w",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -50711,7 +50930,7 @@
     "https://www.younginmobility.com/"
    ],
    "summary": "Industrial wheel-legged quadruped (B2 with wheeled feet) for long-range inspection and patrol; >40 kg walking load (120 kg standing), 15 km/h max in special configuration, ~25 km range with 40 kg.",
-   "note": "Unitree B2-W page (checked 2026-11-17): standing about 1098 x 550 x 758 mm, about 85 kg with battery, wheel diameter 225 mm, battery >2 kWh at 58 V (no Wh figure), max speed 15 km/h (4.17 m/s, special configurations), 25 km with 40 kg / about 30 km unloaded, walking load >40 kg and standing load 120 kg, IP67, -20 to 55 C. No runtime in hours and no DoF are published; battery_wh and runtime_h stay empty.",
+   "note": "Unitree B2-W page (checked 2026-11-17): standing about 1098 x 550 x 758 mm, about 85 kg with battery, wheel diameter 225 mm, battery >2 kWh at 58 V (no Wh figure), max speed 15 km/h (4.17 m/s, special configurations), 25 km with 40 kg / about 30 km unloaded, walking load >40 kg and standing load 120 kg, IP67, -20 to 55 C. No runtime in hours and no DoF are published; battery_wh and runtime_h stay empty. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.",
    "verification": "official",
    "sdk": {
     "languages": [
@@ -50774,6 +50993,9 @@
    "runtime_h": 1.5,
    "battery_wh": null,
    "ip_rating": null,
+   "max_slope_deg": 35,
+   "max_step_height_mm": 700,
+   "terrain_source": "https://www.unitree.com/go2-w",
    "api_support": null,
    "sdk_available": true,
    "sdk_name": null,
@@ -50798,7 +51020,7 @@
     "https://www.younginmobility.com/"
    ],
    "summary": "Consumer/education wheel-legged version of Go2 with 7-inch pneumatic in-wheel-motor tyres; runtime stated 1.5–3 h (lower bound recorded), payload ≈8 kg (max ~12 kg).",
-   "note": "Unitree Go2-W page (checked 2026-11-17): 70 x 43 x 50 cm, about 18 kg, 16 joint motors, payload about 8 kg (max ~12 kg), 0-2.5 m/s, 35 deg climb, 15000 mAh battery with 1.5-3 h endurance (1.5 h recorded is the lower bound), 7-inch pneumatic tyres (178 mm).",
+   "note": "Unitree Go2-W page (checked 2026-11-17): 70 x 43 x 50 cm, about 18 kg, 16 joint motors, payload about 8 kg (max ~12 kg), 0-2.5 m/s, 35 deg climb, 15000 mAh battery with 1.5-3 h endurance (1.5 h recorded is the lower bound), 7-inch pneumatic tyres (178 mm). Terrain (issue #166): maximum climb drop height stated as under 70 cm.",
    "verification": "official",
    "sdk": {
     "languages": [

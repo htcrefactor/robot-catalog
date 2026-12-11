@@ -17,6 +17,8 @@
 | Weight | 148 kg |
 | Payload | 250 kg |
 | Max speed | 1.2 m/s (4.3 km/h) |
+| Max slope | 1.7 ° |
+| Max step height | 10 mm |
 | Runtime | 10 h |
 | Battery | 1,843 Wh |
 | IP rating | IP20 |
@@ -187,7 +189,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 match. Successor models LD-150 and LD-300 were announced 2026-11-18.
+Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 match. Successor models LD-150 and LD-300 were announced 2026-11-18. Terrain (issue #166): slope stated as 1.7° / 3%.
 
 ## Sources
 
@@ -198,4 +200,4 @@ Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 m
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

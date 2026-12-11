@@ -19,6 +19,10 @@
 | Payload | 25 kg |
 | Max speed | 3.7 m/s (13.3 km/h) |
 | Degrees of freedom | 12 |
+| Max slope | 45 ° |
+| Max step height | 300 mm |
+| Stairs | yes |
+| Max stair riser | 300 mm |
 | Runtime | 3 h |
 | Battery | 907.2 Wh |
 | IP rating | IP56 |
@@ -183,7 +187,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with battery (35 kg without), 12 joint motors, single battery 9000 mAh (453.6 Wh) and dual 18000 mAh (907.2 Wh) - the 907.2 Wh recorded is the dual-battery figure; walking load about 25 kg (ideally ~35 kg), standing load about 100 kg; battery life >5 h without load / >3 h with 25 kg (the 3 h recorded is the loaded figure); speed 0-3.7 m/s (up to ~5 m/s in special configuration); IP56 on A2, IP56-IP67 on A2 Pro. A2 Pro adds a second LiDAR and wireless-vector follow module.
+Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with battery (35 kg without), 12 joint motors, single battery 9000 mAh (453.6 Wh) and dual 18000 mAh (907.2 Wh) - the 907.2 Wh recorded is the dual-battery figure; walking load about 25 kg (ideally ~35 kg), standing load about 100 kg; battery life >5 h without load / >3 h with 25 kg (the 3 h recorded is the loaded figure); speed 0-3.7 m/s (up to ~5 m/s in special configuration); IP56 on A2, IP56-IP67 on A2 Pro. A2 Pro adds a second LiDAR and wireless-vector follow module. Terrain (issue #166): stair step height 30 cm; the page also states a maximum climb height of 0.5–1 m for platform climbing.
 
 ## Sources
 
@@ -199,4 +203,4 @@ Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with ba
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -2,7 +2,7 @@
  "id": "otto-otto-1500",
  "name": "OTTO 1500",
  "manufacturer": "OTTO by Rockwell Automation (formerly OTTO Motors / Clearpath)",
- "updated": "2026-11-22",
+ "updated": "2026-12-12",
  "events": [
   {
    "date": "2026-11-22",
@@ -18,6 +18,42 @@
      "field": "verification",
      "from": null,
      "to": "official"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "type": "updated",
+   "source": "https://ottomotors.com/1500",
+   "changes": [
+    {
+     "field": "ground_clearance_mm",
+     "from": null,
+     "to": 16
+    },
+    {
+     "field": "min_turning_radius_mm",
+     "from": null,
+     "to": 0
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-1500-data-sheet.pdf",
+      "https://ottomotors.com/1500",
+      "https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf"
+     ],
+     "to": [
+      "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-1500-data-sheet.pdf",
+      "https://ottomotors.com/1500",
+      "https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf",
+      "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl="
+     ]
+    },
+    {
+     "field": "terrain_source",
+     "from": null,
+     "to": "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl="
     }
    ]
   }

@@ -18,6 +18,10 @@
 | Weight | 60 kg |
 | Payload | 40 kg |
 | Max speed | 6 m/s (21.6 km/h) |
+| Max slope | 45 ° |
+| Max step height | 400 mm |
+| Stairs | yes |
+| Max stair riser | 200 mm |
 | Runtime | 4 h |
 | Battery | 2,250 Wh |
 | IP rating | IP67 |
@@ -145,7 +149,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom.
+Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.
 
 ## Sources
 
@@ -161,4 +165,4 @@ Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

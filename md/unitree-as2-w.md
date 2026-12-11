@@ -21,6 +21,10 @@
 | Wheel diameter | 178 mm |
 | Wheels | 4 |
 | Degrees of freedom | 16 |
+| Max slope | 45 ° |
+| Max step height | 400 mm |
+| Stairs | yes |
+| Max stair riser | 300 mm |
 | Runtime | 3 h |
 | Battery | 648 Wh |
 | IP rating | IP54 |
@@ -176,7 +180,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with battery, 7-inch wheels (178 mm), 16 joint motors, 95 N.m peak joint torque, 648 Wh (15000 mAh) battery, 0-3.7 m/s (max ~6 m/s), about 3 h unloaded / >2 h with 16 kg, IP54, 64-128-line LiDAR, 36-50.4 V supply. The 150 TOPS figure in the summary is the optional expansion module, not standard compute.
+Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with battery, 7-inch wheels (178 mm), 16 joint motors, 95 N.m peak joint torque, 648 Wh (15000 mAh) battery, 0-3.7 m/s (max ~6 m/s), about 3 h unloaded / >2 h with 16 kg, IP54, 64-128-line LiDAR, 36-50.4 V supply. The 150 TOPS figure in the summary is the optional expansion module, not standard compute. Terrain (issue #166): maximum climb height stated as 0.4–0.8 m, kept at the lower bound.
 
 ## Sources
 
@@ -186,4 +190,4 @@ Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with ba
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

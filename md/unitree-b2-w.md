@@ -20,6 +20,10 @@
 | Max speed | 4.17 m/s (15.0 km/h) |
 | Wheel diameter | 225 mm |
 | Wheels | 4 |
+| Max slope | 45 ° |
+| Max step height | 400 mm |
+| Stairs | yes |
+| Max stair riser | 200 mm |
 | IP rating | IP67 |
 | Status | Commercial |
 | On-board compute | yes |
@@ -110,7 +114,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Unitree B2-W page (checked 2026-11-17): standing about 1098 x 550 x 758 mm, about 85 kg with battery, wheel diameter 225 mm, battery >2 kWh at 58 V (no Wh figure), max speed 15 km/h (4.17 m/s, special configurations), 25 km with 40 kg / about 30 km unloaded, walking load >40 kg and standing load 120 kg, IP67, -20 to 55 C. No runtime in hours and no DoF are published; battery_wh and runtime_h stay empty.
+Unitree B2-W page (checked 2026-11-17): standing about 1098 x 550 x 758 mm, about 85 kg with battery, wheel diameter 225 mm, battery >2 kWh at 58 V (no Wh figure), max speed 15 km/h (4.17 m/s, special configurations), 25 km with 40 kg / about 30 km unloaded, walking load >40 kg and standing load 120 kg, IP67, -20 to 55 C. No runtime in hours and no DoF are published; battery_wh and runtime_h stay empty. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.
 
 ## Sources
 
@@ -125,4 +129,4 @@ Unitree B2-W page (checked 2026-11-17): standing about 1098 x 550 x 758 mm, abou
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

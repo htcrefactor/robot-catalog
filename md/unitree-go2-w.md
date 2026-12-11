@@ -21,6 +21,8 @@
 | Wheel diameter | 178 mm |
 | Wheels | 4 |
 | Degrees of freedom | 16 |
+| Max slope | 35 ° |
+| Max step height | 700 mm |
 | Runtime | 1.5 h |
 | Status | Commercial |
 | SDK | yes |
@@ -138,7 +140,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Unitree Go2-W page (checked 2026-11-17): 70 x 43 x 50 cm, about 18 kg, 16 joint motors, payload about 8 kg (max ~12 kg), 0-2.5 m/s, 35 deg climb, 15000 mAh battery with 1.5-3 h endurance (1.5 h recorded is the lower bound), 7-inch pneumatic tyres (178 mm).
+Unitree Go2-W page (checked 2026-11-17): 70 x 43 x 50 cm, about 18 kg, 16 joint motors, payload about 8 kg (max ~12 kg), 0-2.5 m/s, 35 deg climb, 15000 mAh battery with 1.5-3 h endurance (1.5 h recorded is the lower bound), 7-inch pneumatic tyres (178 mm). Terrain (issue #166): maximum climb drop height stated as under 70 cm.
 
 ## Sources
 
@@ -153,4 +155,4 @@ Unitree Go2-W page (checked 2026-11-17): 70 x 43 x 50 cm, about 18 kg, 16 joint 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

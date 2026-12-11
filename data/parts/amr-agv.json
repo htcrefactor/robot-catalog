@@ -21,6 +21,9 @@
   "runtime_h": 13,
   "battery_wh": 1630,
   "ip_rating": "IP21",
+  "max_slope_deg": 2.86,
+  "ground_clearance_mm": 25,
+  "terrain_source": "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -65,7 +68,7 @@
    }
   ],
   "verification": "official",
-  "note": "Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 250 kg, 2.0 m/s, 13 h at full payload, IP21 all match."
+  "note": "Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 250 kg, 2.0 m/s, 13 h at full payload, IP21 all match. Terrain (issue #166): ground clearance 25–28 mm, kept at the lower bound; maximum incline ±5% at 0.5 m/s (2.86°)."
  },
  {
   "id": "mir-mir600",
@@ -89,6 +92,8 @@
   "runtime_h": 8.5,
   "battery_wh": 1631,
   "ip_rating": "IP52",
+  "ground_clearance_mm": 25,
+  "terrain_source": "https://mobile-industrial-robots.com/products/robots/mir600/specifications",
   "api_support": true,
   "sdk_available": null,
   "sdk_name": null,
@@ -133,7 +138,7 @@
    }
   ],
   "verification": "official",
-  "note": "Checked 2026-11-19 against the MiR specification page: 1350x910x322 mm, 240 kg, 600 kg, 2.0 m/s, IP52 match. Runtime updated from 8.33 h to 8.5 h (maker now states up to 8 h 30 min at maximum payload; 11 h with no payload)."
+  "note": "Checked 2026-11-19 against the MiR specification page: 1350x910x322 mm, 240 kg, 600 kg, 2.0 m/s, IP52 match. Runtime updated from 8.33 h to 8.5 h (maker now states up to 8 h 30 min at maximum payload; 11 h with no payload). Terrain (issue #166): ground clearance 25–27 mm, kept at the lower bound."
  },
  {
   "id": "mir-mir1200-pallet-jack",
@@ -224,6 +229,10 @@
   "runtime_h": 6,
   "battery_wh": 924,
   "ip_rating": "IP20",
+  "max_step_height_mm": 13,
+  "min_turning_radius_mm": 0,
+  "ground_clearance_mm": 6,
+  "terrain_source": "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -241,7 +250,8 @@
   "official_url": "https://ottomotors.com/100/",
   "sources": [
    "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf",
-   "https://ottomotors.com/100/"
+   "https://ottomotors.com/100/",
+   "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl="
   ],
   "summary": "Compact all-metal AMR with an integrated lift for moving boxes, bins and carts up to 150 kg in manufacturing.",
   "safety_note": "Maker's “Standards compliance” list for OTTO 100.",
@@ -287,6 +297,9 @@
   "runtime_h": 10,
   "battery_wh": 4224,
   "ip_rating": "IP20",
+  "min_turning_radius_mm": 0,
+  "ground_clearance_mm": 16,
+  "terrain_source": "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -304,7 +317,8 @@
   "sources": [
    "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-1500-data-sheet.pdf",
    "https://ottomotors.com/1500",
-   "https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf"
+   "https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf",
+   "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl="
   ],
   "summary": "Heavy-duty AMR for pallet-sized loads up to 1,900 kg (capacity includes attachment) in demanding plants.",
   "safety_note": "Maker's “Standards compliance” list for OTTO 1500.",
@@ -453,6 +467,9 @@
   "runtime_h": 10,
   "battery_wh": 1843,
   "ip_rating": "IP20",
+  "max_slope_deg": 1.7,
+  "max_step_height_mm": 10,
+  "terrain_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf",
   "api_support": true,
   "sdk_available": null,
   "sdk_name": null,
@@ -505,7 +522,7 @@
    }
   ],
   "verification": "official",
-  "note": "Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 match. Successor models LD-150 and LD-300 were announced 2026-11-18."
+  "note": "Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 match. Successor models LD-150 and LD-300 were announced 2026-11-18. Terrain (issue #166): slope stated as 1.7° / 3%."
  },
  {
   "id": "omron-hd-1500",
@@ -529,6 +546,10 @@
   "runtime_h": 9,
   "battery_wh": 3590,
   "ip_rating": "IP20",
+  "max_slope_deg": 5,
+  "max_step_height_mm": 10,
+  "min_turning_radius_mm": 0,
+  "terrain_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf",
   "api_support": true,
   "sdk_available": null,
   "sdk_name": null,
@@ -658,6 +679,8 @@
   "runtime_h": null,
   "battery_wh": 1426,
   "ip_rating": null,
+  "max_step_height_mm": 2,
+  "terrain_source": "https://www.geekplus.com/hubfs/P-series.pdf",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -832,6 +855,8 @@
   "runtime_h": null,
   "battery_wh": null,
   "ip_rating": "IP67",
+  "max_slope_deg": 7,
+  "terrain_source": "https://www.samhyun.co.kr/our-up/robot-industry/view?category_code=1210&code=164&tpf=product%2Fview",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -861,7 +886,7 @@
   ],
   "manufacturer_ko": "주식회사 삼현",
   "verification": "official",
-  "note": "Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 m/s), 7° slope, ±20 mm positioning, IP67, -20 to 50 °C. A high-power option (20 km/h, 10° slope) and 5/7/10 t models (planned for 2026) are mentioned but have no full spec table."
+  "note": "Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 m/s), 7° slope, ±20 mm positioning, IP67, -20 to 50 °C. A high-power option (20 km/h, 10° slope) and 5/7/10 t models (planned for 2026) are mentioned but have no full spec table. Terrain (issue #166): 7° standard, 10° with the high-output option."
  },
  {
   "id": "pudu-t300",
@@ -885,6 +910,8 @@
   "runtime_h": 8,
   "battery_wh": null,
   "ip_rating": null,
+  "max_step_height_mm": 20,
+  "terrain_source": "https://www.pudurobotics.com/en/products/pudut300",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -913,7 +940,7 @@
    "https://droid.monster/robots/pudu-robotics/t300"
   ],
   "verification": "official",
-  "note": "Official Pudu product page (T300 Standard, model WTID01): 835 x 500 x 1350 mm, 65 kg (Lifting version WTIDL1: 81 kg, 60 mm lift), 300 kg max load, 1.2 m/s, run-time 12 h no load / 8 h full load (older flyers said 6 h loaded), 2 h charge to 90%, VSLAM + LiDAR SLAM, LiDAR + depth cameras + collision sensors, ISO 3691-4. Wheeled (dual-wheel differential). Skeleton official_url pointed to a news listing - replaced with product page.",
+  "note": "Official Pudu product page (T300 Standard, model WTID01): 835 x 500 x 1350 mm, 65 kg (Lifting version WTIDL1: 81 kg, 60 mm lift), 300 kg max load, 1.2 m/s, run-time 12 h no load / 8 h full load (older flyers said 6 h loaded), 2 h charge to 90%, VSLAM + LiDAR SLAM, LiDAR + depth cameras + collision sensors, ISO 3691-4. Wheeled (dual-wheel differential). Skeleton official_url pointed to a news listing - replaced with product page. Terrain (issue #166): threshold overcoming height 20 mm, groove crossing width 35 mm.",
   "safety_note": "Maker: “Compliant with the ISO 3691-4 standard”.",
   "safety_standards": [
    "ISO 3691-4"
@@ -3256,6 +3283,8 @@
   "runtime_h": 9.8,
   "battery_wh": null,
   "ip_rating": "IP52",
+  "ground_clearance_mm": 25,
+  "terrain_source": "https://mobile-industrial-robots.com/products/robots/mir1350/specifications",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -3283,7 +3312,7 @@
    "https://data.robo2u.com/robots/mobile-industrial-robots-mir-mir1350"
   ],
   "verification": "official",
-  "note": "Runtime 9 h 50 min with no payload (6 h 45 min at max payload); 'up to 10 h' headline. Lithium-ion battery, capacity not stated on page. MiR (Denmark) is part of Teradyne Robotics.",
+  "note": "Runtime 9 h 50 min with no payload (6 h 45 min at max payload); 'up to 10 h' headline. Lithium-ion battery, capacity not stated on page. MiR (Denmark) is part of Teradyne Robotics. Terrain (issue #166): ground clearance 25–27 mm, kept at the lower bound.",
   "safety_note": "ISO 3691-4 except Clause 4.4, 4.9.4, 5.1, 5.2, 6 and Annex A. 13 safety functions per ISO 13849-1, certified by TÜV Rheinland.",
   "safety_standards": [
    "ISO 13849-1",
@@ -4641,6 +4670,9 @@
   "runtime_h": 12,
   "battery_wh": null,
   "ip_rating": null,
+  "max_slope_deg": 3,
+  "max_step_height_mm": 10,
+  "terrain_source": "https://www.pudurobotics.com/en/products/mp2000",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -4668,7 +4700,7 @@
    "https://droid.monster/robots/pudu-robotics/mp2000"
   ],
   "verification": "official",
-  "note": "Scope review (#16, 2026-11-17): kept as an in-scope AMR - the maker page describes an autonomous pallet-handling robot with 3D LiDAR-SLAM + VSLAM navigation and autonomous/manual dual mode (1585x910x1870 mm, 2000 kg, 1.6 m/s empty / 1.2 m/s loaded, 12 h no load / 6 h at max load). Launched Aug 18, 2026; Pudu's first industrial pallet robot (autonomous low-lift forklift)."
+  "note": "Scope review (#16, 2026-11-17): kept as an in-scope AMR - the maker page describes an autonomous pallet-handling robot with 3D LiDAR-SLAM + VSLAM navigation and autonomous/manual dual mode (1585x910x1870 mm, 2000 kg, 1.6 m/s empty / 1.2 m/s loaded, 12 h no load / 6 h at max load). Launched Aug 18, 2026; Pudu's first industrial pallet robot (autonomous low-lift forklift). Terrain (issue #166): gradeability 3° at full load, 8° unloaded; surmountable height 10 mm and gap 35 mm."
  },
  {
   "id": "rainbow-robotics-rbm-d1000",
@@ -5431,6 +5463,10 @@
   "runtime_h": 7,
   "battery_wh": 1074,
   "ip_rating": "IP22",
+  "max_slope_deg": 5,
+  "max_step_height_mm": 15,
+  "min_turning_radius_mm": 0,
+  "terrain_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -5498,6 +5534,10 @@
   "runtime_h": 6.5,
   "battery_wh": 1074,
   "ip_rating": "IP22",
+  "max_slope_deg": 5,
+  "max_step_height_mm": 10,
+  "min_turning_radius_mm": 0,
+  "terrain_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -5565,6 +5605,8 @@
   "runtime_h": null,
   "battery_wh": null,
   "ip_rating": null,
+  "min_turning_radius_mm": 1130,
+  "terrain_source": "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,
@@ -5655,6 +5697,8 @@
   "runtime_h": null,
   "battery_wh": null,
   "ip_rating": null,
+  "min_turning_radius_mm": 1448,
+  "terrain_source": "https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html",
   "api_support": null,
   "sdk_available": null,
   "sdk_name": null,

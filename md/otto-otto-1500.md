@@ -18,6 +18,8 @@
 | Weight | 627 kg |
 | Payload | 1,900 kg |
 | Max speed | 2 m/s (7.2 km/h) |
+| Min turning radius | 0 mm |
+| Ground clearance | 16 mm |
 | Runtime | 10 h |
 | Battery | 4,224 Wh |
 | IP rating | IP20 |
@@ -177,7 +179,8 @@ Checked 2026-11-22 against ottomotors.com/1500 and its data sheet: 1,900 kg payl
 - Official page: [ottomotors.com](https://ottomotors.com/1500)
 - [rockwellautomation.com](https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-1500-data-sheet.pdf)
 - [s3.amazonaws.com](https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf)
+- [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

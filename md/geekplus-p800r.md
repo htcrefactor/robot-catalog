@@ -18,6 +18,7 @@
 | Weight | 142 kg |
 | Payload | 1,000 kg |
 | Max speed | 2.3 m/s (8.3 km/h) |
+| Max step height | 2 mm |
 | Battery | 1,426 Wh |
 | Status | Commercial |
 | Sensors | Downward vision for QR-code grid navigation, Inertial navigation, LiDAR obstacle detection, Optional visual obstacle detection |
@@ -140,4 +141,4 @@ Checked 2026-11-19 against the maker P-series datasheet: 1095x830x195 mm (regula
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -2,7 +2,7 @@
  "id": "mir-mir250",
  "name": "MiR250",
  "manufacturer": "Mobile Industrial Robots (MiR)",
- "updated": "2026-11-19",
+ "updated": "2026-12-12",
  "events": [
   {
    "date": "2026-11-19",
@@ -18,6 +18,33 @@
      "field": "verification",
      "from": null,
      "to": "official"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "type": "updated",
+   "source": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "changes": [
+    {
+     "field": "ground_clearance_mm",
+     "from": null,
+     "to": 25
+    },
+    {
+     "field": "max_slope_deg",
+     "from": null,
+     "to": 2.86
+    },
+    {
+     "field": "note",
+     "from": "Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 250 kg, 2.0 m/s, 13 h at full payload, IP21 all match.",
+     "to": "Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 250 kg, 2.0 m/s, 13 h at full payload, IP21 all match. Terrain (issue #166): ground clearance 25–28 mm, kept at the lower bound; maximum incline ±5% at 0.5 m/s (2.86°)."
+    },
+    {
+     "field": "terrain_source",
+     "from": null,
+     "to": "https://mobile-industrial-robots.com/products/robots/mir250/specifications"
     }
    ]
   }

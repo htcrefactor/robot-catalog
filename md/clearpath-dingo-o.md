@@ -20,6 +20,7 @@
 | Max speed | 1.3 m/s (4.7 km/h) |
 | Wheel diameter | 101.6 mm |
 | Wheels | 4 |
+| Ground clearance | 16 mm |
 | Status | Commercial |
 | API | yes |
 | SDK | yes |
@@ -170,7 +171,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Official page: [clearpathrobotics.com](https://clearpathrobotics.com/dingo-indoor-mobile-robot/)
 - [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo)
 - [github.com](https://github.com/clearpathrobotics/clearpath_robot)
+- [storage.pardot.com](https://storage.pardot.com/92812/1784208851BERynha7/DINGO_Datasheet_07162026.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

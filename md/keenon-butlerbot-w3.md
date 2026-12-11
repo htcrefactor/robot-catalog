@@ -18,6 +18,7 @@
 | Weight | 48 kg |
 | Payload | 20 kg |
 | Max speed | 0.8 m/s (2.9 km/h) |
+| Max slope | 7 ° |
 | Runtime | 12 h |
 | Status | Commercial |
 
@@ -176,4 +177,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

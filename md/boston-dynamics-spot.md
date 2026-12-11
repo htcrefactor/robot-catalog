@@ -17,6 +17,10 @@
 | Height | 610 mm |
 | Weight | 33.8 kg |
 | Max speed | 1.6 m/s (5.8 km/h) |
+| Max slope | 30 ° |
+| Max step height | 300 mm |
+| Stairs | yes |
+| Max stair riser | 220 mm |
 | Runtime | 1.5 h |
 | Battery | 564 Wh |
 | IP rating | IP54 |
@@ -450,7 +454,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Maker product page specifications: length 1100 mm, width 500 mm, walking height 610 mm, 33.8 kg with battery, 1.6 m/s, +/-30 deg slope, 300 mm step, IP54, -20 to 55 C, 564 Wh battery, 90 min average runtime and 60 min recharge, 360 deg perception. Payload is not stated on the page (its 20.43 kg figure is the Spot Arm's max lift), so the catalogue's 14 kg payload is cleared rather than asserted.
+Maker product page specifications: length 1100 mm, width 500 mm, walking height 610 mm, 33.8 kg with battery, 1.6 m/s, +/-30 deg slope, 300 mm step, IP54, -20 to 55 C, 564 Wh battery, 90 min average runtime and 60 min recharge, 360 deg perception. Payload is not stated on the page (its 20.43 kg figure is the Spot Arm's max lift), so the catalogue's 14 kg payload is cleared rather than asserted. Terrain (issue #166): step height 300 mm from the product page; the user manual states 35 cm on elevated ground.
 
 ## Sources
 
@@ -459,7 +463,8 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 - [github.com](https://github.com/boston-dynamics/spot-sdk)
 - [bostondynamics.com](https://bostondynamics.com/blog/expanding-our-reach-in-korea/)
 - [spot.clobot.co.kr](https://spot.clobot.co.kr/)
+- [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

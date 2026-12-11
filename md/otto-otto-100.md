@@ -18,6 +18,9 @@
 | Weight | 107 kg |
 | Payload | 150 kg |
 | Max speed | 2 m/s (7.2 km/h) |
+| Max step height | 13 mm |
+| Min turning radius | 0 mm |
+| Ground clearance | 6 mm |
 | Runtime | 6 h |
 | Battery | 924 Wh |
 | IP rating | IP20 |
@@ -160,7 +163,8 @@ Checked 2026-11-22 against ottomotors.com/100 and its data sheet: 150 kg payload
 
 - Official page: [ottomotors.com](https://ottomotors.com/100/)
 - [rockwellautomation.com](https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf)
+- [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

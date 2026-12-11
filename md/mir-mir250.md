@@ -19,6 +19,8 @@
 | Payload | 250 kg |
 | Max speed | 2 m/s (7.2 km/h) |
 | Wheel diameter | 200 mm |
+| Max slope | 2.86 ° |
+| Ground clearance | 25 mm |
 | Runtime | 13 h |
 | Battery | 1,630 Wh |
 | IP rating | IP21 |
@@ -205,7 +207,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 250 kg, 2.0 m/s, 13 h at full payload, IP21 all match.
+Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 250 kg, 2.0 m/s, 13 h at full payload, IP21 all match. Terrain (issue #166): ground clearance 25–28 mm, kept at the lower bound; maximum incline ±5% at 0.5 m/s (2.86°).
 
 ## Sources
 
@@ -216,4 +218,4 @@ Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 25
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

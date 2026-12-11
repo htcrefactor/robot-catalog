@@ -12,6 +12,10 @@
 
 | Field | Value |
 |---|---|
+| Max slope | 20 ° |
+| Max step height | 250 mm |
+| Stairs | yes |
+| Max stair riser | 230 mm |
 | Runtime | 3 h |
 | IP rating | IP65 |
 | Released | 2026 |
@@ -183,7 +187,8 @@ Maker page: ATEX-certified for Zones 1 and 2 (IIB, T4, category 2G) with IECEx t
 ## Sources
 
 - Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal-x/)
+- [info.anybotics.com](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

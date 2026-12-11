@@ -19,6 +19,8 @@
 | Payload | 8 kg |
 | Max speed | 3.5 m/s (12.6 km/h) |
 | Degrees of freedom | 12 |
+| Max slope | 40 ° |
+| Max step height | 160 mm |
 | Runtime | 1 h |
 | Status | Commercial |
 | SDK | no |
@@ -194,4 +196,4 @@ Unitree Go2 page comparison table (PRO column, checked 2026-11-17): 70 x 31 x 40
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

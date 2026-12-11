@@ -18,6 +18,8 @@
 | Payload | 40 kg |
 | Max speed | 1.2 m/s (4.3 km/h) |
 | Min speed | 0.1 m/s |
+| Max slope | 7 ° |
+| Max step height | 12 mm |
 | Runtime | 10 h |
 | Status | Commercial |
 | Price | battery life stated as 10-12 h; lower bound recorded |
@@ -178,4 +180,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

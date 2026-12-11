@@ -17,6 +17,9 @@
 | Height | 406 mm |
 | Weight | 12 kg |
 | Payload | 5 kg |
+| Max slope | 40 ° |
+| Max step height | 150 mm |
+| Stairs | yes |
 | Runtime | 1.5 h |
 | Status | Commercial |
 | API | yes |
@@ -215,7 +218,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Maker page: Basic 610 x 370 x 406 mm, 12 kg, 5 kg payload, 1.5-2 h operation (1.5 recorded), 40 deg slope, RK3588 motion host plus Jetson Xavier NX perception host on Pro/LiDAR versions, Ubuntu 20.04, ROS 1 Noetic / ROS 2 Foxy and a Motion SDK. Other editions: Venture 445 mm/12.2 kg/4.5 kg, Pro 450 mm/12.9 kg/4 kg, LiDAR 496 mm/13.5 kg/2.5 kg.
+Maker page: Basic 610 x 370 x 406 mm, 12 kg, 5 kg payload, 1.5-2 h operation (1.5 recorded), 40 deg slope, RK3588 motion host plus Jetson Xavier NX perception host on Pro/LiDAR versions, Ubuntu 20.04, ROS 1 Noetic / ROS 2 Foxy and a Motion SDK. Other editions: Venture 445 mm/12.2 kg/4.5 kg, Pro 450 mm/12.9 kg/4 kg, LiDAR 496 mm/13.5 kg/2.5 kg. Terrain (issue #166): the product datasheet states an 18 cm obstacle height.
 
 ## Sources
 
@@ -228,7 +231,9 @@ Maker page: Basic 610 x 370 x 406 mm, 12 kg, 5 kg payload, 1.5-2 h operation (1.
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model)
 - [github.com](https://github.com/DeepRoboticsLab/Lite3_ROS)
 - [developer.deeprobotics.cn](https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/)
+- [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf)
+- [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

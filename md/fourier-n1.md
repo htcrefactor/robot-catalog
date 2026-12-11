@@ -16,6 +16,8 @@
 | Weight | 38 kg |
 | Max speed | 3.5 m/s (12.6 km/h) |
 | Degrees of freedom | 23 |
+| Max slope | 15 ° |
+| Max step height | 200 mm |
 | Status | Commercial |
 | On-board compute | yes |
 | Compute | 8-core high-performance CPU |
@@ -100,4 +102,4 @@ Media (2026-11-17): product render images/n1/robot.png and the hero film videos/
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

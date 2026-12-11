@@ -19,6 +19,10 @@
 | Payload | 50 kg |
 | Max speed | 3 m/s (10.8 km/h) |
 | Wheel diameter | 280 mm |
+| Max slope | 8 ° |
+| Max step height | 50 mm |
+| Min turning radius | 0 mm |
+| Ground clearance | 69 mm |
 | Runtime | 10 h |
 | Battery | 1,152 Wh |
 | IP rating | IP65 |
@@ -195,7 +199,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 - Official page: [robotics.segway.com](https://robotics.segway.com/rmp)
 - [robotics.segway.com](https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf)
+- [robotics.segway.com](https://robotics.segway.com/wp-content/uploads/2023/10/RMP220-User-Manual-v1.0.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*
