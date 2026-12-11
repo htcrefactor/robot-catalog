@@ -3783,7 +3783,7 @@
    "compute_tops": null,
    "compute_soc": "Intel Core i7-6700TE",
    "verification": "official",
-   "note": "Checked 2026-11-22 against ottomotors.com/1500 and its data sheet: 1,900 kg payload, 10 h runtime (90% to 10%), 60 min charge (10% to 90%) and the standards list match the record."
+   "note": "Checked 2026-11-22 against ottomotors.com/1500 and its data sheet: 1,900 kg payload, 10 h runtime (90% to 10%), 60 min charge (10% to 90%) and the standards list match the record. Terrain (issue #166): ground clearance 16 mm from the current data sheet; the 2021 v2 data sheet states 37.5 mm."
   },
   {
    "id": "orionstar-carrybot",
@@ -34593,8 +34593,8 @@
    "runtime_h": 12,
    "battery_wh": null,
    "ip_rating": null,
-   "max_slope_deg": 7,
-   "terrain_source": "https://www.keenon.com/en/product/W3",
+   "max_slope_deg": 5,
+   "terrain_source": "https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf",
    "api_support": null,
    "sdk_available": null,
    "sdk_name": null,
@@ -34606,11 +34606,12 @@
    "price_note": null,
    "official_url": "https://www.keenon.com/en/product/W3",
    "sources": [
-    "https://www.keenon.com/en/product/W3"
+    "https://www.keenon.com/en/product/W3",
+    "https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf"
    ],
    "summary": "Hotel and building delivery robot with up to four lockable compartments that rides elevators via IoT for multi-floor service.",
    "verification": "official",
-   "notes": "Maker page: 45.9 x 54.9 x 108.1 cm (W x D x H), 48 kg, total load 20 kg, 0.8 m/s, battery life up to 12 h with 6.5 h charging, slope 7 deg, minimum passage 70 cm, up to four independently opening compartments and IoT elevator riding."
+   "notes": "Maker page: 45.9 x 54.9 x 108.1 cm (W x D x H), 48 kg, total load 20 kg, 0.8 m/s, battery life up to 12 h with 6.5 h charging, slope 7 deg, minimum passage 70 cm, up to four independently opening compartments and IoT elevator riding. Terrain (issue #166): the user manual states ≤5°; the product page states 7°."
   },
   {
    "id": "keenon-dinerbot-t10",

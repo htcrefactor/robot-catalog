@@ -172,7 +172,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Checked 2026-11-22 against ottomotors.com/1500 and its data sheet: 1,900 kg payload, 10 h runtime (90% to 10%), 60 min charge (10% to 90%) and the standards list match the record.
+Checked 2026-11-22 against ottomotors.com/1500 and its data sheet: 1,900 kg payload, 10 h runtime (90% to 10%), 60 min charge (10% to 90%) and the standards list match the record. Terrain (issue #166): ground clearance 16 mm from the current data sheet; the 2021 v2 data sheet states 37.5 mm.
 
 ## Sources
 
