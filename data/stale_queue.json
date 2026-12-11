@@ -1,15 +1,15 @@
 {
  "meta": {
-  "generated": "2026-12-10",
-  "reference_date": "2026-12-10",
-  "total": 1003,
+  "generated": "2026-12-11",
+  "reference_date": "2026-12-11",
+  "total": 1004,
   "buckets": {
    "lt30": 0,
    "d30_90": 0,
    "gt90": 0,
-   "never": 1003
+   "never": 1004
   },
-  "never_checked": 1003,
+  "never_checked": 1004,
   "dated": 0,
   "oldest_verified": null,
   "newest_verified": null,
@@ -60,8 +60,8 @@
     "lt30": 0,
     "d30_90": 0,
     "gt90": 0,
-    "never": 18,
-    "total": 18
+    "never": 19,
+    "total": 19
    },
    "Quadruped": {
     "lt30": 0,
@@ -78,7 +78,7 @@
     "total": 32
    }
   },
-  "queue_length": 1003,
+  "queue_length": 1004,
   "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
   "note": "last_verified records the date a record was checked against a maker source. It is never backfilled: a record without a date has simply not been dated yet."
  },
@@ -3538,6 +3538,15 @@
    "last_verified": null,
    "age_days": null,
    "source": "https://www.hyperever.com/proteo.html"
+  },
+  {
+   "id": "hyprlabs-roobot",
+   "name": "Roobot! V4",
+   "manufacturer": "HYPRLABS",
+   "category": "Outdoor delivery",
+   "last_verified": null,
+   "age_days": null,
+   "source": "https://hypr.co/robot"
   },
   {
    "id": "hyundai-mobed-basic",

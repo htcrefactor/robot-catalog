@@ -1,8 +1,8 @@
 {
  "meta": {
-  "version": "2026.12.10",
-  "updated": "2026-12-10",
-  "count": 1003,
+  "version": "2026.12.11",
+  "updated": "2026-12-11",
+  "count": 1004,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "homepage": "https://htcrefactor.github.io/robot-catalog/data.html"
@@ -39974,6 +39974,54 @@
    "summary": "Urban delivery robot for sidewalks, bike lanes and permitted roads, with swappable battery and room for four 18-inch pizzas.",
    "verification": "official",
    "notes": "Maker page gives 21 km/h (5.83 m/s, converted) top speed and 32 km range, with onboard cameras, LiDAR and GPS for pavement, bike-lane and road operation. Height, weight, payload and battery capacity are not published on that page."
+  },
+  {
+   "id": "hyprlabs-roobot",
+   "name": "Roobot! V4",
+   "manufacturer": "HYPRLABS",
+   "country": "United States",
+   "category": "Outdoor delivery",
+   "locomotion": "Wheeled",
+   "release_year": 2026,
+   "status": "Pilot",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": 32,
+   "payload_kg": 10,
+   "max_speed_mps": 11.1,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": 2,
+   "dof": 6,
+   "runtime_h": 10,
+   "battery_wh": 1250,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "Cameras",
+    "Microphone array"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://hypr.co/robot",
+   "sources": [
+    "https://hypr.co/robot/specs",
+    "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.",
+    "https://hyprlabs.ai"
+   ],
+   "summary": "Two-wheeled 'Robo Courier' that drives on roads (up to 40 km/h), sidewalks and indoors, with a folding compact mode; unveiled 9 Dec 2026 in San Francisco and already making paid deliveries at SHACK15.",
+   "image_url": "https://mms.businesswire.com/media/20261210566666/en/2997160/22/DSC00179_copy_1.jpg",
+   "image_source": "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.",
+   "videos": [],
+   "seen_on": [],
+   "verification": "official",
+   "note": "Maker states 25 mph / 40 km/h (max_speed_mps 11.1 derived from 40 km/h). Battery 1.25 kWh (1 kWh usable). Locomotion stated as two wheels; DoF = Angry Owl 6-DoF actuation. First city pilot to be announced in 2027."
   },
   {
    "id": "neubility-neubie",

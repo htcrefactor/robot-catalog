@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10",
- "robots_with_specs": 208,
+ "updated": "2026-12-11",
+ "robots_with_specs": 209,
  "keys": [
   {
    "key": "max_joint_torque",
@@ -3618,8 +3618,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 164,
-   "numeric": 181
+   "robots": 165,
+   "numeric": 182
   },
   {
    "key": "height_standing",
@@ -3776,6 +3776,17 @@
    "numeric": 5
   },
   {
+   "key": "footprint",
+   "group": "Dimensions & Mass",
+   "label": "Footprint (L x W)",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 4,
+   "numeric": 0
+  },
+  {
    "key": "height_max",
    "group": "Dimensions & Mass",
    "label": "Height with flag",
@@ -3796,17 +3807,6 @@
    "f2b": 1,
    "robots": 4,
    "numeric": 4
-  },
-  {
-   "key": "footprint",
-   "group": "Dimensions & Mass",
-   "label": "Footprint (L x W)",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 3,
-   "numeric": 0
   },
   {
    "key": "structural_material",
@@ -4993,8 +4993,8 @@
    "dim": "speed",
    "base": "m/s",
    "f2b": 1,
-   "robots": 145,
-   "numeric": 171
+   "robots": 146,
+   "numeric": 172
   },
   {
    "key": "degrees_of_freedom",
@@ -5004,8 +5004,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 130,
-   "numeric": 144
+   "robots": 131,
+   "numeric": 145
   },
   {
    "key": "rated_payload",
@@ -5026,8 +5026,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 67,
-   "numeric": 70
+   "robots": 68,
+   "numeric": 71
   },
   {
    "key": "turning_radius",
@@ -5162,6 +5162,17 @@
    "numeric": 0
   },
   {
+   "key": "tire_type",
+   "group": "Mobility & Performance",
+   "label": "Tires",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 6,
+   "numeric": 0
+  },
+  {
    "key": "wheel_count",
    "group": "Mobility & Performance",
    "label": "Wheels",
@@ -5226,17 +5237,6 @@
    "f2b": 1,
    "robots": 5,
    "numeric": 5
-  },
-  {
-   "key": "tire_type",
-   "group": "Mobility & Performance",
-   "label": "Tires",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 5,
-   "numeric": 0
   },
   {
    "key": "drive_motor_reduction_ratio",
@@ -6588,8 +6588,8 @@
    "dim": "energy",
    "base": "Wh",
    "f2b": 1,
-   "robots": 41,
-   "numeric": 32
+   "robots": 42,
+   "numeric": 33
   },
   {
    "key": "battery_swappable",
@@ -6643,8 +6643,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 1,
-   "robots": 16,
-   "numeric": 11
+   "robots": 17,
+   "numeric": 12
   },
   {
    "key": "battery_cycle_life",
@@ -8106,7 +8106,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 23,
+   "robots": 24,
    "numeric": 0
   },
   {
@@ -8132,6 +8132,17 @@
    "numeric": 0
   },
   {
+   "key": "camera_count",
+   "group": "Sensors & Perception",
+   "label": "Cameras",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 16,
+   "numeric": 16
+  },
+  {
    "key": "lidar_fov",
    "group": "Sensors & Perception",
    "label": "LiDAR field of view",
@@ -8141,17 +8152,6 @@
    "f2b": 1,
    "robots": 16,
    "numeric": 6
-  },
-  {
-   "key": "camera_count",
-   "group": "Sensors & Perception",
-   "label": "Cameras",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 15,
-   "numeric": 15
   },
   {
    "key": "gps",
@@ -9155,9 +9155,9 @@
    "numeric": 19
   },
   {
-   "key": "surface_types",
+   "key": "suspension",
    "group": "Terrain & Navigation Limits",
-   "label": "Terrain",
+   "label": "Suspension",
    "unit": "",
    "dim": "",
    "base": "",
@@ -9166,14 +9166,14 @@
    "numeric": 0
   },
   {
-   "key": "suspension",
+   "key": "surface_types",
    "group": "Terrain & Navigation Limits",
-   "label": "Suspension",
+   "label": "Terrain",
    "unit": "",
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 17,
+   "robots": 18,
    "numeric": 0
   },
   {
