@@ -267,6 +267,38 @@ else:
         expected_queue = json.loads(json.dumps(build_stale_queue.build(robots_json)))
         if committed_queue != expected_queue:
             err.append("data/stale_queue.json is out of date: run python3 scripts/build_stale_queue.py")
+# Link health (issue #162): what each source, image and video URL answered on the last check. The
+# file only reports; it must point at real records and use the statuses the queue builder reads.
+LINK_STATUS = {"ok", "dead", "blocked", "error", "skipped"}
+LINK_FIELDS = {"sources", "image_url", "videos"}
+link_path = os.path.join(root, "data", "link_health.json")
+if not os.path.exists(link_path):
+    err.append("data/link_health.json is missing: run python3 scripts/check_links.py")
+else:
+    try: health = json.load(open(link_path, encoding="utf-8"))
+    except Exception as e: err.append(f"data/link_health.json is not valid JSON ({e})")
+    else:
+        if not isinstance(health.get("_meta"), dict):
+            err.append("data/link_health.json: no _meta block")
+        for rid, entries in health.items():
+            if rid == "_meta": continue
+            if rid not in ids:
+                err.append(f"data/link_health.json: unknown robot id {rid} — run python3 scripts/check_links.py")
+                continue
+            if not isinstance(entries, list):
+                err.append(f"data/link_health.json: {rid} must be a list of URL checks"); continue
+            for e in entries:
+                if not isinstance(e, dict) or not is_url(e.get("url")):
+                    err.append(f"data/link_health.json: {rid} entry without an http(s) url"); continue
+                if e.get("field") not in LINK_FIELDS:
+                    err.append(f"data/link_health.json: {rid} has unknown field {e.get('field')!r}")
+                if e.get("status") not in LINK_STATUS:
+                    err.append(f"data/link_health.json: {rid} has unknown status {e.get('status')!r}")
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(e.get("checked") or "")):
+                    err.append(f"data/link_health.json: {rid} entry has no YYYY-MM-DD checked date")
+                cf = e.get("consecutive_failures")
+                if cf is not None and (isinstance(cf, bool) or not isinstance(cf, int) or cf < 1):
+                    err.append(f"data/link_health.json: {rid} consecutive_failures must be a positive integer")
 # The generated layer must follow the same records: sitemap.xml and one md/<id>.md per robot.
 SITEMAP_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 def robot_ids_in_sitemap(path):
