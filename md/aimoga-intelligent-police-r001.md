@@ -26,7 +26,7 @@ Wheeled humanoid traffic-police robot ('ZhiJing R001'), deployed in Wuhu Jan 202
 
 ## Sources
 
-- Official page: [prnewswire.com](https://www.prnewswire.com/apac/news-releases/aimogas-intelligent-police-unit-r001-makes-official-debut-ushering-in-a-new-era-of-smart-traffic-management-302660635.html)
+- Official page: [prnewswire.com](https://www.prnewswire.com/apac/news-releases/aimogas-intelligent-police-unit-r001-makes-official-debut-ushering-in-a-new-era-of-smart-traffic-management-302660635.html) · [archived copy](https://web.archive.org/web/20261108025733/https://www.prnewswire.com/apac/news-releases/aimogas-intelligent-police-unit-r001-makes-official-debut-ushering-in-a-new-era-of-smart-traffic-management-302660635.html)
 - [aimoga-robot.com](https://www.aimoga-robot.com/global/en/newsDetails/n36zr8/)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -35,4 +35,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

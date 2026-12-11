@@ -94,7 +94,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [ANIGON FA-L robot platform page](https://anigon.ch/robot-platform)
+- [ANIGON FA-L robot platform page](https://anigon.ch/robot-platform) · [archived copy](https://web.archive.org/web/20261204180747/https://anigon.ch/robot-platform)
 - [Aimbo AG co-founder LinkedIn post, 2026-03-03](https://www.linkedin.com/posts/roland-wulz_aimboag-anigon-humanoidrobotics-activity-7434565450275160064-INDD)
 
 ## Notes
@@ -103,8 +103,8 @@ Maker site anigon.ch/robot-platform (checked 2026-11-22): 189 cm, 28 DoF (7 per 
 
 ## Sources
 
-- Official page: [anigon.ch](https://anigon.ch/)
-- [anigon.ch](https://anigon.ch/robot-platform)
+- Official page: [anigon.ch](https://anigon.ch/) · [archived copy](https://web.archive.org/web/20261204180411/https://anigon.ch/)
+- [anigon.ch](https://anigon.ch/robot-platform) · [archived copy](https://web.archive.org/web/20261204180747/https://anigon.ch/robot-platform)
 - [linkedin.com](https://www.linkedin.com/posts/roland-wulz_aimboag-anigon-humanoidrobotics-activity-7434565450275160064-INDD)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -114,4 +114,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

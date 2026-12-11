@@ -35,8 +35,8 @@ Mobile ALOHA-based bimanual teleoperation/data-collection platform: TRACER 2.0 d
 
 ## Sources
 
-- Official page: [global.agilex.ai](https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha)
-- [agilex.ai](https://www.agilex.ai/products/cobotmagic)
+- Official page: [global.agilex.ai](https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha) · [archived copy](https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha)
+- [agilex.ai](https://www.agilex.ai/products/cobotmagic) · [archived copy](https://web.archive.org/web/20261119141603/https://www.agilex.ai/products/cobotmagic)
 - [global.agilex.ai](https://global.agilex.ai/pages/blogs)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -45,4 +45,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

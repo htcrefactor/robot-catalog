@@ -30,7 +30,7 @@ Product page: over 5 h at 40 kg load, over 8 h at 20 kg, over 11 h unloaded, IP6
 
 ## Sources
 
-- Official page: [cvte.com](https://www.cvte.com/en/product/quadrupedrobot)
+- Official page: [cvte.com](https://www.cvte.com/en/product/quadrupedrobot) · [archived copy](https://web.archive.org/web/20261110172948/https://www.cvte.com/en/product/quadrupedrobot)
 - [cvte.com](https://www.cvte.com/news/detail/42fef550-8faf-11f1-9d72-1fb0411954d4)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -39,4 +39,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

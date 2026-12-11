@@ -160,15 +160,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [TRACER 2.0 User Manual V1.0.0 (2025-03)](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/TRACER_2.0_User_Manual_AgileX.pdf?v=1792611905)
-- [TRACER 2.0 product page (AgileX global)](https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot)
+- [TRACER 2.0 product page (AgileX global)](https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot) · [archived copy](https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot)
 
 ## Sources
 
-- Official page: [global.agilex.ai](https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot)
-- [github.com](https://github.com/agilexrobotics/ugv_sdk)
+- Official page: [global.agilex.ai](https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot) · [archived copy](https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot)
+- [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/tracer_ros2)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

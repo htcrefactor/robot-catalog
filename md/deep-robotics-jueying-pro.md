@@ -37,7 +37,7 @@ Figures are from DEEP Robotics' own Jueying Pro product page, read through the I
 
 ## Sources
 
-- Official page: [web.archive.org](https://web.archive.org/web/20210623084540/http://www.deeprobotics.cn/en/products_jy_303.html)
+- Official page: [web.archive.org](https://web.archive.org/web/20210623084540/http://www.deeprobotics.cn/en/products_jy_303.html) · [archived copy](https://web.archive.org/web/20210623084540/https://web.archive.org/web/20210623084540/http://www.deeprobotics.cn/en/products_jy_303.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +45,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

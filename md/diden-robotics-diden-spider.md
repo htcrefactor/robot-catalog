@@ -105,10 +105,10 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 - [ROBOTWORLD 2026 exhibitor page – DIDEN ROBOTICS (product sheet)](https://robotworld.or.kr/visitors/pop_list_of_exhibitors.php?idx=1431)
 - [Diden Robotics blog – Physical AI Walks the Wall (Spider 30, Apr 2026)](https://www.didenrobotics.com/en/resources-all/nvidia-gtc-2026-spider-30)
-- [Diden Robotics – Products](https://www.didenrobotics.com/en/products)
+- [Diden Robotics – Products](https://www.didenrobotics.com/en/products) · [archived copy](https://web.archive.org/web/20261008121659/https://www.didenrobotics.com/en/products)
 - [eWeek – Spider 30 (2026-10-01)](https://www.eweek.com/news/news-diden-spider-30-magnetic-robot-shipyards-south-korea-apac/)
 - [Financial News – 2026 RoboWorld (2026-11-04)](https://en.fnnews.com/news/202611041829341672)
-- [Hankyoreh – 2026 로보월드 (2026-11-04)](https://www.hani.co.kr/arti/economy/marketing/1285758.html)
+- [Hankyoreh – 2026 로보월드 (2026-11-04)](https://www.hani.co.kr/arti/economy/marketing/1285758.html) · [archived copy](https://web.archive.org/web/20261109084341/https://www.hani.co.kr/arti/economy/marketing/1285758.html)
 
 ## Notes
 
@@ -116,13 +116,13 @@ Maker sources (products page and the GTC 2026 article) state a 30 kg payload and
 
 ## Sources
 
-- Official page: [didenrobotics.com](https://www.didenrobotics.com/en/products)
+- Official page: [didenrobotics.com](https://www.didenrobotics.com/en/products) · [archived copy](https://web.archive.org/web/20261008121659/https://www.didenrobotics.com/en/products)
 - [didenrobotics.com](https://www.didenrobotics.com/en/resources-all/nvidia-gtc-2026-spider-30)
 - [robotworld.or.kr](https://robotworld.or.kr/visitors/pop_list_of_exhibitors.php?idx=1431)
 - [eweek.com](https://www.eweek.com/news/news-diden-spider-30-magnetic-robot-shipyards-south-korea-apac/)
 - [en.fnnews.com](https://en.fnnews.com/news/202611041829341672)
-- [didenrobotics.com](https://www.didenrobotics.com/)
+- [didenrobotics.com](https://www.didenrobotics.com/) · [archived copy](https://web.archive.org/web/20261016123925/https://www.didenrobotics.com/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

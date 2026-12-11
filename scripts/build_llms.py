@@ -50,6 +50,32 @@ def load():
     return data, specs
 
 
+def load_archive():
+    """data/archive.json (issue #167) as robot id -> {source URL: archive entry}. Only URLs that
+    carry a Wayback snapshot are returned, so a missing key means no archived copy."""
+    path = os.path.join(ROOT, "data", "archive.json")
+    if not os.path.exists(path):
+        return {}
+    data = json.load(open(path, encoding="utf-8"))
+    out = {}
+    for rid, entry in data.items():
+        if rid == "_meta" or not isinstance(entry, dict):
+            continue
+        m = {}
+        for kind in ("sources", "documents"):
+            for e in entry.get(kind) or []:
+                if isinstance(e, dict) and e.get("url") and e.get("archive_url"):
+                    m[e["url"]] = e
+        out[rid] = m
+    return out
+
+
+def archived(url, archive):
+    """The small \"archived copy\" link printed beside a source or document (issue #167)."""
+    e = (archive or {}).get(url)
+    return " · [archived copy](%s)" % e["archive_url"] if e else ""
+
+
 def host(url):
     try:
         return urlparse(url).netloc.replace("www.", "") or url
@@ -163,7 +189,7 @@ def spec_table(spec):
     return out
 
 
-def robot_md(r, meta, spec):
+def robot_md(r, meta, spec, archive=None):
     out = []
     a = out.append
     a("# %s %s" % (r["manufacturer"], r["name"]))
@@ -219,7 +245,7 @@ def robot_md(r, meta, spec):
             a("")
             for d in docs:
                 if d.get("url"):
-                    a("- %s" % link(d["url"], d.get("title") or d["url"]))
+                    a("- %s%s" % (link(d["url"], d.get("title") or d["url"]), archived(d["url"], archive)))
             a("")
     else:
         a("## Full spec sheet")
@@ -251,11 +277,11 @@ def robot_md(r, meta, spec):
     official = r.get("official_url")
     listed = []
     if official:
-        a("- Official page: %s" % link(official))
+        a("- Official page: %s%s" % (link(official), archived(official, archive)))
         listed.append(official)
     for url in r.get("sources") or []:
         if url not in listed:
-            a("- %s" % link(url))
+            a("- %s%s" % (link(url), archived(url, archive)))
             listed.append(url)
     if not listed:
         a("- No source URL recorded for this robot yet.")
@@ -424,6 +450,7 @@ def write(path, text):
 
 def main():
     data, specs = load()
+    archive = load_archive()
     meta = {"updated": data["meta"].get("updated")}
     robots = data["robots"]
 
@@ -432,7 +459,7 @@ def main():
     written = set()
     for r in robots:
         path = os.path.join(md_dir, r["id"] + ".md")
-        write(path, robot_md(r, meta, specs.get(r["id"])))
+        write(path, robot_md(r, meta, specs.get(r["id"]), archive.get(r["id"])))
         written.add(r["id"] + ".md")
     # Drop Markdown for robots that no longer exist.
     removed = 0

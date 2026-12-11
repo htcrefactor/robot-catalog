@@ -85,11 +85,11 @@ Maker product page (deeprobotics.cn/en/products/detail/5.html): standing size ap
 
 ## Sources
 
-- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/products/detail/5.html)
-- [deep-website.oss-cn-hangzhou.aliyuncs.com](https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E8%8B%B1%E6%96%87.pdf)
+- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/products/detail/5.html) · [archived copy](https://web.archive.org/web/20261210082935/https://www.deeprobotics.cn/en/products/detail/5.html)
+- [deep-website.oss-cn-hangzhou.aliyuncs.com](https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E8%8B%B1%E6%96%87.pdf) · [archived copy](https://web.archive.org/web/20260709225349/https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E8%8B%B1%E6%96%87.pdf)
 - [deeprobotics.us](https://www.deeprobotics.us/products/dr02/)
-- [deeprobotics.cn](https://www.deeprobotics.cn/index.php/products/detail/5.html)
-- [deep-website.oss-cn-hangzhou.aliyuncs.com](https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E4%B8%AD%E6%96%87.pdf)
+- [deeprobotics.cn](https://www.deeprobotics.cn/index.php/products/detail/5.html) · [archived copy](https://web.archive.org/web/20261113224345/https://www.deeprobotics.cn/index.php/products/detail/5.html)
+- [deep-website.oss-cn-hangzhou.aliyuncs.com](https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E4%B8%AD%E6%96%87.pdf) · [archived copy](https://web.archive.org/web/20260422091220/https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E4%B8%AD%E6%96%87.pdf)
 - [humanoidstore.co](https://humanoidstore.co/robots/deep-robotics-dr02)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/urdf/standard/DR02-std.urdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/mjcf/standard/DR02_std.xml)
@@ -97,4 +97,4 @@ Maker product page (deeprobotics.cn/en/products/detail/5.html): standing size ap
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

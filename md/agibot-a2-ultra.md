@@ -152,7 +152,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [AgiBot A2 Ultra product page – Product Specifications](https://www.agibot.com/products/A2_Ultra)
+- [AgiBot A2 Ultra product page – Product Specifications](https://www.agibot.com/products/A2_Ultra) · [archived copy](https://web.archive.org/web/20261208090018/https://www.agibot.com/products/A2_Ultra)
 
 ## Notes
 
@@ -160,8 +160,8 @@ Checked 2026-11-22 against agibot.com/products/A2_Ultra: 169 cm, ~69 kg, 40 DoF,
 
 ## Sources
 
-- Official page: [agibot.com](https://www.agibot.com/products/A2_Ultra)
+- Official page: [agibot.com](https://www.agibot.com/products/A2_Ultra) · [archived copy](https://web.archive.org/web/20261208090018/https://www.agibot.com/products/A2_Ultra)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

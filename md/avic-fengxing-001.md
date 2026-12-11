@@ -31,7 +31,7 @@ Issue #1 (2026-11-24): figures from AVIC FACRI's own release (source line 航空
 
 ## Sources
 
-- [thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34327587)
+- [thepaper.cn](https://www.thepaper.cn/newsDetail_forward_34327587) · [archived copy](https://web.archive.org/web/20261211231443/https://www.thepaper.cn/newsDetail_forward_34327587)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -40,4 +40,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

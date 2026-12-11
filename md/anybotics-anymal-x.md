@@ -174,7 +174,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [ANYmal X brochure & technical specifications (V1, 10/2026, preliminary)](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
-- [ANYbotics ANYmal X product page (incl. FAQ)](https://www.anybotics.com/robotics/anymal-x/)
+- [ANYbotics ANYmal X product page (incl. FAQ)](https://www.anybotics.com/robotics/anymal-x/) · [archived copy](https://web.archive.org/web/20261112043743/https://www.anybotics.com/robotics/anymal-x/)
 
 ## Notes
 
@@ -182,8 +182,8 @@ Maker page: ATEX-certified for Zones 1 and 2 (IIB, T4, category 2G) with IECEx t
 
 ## Sources
 
-- Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal-x/)
+- Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal-x/) · [archived copy](https://web.archive.org/web/20261112043743/https://www.anybotics.com/robotics/anymal-x/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

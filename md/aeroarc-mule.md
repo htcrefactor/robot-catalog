@@ -29,8 +29,8 @@ Official name ARCV MULE (Multi-Utility Legged Equipment); 100 units delivered to
 
 ## Sources
 
-- Official page: [aeroarc.in](https://aeroarc.in/products/)
-- [aeroarc.in](https://aeroarc.in/company)
+- Official page: [aeroarc.in](https://aeroarc.in/products/) · [archived copy](https://web.archive.org/web/20260721045805/https://aeroarc.in/products/)
+- [aeroarc.in](https://aeroarc.in/company) · [archived copy](https://web.archive.org/web/20260517123107/https://aeroarc.in/company)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -38,4 +38,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

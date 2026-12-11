@@ -28,7 +28,7 @@ Chery's AiMOGA brand; sold as Argos (X1), >1,000 units delivered. Official site 
 ## Sources
 
 - Official page: [aimoga-robot.com](https://www.aimoga-robot.com/global/en/argos/)
-- [omodajaecoo.nl](https://www.omodajaecoo.nl/en/news/2026-5-8-omoda-jaecoo-breidt-verder-uit,-c-,-nieuwe-omoda-4-komt-begin-2027-naar-nederland)
+- [omodajaecoo.nl](https://www.omodajaecoo.nl/en/news/2026-5-8-omoda-jaecoo-breidt-verder-uit,-c-,-nieuwe-omoda-4-komt-begin-2027-naar-nederland) · [archived copy](https://web.archive.org/web/20261211230237/https://www.omodajaecoo.nl/en/news/2026-5-8-omoda-jaecoo-breidt-verder-uit,-c-,-nieuwe-omoda-4-komt-begin-2027-naar-nederland)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -36,4 +36,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

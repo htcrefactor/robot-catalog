@@ -28,9 +28,9 @@ DEEP Robotics' STAR Market prospectus (Sept 2026) confirms Jueying X20 launched 
 
 ## Sources
 
-- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/)
-- [static.sse.com.cn](https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf)
-- [deeprobotics.cn](https://www.deeprobotics.cn/en/index/product.html)
+- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/) · [archived copy](https://web.archive.org/web/20261129110751/https://www.deeprobotics.cn/en/)
+- [static.sse.com.cn](https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf) · [archived copy](https://web.archive.org/web/20261104134346/https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf)
+- [deeprobotics.cn](https://www.deeprobotics.cn/en/index/product.html) · [archived copy](https://web.archive.org/web/20260910235115/https://www.deeprobotics.cn/en/index/product.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -41,4 +41,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

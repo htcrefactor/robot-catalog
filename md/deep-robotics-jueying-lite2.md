@@ -36,8 +36,8 @@ Maker spec sheet (Jueying Lite2 PDF on deeprobotics.cn's CDN): Explorer and Prof
 
 ## Sources
 
-- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/)
-- [deep-website.oss-cn-hangzhou.aliyuncs.com](https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Lite2.pdf)
+- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/) · [archived copy](https://web.archive.org/web/20261209223737/https://www.deeprobotics.cn/)
+- [deep-website.oss-cn-hangzhou.aliyuncs.com](https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Lite2.pdf) · [archived copy](https://web.archive.org/web/20260709225349/https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Lite2.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +45,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

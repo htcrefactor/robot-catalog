@@ -35,8 +35,8 @@ Maker product page (eir.com.cn/aiq, read 2026-11-17): 1.43 m, 38 kg, 32 DoF excl
 
 ## Sources
 
-- Official page: [eir.com.cn](https://www.eir.com.cn/aiq)
-- [cbgc.scol.com.cn](https://cbgc.scol.com.cn/news/7869112)
+- Official page: [eir.com.cn](https://www.eir.com.cn/aiq) · [archived copy](https://web.archive.org/web/20261110162005/https://www.eir.com.cn/aiq)
+- [cbgc.scol.com.cn](https://cbgc.scol.com.cn/news/7869112) · [archived copy](https://web.archive.org/web/20260822170557/https://cbgc.scol.com.cn/news/7869112)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -44,4 +44,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

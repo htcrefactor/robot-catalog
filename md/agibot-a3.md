@@ -78,14 +78,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – AgiBot Expedition A3 (CC BY 4.0)](https://humanoidstore.co/robots/agibot-a3)
+- [HumanoidStore datasheet – AgiBot Expedition A3 (CC BY 4.0)](https://humanoidstore.co/robots/agibot-a3) · [archived copy](https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/agibot-a3)
 
 ## Sources
 
-- [agibot.com](https://www.agibot.com/products/A3)
-- [store.agibot.com](https://store.agibot.com/products/a3)
-- [open.agibot.com](https://open.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview)
+- [agibot.com](https://www.agibot.com/products/A3) · [archived copy](https://web.archive.org/web/20261207150714/https://www.agibot.com/products/A3)
+- [store.agibot.com](https://store.agibot.com/products/a3) · [archived copy](https://web.archive.org/web/20261110164012/https://store.agibot.com/products/a3)
+- [open.agibot.com](https://open.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview) · [archived copy](https://web.archive.org/web/20261110203437/https://open.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -167,15 +167,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Servi Plus product page (Bear Robotics)](https://www.bearrobotics.ai/servi-plus)
+- [Servi Plus product page (Bear Robotics)](https://www.bearrobotics.ai/servi-plus) · [archived copy](https://web.archive.org/web/20261118065400/https://www.bearrobotics.ai/servi-plus)
 - [Servi Plus User Manual Ver 2.0.0 (Bear Robotics)](https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf)
 - [Bear Robotics trifold brochure 2025](https://www.bearrobotics.ai/s/Bear_Trifold_Brochure_2025_Online.pdf)
 
 ## Sources
 
-- Official page: [bearrobotics.ai](https://www.bearrobotics.ai/servi-plus)
+- Official page: [bearrobotics.ai](https://www.bearrobotics.ai/servi-plus) · [archived copy](https://web.archive.org/web/20261118065400/https://www.bearrobotics.ai/servi-plus)
 - [bearrobotics.ai](https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

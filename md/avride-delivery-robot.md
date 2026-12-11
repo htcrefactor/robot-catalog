@@ -122,12 +122,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Avride Delivery Robot page](https://www.avride.ai/robot)
+- [Avride Delivery Robot page](https://www.avride.ai/robot) · [archived copy](https://web.archive.org/web/20261207020324/https://www.avride.ai/robot)
 
 ## Sources
 
-- Official page: [avride.ai](https://www.avride.ai/robot)
+- Official page: [avride.ai](https://www.avride.ai/robot) · [archived copy](https://web.archive.org/web/20261207020324/https://www.avride.ai/robot)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

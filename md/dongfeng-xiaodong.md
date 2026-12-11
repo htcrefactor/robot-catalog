@@ -27,7 +27,7 @@ Maker-side announcements only (Dongfeng's procurement/news portal carrying the �
 ## Sources
 
 - Official page: [etp.dfmc.com.cn](https://etp.dfmc.com.cn/xydt/002002/20260824/31848afc-4d5c-474f-94a0-960780ecc23f.html)
-- [nbd.com.cn](https://www.nbd.com.cn/articles/2026-09-14/4581099.html)
+- [nbd.com.cn](https://www.nbd.com.cn/articles/2026-09-14/4581099.html) · [archived copy](https://web.archive.org/web/20260916092831/https://www.nbd.com.cn/articles/2026-09-14/4581099.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -35,4 +35,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

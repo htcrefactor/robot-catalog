@@ -35,7 +35,7 @@ Legacy official product page still online. First-gen AgiBot humanoid (Aug 2023),
 ## Sources
 
 - Official page: [agibot.com](https://www.agibot.com/product/a1)
-- [agibot.com.cn](https://www.agibot.com.cn/products/A1)
+- [agibot.com.cn](https://www.agibot.com.cn/products/A1) · [archived copy](https://web.archive.org/web/20260416143815/https://www.agibot.com.cn/products/A1)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +45,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

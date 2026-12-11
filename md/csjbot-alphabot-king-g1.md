@@ -27,7 +27,7 @@ Official English page names it 'Alphabot G1' (Chinese: 金刚G1); it is a wheele
 
 ## Sources
 
-- Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail2/g1.html)
+- Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail2/g1.html) · [archived copy](https://web.archive.org/web/20261123074150/https://www.alpharobotics.ai/product-detail2/g1.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -36,4 +36,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

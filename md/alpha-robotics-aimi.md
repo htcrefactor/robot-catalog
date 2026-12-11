@@ -33,7 +33,7 @@ Aimi = 艾米 'Amy' large-screen reception robot (21.5 in screen) by Suzhou Pang
 ## Sources
 
 - Official page: [cn.alpharobotics.ai](https://cn.alpharobotics.ai/product-detail1/amy-ai-service-robot.html)
-- [alpha-robot.com.cn](https://alpha-robot.com.cn/product/1.html)
+- [alpha-robot.com.cn](https://alpha-robot.com.cn/product/1.html) · [archived copy](https://web.archive.org/web/20260813180131/https://alpha-robot.com.cn/product/1.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -41,4 +41,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

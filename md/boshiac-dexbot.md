@@ -24,8 +24,8 @@ No maker source found. BOSHIAC is Harbin Boshi Automation (boshi.cn, SZ 002698);
 
 ## Sources
 
-- [boshi.cn](https://www.boshi.cn/)
-- [humanoid.guide](https://humanoid.guide/product/dexbot/)
+- [boshi.cn](https://www.boshi.cn/) · [archived copy](https://web.archive.org/web/20260817194919/https://www.boshi.cn/)
+- [humanoid.guide](https://humanoid.guide/product/dexbot/) · [archived copy](https://web.archive.org/web/20261205213738/https://humanoid.guide/product/dexbot/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -33,4 +33,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

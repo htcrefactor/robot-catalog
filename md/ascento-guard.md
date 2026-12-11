@@ -113,10 +113,10 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Ascento homepage (Ascento Guard)](https://www.ascento.ai/)
+- [Ascento homepage (Ascento Guard)](https://www.ascento.ai/) · [archived copy](https://web.archive.org/web/20261106023652/https://www.ascento.ai/)
 - [Ascento Guard one-pager (Ascento, Jun 2026, hosted by AAAE)](https://aaae.org/hubfs/20260603_Onepager_Ascento%20Guard.pdf?hsLang=en)
-- [The Robot Report – Ascento Guard launch specs (Sep 2023)](https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/)
-- [The Robot Report – Ascento Guard 2.0 (Nov 2024)](https://www.therobotreport.com/ascento-guard-2-0-ready-security-duty-large-facilities/)
+- [The Robot Report – Ascento Guard launch specs (Sep 2023)](https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/) · [archived copy](https://web.archive.org/web/20260606122952/https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/)
+- [The Robot Report – Ascento Guard 2.0 (Nov 2024)](https://www.therobotreport.com/ascento-guard-2-0-ready-security-duty-large-facilities/) · [archived copy](https://web.archive.org/web/20261112043753/https://www.therobotreport.com/ascento-guard-2-0-ready-security-duty-large-facilities/)
 
 ## Notes
 
@@ -124,9 +124,9 @@ Ascento's own site (checked 2026-11-17) states 8 h battery life with fast chargi
 
 ## Sources
 
-- Official page: [ascento.ai](https://www.ascento.ai/)
-- [therobotreport.com](https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/)
+- Official page: [ascento.ai](https://www.ascento.ai/) · [archived copy](https://web.archive.org/web/20261106023652/https://www.ascento.ai/)
+- [therobotreport.com](https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/) · [archived copy](https://web.archive.org/web/20260606122952/https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -147,8 +147,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [EngineAI PM01 product page – detailed specifications (2026 Education / Navigation Editions)](https://en.engineai.com.cn/product-pm01.html)
-- [HumanoidStore datasheet – EngineAI PM01 (CC BY 4.0)](https://humanoidstore.co/robots/engineai-pm01)
+- [EngineAI PM01 product page – detailed specifications (2026 Education / Navigation Editions)](https://en.engineai.com.cn/product-pm01.html) · [archived copy](https://web.archive.org/web/20261207202617/https://en.engineai.com.cn/product-pm01.html)
+- [HumanoidStore datasheet – EngineAI PM01 (CC BY 4.0)](https://humanoidstore.co/robots/engineai-pm01) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/engineai-pm01)
 
 ## Notes
 
@@ -156,10 +156,10 @@ Maker product page (engineai.com.cn/product-pm01.html, Chinese page carries the 
 
 ## Sources
 
-- Official page: [engineai.com.cn](https://www.engineai.com.cn/product-pm01.html)
-- [en.engineai.com.cn](https://en.engineai.com.cn/product-pm01.html)
-- [humanoidstore.co](https://humanoidstore.co/robots/engineai-pm01)
+- Official page: [engineai.com.cn](https://www.engineai.com.cn/product-pm01.html) · [archived copy](https://web.archive.org/web/20261210082933/https://www.engineai.com.cn/product-pm01.html)
+- [en.engineai.com.cn](https://en.engineai.com.cn/product-pm01.html) · [archived copy](https://web.archive.org/web/20261207202617/https://en.engineai.com.cn/product-pm01.html)
+- [humanoidstore.co](https://humanoidstore.co/robots/engineai-pm01) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/engineai-pm01)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

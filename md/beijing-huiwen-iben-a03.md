@@ -39,7 +39,7 @@ Issue #1 (2026-11-24): 79 kg, 54 x 54 x 155 cm (W x D x H), 10 DoF (5 per arm, w
 ## Sources
 
 - Official page: [en.ibenrobot.com](https://en.ibenrobot.com/lists/238.html)
-- [ibenrobot.com](https://www.ibenrobot.com/lists/238.html)
+- [ibenrobot.com](https://www.ibenrobot.com/lists/238.html) · [archived copy](https://web.archive.org/web/20261105123812/https://www.ibenrobot.com/lists/238.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -47,4 +47,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

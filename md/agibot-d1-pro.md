@@ -37,8 +37,8 @@ D1 Pro and D1 Edu are two SKUs on one official page: Pro $3,200 (no SDK), Edu $6
 
 ## Sources
 
-- Official page: [store.agibot.com](https://store.agibot.com/products/d1-pro)
-- [store.agibot.com](https://store.agibot.com/products/d1-edu)
+- Official page: [store.agibot.com](https://store.agibot.com/products/d1-pro) · [archived copy](https://web.archive.org/web/20261110182317/https://store.agibot.com/products/d1-pro)
+- [store.agibot.com](https://store.agibot.com/products/d1-edu) · [archived copy](https://web.archive.org/web/20261013132932/https://store.agibot.com/products/d1-edu)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -54,4 +54,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -37,8 +37,8 @@ First prototype of the igus Humanoid Open Platform (2012), built with Robotis su
 
 ## Sources
 
-- Official page: [ais.uni-bonn.de](https://www.ais.uni-bonn.de/nimbro/OP/NimbRo-OP.html)
-- [ais.uni-bonn.de](https://www.ais.uni-bonn.de/papers/HSR12_NimbRo-OP.pdf)
+- Official page: [ais.uni-bonn.de](https://www.ais.uni-bonn.de/nimbro/OP/NimbRo-OP.html) · [archived copy](https://web.archive.org/web/20190803201733/https://www.ais.uni-bonn.de/nimbro/OP/NimbRo-OP.html)
+- [ais.uni-bonn.de](https://www.ais.uni-bonn.de/papers/HSR12_NimbRo-OP.pdf) · [archived copy](https://web.archive.org/web/20261017024018/https://www.ais.uni-bonn.de/papers/HSR12_NimbRo-OP.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -46,4 +46,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

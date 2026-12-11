@@ -29,7 +29,7 @@ Zippy is a family of robotic sorters (Zippy 6/10/30/40 + Zippy X; Addverb blog a
 
 ## Sources
 
-- Official page: [addverb.com](https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/)
+- Official page: [addverb.com](https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/) · [archived copy](https://web.archive.org/web/20260922203045/https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -37,4 +37,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -159,10 +159,10 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [Direct Drive Tech DIABLO product page (spec table)](https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306)
-- [Direct Drive Tech shop – DIABLO product page](https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot)
+- [Direct Drive Tech shop – DIABLO product page](https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot) · [archived copy](https://web.archive.org/web/20261203140347/https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot)
 - [Direct Drive Tech blog – Inside Diablo (Aug 2026)](https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform)
 - [Weston Robot (distributor) DIABLO user guide specs](https://westonrobot.github.io/docs-legacy/robot_user_guide/directdrive/diablo.html)
-- [Direct Drive Tech DIABLO product page (older EN site)](https://en.directdrive.com/product_diablo)
+- [Direct Drive Tech DIABLO product page (older EN site)](https://en.directdrive.com/product_diablo) · [archived copy](https://web.archive.org/web/20260606123631/https://en.directdrive.com/product_diablo)
 
 ## Notes
 
@@ -174,4 +174,4 @@ Direct Drive Technology Diablo product page (checked 2026-11-17): standing 540 x
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

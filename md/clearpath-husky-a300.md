@@ -261,18 +261,18 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [Husky A300 Data Sheet (Oct 2024)](https://storage.pardot.com/92812/1728925412aC5a34ww/Husky_A300_DataSheet_Oct24.pdf)
-- [Husky A300 User Manual (Clearpath docs, updated Jul 2026)](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky)
-- [Husky A300 product page](https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/)
-- [Husky Spec Comparison A300 vs A200](https://clearpathrobotics.com/husky-spec-comparison/)
+- [Husky A300 User Manual (Clearpath docs, updated Jul 2026)](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky) · [archived copy](https://web.archive.org/web/20260811112114/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky)
+- [Husky A300 product page](https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/) · [archived copy](https://web.archive.org/web/20261121120551/https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/)
+- [Husky Spec Comparison A300 vs A200](https://clearpathrobotics.com/husky-spec-comparison/) · [archived copy](https://web.archive.org/web/20261119151242/https://clearpathrobotics.com/husky-spec-comparison/)
 
 ## Sources
 
-- Official page: [clearpathrobotics.com](https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/)
+- Official page: [clearpathrobotics.com](https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/) · [archived copy](https://web.archive.org/web/20261121120551/https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/)
 - [storage.pardot.com](https://storage.pardot.com/92812/1728925412aC5a34ww/Husky_A300_DataSheet_Oct24.pdf)
-- [clearpathrobotics.com](https://clearpathrobotics.com/husky-spec-comparison/)
-- [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky)
+- [clearpathrobotics.com](https://clearpathrobotics.com/husky-spec-comparison/) · [archived copy](https://web.archive.org/web/20261119151242/https://clearpathrobotics.com/husky-spec-comparison/)
+- [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky) · [archived copy](https://web.archive.org/web/20260811112114/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky)
 - [github.com](https://github.com/clearpathrobotics/clearpath_robot)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

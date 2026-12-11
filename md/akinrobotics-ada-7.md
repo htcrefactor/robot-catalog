@@ -34,10 +34,10 @@ Wheeled social service robot (humanoid upper body on mobile base), CE-certified,
 
 ## Sources
 
-- Official page: [akinrobotics.com](https://www.akinrobotics.com/en/social-robot-ada-7)
+- Official page: [akinrobotics.com](https://www.akinrobotics.com/en/social-robot-ada-7) · [archived copy](https://web.archive.org/web/20261017111037/https://www.akinrobotics.com/en/social-robot-ada-7)
 - [akinrobotics.com](https://www.akinrobotics.com/en/a-journey-to-the-past)
 - [akinrobotics.com](https://www.akinrobotics.com/asset/pdf/akinrobotics-product-catalog-2026.pdf)
-- [akinrobotics.com](https://www.akinrobotics.com/asset/pdf/kilavuz/social-robot-ada-7-manual-user-guide.pdf)
+- [akinrobotics.com](https://www.akinrobotics.com/asset/pdf/kilavuz/social-robot-ada-7-manual-user-guide.pdf) · [archived copy](https://web.archive.org/web/20250214195641/https://www.akinrobotics.com/asset/pdf/kilavuz/social-robot-ada-7-manual-user-guide.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +45,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

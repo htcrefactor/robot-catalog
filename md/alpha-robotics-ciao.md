@@ -27,7 +27,7 @@ Ciao = 小乔 (Xiaoqiao) reception robot listed by Suzhou Pangolin/Alpha Robotic
 ## Sources
 
 - Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail2/ciao.html)
-- [alpha-robot.com.cn](https://alpha-robot.com.cn/product/1.html)
+- [alpha-robot.com.cn](https://alpha-robot.com.cn/product/1.html) · [archived copy](https://web.archive.org/web/20260813180131/https://alpha-robot.com.cn/product/1.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -35,4 +35,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

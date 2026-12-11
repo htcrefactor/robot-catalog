@@ -31,8 +31,8 @@ Official Elite Robots (艾利特) product page and launch news, 2026-05-25. batt
 
 ## Sources
 
-- Official page: [elibot.com](https://www.elibot.com/product/wheeled)
-- [elibot.com](https://www.elibot.com/about/news/centaur-g1-wheeled-humanoid-robot)
+- Official page: [elibot.com](https://www.elibot.com/product/wheeled) · [archived copy](https://web.archive.org/web/20261110165237/https://www.elibot.com/product/wheeled)
+- [elibot.com](https://www.elibot.com/about/news/centaur-g1-wheeled-humanoid-robot) · [archived copy](https://web.archive.org/web/20261113191306/https://www.elibot.com/about/news/centaur-g1-wheeled-humanoid-robot)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -41,4 +41,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

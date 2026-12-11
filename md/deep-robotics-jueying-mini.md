@@ -36,9 +36,9 @@ Values from DEEP Robotics' official Jueying Mini datasheet PDF (23 kg, 15 kg loa
 
 ## Sources
 
-- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/product2.html)
-- [deep-website.oss-cn-hangzhou.aliyuncs.com](https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Mini.pdf)
-- [deeprobotics.cn](https://www.deeprobotics.cn/products/index/2.html)
+- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/product2.html) · [archived copy](https://web.archive.org/web/20251212114734/https://www.deeprobotics.cn/en/index/product2.html)
+- [deep-website.oss-cn-hangzhou.aliyuncs.com](https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Mini.pdf) · [archived copy](https://web.archive.org/web/20260709225349/https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Mini.pdf)
+- [deeprobotics.cn](https://www.deeprobotics.cn/products/index/2.html) · [archived copy](https://web.archive.org/web/20261113190341/https://www.deeprobotics.cn/products/index/2.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -47,4 +47,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -80,9 +80,9 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [agile-robots.com](https://www.agile-robots.com/en/products/humanoid-robots/agile-one/)
-- [linkedin.com](https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj)
+- [agile-robots.com](https://www.agile-robots.com/en/products/humanoid-robots/agile-one/) · [archived copy](https://web.archive.org/web/20261210083053/https://www.agile-robots.com/en/products/humanoid-robots/agile-one/)
+- [linkedin.com](https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj) · [archived copy](https://web.archive.org/web/20260211095935/https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

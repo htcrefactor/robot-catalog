@@ -39,7 +39,7 @@ The full spec sheet for this robot is still being researched; the catalog core f
 
 ## Sources
 
-- Official page: [robotics.ff.com](http://robotics.ff.com/us/fx-aegis-mega/)
+- Official page: [robotics.ff.com](http://robotics.ff.com/us/fx-aegis-mega/) · [archived copy](https://web.archive.org/web/20261211004534/http://robotics.ff.com/us/fx-aegis-mega/)
 - [shop.ff.com](https://shop.ff.com/products/fx-aegis-mega)
 - [ff.com](https://www.ff.com/us/919-ff-eai-robotics/)
 
@@ -49,4 +49,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

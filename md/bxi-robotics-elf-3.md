@@ -42,9 +42,9 @@ Maker product page and its own spec article: 31 DoF excluding hands (6 per leg, 
 
 ## Sources
 
-- Official page: [bxirobotics.com](https://www.bxirobotics.com/robots/humanoid-robot)
-- [bxirobotics.com](https://www.bxirobotics.com/blog/elf3-humanoid-robot-specifications)
-- [wiki.bxirobotics.com](https://wiki.bxirobotics.com/)
+- Official page: [bxirobotics.com](https://www.bxirobotics.com/robots/humanoid-robot) · [archived copy](https://web.archive.org/web/20261103073157/https://www.bxirobotics.com/robots/humanoid-robot)
+- [bxirobotics.com](https://www.bxirobotics.com/blog/elf3-humanoid-robot-specifications) · [archived copy](https://web.archive.org/web/20261103073323/https://www.bxirobotics.com/blog/elf3-humanoid-robot-specifications)
+- [wiki.bxirobotics.com](https://wiki.bxirobotics.com/) · [archived copy](https://web.archive.org/web/20261103073323/https://wiki.bxirobotics.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -52,4 +52,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -34,8 +34,8 @@ Ailisi = 爱丽丝 'Alice' reception robot by Suzhou Pangolin Robot (CSJBot; int
 
 ## Sources
 
-- Official page: [alpha-robot.com.cn](https://www.alpha-robot.com.cn/productalsjj/3/detail/7.html)
-- [alpharobotics.ai](https://www.alpharobotics.ai/)
+- Official page: [alpha-robot.com.cn](https://www.alpha-robot.com.cn/productalsjj/3/detail/7.html) · [archived copy](https://web.archive.org/web/20260609121023/https://www.alpha-robot.com.cn/productalsjj/3/detail/7.html)
+- [alpharobotics.ai](https://www.alpharobotics.ai/) · [archived copy](https://web.archive.org/web/20261123032324/https://www.alpharobotics.ai/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -43,4 +43,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -34,7 +34,7 @@ Battery listed as 12.9Ah without voltage.
 
 ## Sources
 
-- Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail1/amy-delivery-robot.html)
+- Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail1/amy-delivery-robot.html) · [archived copy](https://web.archive.org/web/20261123071858/https://www.alpharobotics.ai/product-detail1/amy-delivery-robot.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +42,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

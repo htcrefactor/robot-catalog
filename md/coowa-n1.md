@@ -28,7 +28,7 @@ Maker page (cowarobot.com/business/humanoid, checked 2026-11-17): full adult-sca
 
 ## Sources
 
-- Official page: [cowarobot.com](https://cowarobot.com/business/humanoid)
+- Official page: [cowarobot.com](https://cowarobot.com/business/humanoid) · [archived copy](https://web.archive.org/web/20260616125719/https://cowarobot.com/business/humanoid)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -36,4 +36,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

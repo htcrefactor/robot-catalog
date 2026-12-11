@@ -3,7 +3,7 @@ import csv, json, glob, os, re, sys, datetime
 from urllib.parse import unquote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from catalog_data import CSV_COLUMNS, csv_row  # noqa: E402
+from catalog_data import CSV_COLUMNS, csv_row, archive_url_count  # noqa: E402
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CATS = {"AMR","AGV","Humanoid","Quadruped","Wheel-legged","Indoor delivery","Outdoor delivery","Mobile platform","Misc"}
@@ -209,6 +209,56 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
 robots_json = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))
 built = robots_json["robots"]
 if len(built) != len(ids): err.append(f"data/robots.json has {len(built)} robots but parts have {len(ids)}: run scripts/merge.py")
+# Source archive (issue #167): data/archive.json holds a Wayback Machine snapshot per source URL and
+# spec-sheet document, keyed by robot id. It is evidence beside the maker's link and never changes a
+# record, so validation checks only that it points at real records with https archive URLs.
+archive_path = os.path.join(root, "data", "archive.json")
+archive_counts = {}
+if not os.path.exists(archive_path):
+    err.append("data/archive.json is missing: run python3 scripts/archive_sources.py (it is committed)")
+else:
+    try: archive = json.load(open(archive_path, encoding="utf-8"))
+    except Exception as e: archive = {}; err.append(f"data/archive.json is not valid JSON ({e})")
+    if not isinstance(archive.get("_meta"), dict):
+        err.append("data/archive.json: no _meta block")
+    for rid, entry in archive.items():
+        if rid == "_meta": continue
+        if rid not in ids:
+            err.append(f"data/archive.json: unknown robot id {rid} — run python3 scripts/archive_sources.py")
+            continue
+        if not isinstance(entry, dict):
+            err.append(f"data/archive.json: {rid} must be an object with sources/documents"); continue
+        for k in set(entry) - {"sources", "documents"}:
+            err.append(f"data/archive.json: {rid} has unknown key {k}")
+        archive_counts[rid] = archive_url_count(entry)
+        for kind in ("sources", "documents"):
+            items = entry.get(kind)
+            if items is None: continue
+            if not isinstance(items, list): err.append(f"data/archive.json: {rid}.{kind} must be a list"); continue
+            seen = set()
+            for n, e in enumerate(items):
+                at = f"data/archive.json: {rid}.{kind}[{n}]"
+                if not isinstance(e, dict): err.append(f"{at} is not an object"); continue
+                if set(e) - {"url", "archive_url", "archived_at", "snapshot_status", "checked", "method"}:
+                    err.append(f"{at} has unknown keys {sorted(set(e) - {'url', 'archive_url', 'archived_at', 'snapshot_status', 'checked', 'method'})}")
+                u = e.get("url")
+                if not is_url(u):
+                    err.append(f"{at}: url must be an http(s) URL")
+                elif not u.startswith("https://"):
+                    warn.append(f"{at}: source URL is not https ({u})")
+                elif u in seen:
+                    err.append(f"{at}: duplicate url {u}")
+                else:
+                    seen.add(u)
+                a = e.get("archive_url")
+                if not (isinstance(a, str) and a.startswith("https://web.archive.org/web/")):
+                    err.append(f"{at}: archive_url must be an https Wayback URL (https://web.archive.org/web/…)")
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(e.get("archived_at") or "")):
+                    err.append(f"{at}: archived_at must be YYYY-MM-DD")
+                if e.get("checked") is not None and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(e.get("checked"))):
+                    err.append(f"{at}: checked must be YYYY-MM-DD")
+                if e.get("method") is not None and e.get("method") not in ("available", "saved", "cached"):
+                    err.append(f"{at}: method must be available, saved or cached")
 # data/robots.csv is generated from the same parts: it must be present and match them cell for cell.
 csv_path = os.path.join(root, "data/robots.csv")
 if not os.path.exists(csv_path):
@@ -216,7 +266,7 @@ if not os.path.exists(csv_path):
 else:
     with open(csv_path, encoding="utf-8", newline="") as fh:
         rows = list(csv.reader(fh))
-    expected = [[i] + csv_row(records[i])[1:] for i in sorted(records)]
+    expected = [[i] + csv_row(records[i], archive_counts.get(i, 0))[1:] for i in sorted(records)]
     if not rows:
         err.append("data/robots.csv is empty: run scripts/merge.py")
     elif rows[0] != CSV_COLUMNS:

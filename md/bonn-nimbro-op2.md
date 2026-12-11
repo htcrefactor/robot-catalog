@@ -38,10 +38,10 @@ Successor NimbRo-OP2X (2018) is a separate upgrade (Dynamixel-X, GPU). speed: 0.
 
 ## Sources
 
-- Official page: [ais.uni-bonn.de](https://www.ais.uni-bonn.de/nimbro/Humanoid/robots.html)
-- [ais.uni-bonn.de](https://www.ais.uni-bonn.de/nimbro/Humanoid/papers/Specs_NimbRo_AdultSize_2024.pdf)
-- [ais.uni-bonn.de](https://www.ais.uni-bonn.de/papers/Humanoids_2017_Ficht_NimbRo-OP2.pdf)
-- [github.com](https://github.com/NimbRo/nimbro-op2)
+- Official page: [ais.uni-bonn.de](https://www.ais.uni-bonn.de/nimbro/Humanoid/robots.html) · [archived copy](https://web.archive.org/web/20261201181816/https://www.ais.uni-bonn.de/nimbro/Humanoid/robots.html)
+- [ais.uni-bonn.de](https://www.ais.uni-bonn.de/nimbro/Humanoid/papers/Specs_NimbRo_AdultSize_2024.pdf) · [archived copy](https://web.archive.org/web/20260515073559/https://www.ais.uni-bonn.de/nimbro/Humanoid/papers/Specs_NimbRo_AdultSize_2024.pdf)
+- [ais.uni-bonn.de](https://www.ais.uni-bonn.de/papers/Humanoids_2017_Ficht_NimbRo-OP2.pdf) · [archived copy](https://web.archive.org/web/20250701040117/https://www.ais.uni-bonn.de/papers/Humanoids_2017_Ficht_NimbRo-OP2.pdf)
+- [github.com](https://github.com/NimbRo/nimbro-op2) · [archived copy](https://web.archive.org/web/20260617044058/https://github.com/NimbRo/nimbro-op2)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -49,4 +49,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

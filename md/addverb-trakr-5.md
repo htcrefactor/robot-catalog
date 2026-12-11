@@ -33,9 +33,9 @@ Agile Trakr variant. Battery 24 V 10 Ah (240 Wh). Standing height 280 mm (crouch
 
 ## Sources
 
-- Official page: [addverb.ai](https://addverb.ai/quadruped-robot-trakr)
-- [addverb.ai](https://addverb.ai/trakr)
-- [addverb.ai](https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped)
+- Official page: [addverb.ai](https://addverb.ai/quadruped-robot-trakr) · [archived copy](https://web.archive.org/web/20261211223228/https://addverb.ai/quadruped-robot-trakr)
+- [addverb.ai](https://addverb.ai/trakr) · [archived copy](https://web.archive.org/web/20260811150006/https://addverb.ai/trakr)
+- [addverb.ai](https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped) · [archived copy](https://web.archive.org/web/20260811144022/https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -43,4 +43,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

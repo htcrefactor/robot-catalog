@@ -25,8 +25,8 @@ Companion robot for aged care (Andromeda Robotics, Melbourne; also SF office). 2
 
 ## Sources
 
-- Official page: [andromedarobotics.ai](https://andromedarobotics.ai/product)
-- [andromedarobotics.ai](https://andromedarobotics.ai/post/genesis-abi-officially-launches-and-rolls-into-more-mecwacare-homes)
+- Official page: [andromedarobotics.ai](https://andromedarobotics.ai/product) · [archived copy](https://web.archive.org/web/20261110181809/https://andromedarobotics.ai/product)
+- [andromedarobotics.ai](https://andromedarobotics.ai/post/genesis-abi-officially-launches-and-rolls-into-more-mecwacare-homes) · [archived copy](https://web.archive.org/web/20261205224505/https://andromedarobotics.ai/post/genesis-abi-officially-launches-and-rolls-into-more-mecwacare-homes)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -35,4 +35,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

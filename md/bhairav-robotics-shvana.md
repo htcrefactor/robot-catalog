@@ -29,7 +29,7 @@ Maker specifications panel: speed ~2-5 m/s (recorded as the 5 m/s top of the ran
 
 ## Sources
 
-- Official page: [bhairavrobotics.com](https://www.bhairavrobotics.com/shvana-robot/)
+- Official page: [bhairavrobotics.com](https://www.bhairavrobotics.com/shvana-robot/) · [archived copy](https://web.archive.org/web/20260517171653/https://www.bhairavrobotics.com/shvana-robot/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -37,4 +37,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

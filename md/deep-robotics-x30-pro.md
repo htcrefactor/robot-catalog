@@ -184,10 +184,10 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 - [Jueying X30 Pro User Manual V2.0.5-0 (2025-11-29)](https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf)
 - [DEEP Robotics developer center – X30 hardware/electrical interfaces](https://developer.deeprobotics.cn/docs/x30/guide/hardware/interfaces/)
-- [DEEP Robotics developer center – X30 network configuration](https://developer.deeprobotics.cn/docs/x30/guide/software/network/)
+- [DEEP Robotics developer center – X30 network configuration](https://developer.deeprobotics.cn/docs/x30/guide/software/network/) · [archived copy](https://web.archive.org/web/20261114115804/https://developer.deeprobotics.cn/docs/x30/guide/software/network/)
 - [DEEP Robotics developer center – X30 LiDAR](https://developer.deeprobotics.cn/docs/x30/guide/hardware/lidar/)
-- [DEEP Robotics developer center – X30 communication architecture](https://developer.deeprobotics.cn/docs/x30/guide/communication/architecture/)
-- [DEEP Robotics X30 page (deeprobotics.us, official partner)](https://www.deeprobotics.us/products/x30/)
+- [DEEP Robotics developer center – X30 communication architecture](https://developer.deeprobotics.cn/docs/x30/guide/communication/architecture/) · [archived copy](https://web.archive.org/web/20261108100239/https://developer.deeprobotics.cn/docs/x30/guide/communication/architecture/)
+- [DEEP Robotics X30 page (deeprobotics.us, official partner)](https://www.deeprobotics.us/products/x30/) · [archived copy](https://web.archive.org/web/20260125034934/https://www.deeprobotics.us/products/x30/)
 
 ## Notes
 
@@ -195,12 +195,12 @@ Maker X30 page: X30 Pro is ~1000 x 470 x 715 mm and ~59 kg (X30: 695 mm, ~56 kg)
 
 ## Sources
 
-- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/product3.html)
+- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/product3.html) · [archived copy](https://web.archive.org/web/20261019115613/https://www.deeprobotics.cn/en/index/product3.html)
 - [cdn.robotshop.com](https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf)
-- [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf)
+- [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf) · [archived copy](https://web.archive.org/web/20261113074534/https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

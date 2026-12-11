@@ -34,7 +34,7 @@ Chinese name 任我行无人零售车 on alpha-robot.com.cn (苏州穿山甲机�
 
 ## Sources
 
-- Official page: [alpha-robot.com.cn](https://www.alpha-robot.com.cn/productrwx/139/detail/14.html)
+- Official page: [alpha-robot.com.cn](https://www.alpha-robot.com.cn/productrwx/139/detail/14.html) · [archived copy](https://web.archive.org/web/20260904173558/https://www.alpha-robot.com.cn/productrwx/139/detail/14.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +42,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

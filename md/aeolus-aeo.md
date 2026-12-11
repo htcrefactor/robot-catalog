@@ -66,8 +66,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [hannovermesse.de](https://www.hannovermesse.de/apollo/hannover_messe_2026/obs/Binary/A1509840/Aeobot%20Flyer.pdf)
+- [hannovermesse.de](https://www.hannovermesse.de/apollo/hannover_messe_2026/obs/Binary/A1509840/Aeobot%20Flyer.pdf) · [archived copy](https://web.archive.org/web/20261211230204/https://www.hannovermesse.de/apollo/hannover_messe_2026/obs/Binary/A1509840/Aeobot%20Flyer.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

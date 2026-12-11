@@ -63,7 +63,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [AeiROBOT ALICE 3 page](https://eng.arobot4all.com/ALICE3)
+- [AeiROBOT ALICE 3 page](https://eng.arobot4all.com/ALICE3) · [archived copy](https://web.archive.org/web/20260914015012/https://eng.arobot4all.com/ALICE3)
 
 ## Notes
 
@@ -71,8 +71,8 @@ Maker spec box: 144 cm / 27.5 kg; 27 DoF = leg 6x2, waist 1, arm 7x2, head 2; sa
 
 ## Sources
 
-- Official page: [eng.arobot4all.com](https://eng.arobot4all.com/ALICE3)
-- [arobot4all.com](https://www.arobot4all.com/)
+- Official page: [eng.arobot4all.com](https://eng.arobot4all.com/ALICE3) · [archived copy](https://web.archive.org/web/20260914015012/https://eng.arobot4all.com/ALICE3)
+- [arobot4all.com](https://www.arobot4all.com/) · [archived copy](https://web.archive.org/web/20261120113911/https://www.arobot4all.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -80,4 +80,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

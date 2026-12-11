@@ -204,9 +204,9 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Jueying Lite3-AI User Manual V1.0.3-0](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf)
-- [DEEP Robotics Lite3 brochure (EN, 2025)](https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf)
-- [DEEP Robotics Lite 3 page incl. FAQ (deeprobotics.us, official partner)](https://www.deeprobotics.us/products/lite-3/)
+- [Jueying Lite3-AI User Manual V1.0.3-0](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf) · [archived copy](https://web.archive.org/web/20251130083758/https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf)
+- [DEEP Robotics Lite3 brochure (EN, 2025)](https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf) · [archived copy](https://web.archive.org/web/20251130081043/https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf)
+- [DEEP Robotics Lite 3 page incl. FAQ (deeprobotics.us, official partner)](https://www.deeprobotics.us/products/lite-3/) · [archived copy](https://web.archive.org/web/20260125034645/https://www.deeprobotics.us/products/lite-3/)
 - [DEEP Robotics developer center – Lite3 joints](https://developer.deeprobotics.cn/docs/lite3/guide/hardware/joint/)
 - [DEEP Robotics developer center – Lite3 mechanics](https://developer.deeprobotics.cn/docs/lite3/guide/hardware/mechanics/)
 - [DEEP Robotics developer center – Lite3 compute](https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/)
@@ -219,16 +219,16 @@ Maker page: Basic 610 x 370 x 406 mm, 12 kg, 5 kg payload, 1.5-2 h operation (1.
 
 ## Sources
 
-- Official page: [deeprobotics.us](https://www.deeprobotics.us/products/lite-3/)
-- [github.com](https://github.com/DeepRoboticsLab/Lite3_MotionSDK)
-- [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf)
+- Official page: [deeprobotics.us](https://www.deeprobotics.us/products/lite-3/) · [archived copy](https://web.archive.org/web/20260125034645/https://www.deeprobotics.us/products/lite-3/)
+- [github.com](https://github.com/DeepRoboticsLab/Lite3_MotionSDK) · [archived copy](https://web.archive.org/web/20261112105233/https://github.com/DeepRoboticsLab/Lite3_MotionSDK)
+- [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf) · [archived copy](https://web.archive.org/web/20261113074222/https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/mjcf/Lite3.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/usd/Lite3.usd)
-- [github.com](https://github.com/DeepRoboticsLab/rl_training)
-- [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model)
-- [github.com](https://github.com/DeepRoboticsLab/Lite3_ROS)
+- [github.com](https://github.com/DeepRoboticsLab/rl_training) · [archived copy](https://web.archive.org/web/20261112104340/https://github.com/DeepRoboticsLab/rl_training)
+- [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model) · [archived copy](https://web.archive.org/web/20261113074432/https://github.com/DeepRoboticsLab/deep_robotics_model)
+- [github.com](https://github.com/DeepRoboticsLab/Lite3_ROS) · [archived copy](https://web.archive.org/web/20261114112029/https://github.com/DeepRoboticsLab/Lite3_ROS)
 - [developer.deeprobotics.cn](https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

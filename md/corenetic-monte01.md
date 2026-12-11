@@ -38,7 +38,7 @@ Maker spec slide linked from corenetic.ai/en/product (cdn.yuanluo.cloud/.../mont
 
 ## Sources
 
-- Official page: [corenetic.ai](https://www.corenetic.ai/en/product)
+- Official page: [corenetic.ai](https://www.corenetic.ai/en/product) · [archived copy](https://web.archive.org/web/20261110154113/https://www.corenetic.ai/en/product)
 - [cdn.yuanluo.cloud](https://cdn.yuanluo.cloud/corenetic_original/assets/webp/monte_01_params.webp)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -47,4 +47,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

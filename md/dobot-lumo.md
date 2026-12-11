@@ -37,9 +37,9 @@ Official brochure (Aug 2026): Standard and Max editions; 1240x560x244 mm (HxWxD;
 
 ## Sources
 
-- Official page: [dobot-robots.com](https://www.dobot-robots.com/insights/case-studies/1283.html)
+- Official page: [dobot-robots.com](https://www.dobot-robots.com/insights/case-studies/1283.html) · [archived copy](https://web.archive.org/web/20261110154743/https://www.dobot-robots.com/insights/case-studies/1283.html)
 - [dobot-cloud-1256299428.cos.ap-guangzhou.myqcloud.com](https://dobot-cloud-1256299428.cos.ap-guangzhou.myqcloud.com/pro/20260811/DOBOT%20LUMO%20Brochure-20260807-en.pdf)
-- [dobot-robots.com](https://www.dobot-robots.com/insights/news/dobot-unveils-three-new-products-at-its-2026-robotics-ecosystem-conference.html)
+- [dobot-robots.com](https://www.dobot-robots.com/insights/news/dobot-unveils-three-new-products-at-its-2026-robotics-ecosystem-conference.html) · [archived copy](https://web.archive.org/web/20261110170959/https://www.dobot-robots.com/insights/news/dobot-unveils-three-new-products-at-its-2026-robotics-ecosystem-conference.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -49,4 +49,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

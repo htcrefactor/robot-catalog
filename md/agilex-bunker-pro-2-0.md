@@ -165,15 +165,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [BUNKER PRO 2.0 User Manual V1.0.0 (2025-05)](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826)
-- [BUNKER PRO 2.0 product page (AgileX global)](https://global.agilex.ai/products/bunker-pro)
+- [BUNKER PRO 2.0 product page (AgileX global)](https://global.agilex.ai/products/bunker-pro) · [archived copy](https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/bunker-pro)
 
 ## Sources
 
-- Official page: [global.agilex.ai](https://global.agilex.ai/products/bunker-pro)
-- [github.com](https://github.com/agilexrobotics/ugv_sdk)
-- [github.com](https://github.com/agilexrobotics/bunker_ros2)
+- Official page: [global.agilex.ai](https://global.agilex.ai/products/bunker-pro) · [archived copy](https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/bunker-pro)
+- [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
+- [github.com](https://github.com/agilexrobotics/bunker_ros2) · [archived copy](https://web.archive.org/web/20261211222716/https://github.com/agilexrobotics/bunker_ros2)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

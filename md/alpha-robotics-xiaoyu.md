@@ -26,8 +26,8 @@ Xiaoyu = 小鱼 reception robot listed by Suzhou Pangolin/CSJBot (deployed in el
 
 ## Sources
 
-- Official page: [alpha-robot.com.cn](http://www.alpha-robot.com.cn/product/103.html)
-- [csjbot.com](https://www.csjbot.com/)
+- Official page: [alpha-robot.com.cn](http://www.alpha-robot.com.cn/product/103.html) · [archived copy](https://web.archive.org/web/20260813184106/http://www.alpha-robot.com.cn/product/103.html)
+- [csjbot.com](https://www.csjbot.com/) · [archived copy](https://web.archive.org/web/20240616100218/https://www.csjbot.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -35,4 +35,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

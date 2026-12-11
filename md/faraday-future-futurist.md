@@ -38,11 +38,11 @@ Robotics page is JS-rendered; values from FF shop, FF user manual and FF investo
 
 ## Sources
 
-- Official page: [robotics.ff.com](https://robotics.ff.com/us/futurist/)
-- [shop.ff.com](https://shop.ff.com/products/ff-all-new-futurist)
+- Official page: [robotics.ff.com](https://robotics.ff.com/us/futurist/) · [archived copy](https://web.archive.org/web/20261211004529/https://robotics.ff.com/us/futurist/)
+- [shop.ff.com](https://shop.ff.com/products/ff-all-new-futurist) · [archived copy](https://web.archive.org/web/20261001200907/https://shop.ff.com/products/ff-all-new-futurist)
 - [robotics-instruction-manual.ff.com](https://robotics-instruction-manual.ff.com/futurist/basic-description)
 - [investors.ff.com](https://investors.ff.com/news-releases/news-release-details/faraday-future-unveils-full-form-eai-robot-world-spanning-six)
-- [robotics.faradayfuturecn.com](https://robotics.faradayfuturecn.com/cn/ff-all-new-futurist/)
+- [robotics.faradayfuturecn.com](https://robotics.faradayfuturecn.com/cn/ff-all-new-futurist/) · [archived copy](https://web.archive.org/web/20261211004543/https://robotics.faradayfuturecn.com/cn/ff-all-new-futurist/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -53,4 +53,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

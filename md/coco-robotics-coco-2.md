@@ -96,13 +96,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Coco 2 product page (Coco Robotics)](https://www.cocodelivery.com/coco2)
-- [Coco Robotics launches next-gen autonomous robots (press release, 2026-02-26)](https://www.cocodelivery.com/blog/coco-robotics-launches-next-gen-autonomous-robots-for-urban-deliveries)
+- [Coco 2 product page (Coco Robotics)](https://www.cocodelivery.com/coco2) · [archived copy](https://web.archive.org/web/20261207093844/https://www.cocodelivery.com/coco2)
+- [Coco Robotics launches next-gen autonomous robots (press release, 2026-02-26)](https://www.cocodelivery.com/blog/coco-robotics-launches-next-gen-autonomous-robots-for-urban-deliveries) · [archived copy](https://web.archive.org/web/20261205191745/https://www.cocodelivery.com/blog/coco-robotics-launches-next-gen-autonomous-robots-for-urban-deliveries)
 
 ## Sources
 
-- Official page: [cocodelivery.com](https://www.cocodelivery.com/coco2)
+- Official page: [cocodelivery.com](https://www.cocodelivery.com/coco2) · [archived copy](https://web.archive.org/web/20261207093844/https://www.cocodelivery.com/coco2)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

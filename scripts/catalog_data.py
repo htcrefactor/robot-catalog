@@ -16,6 +16,7 @@ CSV_COLUMNS = [
     "compute_detail", "ros_support", "sensors",
     "price_usd", "price_note", "official_url", "summary",
     "sources", "verification", "last_verified", "data_source",
+    "archive_url_count",
 ]
 
 
@@ -31,6 +32,22 @@ def csv_cell(v):
     return str(v)
 
 
-def csv_row(record):
-    """One record as a CSV row, in CSV_COLUMNS order."""
-    return [csv_cell(record.get(k)) for k in CSV_COLUMNS]
+def archive_url_count(entry):
+    """How many archived copies one robot has in data/archive.json (issue #167). Counts only
+    entries that carry an archive_url, so a failed lookup never inflates the number."""
+    if not isinstance(entry, dict):
+        return 0
+    n = 0
+    for kind in ("sources", "documents"):
+        for item in entry.get(kind) or []:
+            if isinstance(item, dict) and item.get("archive_url"):
+                n += 1
+    return n
+
+
+def csv_row(record, archive_count=None):
+    """One record as a CSV row, in CSV_COLUMNS order. `archive_count` fills the last column, the
+    number of archived copies the record has in data/archive.json (0 when none or unknown)."""
+    row = [csv_cell(record.get(k)) for k in CSV_COLUMNS if k != "archive_url_count"]
+    row.append(csv_cell(archive_count or 0))
+    return row

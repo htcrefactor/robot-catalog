@@ -31,7 +31,7 @@ Scope review (#16, 2026-11-17): kept as an in-scope Wheel-legged - a wheel-foot 
 
 - [ex.chinadaily.com.cn](https://ex.chinadaily.com.cn/exchange/partners/82/rss/channel/cn/columns/sz8srm/stories/WS6a87e6bca3105d3d7a27c2fa.html)
 - [bjnews.com.cn](https://www.bjnews.com.cn/detail/1784446831129245.html)
-- [daxrobotics.cn](https://www.daxrobotics.cn/)
+- [daxrobotics.cn](https://www.daxrobotics.cn/) · [archived copy](https://web.archive.org/web/20261206132746/https://www.daxrobotics.cn/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -40,4 +40,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

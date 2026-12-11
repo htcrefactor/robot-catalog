@@ -32,8 +32,8 @@ The maker's legacy page describes BigDog without figures, so the numbers come fr
 
 ## Sources
 
-- Official page: [bostondynamics.com](https://bostondynamics.com/legacy/)
-- [skoge.folk.ntnu.no](https://skoge.folk.ntnu.no/prost/proceedings/ifac2008/data/papers/4278.pdf)
+- Official page: [bostondynamics.com](https://bostondynamics.com/legacy/) · [archived copy](https://web.archive.org/web/20260105071326/https://bostondynamics.com/legacy/)
+- [skoge.folk.ntnu.no](https://skoge.folk.ntnu.no/prost/proceedings/ifac2008/data/papers/4278.pdf) · [archived copy](https://web.archive.org/web/20261205123229/https://skoge.folk.ntnu.no/prost/proceedings/ifac2008/data/papers/4278.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -41,4 +41,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

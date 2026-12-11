@@ -36,8 +36,8 @@ Maker product page for the full-size biped (cyb-org.cn/index.php?id=6, checked 2
 
 ## Sources
 
-- Official page: [cyb-org.cn](https://www.cyb-org.cn/index.php?id=6)
-- [cyb-org.cn](https://www.cyb-org.cn/index.php?id=36)
+- Official page: [cyb-org.cn](https://www.cyb-org.cn/index.php?id=6) · [archived copy](https://web.archive.org/web/20261201181814/https://www.cyb-org.cn/index.php?id=6)
+- [cyb-org.cn](https://www.cyb-org.cn/index.php?id=36) · [archived copy](https://web.archive.org/web/20260904195857/https://www.cyb-org.cn/index.php?id=36)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -46,4 +46,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

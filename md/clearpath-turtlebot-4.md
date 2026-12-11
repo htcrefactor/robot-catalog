@@ -150,20 +150,20 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [TurtleBot 4 User Manual — Features / Hardware Specifications (v2.0.1)](https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html)
-- [TurtleBot 4 User Manual — Mechanical](https://turtlebot.github.io/turtlebot4-user-manual/mechanical/turtlebot4.html)
-- [TurtleBot 4 User Manual — Electrical: Create 3](https://turtlebot.github.io/turtlebot4-user-manual/electrical/create3.html)
-- [TurtleBot 4 User Manual — Electrical: Raspberry Pi 4B](https://turtlebot.github.io/turtlebot4-user-manual/electrical/rpi4.html)
-- [TurtleBot 4 User Manual — Power Budget](https://turtlebot.github.io/turtlebot4-user-manual/electrical/power_budget.html)
-- [iRobot Create 3 Hardware Overview](https://iroboteducation.github.io/create3_docs/hw/overview/)
+- [TurtleBot 4 User Manual — Features / Hardware Specifications (v2.0.1)](https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html) · [archived copy](https://web.archive.org/web/20261018050159/https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html)
+- [TurtleBot 4 User Manual — Mechanical](https://turtlebot.github.io/turtlebot4-user-manual/mechanical/turtlebot4.html) · [archived copy](https://web.archive.org/web/20260419011505/https://turtlebot.github.io/turtlebot4-user-manual/mechanical/turtlebot4.html)
+- [TurtleBot 4 User Manual — Electrical: Create 3](https://turtlebot.github.io/turtlebot4-user-manual/electrical/create3.html) · [archived copy](https://web.archive.org/web/20251206185803/https://turtlebot.github.io/turtlebot4-user-manual/electrical/create3.html)
+- [TurtleBot 4 User Manual — Electrical: Raspberry Pi 4B](https://turtlebot.github.io/turtlebot4-user-manual/electrical/rpi4.html) · [archived copy](https://web.archive.org/web/20251206183029/https://turtlebot.github.io/turtlebot4-user-manual/electrical/rpi4.html)
+- [TurtleBot 4 User Manual — Power Budget](https://turtlebot.github.io/turtlebot4-user-manual/electrical/power_budget.html) · [archived copy](https://web.archive.org/web/20260419022927/https://turtlebot.github.io/turtlebot4-user-manual/electrical/power_budget.html)
+- [iRobot Create 3 Hardware Overview](https://iroboteducation.github.io/create3_docs/hw/overview/) · [archived copy](https://web.archive.org/web/20261203213919/https://iroboteducation.github.io/create3_docs/hw/overview/)
 
 ## Sources
 
-- Official page: [turtlebot.github.io](https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html)
-- [github.com](https://github.com/turtlebot/turtlebot4)
+- Official page: [turtlebot.github.io](https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html) · [archived copy](https://web.archive.org/web/20261018050159/https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html)
+- [github.com](https://github.com/turtlebot/turtlebot4) · [archived copy](https://web.archive.org/web/20260328210723/https://github.com/turtlebot/turtlebot4)
 - [github.com](https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro)
-- [github.com](https://github.com/turtlebot/turtlebot4_simulator)
+- [github.com](https://github.com/turtlebot/turtlebot4_simulator) · [archived copy](https://web.archive.org/web/20260422200830/https://github.com/turtlebot/turtlebot4_simulator)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

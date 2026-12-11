@@ -33,7 +33,7 @@ Research robot at DLR Institute of Robotics and Mechatronics. Runtime stated as 
 
 ## Sources
 
-- Official page: [dlr.de](https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro)
+- Official page: [dlr.de](https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro) · [archived copy](https://web.archive.org/web/20261102140129/https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -43,4 +43,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*
