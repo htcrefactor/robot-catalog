@@ -85,7 +85,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – Dexmate Vega (CC BY 4.0)](https://humanoidstore.co/robots/dexmate-vega)
+- [HumanoidStore datasheet – Dexmate Vega (CC BY 4.0)](https://humanoidstore.co/robots/dexmate-vega) · [archived copy](https://web.archive.org/web/20261026204558/https://humanoidstore.co/robots/dexmate-vega)
 
 ## Notes
 
@@ -93,10 +93,10 @@ Maker product page and its own shop (shop.dexmate.ai): 'Vega 1 Pro' is a general
 
 ## Sources
 
-- Official page: [dexmate.com](https://www.dexmate.com/product/vega-1-pro)
-- [shop.dexmate.ai](https://shop.dexmate.ai/products/vega)
-- [humanoidstore.co](https://humanoidstore.co/robots/dexmate-vega)
+- Official page: [dexmate.com](https://www.dexmate.com/product/vega-1-pro) · [archived copy](https://web.archive.org/web/20261206150544/https://www.dexmate.com/product/vega-1-pro)
+- [shop.dexmate.ai](https://shop.dexmate.ai/products/vega) · [archived copy](https://web.archive.org/web/20260915113940/https://shop.dexmate.ai/products/vega)
+- [humanoidstore.co](https://humanoidstore.co/robots/dexmate-vega) · [archived copy](https://web.archive.org/web/20261026204558/https://humanoidstore.co/robots/dexmate-vega)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

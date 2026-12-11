@@ -120,9 +120,9 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – Booster Robotics T2 (CC BY 4.0)](https://humanoidstore.co/robots/booster-t2)
-- [Booster T2 product page](https://www.booster.tech/booster-t2/)
-- [Booster T2 manual: specifications](https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications)
+- [HumanoidStore datasheet – Booster Robotics T2 (CC BY 4.0)](https://humanoidstore.co/robots/booster-t2) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t2)
+- [Booster T2 product page](https://www.booster.tech/booster-t2/) · [archived copy](https://web.archive.org/web/20260914015012/https://www.booster.tech/booster-t2/)
+- [Booster T2 manual: specifications](https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications) · [archived copy](https://web.archive.org/web/20261013180722/https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications)
 
 ## Notes
 
@@ -130,10 +130,10 @@ Maker product page (booster.tech/booster-t2, Specifications tab): standing heigh
 
 ## Sources
 
-- Official page: [booster.tech](https://www.booster.tech/booster-t2/)
-- [docs.booster.tech](https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications)
-- [humanoidstore.co](https://humanoidstore.co/robots/booster-t2)
+- Official page: [booster.tech](https://www.booster.tech/booster-t2/) · [archived copy](https://web.archive.org/web/20260914015012/https://www.booster.tech/booster-t2/)
+- [docs.booster.tech](https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications) · [archived copy](https://web.archive.org/web/20261013180722/https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications)
+- [humanoidstore.co](https://humanoidstore.co/robots/booster-t2) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t2)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

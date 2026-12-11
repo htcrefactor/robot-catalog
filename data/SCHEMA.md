@@ -217,3 +217,43 @@ are measured from the merge date in `robots.json` so the file is reproducible.
 - `build_stale_queue.py` tags a record with a dead link `reason: dead_source` and lists the links
   in `dead_links`; freshness.html shows that as a badge.
 
+## Source archive (`data/archive.json`, issue #167)
+
+Source links rot: a maker moves or removes a datasheet page, and the spec value that page supported
+loses its evidence. `scripts/archive_sources.py` stores a Wayback Machine snapshot of every source
+URL and every document of a record's full spec sheet in this sidecar file, keyed by robot id:
+
+```json
+{
+  "_meta": {"generated": "2026-12-12", "tool": "scripts/archive_sources.py", "records": 200, "entries": 812},
+  "unitree-go2-pro": {
+    "sources": [
+      {"url": "https://www.unitree.com/go2",
+       "archive_url": "https://web.archive.org/web/20261208052050/https://www.unitree.com/go2",
+       "archived_at": "2026-12-08", "snapshot_status": "200",
+       "checked": "2026-12-12", "method": "available"}
+    ],
+    "documents": []
+  }
+}
+```
+
+- `sources` — the URLs the record publishes in `sources` (and `official_url`); `documents` — the URLs
+  in `data/specs/<id>.json` → `documents` (datasheets, manuals, PDFs). A URL with no snapshot is not
+  listed, so a missing entry means none was found, not that it is broken.
+- `url` — the URL as the record states it. `archive_url` — the snapshot, always
+  `https://web.archive.org/web/<timestamp>/<url>`. `archived_at` — the day the snapshot was taken; the
+  Wayback timestamp is UTC and is converted to the catalog's Korean date. `checked` — the day the
+  lookup ran. `snapshot_status` — the HTTP status the archive recorded. `method` — `available`
+  (a snapshot already existed), `saved` (this run asked Save Page Now for one) or `cached` (the same
+  URL was already archived for another record).
+- The script asks the availability API (`https://archive.org/wayback/available`) first and calls Save
+  Page Now (`https://web.archive.org/save/`) only for a URL with no snapshot, one request per second.
+  It is idempotent (a URL that already has an `archive_url` is skipped) and resumable (the file is
+  rewritten after every record), and a failed lookup never overwrites or removes an existing entry.
+- An archived copy is **evidence beside the maker's link, never a replacement**: no record, source
+  URL or spec value changes because of it. The maker's page stays the source and the archived copy is
+  labelled as such on the robot page, in `md/<id>.md` and in the CSV.
+- `scripts/validate.py` fails when a key is not a robot id, an `archive_url` is not an https Wayback
+  URL, or a date is not `YYYY-MM-DD`, and warns when a source `url` is not https. `data/robots.csv`
+  carries the count in its `archive_url_count` column.

@@ -96,14 +96,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Apptronik – Apollo 2 product page](https://apptronik.com/apollo/apollo-2)
-- [Welcome to Robot Park (Apptronik press release, 2026-06-30)](https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work)
+- [Apptronik – Apollo 2 product page](https://apptronik.com/apollo/apollo-2) · [archived copy](https://web.archive.org/web/20261208062603/https://apptronik.com/apollo/apollo-2)
+- [Welcome to Robot Park (Apptronik press release, 2026-06-30)](https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work) · [archived copy](https://web.archive.org/web/20261210070803/https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work)
 - [HumanoidStore datasheet – Apptronik Apollo (CC BY 4.0)](https://humanoidstore.co/robots/apptronik-apollo)
 
 ## Sources
 
-- Official page: [apptronik.com](https://apptronik.com/apollo/apollo-2)
+- Official page: [apptronik.com](https://apptronik.com/apollo/apollo-2) · [archived copy](https://web.archive.org/web/20261208062603/https://apptronik.com/apollo/apollo-2)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

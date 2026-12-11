@@ -32,8 +32,8 @@ The EPFL BioRob page describes the design without figures; the numbers are from 
 
 ## Sources
 
-- Official page: [epfl.ch](https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-active/oncilla/)
-- [frontiersin.org](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00067/full)
+- Official page: [epfl.ch](https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-active/oncilla/) · [archived copy](https://web.archive.org/web/20260803080110/https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-active/oncilla/)
+- [frontiersin.org](https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00067/full) · [archived copy](https://web.archive.org/web/20261012060634/https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00067/full)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -41,4 +41,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -444,9 +444,9 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [Spot Instructions for Use, Safety and Operations Manual, Version 5.1.5 (April 2026)](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf)
-- [Spot product page (Boston Dynamics)](https://bostondynamics.com/products/spot/)
-- [Spot specifications datasheet (updated 05/22/2024), linked from product page](https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf)
-- [Boston Dynamics Support Center: Spot Specifications](https://support.bostondynamics.com/s/article/spot-specifications)
+- [Spot product page (Boston Dynamics)](https://bostondynamics.com/products/spot/) · [archived copy](https://web.archive.org/web/20261208111104/https://bostondynamics.com/products/spot/)
+- [Spot specifications datasheet (updated 05/22/2024), linked from product page](https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf) · [archived copy](https://web.archive.org/web/20261026222047/https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf)
+- [Boston Dynamics Support Center: Spot Specifications](https://support.bostondynamics.com/s/article/spot-specifications) · [archived copy](https://web.archive.org/web/20261111031533/https://support.bostondynamics.com/s/article/spot-specifications)
 
 ## Notes
 
@@ -454,12 +454,12 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 
 ## Sources
 
-- Official page: [bostondynamics.com](https://bostondynamics.com/products/spot/)
-- [dev.bostondynamics.com](https://dev.bostondynamics.com/)
-- [github.com](https://github.com/boston-dynamics/spot-sdk)
-- [bostondynamics.com](https://bostondynamics.com/blog/expanding-our-reach-in-korea/)
+- Official page: [bostondynamics.com](https://bostondynamics.com/products/spot/) · [archived copy](https://web.archive.org/web/20261208111104/https://bostondynamics.com/products/spot/)
+- [dev.bostondynamics.com](https://dev.bostondynamics.com/) · [archived copy](https://web.archive.org/web/20261202074728/https://dev.bostondynamics.com/)
+- [github.com](https://github.com/boston-dynamics/spot-sdk) · [archived copy](https://web.archive.org/web/20261026223402/https://github.com/boston-dynamics/spot-sdk)
+- [bostondynamics.com](https://bostondynamics.com/blog/expanding-our-reach-in-korea/) · [archived copy](https://web.archive.org/web/20261027074040/https://bostondynamics.com/blog/expanding-our-reach-in-korea/)
 - [spot.clobot.co.kr](https://spot.clobot.co.kr/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

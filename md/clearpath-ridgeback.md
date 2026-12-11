@@ -169,16 +169,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [Ridgeback Data Sheet (May 2025)](https://storage.pardot.com/92812/1748526548LF9RMqfY/RIDGEBACK_DATA_SHEET_May2025.pdf)
-- [Ridgeback User Manual (Clearpath docs, updated May 2025)](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback)
-- [Ridgeback product page](https://clearpathrobotics.com/ridgeback-indoor-robot-platform/)
+- [Ridgeback User Manual (Clearpath docs, updated May 2025)](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback) · [archived copy](https://web.archive.org/web/20260811114652/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback)
+- [Ridgeback product page](https://clearpathrobotics.com/ridgeback-indoor-robot-platform/) · [archived copy](https://web.archive.org/web/20261117031034/https://clearpathrobotics.com/ridgeback-indoor-robot-platform/)
 
 ## Sources
 
-- Official page: [clearpathrobotics.com](https://clearpathrobotics.com/ridgeback-indoor-robot-platform/)
+- Official page: [clearpathrobotics.com](https://clearpathrobotics.com/ridgeback-indoor-robot-platform/) · [archived copy](https://web.archive.org/web/20261117031034/https://clearpathrobotics.com/ridgeback-indoor-robot-platform/)
 - [storage.pardot.com](https://storage.pardot.com/92812/1748526548LF9RMqfY/RIDGEBACK_DATA_SHEET_May2025.pdf)
-- [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback)
+- [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback) · [archived copy](https://web.archive.org/web/20260811114652/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback)
 - [github.com](https://github.com/clearpathrobotics/clearpath_robot)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

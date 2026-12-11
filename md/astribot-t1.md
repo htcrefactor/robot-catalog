@@ -80,7 +80,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – Astribot T1 (CC BY 4.0)](https://humanoidstore.co/robots/astribot-t1)
+- [HumanoidStore datasheet – Astribot T1 (CC BY 4.0)](https://humanoidstore.co/robots/astribot-t1) · [archived copy](https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/astribot-t1)
 
 ## Notes
 
@@ -88,11 +88,11 @@ Media (2026-11-17): the T1 still cannot be hotlinked — astribot.com serves its
 
 ## Sources
 
-- Official page: [astribot.com](https://www.astribot.com/en)
-- [humanoidstore.co](https://humanoidstore.co/robots/astribot-t1)
-- [english.news.cn](https://english.news.cn/20260528/75e55832dd9245b9ae69a6d60a5f532b/c.html)
-- [astribot.com](https://www.astribot.com/product)
+- Official page: [astribot.com](https://www.astribot.com/en) · [archived copy](https://web.archive.org/web/20261112044150/https://www.astribot.com/en)
+- [humanoidstore.co](https://humanoidstore.co/robots/astribot-t1) · [archived copy](https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/astribot-t1)
+- [english.news.cn](https://english.news.cn/20260528/75e55832dd9245b9ae69a6d60a5f532b/c.html) · [archived copy](https://web.archive.org/web/20261101030406/https://english.news.cn/20260528/75e55832dd9245b9ae69a6d60a5f532b/c.html)
+- [astribot.com](https://www.astribot.com/product) · [archived copy](https://web.archive.org/web/20261203215651/https://www.astribot.com/product)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

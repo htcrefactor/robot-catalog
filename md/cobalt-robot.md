@@ -30,8 +30,8 @@ Indoor security patrol robot from Cobalt AI (formerly Cobalt Robotics); sold as 
 
 ## Sources
 
-- Official page: [cobaltai.com](https://www.cobaltai.com/security-robots)
-- [cobaltrobotics.com](https://cobaltrobotics.com/wp-content/uploads/2020/06/Cobalt-Robot-Spec-Sheet.pdf)
+- Official page: [cobaltai.com](https://www.cobaltai.com/security-robots) · [archived copy](https://web.archive.org/web/20261017020600/https://www.cobaltai.com/security-robots)
+- [cobaltrobotics.com](https://cobaltrobotics.com/wp-content/uploads/2020/06/Cobalt-Robot-Spec-Sheet.pdf) · [archived copy](https://web.archive.org/web/20240701073346/https://cobaltrobotics.com/wp-content/uploads/2020/06/Cobalt-Robot-Spec-Sheet.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -39,4 +39,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

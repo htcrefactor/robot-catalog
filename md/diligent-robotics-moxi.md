@@ -28,10 +28,10 @@ Maker product page + Moxi 2.0 announcement (Oct 2025; rollout Aug 2026, NVIDIA T
 
 ## Sources
 
-- Official page: [diligentrobots.com](https://www.diligentrobots.com/moxi)
-- [diligentrobots.com](https://www.diligentrobots.com/faq)
-- [diligentrobots.com](https://www.diligentrobots.com/blog/moxi2-0)
-- [diligentrobots.com](https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20)
+- Official page: [diligentrobots.com](https://www.diligentrobots.com/moxi) · [archived copy](https://web.archive.org/web/20261116042120/https://www.diligentrobots.com/moxi)
+- [diligentrobots.com](https://www.diligentrobots.com/faq) · [archived copy](https://web.archive.org/web/20261007003414/https://www.diligentrobots.com/faq)
+- [diligentrobots.com](https://www.diligentrobots.com/blog/moxi2-0) · [archived copy](https://web.archive.org/web/20261121003547/https://www.diligentrobots.com/blog/moxi2-0)
+- [diligentrobots.com](https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20) · [archived copy](https://web.archive.org/web/20261006015259/https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -40,4 +40,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

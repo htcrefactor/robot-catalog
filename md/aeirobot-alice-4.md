@@ -65,11 +65,11 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [humanoid.robocup.org](http://humanoid.robocup.org/wp-content/uploads/HERoEHS-specs-67938e21e04fd.pdf)
-- [hsl.robocup.org](https://hsl.robocup.org/wp-content/uploads/2026/03/large_HERoEHS-specs-697d5d67a1742.pdf)
+- [humanoid.robocup.org](http://humanoid.robocup.org/wp-content/uploads/HERoEHS-specs-67938e21e04fd.pdf) · [archived copy](https://web.archive.org/web/20260711104944/http://humanoid.robocup.org/wp-content/uploads/HERoEHS-specs-67938e21e04fd.pdf)
+- [hsl.robocup.org](https://hsl.robocup.org/wp-content/uploads/2026/03/large_HERoEHS-specs-697d5d67a1742.pdf) · [archived copy](https://web.archive.org/web/20260512064450/https://hsl.robocup.org/wp-content/uploads/2026/03/large_HERoEHS-specs-697d5d67a1742.pdf)
 - [humanoidstore.co](https://humanoidstore.co/robots/aeirobot-alice-4)
-- [arobot4all.com](http://www.arobot4all.com/)
+- [arobot4all.com](http://www.arobot4all.com/) · [archived copy](https://web.archive.org/web/20261120113911/http://www.arobot4all.com/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

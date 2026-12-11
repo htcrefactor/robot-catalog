@@ -28,9 +28,9 @@ Second-gen All3 Mantis unveiled 7 Oct 2026: 135 kg (180 kg with 45 kg arm), up t
 
 ## Sources
 
-- Official page: [all3.com](https://all3.com/mantis)
-- [all3.com](https://all3.com/news/next-generation-mantis-revealed)
-- [all3.com](https://www.all3.com/news/mantis-the-robot-built-for-construction)
+- Official page: [all3.com](https://all3.com/mantis) · [archived copy](https://web.archive.org/web/20261205023906/https://all3.com/mantis)
+- [all3.com](https://all3.com/news/next-generation-mantis-revealed) · [archived copy](https://web.archive.org/web/20261013222910/https://all3.com/news/next-generation-mantis-revealed)
+- [all3.com](https://www.all3.com/news/mantis-the-robot-built-for-construction) · [archived copy](https://web.archive.org/web/20261013222507/https://www.all3.com/news/mantis-the-robot-built-for-construction)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -38,4 +38,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

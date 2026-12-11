@@ -27,7 +27,7 @@ Amazon's own newsroom confirms Proteus (first fully autonomous AMR, unveiled Jun
 
 ## Sources
 
-- Official page: [aboutamazon.com](https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support)
+- Official page: [aboutamazon.com](https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support) · [archived copy](https://web.archive.org/web/20261127185315/https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -35,4 +35,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

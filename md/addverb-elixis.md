@@ -32,9 +32,9 @@ Biped variant; wheeled sibling is Elixis-W (10 kg, 1.5 m/s). Payload 5 kg per ha
 
 ## Sources
 
-- Official page: [addverb.ai](https://addverb.ai/humanoid-robot-elixis)
-- [addverb.ai](https://addverb.ai/elixis)
-- [addverb.ai](https://addverb.ai/blog/how-physical-ai-works-robot-stack)
+- Official page: [addverb.ai](https://addverb.ai/humanoid-robot-elixis) · [archived copy](https://web.archive.org/web/20261211223115/https://addverb.ai/humanoid-robot-elixis)
+- [addverb.ai](https://addverb.ai/elixis) · [archived copy](https://web.archive.org/web/20260811151127/https://addverb.ai/elixis)
+- [addverb.ai](https://addverb.ai/blog/how-physical-ai-works-robot-stack) · [archived copy](https://web.archive.org/web/20261009183546/https://addverb.ai/blog/how-physical-ai-works-robot-stack)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -43,4 +43,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

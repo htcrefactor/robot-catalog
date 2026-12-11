@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/price.js"></script><script src="assets/safety.js"></script><script src="assets/compute.js"></script><script src="assets/structured-data.js"></script><meta name="description" content="Full published specs for a mobile robot, with sources."><title>Robot Catalog</title></head>
 <body><script>nav("")</script><main id="m"><p class="muted">…</p></main><div id="foot"></div>
 <script>
-(async()=>{const d=await loadData();const fx=await loadFx();const id=new URLSearchParams(location.search).get("id");
+(async()=>{const d=await loadData();const fx=await loadFx();const ar=await fetch("data/archive.json",{cache:"no-cache"}).then(x=>x.ok?x.json():{}).catch(()=>({}));const id=new URLSearchParams(location.search).get("id");
 const r=d.robots.find(x=>x.id===id)||d.robots.find(x=>(x.variants||[]).some(v=>v.id===id));const m=document.getElementById("m");document.getElementById("foot").innerHTML=footer(d.meta);
 if(!r){m.innerHTML=`<h1>${t("not_found")}</h1><p><a href="index.html">${t("back")}</a></p>`;return;}
 document.title=`${r.manufacturer} ${r.name} — ${t("brand")}`;{const m=document.querySelector('meta[name="description"]');if(m)m.content=`${r.manufacturer} ${r.name} specs: every published value with sources — Robot Catalog`};
@@ -10,6 +10,10 @@ injectJsonLd(robotJsonLd(r));
 {const ev={robot_id:r.id,robot_name:r.name,manufacturer:r.manufacturer,robot_category:r.category};const ga=(n,o)=>{if(typeof gtag==="function")gtag("event",n,o);};ga("robot_open",ev);
 document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest("a[data-lt]");if(!a)return;let dom="";try{dom=new URL(a.href).hostname}catch(_){}
 ga("maker_link_click",{...ev,link_type:a.dataset.lt,link_url:a.href,link_domain:dom});});}
+// Archived source copies (issue #167): data/archive.json holds a Wayback Machine snapshot per source URL
+// and spec-sheet document, keyed by robot id. The maker link stays the source; the copy is evidence beside it.
+const ARE=(()=>{const o={};const e=ar[r.id]||{};(e.sources||[]).concat(e.documents||[]).forEach(x=>{if(x&&x.url&&x.archive_url)o[x.url]=x;});return o;})();
+const aLink=u=>ARE[u]?` · <a class="small muted" data-lt="archive" href="${esc(ARE[u].archive_url)}" target="_blank" rel="noopener" title="${esc(t("archived_copy_tip",{d:ARE[u].archived_at||""}))}">${t("archived_copy")} ↗</a>`:"";
 const row=(k,v,f)=>`<tr><td>${t(k)}</td><td>${v}${pvBadge(r,f)}</td></tr>`;
 const KINDS={direct:"kr_channel_direct",distributor:"kr_channel_distributor",reseller:"kr_channel_reseller"};
 const titleName=LANG==="ko"&&r.name_ko?r.name_ko:r.name;
@@ -87,7 +91,7 @@ ${pricePanel(r,fx)}
 ${krPanel}
 ${r.misc_reason?`<div class="panel small"><b>${t("misc_why")}</b> ${esc(r.misc_reason)}</div>`:""}${(r.variants||[]).length?`<div class="panel"><h2>${t("variants")}</h2><ul class="small">${r.variants.map(v=>`<li><b>${esc(v.name)}</b> — ${esc(LANG==="ko"&&v.note_ko?v.note_ko:v.note)}${v.url?` <a data-lt="variant" href="${esc(v.url)}" target="_blank" rel="noopener">↗</a>`:""}</li>`).join("")}</ul></div>`:""}
 <div id="full"></div>
-<div class="panel"><h2>${t("sources")}</h2>${r.official_url?`<p><a data-lt="official" href="${esc(r.official_url)}" target="_blank" rel="noopener">${t("official")}</a></p>`:""}<ul class="small">${(r.sources||[]).map(s=>`<li><a data-lt="source" href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a></li>`).join("")}</ul></div>
+<div class="panel"><h2>${t("sources")}</h2>${Object.keys(ARE).length?`<p class="small muted">${t("archived_note")}</p>`:""}${r.official_url?`<p><a data-lt="official" href="${esc(r.official_url)}" target="_blank" rel="noopener">${t("official")}</a></p>`:""}<ul class="small">${(r.sources||[]).map(s=>`<li><a data-lt="source" href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>${aLink(s)}</li>`).join("")}</ul></div>
 <div class="panel" id="hist"><h2>${t("ch_title")}</h2><p class="muted small">${t("ch_sub")}</p></div>
 ${lineupHtml}${relatedHtml}${altsHtml}${peers.length?`<details class="panel"><summary><b>${t("other_in")}: ${esc(tv(r.category))}</b> <span class="muted small">${peers.length}</span></summary><p class="small">${peers.map(p=>`<a href="robot.html?id=${encodeURIComponent(p.id)}">${esc(p.manufacturer)} ${esc(p.name)}</a>`).join(" · ")}</p></details>`:""}`;
 // Per-robot change history: data/history/<id>.json, written by scripts/merge.py; rendered by changeListHTML().
@@ -131,7 +135,7 @@ const draw=(all)=>{const by={};sp.specs.forEach(x=>{(by[x.group]=by[x.group]||[]
 full.innerHTML=`<h2 style="margin-top:28px">${t("full_specs")}</h2><p class="muted small">${t("full_specs_sub",{n:sp.specs.length,d:docs.length})}</p>
 <label class="small"><input type="checkbox" id="allf"> ${t("show_all_fields")}</label>
 <div class="spec" id="fsg" style="margin-top:12px">${draw(false)}</div>
-${docs.length?`<div class="panel"><h2>${t("documents")}</h2><ul class="small">${docs.map(d=>`<li><a data-lt="document" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title||d.url)}</a></li>`).join("")}</ul></div>`:""}`;
+${docs.length?`<div class="panel"><h2>${t("documents")}</h2><ul class="small">${docs.map(d=>`<li><a data-lt="document" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.title||d.url)}</a>${aLink(d.url)}</li>`).join("")}</ul></div>`:""}`;
 document.getElementById("allf").onchange=e=>{document.getElementById("fsg").innerHTML=draw(e.target.checked)};
 })();
 </script></body></html>

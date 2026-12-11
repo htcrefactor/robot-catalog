@@ -174,17 +174,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [SCOUT 2.0 User Manual V2.0.4 (2023.12)](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361)
-- [SCOUT 2.0 product page (AgileX global)](https://global.agilex.ai/products/scout-2-0)
+- [SCOUT 2.0 product page (AgileX global)](https://global.agilex.ai/products/scout-2-0) · [archived copy](https://web.archive.org/web/20260308064725/https://global.agilex.ai/products/scout-2-0)
 
 ## Sources
 
-- Official page: [global.agilex.ai](https://global.agilex.ai/products/scout-2-0)
+- Official page: [global.agilex.ai](https://global.agilex.ai/products/scout-2-0) · [archived copy](https://web.archive.org/web/20260308064725/https://global.agilex.ai/products/scout-2-0)
 - [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361)
-- [github.com](https://github.com/agilexrobotics/ugv_sdk)
+- [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/scout_ros2)
 - [github.com](https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

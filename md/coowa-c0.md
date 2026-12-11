@@ -27,7 +27,7 @@ Maker page (cowarobot.com): C0 on the 'Aether-Medium' platform, maximum travel s
 
 ## Sources
 
-- Official page: [cowarobot.com](https://cowarobot.com/business/robodog)
+- Official page: [cowarobot.com](https://cowarobot.com/business/robodog) · [archived copy](https://web.archive.org/web/20261211231617/https://cowarobot.com/business/robodog)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -35,4 +35,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

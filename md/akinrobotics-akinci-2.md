@@ -32,7 +32,7 @@ Third AKINCI humanoid prototype (2011–2013), succeeded by AKINCI-3/4/5. spec: 
 
 ## Sources
 
-- Official page: [akinrobotics.com](https://www.akinrobotics.com/en/humanoid-robot-akinci-2-pictures)
+- Official page: [akinrobotics.com](https://www.akinrobotics.com/en/humanoid-robot-akinci-2-pictures) · [archived copy](https://web.archive.org/web/20261211230414/https://www.akinrobotics.com/en/humanoid-robot-akinci-2-pictures)
 - [akinrobotics.com](https://www.akinrobotics.com/en/a-journey-to-the-past)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -41,4 +41,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

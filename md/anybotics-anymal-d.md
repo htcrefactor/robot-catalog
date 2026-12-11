@@ -228,8 +228,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [ANYmal Technical Specifications, Generation D (V.1, May 2022, ANY-TECR-000082-00)](https://www.anybotics.com/anymal-technical-specifications.pdf)
-- [ANYbotics ANYmal product page](https://www.anybotics.com/robotics/anymal/)
+- [ANYmal Technical Specifications, Generation D (V.1, May 2022, ANY-TECR-000082-00)](https://www.anybotics.com/anymal-technical-specifications.pdf) · [archived copy](https://web.archive.org/web/20261201181817/https://www.anybotics.com/anymal-technical-specifications.pdf)
+- [ANYbotics ANYmal product page](https://www.anybotics.com/robotics/anymal/) · [archived copy](https://web.archive.org/web/20261126051211/https://www.anybotics.com/robotics/anymal/)
 
 ## Notes
 
@@ -237,10 +237,10 @@ ANYmal technical specifications (V.1 May 2022) and the Apr 2024 sheet: 930x530x8
 
 ## Sources
 
-- Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal/)
-- [anybotics.com](https://www.anybotics.com/anymal-technical-specifications.pdf)
+- Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal/) · [archived copy](https://web.archive.org/web/20261126051211/https://www.anybotics.com/robotics/anymal/)
+- [anybotics.com](https://www.anybotics.com/anymal-technical-specifications.pdf) · [archived copy](https://web.archive.org/web/20261201181817/https://www.anybotics.com/anymal-technical-specifications.pdf)
 - [github.com](https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

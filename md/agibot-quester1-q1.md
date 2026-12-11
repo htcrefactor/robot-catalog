@@ -79,7 +79,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [PrimeBOT Q1 product page, overview and specs](https://www.primebot.com/q1.html)
+- [PrimeBOT Q1 product page, overview and specs](https://www.primebot.com/q1.html) · [archived copy](https://web.archive.org/web/20261201181809/https://www.primebot.com/q1.html)
 
 ## Notes
 
@@ -87,7 +87,7 @@ Maker product page is PrimeBOT "启元Q1" (primebot.com/q1.html): 88 cm, about 1
 
 ## Sources
 
-- Official page: [primebot.com](https://www.primebot.com/q1.html)
+- Official page: [primebot.com](https://www.primebot.com/q1.html) · [archived copy](https://web.archive.org/web/20261201181809/https://www.primebot.com/q1.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -95,4 +95,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

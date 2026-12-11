@@ -31,9 +31,9 @@ Built by Boston Dynamics for DARPA and unveiled 11 Jul 2013; the figures come fr
 
 ## Sources
 
-- Official page: [darpa.mil](https://www.darpa.mil/news/2013/atlas-robot-unveiled)
-- [darpa.mil](https://www.darpa.mil/about/innovation-timeline/atlas-robot-debut)
-- [bostondynamics.com](https://bostondynamics.com/news/introducing-electric-atlas/)
+- Official page: [darpa.mil](https://www.darpa.mil/news/2013/atlas-robot-unveiled) · [archived copy](https://web.archive.org/web/20261204205043/https://www.darpa.mil/news/2013/atlas-robot-unveiled)
+- [darpa.mil](https://www.darpa.mil/about/innovation-timeline/atlas-robot-debut) · [archived copy](https://web.archive.org/web/20260730045123/https://www.darpa.mil/about/innovation-timeline/atlas-robot-debut)
+- [bostondynamics.com](https://bostondynamics.com/news/introducing-electric-atlas/) · [archived copy](https://web.archive.org/web/20261107095356/https://bostondynamics.com/news/introducing-electric-atlas/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -41,4 +41,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

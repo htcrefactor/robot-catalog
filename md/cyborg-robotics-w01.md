@@ -38,8 +38,8 @@ Maker product page (cyb-org.cn/index.php?id=4): 710 x 585 x 1600 mm (recorded wi
 
 ## Sources
 
-- Official page: [cyb-org.cn](https://www.cyb-org.cn/index.php?id=4)
-- [cyb-org.cn](https://www.cyb-org.cn/index.php?id=38)
+- Official page: [cyb-org.cn](https://www.cyb-org.cn/index.php?id=4) · [archived copy](https://web.archive.org/web/20261201181813/https://www.cyb-org.cn/index.php?id=4)
+- [cyb-org.cn](https://www.cyb-org.cn/index.php?id=38) · [archived copy](https://web.archive.org/web/20260904192259/https://www.cyb-org.cn/index.php?id=38)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -48,4 +48,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

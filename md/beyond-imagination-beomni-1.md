@@ -27,9 +27,9 @@ Maker milestone page: 'CES 2022 - Public reveal of Beomni V3', so the CES 2022 u
 
 ## Sources
 
-- Official page: [beyondimagination.com](https://www.beyondimagination.com/)
+- Official page: [beyondimagination.com](https://www.beyondimagination.com/) · [archived copy](https://web.archive.org/web/20260809224552/https://www.beyondimagination.com/)
 - [beyondimagination.com](https://www.beyondimagination.com/milestones)
-- [beomni.ai](https://beomni.ai/)
+- [beomni.ai](https://beomni.ai/) · [archived copy](https://web.archive.org/web/20261202155256/https://beomni.ai/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -37,4 +37,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

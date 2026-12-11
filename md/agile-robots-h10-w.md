@@ -34,8 +34,8 @@ Wheeled dual-arm assistant robot (differential base + lifting torso + two 7-DoF 
 
 ## Sources
 
-- Official page: [agile-robots.cn](https://www.agile-robots.cn/en/product/29)
-- [agile-robots.cn](https://www.agile-robots.cn/product/29)
+- Official page: [agile-robots.cn](https://www.agile-robots.cn/en/product/29) · [archived copy](https://web.archive.org/web/20260904171904/https://www.agile-robots.cn/en/product/29)
+- [agile-robots.cn](https://www.agile-robots.cn/product/29) · [archived copy](https://web.archive.org/web/20260929031054/https://www.agile-robots.cn/product/29)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -43,4 +43,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

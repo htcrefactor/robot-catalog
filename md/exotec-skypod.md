@@ -28,8 +28,8 @@ Wheeled AMR that also climbs Exotec racking (3D movement) - locomotion set Wheel
 
 ## Sources
 
-- Official page: [exotec.com](https://www.exotec.com/system/automated-warehouse-robots/)
-- [exotec.com](https://www.exotec.com/system/automated-warehouse-robots)
+- Official page: [exotec.com](https://www.exotec.com/system/automated-warehouse-robots/) · [archived copy](https://web.archive.org/web/20261026075147/https://www.exotec.com/system/automated-warehouse-robots/)
+- [exotec.com](https://www.exotec.com/system/automated-warehouse-robots) · [archived copy](https://web.archive.org/web/20261026075147/https://www.exotec.com/system/automated-warehouse-robots)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -37,4 +37,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

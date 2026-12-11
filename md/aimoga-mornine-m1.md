@@ -81,12 +81,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – AiMOGA Robotics (Chery) Mornine M1 (CC BY 4.0)](https://humanoidstore.co/robots/aimoga-mornine-m1)
+- [HumanoidStore datasheet – AiMOGA Robotics (Chery) Mornine M1 (CC BY 4.0)](https://humanoidstore.co/robots/aimoga-mornine-m1) · [archived copy](https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/aimoga-mornine-m1)
 
 ## Sources
 
-- [aimoga-robot.com](https://www.aimoga-robot.com/global/en/mornine/)
+- [aimoga-robot.com](https://www.aimoga-robot.com/global/en/mornine/) · [archived copy](https://web.archive.org/web/20261112043911/https://www.aimoga-robot.com/global/en/mornine/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -85,7 +85,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – Dobot Atom (CC BY 4.0)](https://humanoidstore.co/robots/dobot-atom)
+- [HumanoidStore datasheet – Dobot Atom (CC BY 4.0)](https://humanoidstore.co/robots/dobot-atom) · [archived copy](https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/dobot-atom)
 
 ## Notes
 
@@ -93,10 +93,10 @@ Maker Quick Start V1.1 (2025-09-04) and product page: height about 1650 mm, abou
 
 ## Sources
 
-- Official page: [dobot-robots.com](https://www.dobot-robots.com/products/humanoid-robots/atom.html)
+- Official page: [dobot-robots.com](https://www.dobot-robots.com/products/humanoid-robots/atom.html) · [archived copy](https://web.archive.org/web/20261210082933/https://www.dobot-robots.com/products/humanoid-robots/atom.html)
 - [dobot-cloud-1256299428.cos.accelerate.myqcloud.com](https://dobot-cloud-1256299428.cos.accelerate.myqcloud.com/dobot/Dobot%20Atom%20Humanoid%20Robot%20Quick%20Start_V1.1_20250904_en.pdf)
-- [humanoidstore.co](https://humanoidstore.co/robots/dobot-atom)
+- [humanoidstore.co](https://humanoidstore.co/robots/dobot-atom) · [archived copy](https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/dobot-atom)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

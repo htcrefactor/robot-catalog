@@ -79,7 +79,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – EngineAI T800 (CC BY 4.0)](https://humanoidstore.co/robots/engineai-t800)
+- [HumanoidStore datasheet – EngineAI T800 (CC BY 4.0)](https://humanoidstore.co/robots/engineai-t800) · [archived copy](https://web.archive.org/web/20261026204537/https://humanoidstore.co/robots/engineai-t800)
 
 ## Notes
 
@@ -87,10 +87,10 @@ Maker product page and open-platform documentation: 173 cm, 75-85 kg by configur
 
 ## Sources
 
-- Official page: [en.engineai.com.cn](https://en.engineai.com.cn/product-t800)
+- Official page: [en.engineai.com.cn](https://en.engineai.com.cn/product-t800) · [archived copy](https://web.archive.org/web/20261208134300/https://en.engineai.com.cn/product-t800)
 - [en.engineai.com.cn](https://en.engineai.com.cn/open/docs/t800/t800/robot-specifications-electrical-interfaces)
-- [humanoidstore.co](https://humanoidstore.co/robots/engineai-t800)
+- [humanoidstore.co](https://humanoidstore.co/robots/engineai-t800) · [archived copy](https://web.archive.org/web/20261026204537/https://humanoidstore.co/robots/engineai-t800)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

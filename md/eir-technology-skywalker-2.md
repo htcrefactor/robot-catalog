@@ -32,7 +32,7 @@ DOF conflict within maker material: launch said 55 DOF (with hands); basic-versi
 
 ## Sources
 
-- Official page: [eir.com.cn](https://www.eir.com.cn/)
+- Official page: [eir.com.cn](https://www.eir.com.cn/) · [archived copy](https://web.archive.org/web/20261110160446/https://www.eir.com.cn/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +42,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

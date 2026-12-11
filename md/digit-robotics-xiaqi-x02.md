@@ -23,7 +23,7 @@ Maker product page (digit.com.cn/ProductsDetail/93.html): 夏起 X02 is a genera
 
 ## Sources
 
-- Official page: [digit.com.cn](https://www.digit.com.cn/ProductsDetail/93.html)
+- Official page: [digit.com.cn](https://www.digit.com.cn/ProductsDetail/93.html) · [archived copy](https://web.archive.org/web/20261210082935/https://www.digit.com.cn/ProductsDetail/93.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -31,4 +31,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

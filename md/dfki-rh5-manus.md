@@ -35,9 +35,9 @@ DFKI RIC system page + system sheet PDF. Dimensions are on platform (upper-body 
 
 ## Sources
 
-- Official page: [robotik.dfki-bremen.de](https://robotik.dfki-bremen.de/en/research/robot-systems/rh5-manus)
-- [robotik.dfki-bremen.de](https://robotik.dfki-bremen.de/fileadmin/content/ric/research/robots/RH5_Manus/Systemblatt_RH5_Manus_eng.pdf)
-- [robotik.dfki-bremen.de](https://robotik.dfki-bremen.de/en/research/publications/12231)
+- Official page: [robotik.dfki-bremen.de](https://robotik.dfki-bremen.de/en/research/robot-systems/rh5-manus) · [archived copy](https://web.archive.org/web/20260218081424/https://robotik.dfki-bremen.de/en/research/robot-systems/rh5-manus)
+- [robotik.dfki-bremen.de](https://robotik.dfki-bremen.de/fileadmin/content/ric/research/robots/RH5_Manus/Systemblatt_RH5_Manus_eng.pdf) · [archived copy](https://web.archive.org/web/20240415214014/https://robotik.dfki-bremen.de/fileadmin/content/ric/research/robots/RH5_Manus/Systemblatt_RH5_Manus_eng.pdf)
+- [robotik.dfki-bremen.de](https://robotik.dfki-bremen.de/en/research/publications/12231) · [archived copy](https://web.archive.org/web/20260511063930/https://robotik.dfki-bremen.de/en/research/publications/12231)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +45,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -147,11 +147,11 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Atlas spec sheet (Rev 10/15/2026)](https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf)
-- [Atlas product page](https://bostondynamics.com/atlas/)
-- [Enterprise Robotics, Redefined (BD blog, 2026-01-05)](https://bostondynamics.com/blog/enterprise-robotics-redefined/)
-- [Boston Dynamics Unveils New Atlas Robot (press release, 2026-01-05)](https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry)
-- [Robot Hands for Modern AI and Real Work (BD blog, 2026-10)](https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/)
+- [Atlas spec sheet (Rev 10/15/2026)](https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf) · [archived copy](https://web.archive.org/web/20261112043736/https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf)
+- [Atlas product page](https://bostondynamics.com/atlas/) · [archived copy](https://web.archive.org/web/20261208162903/https://bostondynamics.com/atlas/)
+- [Enterprise Robotics, Redefined (BD blog, 2026-01-05)](https://bostondynamics.com/blog/enterprise-robotics-redefined/) · [archived copy](https://web.archive.org/web/20261027194440/https://bostondynamics.com/blog/enterprise-robotics-redefined/)
+- [Boston Dynamics Unveils New Atlas Robot (press release, 2026-01-05)](https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry) · [archived copy](https://web.archive.org/web/20261210102913/https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry)
+- [Robot Hands for Modern AI and Real Work (BD blog, 2026-10)](https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/) · [archived copy](https://web.archive.org/web/20261206201922/https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/)
 - [HumanoidStore datasheet – Boston Dynamics Atlas (CC BY 4.0)](https://humanoidstore.co/robots/bostondynamics-atlas)
 
 ## Notes
@@ -160,11 +160,11 @@ Maker Atlas spec sheet (Rev 10/15/2026, bostondynamics.com/wp-content/uploads/20
 
 ## Sources
 
-- Official page: [bostondynamics.com](https://bostondynamics.com/atlas/)
-- [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf)
-- [bostondynamics.com](https://bostondynamics.com/news/introducing-electric-atlas/)
+- Official page: [bostondynamics.com](https://bostondynamics.com/atlas/) · [archived copy](https://web.archive.org/web/20261208162903/https://bostondynamics.com/atlas/)
+- [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf) · [archived copy](https://web.archive.org/web/20261112043736/https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf)
+- [bostondynamics.com](https://bostondynamics.com/news/introducing-electric-atlas/) · [archived copy](https://web.archive.org/web/20261107095356/https://bostondynamics.com/news/introducing-electric-atlas/)
 - [humanoidstore.co](https://humanoidstore.co/robots/bostondynamics-atlas)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

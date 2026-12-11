@@ -41,8 +41,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Embodied AI unveils AIR humanoid (Robotics & Automation News, 15 Nov 2026)](https://roboticsandautomationnews.com/2026/11/15/embodied-ai-unveils-air-humanoid-robot-designed-to-learn-factory-tasks-on-the-job/107133/)
-- [Embodied AI homepage](https://embodiedai.ch/)
+- [Embodied AI unveils AIR humanoid (Robotics & Automation News, 15 Nov 2026)](https://roboticsandautomationnews.com/2026/11/15/embodied-ai-unveils-air-humanoid-robot-designed-to-learn-factory-tasks-on-the-job/107133/) · [archived copy](https://web.archive.org/web/20261207072736/https://roboticsandautomationnews.com/2026/11/15/embodied-ai-unveils-air-humanoid-robot-designed-to-learn-factory-tasks-on-the-job/107133/)
+- [Embodied AI homepage](https://embodiedai.ch/) · [archived copy](https://web.archive.org/web/20261208014243/https://embodiedai.ch/)
 
 ## Notes
 
@@ -50,9 +50,9 @@ Embodied AI's own site lists the humanoid as AIR01 ('The versatile humanoid for 
 
 ## Sources
 
-- Official page: [embodiedai.ch](https://embodiedai.ch/)
-- [cdn.prod.website-files.com](https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf)
+- Official page: [embodiedai.ch](https://embodiedai.ch/) · [archived copy](https://web.archive.org/web/20261208014243/https://embodiedai.ch/)
+- [cdn.prod.website-files.com](https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf) · [archived copy](https://web.archive.org/web/20261204204536/https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

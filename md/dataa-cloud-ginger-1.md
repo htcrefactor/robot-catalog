@@ -32,7 +32,7 @@ Maker product page (dataarobotics.com/zh/product-44): Cloud Ginger 1.0 / XR1 is 
 
 ## Sources
 
-- Official page: [dataarobotics.com](https://www.dataarobotics.com/zh/product-44)
+- Official page: [dataarobotics.com](https://www.dataarobotics.com/zh/product-44) · [archived copy](https://web.archive.org/web/20260807163244/https://www.dataarobotics.com/zh/product-44)
 - [dataarobotics.com](https://www.dataarobotics.com/zh/blog/news-373.html)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -41,4 +41,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

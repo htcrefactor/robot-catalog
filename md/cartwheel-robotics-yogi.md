@@ -27,7 +27,7 @@ Model confirmed from the maker's own site via Wayback archive (cartwheelrobotics
 
 ## Sources
 
-- Official page: [cartwheelrobotics.com](https://www.cartwheelrobotics.com/yogi)
+- Official page: [cartwheelrobotics.com](https://www.cartwheelrobotics.com/yogi) · [archived copy](https://web.archive.org/web/20251211061237/https://www.cartwheelrobotics.com/yogi)
 - [web.archive.org](http://web.archive.org/web/20251211061237/https://www.cartwheelrobotics.com/yogi)
 - [web.archive.org](http://web.archive.org/web/20260119111809/https://www.cartwheelrobotics.com/)
 
@@ -38,4 +38,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

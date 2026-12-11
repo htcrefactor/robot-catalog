@@ -37,9 +37,9 @@ Official FF store spec (Master Classic Edu): 1310 x 460 x 210 mm (H x W x L), 35
 
 ## Sources
 
-- Official page: [robotics.ff.com](https://robotics.ff.com/us/ff-master)
-- [robotics.ff.com](https://robotics.ff.com/us/)
-- [shop.ff.com](https://shop.ff.com/products/master)
+- Official page: [robotics.ff.com](https://robotics.ff.com/us/ff-master) · [archived copy](https://web.archive.org/web/20261211004502/https://robotics.ff.com/us/ff-master)
+- [robotics.ff.com](https://robotics.ff.com/us/) · [archived copy](https://web.archive.org/web/20261211004502/https://robotics.ff.com/us/)
+- [shop.ff.com](https://shop.ff.com/products/master) · [archived copy](https://web.archive.org/web/20261001200908/https://shop.ff.com/products/master)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -49,4 +49,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

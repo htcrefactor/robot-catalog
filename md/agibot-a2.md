@@ -114,15 +114,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – AgiBot A2 (CC BY 4.0)](https://humanoidstore.co/robots/agibot-a2)
-- [AgiBot official A2 product page (Ultra/Youth specs, accessed 2026-11-13)](https://www.agibot.com.cn/products/A2_Ultra)
+- [HumanoidStore datasheet – AgiBot A2 (CC BY 4.0)](https://humanoidstore.co/robots/agibot-a2) · [archived copy](https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/agibot-a2)
+- [AgiBot official A2 product page (Ultra/Youth specs, accessed 2026-11-13)](https://www.agibot.com.cn/products/A2_Ultra) · [archived copy](https://web.archive.org/web/20261114111823/https://www.agibot.com.cn/products/A2_Ultra)
 
 ## Sources
 
-- Official page: [agibot.com.cn](https://www.agibot.com.cn/products/A2_Ultra)
-- [humanoidstore.co](https://humanoidstore.co/robots/agibot-a2)
-- [store.agibot.com](https://store.agibot.com/products/a2-lite)
+- Official page: [agibot.com.cn](https://www.agibot.com.cn/products/A2_Ultra) · [archived copy](https://web.archive.org/web/20261114111823/https://www.agibot.com.cn/products/A2_Ultra)
+- [humanoidstore.co](https://humanoidstore.co/robots/agibot-a2) · [archived copy](https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/agibot-a2)
+- [store.agibot.com](https://store.agibot.com/products/a2-lite) · [archived copy](https://web.archive.org/web/20261112043706/https://store.agibot.com/products/a2-lite)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -35,8 +35,8 @@ First generation of the LYNX wheel-legged line. Superseded in DEEP's lineup by t
 
 ## Sources
 
-- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/deeproboticslynx.html)
-- [deeprobotics.us](https://www.deeprobotics.us/products/)
+- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/deeproboticslynx.html) · [archived copy](https://web.archive.org/web/20260709225210/https://www.deeprobotics.cn/en/index/deeproboticslynx.html)
+- [deeprobotics.us](https://www.deeprobotics.us/products/) · [archived copy](https://web.archive.org/web/20260226113140/https://www.deeprobotics.us/products/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -44,4 +44,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

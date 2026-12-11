@@ -27,7 +27,7 @@ Wheeled-not-legged: dual-arm upper body on a differential or omnidirectional bas
 
 ## Sources
 
-- Official page: [dexforce.com](https://www.dexforce.com/products/W1)
+- Official page: [dexforce.com](https://www.dexforce.com/products/W1) · [archived copy](https://web.archive.org/web/20261110170044/https://www.dexforce.com/products/W1)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -37,4 +37,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

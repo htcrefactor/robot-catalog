@@ -61,9 +61,9 @@ Unveiled 6 Nov 2026 at Humanoid Europe in Munich; the maker's launch release des
 
 ## Sources
 
-- Official page: [embodiedai.ch](https://embodiedai.ch/)
-- [cdn.prod.website-files.com](https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf)
+- Official page: [embodiedai.ch](https://embodiedai.ch/) · [archived copy](https://web.archive.org/web/20261208014243/https://embodiedai.ch/)
+- [cdn.prod.website-files.com](https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf) · [archived copy](https://web.archive.org/web/20261204204536/https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

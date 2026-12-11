@@ -30,9 +30,9 @@ Co-developed: Kawada Industries (hardware) + AIST (control software). Offered to
 
 ## Sources
 
-- Official page: [aist.go.jp](https://www.aist.go.jp/aist_e/list/latest_research/2010/20101108/20101108.html)
-- [aist.go.jp](https://www.aist.go.jp/aist_j/press_release/pr2010/pr20100915/pr20100915.html)
-- [nextage.kawadarobot.co.jp](https://nextage.kawadarobot.co.jp/4391926)
+- Official page: [aist.go.jp](https://www.aist.go.jp/aist_e/list/latest_research/2010/20101108/20101108.html) · [archived copy](https://web.archive.org/web/20261201181806/https://www.aist.go.jp/aist_e/list/latest_research/2010/20101108/20101108.html)
+- [aist.go.jp](https://www.aist.go.jp/aist_j/press_release/pr2010/pr20100915/pr20100915.html) · [archived copy](https://web.archive.org/web/20260716141642/https://www.aist.go.jp/aist_j/press_release/pr2010/pr20100915/pr20100915.html)
+- [nextage.kawadarobot.co.jp](https://nextage.kawadarobot.co.jp/4391926) · [archived copy](https://web.archive.org/web/20261102161203/https://nextage.kawadarobot.co.jp/4391926)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -40,4 +40,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

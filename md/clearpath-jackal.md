@@ -184,17 +184,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [Jackal Data Sheet (May 2025)](https://storage.pardot.com/92812/1748526832JH1SIJ41/JACKAL_DATA_SHEET_May2025.pdf)
-- [Jackal User Manual (Clearpath docs, updated Aug 2025)](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal)
-- [Jackal UGV product page](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/)
+- [Jackal User Manual (Clearpath docs, updated Aug 2025)](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal) · [archived copy](https://web.archive.org/web/20260718032703/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal)
+- [Jackal UGV product page](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) · [archived copy](https://web.archive.org/web/20261126131213/https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/)
 
 ## Sources
 
-- Official page: [clearpathrobotics.com](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/)
+- Official page: [clearpathrobotics.com](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) · [archived copy](https://web.archive.org/web/20261126131213/https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/)
 - [storage.pardot.com](https://storage.pardot.com/92812/1748526832JH1SIJ41/JACKAL_DATA_SHEET_May2025.pdf)
-- [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal)
+- [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal) · [archived copy](https://web.archive.org/web/20260718032703/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal)
 - [github.com](https://github.com/clearpathrobotics/clearpath_robot)
-- [clearpathrobotics.com](https://clearpathrobotics.com/husky-spec-comparison/)
+- [clearpathrobotics.com](https://clearpathrobotics.com/husky-spec-comparison/) · [archived copy](https://web.archive.org/web/20261119151242/https://clearpathrobotics.com/husky-spec-comparison/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

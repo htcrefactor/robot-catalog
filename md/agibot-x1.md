@@ -83,12 +83,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [HumanoidStore datasheet – AgiBot Lingxi X1 (CC BY 4.0)](https://humanoidstore.co/robots/agibot-x1)
-- [AgiBot official X1 product page (accessed 2026-11-13)](https://www.agibot.com.cn/products/X1)
+- [AgiBot official X1 product page (accessed 2026-11-13)](https://www.agibot.com.cn/products/X1) · [archived copy](https://web.archive.org/web/20261116191944/https://www.agibot.com.cn/products/X1)
 
 ## Sources
 
-- Official page: [agibot.com.cn](https://www.agibot.com.cn/products/X1)
+- Official page: [agibot.com.cn](https://www.agibot.com.cn/products/X1) · [archived copy](https://web.archive.org/web/20261116191944/https://www.agibot.com.cn/products/X1)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

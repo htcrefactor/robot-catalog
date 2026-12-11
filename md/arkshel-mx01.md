@@ -28,7 +28,7 @@ Issue #1 (2026-11-24): Arkshel Robotics (Shenzhen, founded 2026-07) unveiled MX0
 ## Sources
 
 - Official page: [arkshel.com](https://arkshel.com/en/)
-- [arkshel.com](https://arkshel.com/en/sys-nd/94.html)
+- [arkshel.com](https://arkshel.com/en/sys-nd/94.html) · [archived copy](https://web.archive.org/web/20261028192015/https://arkshel.com/en/sys-nd/94.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -36,4 +36,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

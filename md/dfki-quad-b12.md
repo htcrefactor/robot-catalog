@@ -34,7 +34,7 @@ Maker page: 0.50 x 0.35 x 0.35 m, 10.5 kg, 12 mjbots quasi-direct drives (1:6) g
 
 ## Sources
 
-- Official page: [robotik.dfki-bremen.de](https://robotik.dfki-bremen.de/en/research/robot-systems/quad-b12)
+- Official page: [robotik.dfki-bremen.de](https://robotik.dfki-bremen.de/en/research/robot-systems/quad-b12) · [archived copy](https://web.archive.org/web/20260614164726/https://robotik.dfki-bremen.de/en/research/robot-systems/quad-b12)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +42,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

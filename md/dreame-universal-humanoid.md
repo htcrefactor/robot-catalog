@@ -24,7 +24,7 @@ Dreame's own IFA 2026 press release (5 Sep 2026) names the machine ECHO P1, desc
 
 ## Sources
 
-- Official page: [dreame.tech](https://www.dreame.tech/)
+- Official page: [dreame.tech](https://www.dreame.tech/) · [archived copy](https://web.archive.org/web/20261204192247/https://www.dreame.tech/)
 - [ifa.vporoom.com](https://ifa.vporoom.com/2026-09-05-Dreame-Showcases-Three-Physical-AI-Technology-Foundations-Across-100-Products-at-IFA-2026)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -33,4 +33,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

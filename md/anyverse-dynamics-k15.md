@@ -64,7 +64,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Anyverse Dynamics homepage (K15 product section)](https://anyverse.com/)
+- [Anyverse Dynamics homepage (K15 product section)](https://anyverse.com/) · [archived copy](https://web.archive.org/web/20261110175315/https://anyverse.com/)
 - [Gasgoo, 2026-07-10: K15 shipped to Envision France factory](https://autonews.gasgoo.com/articles/news/chinese-humanoid-robots-enter-european-new-energy-vehicle-manufacturing-facilities-2075593705955053569)
 
 ## Notes
@@ -73,7 +73,7 @@ Maker site anyverse.com (checked 2026-11-22): 32 DoF, 1000+ TOPS compute, 6 h ru
 
 ## Sources
 
-- Official page: [anyverse.com](https://anyverse.com/)
+- Official page: [anyverse.com](https://anyverse.com/) · [archived copy](https://web.archive.org/web/20261110175315/https://anyverse.com/)
 - [autonews.gasgoo.com](https://autonews.gasgoo.com/articles/news/chinese-humanoid-robots-enter-european-new-energy-vehicle-manufacturing-facilities-2075593705955053569)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -82,4 +82,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

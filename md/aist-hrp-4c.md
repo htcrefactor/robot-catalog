@@ -29,8 +29,8 @@ The full spec sheet for this robot is still being researched; the catalog core f
 
 ## Sources
 
-- Official page: [aist.go.jp](https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html)
-- [aist.go.jp](https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html)
+- Official page: [aist.go.jp](https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html) · [archived copy](https://web.archive.org/web/20261201181806/https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html)
+- [aist.go.jp](https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html) · [archived copy](https://web.archive.org/web/20261201012858/https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -38,4 +38,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

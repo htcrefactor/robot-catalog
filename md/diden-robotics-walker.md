@@ -26,10 +26,10 @@ Scope review (#16, 2026-11-17): kept in scope and moved Humanoid -> Mobile platf
 
 ## Sources
 
-- Official page: [didenrobotics.com](https://www.didenrobotics.com/en/products)
+- Official page: [didenrobotics.com](https://www.didenrobotics.com/en/products) · [archived copy](https://web.archive.org/web/20261008121659/https://www.didenrobotics.com/en/products)
 - [didenrobotics.com](https://www.didenrobotics.com/en/resources-all/nvidia-gtc-2026-spider-30)
 - [didenrobotics.com](https://www.didenrobotics.com/en/resources-all/amazon-mars-conference-2026)
-- [didenrobotics.com](https://www.didenrobotics.com/)
+- [didenrobotics.com](https://www.didenrobotics.com/) · [archived copy](https://web.archive.org/web/20261016123925/https://www.didenrobotics.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -37,4 +37,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

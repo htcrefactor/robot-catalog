@@ -39,8 +39,8 @@ No Gen B product page remains on anybotics.com (the current ANYmal page is Gen D
 
 ## Sources
 
-- [anybotics.com](https://www.anybotics.com/hazardex_december_2018.pdf)
-- [github.com](https://github.com/ANYbotics/anymal_b_simple_description)
+- [anybotics.com](https://www.anybotics.com/hazardex_december_2018.pdf) · [archived copy](https://web.archive.org/web/20261208074207/https://www.anybotics.com/hazardex_december_2018.pdf)
+- [github.com](https://github.com/ANYbotics/anymal_b_simple_description) · [archived copy](https://web.archive.org/web/20260424075355/https://github.com/ANYbotics/anymal_b_simple_description)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -48,4 +48,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

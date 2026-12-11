@@ -187,8 +187,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [DEEP Robotics LYNX M20 product page (US partner site, spec list)](https://www.deeprobotics.us/products/lynx-m20)
-- [Lynx M20 Pro User Manual V1.0.2](https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf)
+- [DEEP Robotics LYNX M20 product page (US partner site, spec list)](https://www.deeprobotics.us/products/lynx-m20) · [archived copy](https://web.archive.org/web/20260226113131/https://www.deeprobotics.us/products/lynx-m20)
+- [Lynx M20 Pro User Manual V1.0.2](https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf) · [archived copy](https://web.archive.org/web/20251130084818/https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf)
 
 ## Notes
 
@@ -196,13 +196,13 @@ DEEP Robotics Lynx M20 product page (checked 2026-11-17): standing 820 x 430 x 5
 
 ## Sources
 
-- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/lynx.html)
-- [deeprobotics.us](https://www.deeprobotics.us/products/lynx-m20)
-- [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf)
+- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/lynx.html) · [archived copy](https://web.archive.org/web/20261020150110/https://www.deeprobotics.cn/en/index/lynx.html)
+- [deeprobotics.us](https://www.deeprobotics.us/products/lynx-m20) · [archived copy](https://web.archive.org/web/20260226113131/https://www.deeprobotics.us/products/lynx-m20)
+- [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf) · [archived copy](https://web.archive.org/web/20251130084818/https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

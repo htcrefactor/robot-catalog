@@ -71,8 +71,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [agile-robots.com](https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/)
+- [agile-robots.com](https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/) · [archived copy](https://web.archive.org/web/20261202180203/https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

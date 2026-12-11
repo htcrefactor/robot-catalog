@@ -25,8 +25,8 @@ Maker exists: Aitu (Zhejiang) Intelligent Sewing / 艾图具身智能 (Jack Tech
 ## Sources
 
 - Official page: [en.aitu-ai.com](https://en.aitu-ai.com/products/robot)
-- [aitu-sewing.com](https://www.aitu-sewing.com/products/robot.html)
-- [zjnews.zjol.com.cn](https://zjnews.zjol.com.cn/zjnews/202608/t20260825_31867648.shtml)
+- [aitu-sewing.com](https://www.aitu-sewing.com/products/robot.html) · [archived copy](https://web.archive.org/web/20260719145434/https://www.aitu-sewing.com/products/robot.html)
+- [zjnews.zjol.com.cn](https://zjnews.zjol.com.cn/zjnews/202608/t20260825_31867648.shtml) · [archived copy](https://web.archive.org/web/20260825093845/https://zjnews.zjol.com.cn/zjnews/202608/t20260825_31867648.shtml)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -34,4 +34,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

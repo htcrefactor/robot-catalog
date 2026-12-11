@@ -32,7 +32,7 @@ Specs from Changan's own investor-relations filings (Nov 2025). Runtime stated a
 
 ## Sources
 
-- Official page: [static.cninfo.com.cn](http://static.cninfo.com.cn/finalpage/2025-11-23/1224821559.PDF)
+- Official page: [static.cninfo.com.cn](http://static.cninfo.com.cn/finalpage/2025-11-23/1224821559.PDF) · [archived copy](https://web.archive.org/web/20260309164358/http://static.cninfo.com.cn/finalpage/2025-11-23/1224821559.PDF)
 - [static.cninfo.com.cn](http://static.cninfo.com.cn/finalpage/2025-11-20/1224817438.PDF)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -42,4 +42,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -167,16 +167,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [RANGER MINI 3.0 User Manual V1.0.1 (2024-10)](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/RANGER_MINI_3.0_USER_MANUAL_56669f58-ac26-4984-8aed-4ab40f7b6c74.pdf?v=1792566920)
-- [RANGER MINI 3.0 product page (AgileX global)](https://global.agilex.ai/products/ranger-mini-3)
+- [RANGER MINI 3.0 product page (AgileX global)](https://global.agilex.ai/products/ranger-mini-3) · [archived copy](https://web.archive.org/web/20260917212411/https://global.agilex.ai/products/ranger-mini-3)
 
 ## Sources
 
-- Official page: [global.agilex.ai](https://global.agilex.ai/products/ranger-mini-3)
-- [agilex.ai](https://www.agilex.ai/products/ranger-mini)
-- [github.com](https://github.com/agilexrobotics/ugv_sdk)
+- Official page: [global.agilex.ai](https://global.agilex.ai/products/ranger-mini-3) · [archived copy](https://web.archive.org/web/20260917212411/https://global.agilex.ai/products/ranger-mini-3)
+- [agilex.ai](https://www.agilex.ai/products/ranger-mini) · [archived copy](https://web.archive.org/web/20260810051844/https://www.agilex.ai/products/ranger-mini)
+- [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/ranger_ros2)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

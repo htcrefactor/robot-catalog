@@ -31,8 +31,8 @@ Addverb page's W tab is JS-rendered; only the shared text 'Elixis-W: 10 kg paylo
 
 ## Sources
 
-- Official page: [addverb.ai](https://addverb.ai/humanoid-robot-elixis)
-- [addverb.ai](https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb)
+- Official page: [addverb.ai](https://addverb.ai/humanoid-robot-elixis) · [archived copy](https://web.archive.org/web/20261211223115/https://addverb.ai/humanoid-robot-elixis)
+- [addverb.ai](https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb) · [archived copy](https://web.archive.org/web/20260811145643/https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +42,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -28,7 +28,7 @@ ETH Zurich Robotic Systems Lab page; research robot 2011-2015.
 
 ## Sources
 
-- Official page: [rsl.ethz.ch](https://rsl.ethz.ch/robots-media/starleth.html)
+- Official page: [rsl.ethz.ch](https://rsl.ethz.ch/robots-media/starleth.html) · [archived copy](https://web.archive.org/web/20260920221706/https://rsl.ethz.ch/robots-media/starleth.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -36,4 +36,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

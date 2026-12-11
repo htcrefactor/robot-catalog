@@ -30,8 +30,8 @@ The full spec sheet for this robot is still being researched; the catalog core f
 
 ## Sources
 
-- Official page: [agibot.com](https://www.agibot.com/products/D1Ultra)
-- [store.agibot.com](https://store.agibot.com/products/d1-ultra)
+- Official page: [agibot.com](https://www.agibot.com/products/D1Ultra) · [archived copy](https://web.archive.org/web/20261110195035/https://www.agibot.com/products/D1Ultra)
+- [store.agibot.com](https://store.agibot.com/products/d1-ultra) · [archived copy](https://web.archive.org/web/20261110181316/https://store.agibot.com/products/d1-ultra)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +42,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

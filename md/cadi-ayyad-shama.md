@@ -23,7 +23,7 @@ Exists per UNFPA Morocco partner announcement (2020), UN AI report and creator P
 
 ## Sources
 
-- [morocco.unfpa.org](https://morocco.unfpa.org/fr/news/unfpa-sassocie-au-robot-femme-shama-contre-la-violence-bas%C3%A9e-sur-le-genre)
+- [morocco.unfpa.org](https://morocco.unfpa.org/fr/news/unfpa-sassocie-au-robot-femme-shama-contre-la-violence-bas%C3%A9e-sur-le-genre) · [archived copy](https://web.archive.org/web/20261211231902/https://morocco.unfpa.org/fr/news/unfpa-sassocie-au-robot-femme-shama-contre-la-violence-bas%C3%A9e-sur-le-genre)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -31,4 +31,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

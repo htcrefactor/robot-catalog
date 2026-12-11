@@ -26,7 +26,7 @@ Scope review (#16, 2026-11-17): kept as an in-scope Mobile platform (self-balanc
 
 ## Sources
 
-- Official page: [bracketbot.com](https://www.bracketbot.com/)
+- Official page: [bracketbot.com](https://www.bracketbot.com/) · [archived copy](https://web.archive.org/web/20260905071619/https://www.bracketbot.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -34,4 +34,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -71,12 +71,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – Aldebaran Pepper (CC BY 4.0)](https://humanoidstore.co/robots/aldebaran-pepper)
+- [HumanoidStore datasheet – Aldebaran Pepper (CC BY 4.0)](https://humanoidstore.co/robots/aldebaran-pepper) · [archived copy](https://web.archive.org/web/20261026204537/https://humanoidstore.co/robots/aldebaran-pepper)
 
 ## Sources
 
-- [softbankrobotics.com](https://www.softbankrobotics.com/jp/product/pepper/spec/)
+- [softbankrobotics.com](https://www.softbankrobotics.com/jp/product/pepper/spec/) · [archived copy](https://web.archive.org/web/20261009102706/https://www.softbankrobotics.com/jp/product/pepper/spec/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

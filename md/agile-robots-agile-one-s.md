@@ -52,7 +52,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Agile ONE S product page](https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/)
+- [Agile ONE S product page](https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/) · [archived copy](https://web.archive.org/web/20261025122731/https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/)
 
 ## Notes
 
@@ -60,7 +60,7 @@ Maker page gives no height, weight or speed. Hand options: four-finger 9 DoF han
 
 ## Sources
 
-- Official page: [agile-robots.com](https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/)
+- Official page: [agile-robots.com](https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/) · [archived copy](https://web.archive.org/web/20261025122731/https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -68,4 +68,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

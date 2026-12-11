@@ -30,7 +30,7 @@ Figures come from the maker's own product listing and product catalogue submitte
 
 ## Sources
 
-- Official page: [wrc.cie.org.cn](https://wrc.cie.org.cn/expo/product/1267.html)
+- Official page: [wrc.cie.org.cn](https://wrc.cie.org.cn/expo/product/1267.html) · [archived copy](https://web.archive.org/web/20261211230951/https://wrc.cie.org.cn/expo/product/1267.html)
 - [wrc.cie.org.cn](https://wrc.cie.org.cn/expo/company/772.html)
 - [worldrobotconference.com](https://www.worldrobotconference.com/profile/robot/download/2026/07/26/20260726231917000363_20260726231917A468.pdf)
 
@@ -40,4 +40,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

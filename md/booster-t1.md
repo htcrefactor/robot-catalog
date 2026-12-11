@@ -177,11 +177,11 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Booster T1 Product Manual – Specifications](https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/)
-- [Booster T1 Product Manual – Overview](https://docs.booster.tech/docs/product-manual/t1/getting-started/overview/)
-- [Booster T1 Product Manual – Quick Start](https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/)
-- [Booster T1 Product Manual – Safety and Warnings](https://docs.booster.tech/docs/product-manual/t1/getting-started/safety-warnings/)
-- [HumanoidStore datasheet – Booster Robotics T1 (CC BY 4.0)](https://humanoidstore.co/robots/booster-t1)
+- [Booster T1 Product Manual – Specifications](https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/) · [archived copy](https://web.archive.org/web/20261203074104/https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/)
+- [Booster T1 Product Manual – Overview](https://docs.booster.tech/docs/product-manual/t1/getting-started/overview/) · [archived copy](https://web.archive.org/web/20261201082452/https://docs.booster.tech/docs/product-manual/t1/getting-started/overview/)
+- [Booster T1 Product Manual – Quick Start](https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/) · [archived copy](https://web.archive.org/web/20261205124746/https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/)
+- [Booster T1 Product Manual – Safety and Warnings](https://docs.booster.tech/docs/product-manual/t1/getting-started/safety-warnings/) · [archived copy](https://web.archive.org/web/20261202200003/https://docs.booster.tech/docs/product-manual/t1/getting-started/safety-warnings/)
+- [HumanoidStore datasheet – Booster Robotics T1 (CC BY 4.0)](https://humanoidstore.co/robots/booster-t1) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t1)
 
 ## Notes
 
@@ -189,14 +189,14 @@ Maker T1 manual (docs.booster.tech > T1 > Specifications): height 1.18 m, ~30 kg
 
 ## Sources
 
-- Official page: [docs.booster.tech](https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/)
-- [booster.tech](https://www.booster.tech/booster-t1/)
-- [humanoidstore.co](https://humanoidstore.co/robots/booster-t1)
-- [github.com](https://github.com/BoosterRobotics/booster_robotics_sdk)
+- Official page: [docs.booster.tech](https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/) · [archived copy](https://web.archive.org/web/20261203074104/https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/)
+- [booster.tech](https://www.booster.tech/booster-t1/) · [archived copy](https://web.archive.org/web/20260914015013/https://www.booster.tech/booster-t1/)
+- [humanoidstore.co](https://humanoidstore.co/robots/booster-t1) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t1)
+- [github.com](https://github.com/BoosterRobotics/booster_robotics_sdk) · [archived copy](https://web.archive.org/web/20261104102333/https://github.com/BoosterRobotics/booster_robotics_sdk)
 - [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf)
 - [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml)
 - [github.com](https://github.com/BoosterRobotics/booster_assets)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

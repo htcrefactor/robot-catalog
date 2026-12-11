@@ -37,7 +37,7 @@ Issue #1 (2026-11-24): 633 x 552 x 1,400 mm, 22 DoF, 7 kg per arm (663 mm span),
 
 ## Sources
 
-- Official page: [bluewormrobotics.com](https://www.bluewormrobotics.com/products/mantis-standard)
+- Official page: [bluewormrobotics.com](https://www.bluewormrobotics.com/products/mantis-standard) · [archived copy](https://web.archive.org/web/20261103100107/https://www.bluewormrobotics.com/products/mantis-standard)
 - [bluewormrobotics.com](https://www.bluewormrobotics.com/documents/mantis-standard/mantis-standard-user-manual.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -47,4 +47,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

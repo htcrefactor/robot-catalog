@@ -30,9 +30,9 @@ Official name HRP-2 'Promet'; hardware by Kawada Industries with AIST (Kawada li
 
 ## Sources
 
-- Official page: [aist.go.jp](https://www.aist.go.jp/aist_e/list/latest_research/2002/20020919/20020919.html)
-- [aist.go.jp](https://www.aist.go.jp/aist_j/press_release/pr2004/pr20040415/pr20040415.html)
-- [nextage.kawadarobot.co.jp](https://nextage.kawadarobot.co.jp/4391926)
+- Official page: [aist.go.jp](https://www.aist.go.jp/aist_e/list/latest_research/2002/20020919/20020919.html) · [archived copy](https://web.archive.org/web/20260812054722/https://www.aist.go.jp/aist_e/list/latest_research/2002/20020919/20020919.html)
+- [aist.go.jp](https://www.aist.go.jp/aist_j/press_release/pr2004/pr20040415/pr20040415.html) · [archived copy](https://web.archive.org/web/20260122133334/https://www.aist.go.jp/aist_j/press_release/pr2004/pr20040415/pr20040415.html)
+- [nextage.kawadarobot.co.jp](https://nextage.kawadarobot.co.jp/4391926) · [archived copy](https://web.archive.org/web/20261102161203/https://nextage.kawadarobot.co.jp/4391926)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -40,4 +40,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

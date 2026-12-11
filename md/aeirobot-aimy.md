@@ -32,10 +32,10 @@ Welcome/guide robot (3rd gen shown 2024); wheeled autonomous indoor robot, deplo
 
 ## Sources
 
-- Official page: [eng.arobot4all.com](http://eng.arobot4all.com/AIMY)
-- [arobot4all.com](http://www.arobot4all.com/AIMY)
-- [arobot4all.com](https://www.arobot4all.com/history)
-- [arobot4all.com](http://www.arobot4all.com/)
+- Official page: [eng.arobot4all.com](http://eng.arobot4all.com/AIMY) · [archived copy](https://web.archive.org/web/20260814005541/http://eng.arobot4all.com/AIMY)
+- [arobot4all.com](http://www.arobot4all.com/AIMY) · [archived copy](https://web.archive.org/web/20260718115723/http://www.arobot4all.com/AIMY)
+- [arobot4all.com](https://www.arobot4all.com/history) · [archived copy](https://web.archive.org/web/20260718122738/https://www.arobot4all.com/history)
+- [arobot4all.com](http://www.arobot4all.com/) · [archived copy](https://web.archive.org/web/20261120113911/http://www.arobot4all.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -43,4 +43,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

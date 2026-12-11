@@ -71,8 +71,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [globenewswire.com](https://www.globenewswire.com/news-release/2026/10/23/3387030/0/en/mobo-makes-global-debut-and-opens-pre-orders-as-aimoga-unveils-its-new-path-to-industrialization.html)
+- [globenewswire.com](https://www.globenewswire.com/news-release/2026/10/23/3387030/0/en/mobo-makes-global-debut-and-opens-pre-orders-as-aimoga-unveils-its-new-path-to-industrialization.html) · [archived copy](https://web.archive.org/web/20261105182418/https://www.globenewswire.com/news-release/2026/10/23/3387030/0/en/mobo-makes-global-debut-and-opens-pre-orders-as-aimoga-unveils-its-new-path-to-industrialization.html)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -30,7 +30,7 @@ Wheeled dual-arm 'industrial superhumanoid': four-wheel-steerable rover base (mo
 
 ## Sources
 
-- Official page: [dexterity.ai](https://dexterity.ai/mech)
+- Official page: [dexterity.ai](https://dexterity.ai/mech) · [archived copy](https://web.archive.org/web/20261010215444/https://dexterity.ai/mech)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -38,4 +38,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

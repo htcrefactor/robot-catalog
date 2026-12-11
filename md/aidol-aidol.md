@@ -34,9 +34,9 @@ Speed from maker's 6 km/h. Payload 10 kg is 'with the arm bent'. A separate 77.5
 
 ## Sources
 
-- Official page: [aidoltech.ru](https://aidoltech.ru/en/walking)
-- [aidoltech.ru](https://aidoltech.ru/en)
-- [aidoltech.ru](https://aidoltech.ru/en/desktop)
+- Official page: [aidoltech.ru](https://aidoltech.ru/en/walking) · [archived copy](https://web.archive.org/web/20260731215542/https://aidoltech.ru/en/walking)
+- [aidoltech.ru](https://aidoltech.ru/en) · [archived copy](https://web.archive.org/web/20260731215901/https://aidoltech.ru/en)
+- [aidoltech.ru](https://aidoltech.ru/en/desktop) · [archived copy](https://web.archive.org/web/20260731215542/https://aidoltech.ru/en/desktop)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -46,4 +46,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

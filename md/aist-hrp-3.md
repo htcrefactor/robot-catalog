@@ -32,9 +32,9 @@ Official name HRP-3 Promet Mk-II; developed by Kawada Industries, Kawasaki Heavy
 
 ## Sources
 
-- Official page: [aist.go.jp](https://www.aist.go.jp/aist_j/press_release/pr2007/pr20070621/pr20070621.html)
-- [nextage.kawadarobot.co.jp](https://nextage.kawadarobot.co.jp/4391926)
-- [archive.iar.kit.edu](https://archive.iar.kit.edu/workshops/humanoids2010/talks/Kazuhito-Yokoi-Humanoids2010.pdf)
+- Official page: [aist.go.jp](https://www.aist.go.jp/aist_j/press_release/pr2007/pr20070621/pr20070621.html) · [archived copy](https://web.archive.org/web/20260818013556/https://www.aist.go.jp/aist_j/press_release/pr2007/pr20070621/pr20070621.html)
+- [nextage.kawadarobot.co.jp](https://nextage.kawadarobot.co.jp/4391926) · [archived copy](https://web.archive.org/web/20261102161203/https://nextage.kawadarobot.co.jp/4391926)
+- [archive.iar.kit.edu](https://archive.iar.kit.edu/workshops/humanoids2010/talks/Kazuhito-Yokoi-Humanoids2010.pdf) · [archived copy](https://web.archive.org/web/20250525224656/https://archive.iar.kit.edu/workshops/humanoids2010/talks/Kazuhito-Yokoi-Humanoids2010.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +42,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

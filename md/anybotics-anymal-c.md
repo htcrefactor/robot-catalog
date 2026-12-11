@@ -36,10 +36,10 @@ ANYbotics launch news (2019) and research news (2020). Weight 50 kg / speed 1 m/
 
 ## Sources
 
-- Official page: [anybotics.com](https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/)
-- [anybotics.com](https://www.anybotics.com/news/advancing-legged-robotics-research)
-- [ethz.ch](https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf)
-- [github.com](https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf)
+- Official page: [anybotics.com](https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/) · [archived copy](https://web.archive.org/web/20261111031722/https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/)
+- [anybotics.com](https://www.anybotics.com/news/advancing-legged-robotics-research) · [archived copy](https://web.archive.org/web/20260508084631/https://www.anybotics.com/news/advancing-legged-robotics-research)
+- [ethz.ch](https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf) · [archived copy](https://web.archive.org/web/20261012140717/https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf)
+- [github.com](https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf) · [archived copy](https://web.archive.org/web/20250531143730/https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -48,4 +48,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

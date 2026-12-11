@@ -162,15 +162,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [Dingo-O Data Sheet (Jul 2026)](https://storage.pardot.com/92812/1784208851BERynha7/DINGO_Datasheet_07162026.pdf)
-- [Dingo User Manual (Clearpath docs)](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo)
-- [Dingo product page](https://clearpathrobotics.com/dingo-indoor-mobile-robot/)
+- [Dingo User Manual (Clearpath docs)](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo) · [archived copy](https://web.archive.org/web/20260811104804/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo)
+- [Dingo product page](https://clearpathrobotics.com/dingo-indoor-mobile-robot/) · [archived copy](https://web.archive.org/web/20261030233704/https://clearpathrobotics.com/dingo-indoor-mobile-robot/)
 
 ## Sources
 
-- Official page: [clearpathrobotics.com](https://clearpathrobotics.com/dingo-indoor-mobile-robot/)
-- [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo)
+- Official page: [clearpathrobotics.com](https://clearpathrobotics.com/dingo-indoor-mobile-robot/) · [archived copy](https://web.archive.org/web/20261030233704/https://clearpathrobotics.com/dingo-indoor-mobile-robot/)
+- [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo) · [archived copy](https://web.archive.org/web/20260811104804/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo)
 - [github.com](https://github.com/clearpathrobotics/clearpath_robot)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*
