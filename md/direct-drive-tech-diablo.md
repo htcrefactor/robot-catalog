@@ -20,6 +20,7 @@
 | Max speed | 2 m/s (7.2 km/h) |
 | Wheels | 2 |
 | Degrees of freedom | 6 |
+| Max step height | 80 mm |
 | Runtime | 1.5 h |
 | Battery | 178 Wh |
 | Status | Commercial |
@@ -166,12 +167,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Direct Drive Technology Diablo product page (checked 2026-11-17): standing 540 x 371 x 491 mm (crouched 540 x 371 x 270 mm), 22.9 kg incl. docking mechanism, 6 DoF, battery 0.178 kWh (178 Wh), runtime about 1.5 h, charge about 1 h, payload 4 kg standing / 80 kg crouched, 2 m/s, 80 mm jump, Raspberry Pi 4 Model B, Ubuntu 20.04.
+Direct Drive Technology Diablo product page (checked 2026-11-17): standing 540 x 371 x 491 mm (crouched 540 x 371 x 270 mm), 22.9 kg incl. docking mechanism, 6 DoF, battery 0.178 kWh (178 Wh), runtime about 1.5 h, charge about 1 h, payload 4 kg standing / 80 kg crouched, 2 m/s, 80 mm jump, Raspberry Pi 4 Model B, Ubuntu 20.04. Terrain (issue #166): 8 cm obstacles on flat ground.
 
 ## Sources
 
 - Official page: [robotics.directdrive.com](https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306)
+- [shop.directdrive.com](https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

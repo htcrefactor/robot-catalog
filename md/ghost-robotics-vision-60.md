@@ -19,6 +19,8 @@
 | Payload | 10 kg |
 | Max speed | 2.4 m/s (8.6 km/h) |
 | Degrees of freedom | 12 |
+| Stairs | yes |
+| Ground clearance | 419 mm |
 | Runtime | 3.15 h |
 | IP rating | IP67 |
 | Status | Commercial |
@@ -211,12 +213,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Ghost Robotics' own technical specifications on the Vision 60 page: 51 kg tare, 950 x 570 x 685 mm standing (250 mm body width, 419 mm ride height), 10 kg payload, standard walk 0.9 m/s with 1.2 m/s fast-walk and 2.4 m/s sprint (target 3.0), 3.15 h continuous walking at 0.9 m/s or 21 h standby, IP67, -40 to 55 C, 4G/LTE and Wi-Fi with a GigE switch. The Jetson Xavier 32 GB / 2 TB NVMe compute entry comes from the maker's spec sheet v3.3.
+Ghost Robotics' own technical specifications on the Vision 60 page: 51 kg tare, 950 x 570 x 685 mm standing (250 mm body width, 419 mm ride height), 10 kg payload, standard walk 0.9 m/s with 1.2 m/s fast-walk and 2.4 m/s sprint (target 3.0), 3.15 h continuous walking at 0.9 m/s or 21 h standby, IP67, -40 to 55 C, 4G/LTE and Wi-Fi with a GigE switch. The Jetson Xavier 32 GB / 2 TB NVMe compute entry comes from the maker's spec sheet v3.3. Terrain (issue #166): 16.5 in ground clearance; stair climbing with steering assistance.
 
 ## Sources
 
 - Official page: [ghostrobotics.io](https://www.ghostrobotics.io/vision-60)
+- [cdn.prod.website-files.com](https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

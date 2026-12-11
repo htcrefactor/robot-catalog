@@ -18,6 +18,7 @@
 | Weight | 58 kg |
 | Payload | 40 kg |
 | Max speed | 1 m/s (3.6 km/h) |
+| Max slope | 5 ° |
 | Runtime | 9 h |
 | Status | Commercial |
 | Sensors | 4 stereo vision sensors, VSLAM, RGB camera |
@@ -43,4 +44,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

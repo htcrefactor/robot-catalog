@@ -3,7 +3,8 @@
 // A minimum is a floor on a value the maker publishes. It is never a score or a ranking, it
 // never fills in a missing value, and the sort stays the user's own choice. A robot whose value
 // is not stated is left out only while a minimum is set; the "unknown" toggle brings it back.
-const REQ_FIELDS=[["payload","payload_kg","payload","kg"],["runtime","runtime_h","runtime","h"],["speed","max_speed_mps","max_speed","m/s"],["ip","ip_rating","ip",""]];
+const REQ_FIELDS=[["payload","payload_kg","payload","kg"],["runtime","runtime_h","runtime","h"],["speed","max_speed_mps","max_speed","m/s"],["ip","ip_rating","ip",""],
+ ["slope","max_slope_deg","t_max_slope","°"],["step","max_step_height_mm","t_max_step","mm"]];
 // "IP67" -> {s:6,w:7}; "IPX4" -> {s:null,w:4} (solid protection not stated); anything else -> null.
 function ipParts(v){const m=/^ip\s*([0-9x])\s*([0-9x])$/i.exec(String(v==null?"":v).trim());if(!m)return null;
  const d=c=>c.toLowerCase()==="x"?null:+c;const s=d(m[1]),w=d(m[2]);return s===null&&w===null?null:{s,w};}
@@ -15,7 +16,7 @@ function makeReqFilters({el,robots,onChange}){
  const P=new URLSearchParams(location.search);
  const num=k=>{const v=P.get(k+"_min");return v===null||v.trim()===""||isNaN(+v)?"":+v;};
  const ip=P.get("ip_min")||"";
- const S={payload:num("payload"),runtime:num("runtime"),speed:num("speed"),ip:ipParts(ip)?ip:"",unknown:P.get("unknown")==="1"};
+ const S={payload:num("payload"),runtime:num("runtime"),speed:num("speed"),slope:num("slope"),step:num("step"),ip:ipParts(ip)?ip:"",unknown:P.get("unknown")==="1"};
  const active=()=>REQ_FIELDS.some(([k])=>S[k]!=="");
  const ipVals=[...new Set(robots.map(r=>r.ip_rating).filter(v=>ipParts(v)))].sort((x,y)=>{const a=ipParts(x),b=ipParts(y);return (a.s===null?-1:a.s)-(b.s===null?-1:b.s)||(a.w===null?-1:a.w)-(b.w===null?-1:b.w);});
  if(S.ip&&!ipVals.includes(S.ip))ipVals.push(S.ip);

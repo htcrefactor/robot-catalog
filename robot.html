@@ -50,6 +50,15 @@ const altItem=x=>`<li><a href="robot.html?id=${encodeURIComponent(x.id)}">${esc(
 const altsHtml=altsAll.length?`<div class="panel"><h2>${t("alts_title")}</h2><p class="muted small">${t("alts_sub")}</p><ul class="altlist small">${altsAll.slice(0,ALTS_MAX).map(altItem).join("")}</ul>${moreTxt(altsAll.length-ALTS_MAX,"alts_more")}</div>`:"";
 const price=(()=>{const o=latestObs(r);if(o)return priceText(o,fx);return r.price_usd==null?(r.price_note?esc(r.price_note):"—"):`$${r.price_usd.toLocaleString()}${r.price_note?` <span class="muted small">(${esc(r.price_note)})</span>`:""}`;})();
 const cm=completeness(r);
+// Terrain and mobility (issue #166): a maker-stated value only, and the panel appears only when the
+// record carries at least one of them. No value is inferred, derived or filled in here.
+const terrainPanel=(()=>{const rows=[];const add=(k,f,u)=>{if(hasVal(r[f]))rows.push(row(k,fmt(r[f],u),f));};
+ add("t_max_slope","max_slope_deg","°");add("t_max_step","max_step_height_mm","mm");
+ if(hasVal(r.stairs))rows.push(row("t_stairs",t("stairs_"+r.stairs),"stairs"));
+ add("t_stairs_riser","stairs_max_riser_mm","mm");add("t_turn","min_turning_radius_mm","mm");
+ add("t_clearance","ground_clearance_mm","mm");add("t_door","min_door_width_mm","mm");
+ if(!rows.length)return "";
+ return `<div class="panel"><h2>${t("terrain_title")}</h2><table>${rows.join("")}</table><p class="small muted">${t("terrain_note")}</p>${r.terrain_source?`<p class="small"><a data-lt="terrain" href="${esc(r.terrain_source)}" target="_blank" rel="noopener">${t("f_terrain_source")} ↗</a></p>`:""}</div>`;})();
 const short=u=>{const s=u.replace(/^https?:\/\/(www\.)?/,"");const p=s.split("/");if(p[0]==="github.com"&&p.length>=3){const f=p[p.length-1];return p[1]+"/"+p[2]+(p.length>3?` · ${f}`:"")}return s.length>58?s.slice(0,55)+"…":s};
 const link=u=>u?`<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">${esc(short(u))}</a>`:"—";
 const sdk=r.sdk||null;
@@ -80,6 +89,7 @@ ${r.last_verified?`<p class="small muted">${t("checked_on",{d:esc(r.last_verifie
 <div class="spec">
 <div class="panel"><h2>${t("body_motion")}</h2><table>${row("dims",dims,["length_mm","width_mm","height_mm"])}${row("weight",fmt(r.weight_kg,"kg"),"weight_kg")}${row("payload",fmt(r.payload_kg,"kg"),"payload_kg")}${row("max_speed",r.max_speed_mps==null?"—":`${fmt(r.max_speed_mps,"m/s")} (${fmt(kmh(r.max_speed_mps),"km/h")})`,"max_speed_mps")}${row("min_speed",fmt(r.min_speed_mps,"m/s"),"min_speed_mps")}${row("wheel_d",fmt(r.wheel_diameter_mm,"mm"),"wheel_diameter_mm")}${row("wheels",fmt(r.wheel_count),"wheel_count")}${row("dof",fmt(r.dof),"dof")}</table></div>
 <div class="panel"><h2>${t("power_env")}</h2><table>${row("runtime",fmt(r.runtime_h,"h"),"runtime_h")}${row("battery",fmt(r.battery_wh,"Wh"),"battery_wh")}${row("ip",fmt(r.ip_rating),"ip_rating")}${row("released",fmt(r.release_year),"release_year")}${row("price",price,["price_usd","price_note"])}</table></div>
+${terrainPanel}
 <div class="panel"><h2>${t("safety_cert")}</h2><table>${row("certifications",(r.certifications||[]).map(esc).join(", ")||"—","certifications")}${row("standards",(r.safety_standards||[]).map(esc).join(", ")||"—","safety_standards")}${row("perf_level",fmt(r.safety_pl),"safety_pl")}${row("payload_class",fmt(payloadClassLabel(r.payload_kg)))}</table>${r.safety_note?`<p class="small muted">${esc(r.safety_note)}</p>`:""}${hasSafety(r)?"":`<p class="small muted">${t("safety_none")}</p>`}${r.safety_source?`<p class="small"><a href="${esc(r.safety_source)}" target="_blank" rel="noopener">${t("safety_source")} ↗</a></p>`:""}</div>
 ${buildPanel}
 </div>

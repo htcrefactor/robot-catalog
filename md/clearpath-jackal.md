@@ -20,6 +20,7 @@
 | Max speed | 2 m/s (7.2 km/h) |
 | Wheel diameter | 194 mm |
 | Wheels | 4 |
+| Ground clearance | 65 mm |
 | Runtime | 4 h |
 | Battery | 332 Wh |
 | IP rating | IP62 |
@@ -197,4 +198,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -18,6 +18,10 @@
 | Weight | 50 kg |
 | Payload | 10 kg |
 | Max speed | 1.3 m/s (4.7 km/h) |
+| Max slope | 30 ° |
+| Max step height | 250 mm |
+| Stairs | yes |
+| Max stair riser | 230 mm |
 | Runtime | 1.5 h |
 | Battery | 932.4 Wh |
 | IP rating | IP67 |
@@ -243,4 +247,4 @@ ANYmal technical specifications (V.1 May 2022) and the Apr 2024 sheet: 930x530x8
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

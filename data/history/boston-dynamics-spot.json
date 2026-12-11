@@ -1,0 +1,58 @@
+{
+ "id": "boston-dynamics-spot",
+ "name": "Spot",
+ "manufacturer": "Boston Dynamics",
+ "updated": "2026-12-12",
+ "events": [
+  {
+   "date": "2026-12-12",
+   "type": "updated",
+   "source": "https://bostondynamics.com/products/spot/",
+   "changes": [
+    {
+     "field": "max_slope_deg",
+     "from": null,
+     "to": 30
+    },
+    {
+     "field": "max_step_height_mm",
+     "from": null,
+     "to": 300
+    },
+    {
+     "field": "note",
+     "from": "Maker product page specifications: length 1100 mm, width 500 mm, walking height 610 mm, 33.8 kg with battery, 1.6 m/s, +/-30 deg slope, 300 mm step, IP54, -20 to 55 C, 564 Wh battery, 90 min average runtime and 60 min recharge, 360 deg perception. Payload is not stated on the page (its 20.43 kg figure is the Spot Arm's max lift), so the catalogue's 14 kg payload is cleared rather than asserted.",
+     "to": "Maker product page specifications: length 1100 mm, width 500 mm, walking height 610 mm, 33.8 kg with battery, 1.6 m/s, +/-30 deg slope, 300 mm step, IP54, -20 to 55 C, 564 Wh battery, 90 min average runtime and 60 min recharge, 360 deg perception. Payload is not stated on the page (its 20.43 kg figure is the Spot Arm's max lift), so the catalogue's 14 kg payload is cleared rather than asserted. Terrain (issue #166): step height 300 mm from the product page; the user manual states 35 cm on elevated ground."
+    },
+    {
+     "field": "stairs",
+     "from": null,
+     "to": "yes"
+    },
+    {
+     "field": "stairs_max_riser_mm",
+     "from": null,
+     "to": 220
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://bostondynamics.com/products/spot/",
+      "https://dev.bostondynamics.com/",
+      "https://github.com/boston-dynamics/spot-sdk",
+      "https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
+      "https://spot.clobot.co.kr/"
+     ],
+     "to": [
+      "https://bostondynamics.com/products/spot/",
+      "https://dev.bostondynamics.com/",
+      "https://github.com/boston-dynamics/spot-sdk",
+      "https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
+      "https://spot.clobot.co.kr/",
+      "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf"
+     ]
+    }
+   ]
+  }
+ ]
+}

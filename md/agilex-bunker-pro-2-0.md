@@ -18,6 +18,11 @@
 | Weight | 225 kg |
 | Payload | 120 kg |
 | Max speed | 1.5 m/s (5.4 km/h) |
+| Max slope | 25 ° |
+| Max step height | 150 mm |
+| Stairs | yes |
+| Min turning radius | 0 mm |
+| Ground clearance | 120 mm |
 | Runtime | 2.5 h |
 | IP rating | IP67 |
 | Status | Commercial |
@@ -173,7 +178,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - [github.com](https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/bunker_ros2)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
+- [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

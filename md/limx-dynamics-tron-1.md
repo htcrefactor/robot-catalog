@@ -19,6 +19,8 @@
 | Payload | 10 kg |
 | Max speed | 3 m/s (10.8 km/h) |
 | Wheels | 2 |
+| Max slope | 30 ° |
+| Max step height | 200 mm |
 | Runtime | 2 h |
 | Released | 2024 |
 | Status | Commercial |
@@ -172,7 +174,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-LimX TRON 1 spec page (checked 2026-11-17): dimensions <=392 x 420 x 845 mm, net weight <=20 kg, payload 10 kg, speed 1 m/s point-foot / 1 m/s sole / 3 m/s wheeled, 30 deg climb, 20 cm obstacle, 2 h battery life, 4.5 Ah at 46.8 V (about 210.6 Wh, derived - the maker gives no Wh figure), 12th-gen Intel i3 / 16 GB / 512 GB computer, -5 to 40 C, RGBD camera optional, IMU standard. Degrees of freedom are not stated.
+LimX TRON 1 spec page (checked 2026-11-17): dimensions <=392 x 420 x 845 mm, net weight <=20 kg, payload 10 kg, speed 1 m/s point-foot / 1 m/s sole / 3 m/s wheeled, 30 deg climb, 20 cm obstacle, 2 h battery life, 4.5 Ah at 46.8 V (about 210.6 Wh, derived - the maker gives no Wh figure), 12th-gen Intel i3 / 16 GB / 512 GB computer, -5 to 40 C, RGBD camera optional, IMU standard. Degrees of freedom are not stated. Terrain (issue #166): wheeled state.
 
 ## Sources
 
@@ -184,4 +186,4 @@ LimX TRON 1 spec page (checked 2026-11-17): dimensions <=392 x 420 x 845 mm, net
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

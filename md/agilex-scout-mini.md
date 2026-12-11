@@ -19,6 +19,10 @@
 | Payload | 10 kg |
 | Max speed | 1.5 m/s (5.4 km/h) |
 | Wheels | 4 |
+| Max slope | 15 ° |
+| Max step height | 40 mm |
+| Min turning radius | 0 mm |
+| Ground clearance | 115 mm |
 | Runtime | 1 h |
 | Battery | 360 Wh |
 | IP rating | IP22 |
@@ -176,4 +180,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*
