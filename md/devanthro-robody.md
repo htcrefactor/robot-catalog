@@ -87,8 +87,8 @@ Maker technology page (devanthro.com/technology): height 1.65 m, 60 kg, 6-DoF ar
 
 ## Sources
 
-- Official page: [devanthro.com](https://www.devanthro.com/technology/)
-- [devanthro.com](https://www.devanthro.com/)
+- Official page: [devanthro.com](https://www.devanthro.com/technology/) · [archived copy](https://web.archive.org/web/20261103063640/https://www.devanthro.com/technology/)
+- [devanthro.com](https://www.devanthro.com/) · [archived copy](https://web.archive.org/web/20261102191717/https://www.devanthro.com/)
 
 ---
 

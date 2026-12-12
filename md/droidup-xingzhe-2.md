@@ -82,7 +82,7 @@ The maker's current site (droidup.com, checked 2026-11-17) carries only Moya und
 
 ## Sources
 
-- [droidup.com](https://www.droidup.com/)
+- [droidup.com](https://www.droidup.com/) · [archived copy](https://web.archive.org/web/20261208074021/https://www.droidup.com/)
 
 ---
 

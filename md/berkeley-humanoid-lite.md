@@ -71,7 +71,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [lite.berkeley-humanoid.org](https://lite.berkeley-humanoid.org/)
+- [lite.berkeley-humanoid.org](https://lite.berkeley-humanoid.org/) · [archived copy](https://web.archive.org/web/20261205193654/https://lite.berkeley-humanoid.org/)
 
 ---
 

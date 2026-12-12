@@ -30,7 +30,7 @@ Issue #1 (2026-11-24): maker figures from markone.gr/hardware.html — 6 kg payl
 
 ## Sources
 
-- Official page: [markone.gr](https://markone.gr/)
+- Official page: [markone.gr](https://markone.gr/) · [archived copy](https://web.archive.org/web/20260618005841/https://markone.gr/)
 - [markone.gr](https://markone.gr/hardware.html)
 - [linkedin.com](https://www.linkedin.com/posts/axlimperial_markone-humanoidrobotics-physicalai-activity-7528039676402905088-8rAN)
 

@@ -39,7 +39,7 @@ Launched Sept 19, 2026. Maker says legged quadruped; Forbes calls it wheeled-leg
 
 ## Sources
 
-- Official page: [robotics.ff.com](https://robotics.ff.com/us/fx-aegis-hyper/)
+- Official page: [robotics.ff.com](https://robotics.ff.com/us/fx-aegis-hyper/) · [archived copy](https://web.archive.org/web/20261208210245/https://robotics.ff.com/us/fx-aegis-hyper/)
 - [shop.ff.com](https://shop.ff.com/products/fx-aegis-hyper)
 - [investors.ff.com](https://investors.ff.com/faraday-future-launches-four-industry-productivity-solutions-nine-new-eai-devices-at-its-919-event-building-its-one-brain-multi-form-multi-capability-ff-eai-robot-world-2-0-all-new-futurist-now)
 

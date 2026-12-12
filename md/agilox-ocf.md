@@ -34,7 +34,7 @@ OCF = Omnidirectional Counterbalance Forklift (autonomous forklift AMR with thre
 
 ## Sources
 
-- Official page: [agilox.net](https://www.agilox.net/en/product/agilox-ocf)
+- Official page: [agilox.net](https://www.agilox.net/en/product/agilox-ocf) · [archived copy](https://web.archive.org/web/20260917212413/https://www.agilox.net/en/product/agilox-ocf)
 - [agilox.net](https://www.agilox.net/media/agilox-ocf-datasheet-en.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):

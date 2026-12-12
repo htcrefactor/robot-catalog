@@ -30,7 +30,7 @@ Wheeled dual-arm 'industrial superhumanoid': four-wheel-steerable rover base (mo
 
 ## Sources
 
-- Official page: [dexterity.ai](https://dexterity.ai/mech)
+- Official page: [dexterity.ai](https://dexterity.ai/mech) · [archived copy](https://web.archive.org/web/20261010215444/https://dexterity.ai/mech)
 
 Listed by these directories (discovery only, never used as a spec source):
 

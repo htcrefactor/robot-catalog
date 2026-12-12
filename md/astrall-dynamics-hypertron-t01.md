@@ -37,7 +37,7 @@ Correction: skeleton category Quadruped, but maker describes it as a wheel-legge
 
 ## Sources
 
-- Official page: [astralldynamics.com](https://astralldynamics.com/project-Hypertron-T01.html)
+- Official page: [astralldynamics.com](https://astralldynamics.com/project-Hypertron-T01.html) · [archived copy](https://web.archive.org/web/20260812024412/https://astralldynamics.com/project-Hypertron-T01.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

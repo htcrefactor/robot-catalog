@@ -35,7 +35,7 @@ Duatic's DXTR page titles the robot 'Alpha Half-Humanoid' - the same robot was l
 
 ## Sources
 
-- Official page: [duatic.com](https://www.duatic.com/dxtr)
+- Official page: [duatic.com](https://www.duatic.com/dxtr) · [archived copy](https://web.archive.org/web/20261211232053/https://www.duatic.com/dxtr)
 - [duatic.com](https://www.duatic.com/duatorso)
 
 Listed by these directories (discovery only, never used as a spec source):

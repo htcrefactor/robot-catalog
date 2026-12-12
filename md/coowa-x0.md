@@ -36,7 +36,7 @@ Maker specification table: 68 kg, 988 x 451 x 685 mm standing, continuous payloa
 
 ## Sources
 
-- Official page: [cowarobot.com](https://cowarobot.com/business/robodog)
+- Official page: [cowarobot.com](https://cowarobot.com/business/robodog) · [archived copy](https://web.archive.org/web/20261211231617/https://cowarobot.com/business/robodog)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -79,7 +79,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [astribot.com](https://www.astribot.com/product)
+- [astribot.com](https://www.astribot.com/product) · [archived copy](https://web.archive.org/web/20261203215651/https://www.astribot.com/product)
 
 ---
 

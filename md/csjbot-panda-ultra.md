@@ -26,7 +26,7 @@ Official page lists Panda Ultra ('Advanced Marketing Delivery Robot') with funct
 
 ## Sources
 
-- Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail2/panda-ultra.html)
+- Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail2/panda-ultra.html) · [archived copy](https://web.archive.org/web/20261122231257/https://www.alpharobotics.ai/product-detail2/panda-ultra.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

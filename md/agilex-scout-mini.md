@@ -168,15 +168,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [SCOUT MINI User Manual (AgileX)](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_MINI_USER_MANUAL_AgileX.pdf?v=1792636734)
-- [SCOUT MINI product page (AgileX global)](https://global.agilex.ai/products/scout-mini)
+- [SCOUT MINI product page (AgileX global)](https://global.agilex.ai/products/scout-mini) · [archived copy](https://web.archive.org/web/20261001184152/https://global.agilex.ai/products/scout-mini)
 
 ## Sources
 
-- Official page: [global.agilex.ai](https://global.agilex.ai/products/scout-mini)
+- Official page: [global.agilex.ai](https://global.agilex.ai/products/scout-mini) · [archived copy](https://web.archive.org/web/20261001184152/https://global.agilex.ai/products/scout-mini)
 - [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_MINI_USER_MANUAL_AgileX.pdf?v=1792636734)
-- [github.com](https://github.com/agilexrobotics/ugv_sdk)
+- [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
-- [github.com](https://github.com/agilexrobotics/scout_ros)
+- [github.com](https://github.com/agilexrobotics/scout_ros) · [archived copy](https://web.archive.org/web/20250816202008/https://github.com/agilexrobotics/scout_ros)
 
 ---
 

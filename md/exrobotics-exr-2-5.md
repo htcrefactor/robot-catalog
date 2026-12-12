@@ -28,7 +28,7 @@ ExRobotics (Delft) product page: ATEX/IECEx Zone 1 + UL certified, -40 to +55 C,
 
 ## Sources
 
-- Official page: [exrobotics.com](https://www.exrobotics.com/products)
+- Official page: [exrobotics.com](https://www.exrobotics.com/products) · [archived copy](https://web.archive.org/web/20261211232907/https://www.exrobotics.com/products)
 
 Listed by these directories (discovery only, never used as a spec source):
 

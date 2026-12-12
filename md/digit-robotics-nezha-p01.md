@@ -24,7 +24,7 @@ Maker product page (digit.com.cn/ProductsDetail/171.html): Nezha (星行侠) P01
 
 ## Sources
 
-- Official page: [digit.com.cn](https://www.digit.com.cn/ProductsDetail/171.html)
+- Official page: [digit.com.cn](https://www.digit.com.cn/ProductsDetail/171.html) · [archived copy](https://web.archive.org/web/20261110161712/https://www.digit.com.cn/ProductsDetail/171.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

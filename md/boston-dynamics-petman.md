@@ -27,7 +27,7 @@ Confirmed via archived official Boston Dynamics PETMAN page and BD history/blog;
 ## Sources
 
 - Official page: [web.archive.org](https://web.archive.org/web/20131231152856/http://www.bostondynamics.com/robot_petman.html)
-- [bostondynamics.com](https://bostondynamics.com/blog/ask-a-roboticist-qa-with-josh-a-mechanical-engineer-at-boston-dynamics/)
+- [bostondynamics.com](https://bostondynamics.com/blog/ask-a-roboticist-qa-with-josh-a-mechanical-engineer-at-boston-dynamics/) · [archived copy](https://web.archive.org/web/20261121172229/https://bostondynamics.com/blog/ask-a-roboticist-qa-with-josh-a-mechanical-engineer-at-boston-dynamics/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

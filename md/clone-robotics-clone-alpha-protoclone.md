@@ -65,9 +65,9 @@ Maker pages (clonerobotics.com/android and the 19 Feb 2025 Protoclone announceme
 
 ## Sources
 
-- Official page: [clonerobotics.com](https://www.clonerobotics.com/android)
-- [clonerobotics.com](https://www.clonerobotics.com/)
-- [youtube.com](https://www.youtube.com/watch?v=H7dhwFcuUn0)
+- Official page: [clonerobotics.com](https://www.clonerobotics.com/android) · [archived copy](https://web.archive.org/web/20261206055152/https://www.clonerobotics.com/android)
+- [clonerobotics.com](https://www.clonerobotics.com/) · [archived copy](https://web.archive.org/web/20261209234955/https://www.clonerobotics.com/)
+- [youtube.com](https://www.youtube.com/watch?v=H7dhwFcuUn0) · [archived copy](https://web.archive.org/web/20260114030313/https://www.youtube.com/watch?v=H7dhwFcuUn0)
 
 ---
 

@@ -180,14 +180,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [1X NEO Home Robot product page (incl. hardware specs and FAQ)](https://www.1x.tech/neo)
-- [1X NEO order page](https://www.1x.tech/order)
-- [HumanoidStore datasheet – 1X Technologies NEO (CC BY 4.0)](https://humanoidstore.co/robots/1x-neo)
+- [1X NEO Home Robot product page (incl. hardware specs and FAQ)](https://www.1x.tech/neo) · [archived copy](https://web.archive.org/web/20261207193924/https://www.1x.tech/neo)
+- [1X NEO order page](https://www.1x.tech/order) · [archived copy](https://web.archive.org/web/20261210022026/https://www.1x.tech/order)
+- [HumanoidStore datasheet – 1X Technologies NEO (CC BY 4.0)](https://humanoidstore.co/robots/1x-neo) · [archived copy](https://web.archive.org/web/20261026204544/https://humanoidstore.co/robots/1x-neo)
 
 ## Sources
 
-- Official page: [1x.tech](https://www.1x.tech/neo)
-- [1x.tech](https://www.1x.tech/order)
+- Official page: [1x.tech](https://www.1x.tech/neo) · [archived copy](https://web.archive.org/web/20261207193924/https://www.1x.tech/neo)
+- [1x.tech](https://www.1x.tech/order) · [archived copy](https://web.archive.org/web/20261210022026/https://www.1x.tech/order)
 
 ---
 

@@ -27,7 +27,7 @@ Maker legacy page: 19 mph (8.49 m/s) on flat terrain, dynamic balance, variable 
 
 ## Sources
 
-- Official page: [bostondynamics.com](https://bostondynamics.com/legacy/)
+- Official page: [bostondynamics.com](https://bostondynamics.com/legacy/) · [archived copy](https://web.archive.org/web/20260105071326/https://bostondynamics.com/legacy/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

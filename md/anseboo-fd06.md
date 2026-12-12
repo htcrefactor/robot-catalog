@@ -35,7 +35,7 @@ Battery LiFePO4 24 V/30 Ah. Size '50*71*124 cm' unlabeled; mapped W×L×H.
 
 ## Sources
 
-- Official page: [anseboo.com](https://www.anseboo.com/en/products/agv-transport-handling-robot-industrial-logistics-transmission-delivery-robot-factory-delivery-robot-workshop-amr)
+- Official page: [anseboo.com](https://www.anseboo.com/en/products/agv-transport-handling-robot-industrial-logistics-transmission-delivery-robot-factory-delivery-robot-workshop-amr) · [archived copy](https://web.archive.org/web/20261211231819/https://www.anseboo.com/en/products/agv-transport-handling-robot-industrial-logistics-transmission-delivery-robot-factory-delivery-robot-workshop-amr)
 
 Listed by these directories (discovery only, never used as a spec source):
 

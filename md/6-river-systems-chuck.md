@@ -33,9 +33,9 @@ Ocado Group (OIA) 2025 datasheet. Weight = base unit with battery, no shelves. C
 
 ## Sources
 
-- Official page: [solutions.ocadogroup.com](https://solutions.ocadogroup.com/products/chuck-amr)
-- [solutions.ocadogroup.com](https://solutions.ocadogroup.com/hubfs/OIA_datasheet_2025_CHUCK-AMR.pdf?hsLang=en-us)
-- [ocadointelligentautomation.com](https://ocadointelligentautomation.com/systems/chuck-amr)
+- Official page: [solutions.ocadogroup.com](https://solutions.ocadogroup.com/products/chuck-amr) · [archived copy](https://web.archive.org/web/20261209200606/https://solutions.ocadogroup.com/products/chuck-amr)
+- [solutions.ocadogroup.com](https://solutions.ocadogroup.com/hubfs/OIA_datasheet_2025_CHUCK-AMR.pdf?hsLang=en-us) · [archived copy](https://web.archive.org/web/20261211223028/https://solutions.ocadogroup.com/hubfs/OIA_datasheet_2025_CHUCK-AMR.pdf?hsLang=en-us)
+- [ocadointelligentautomation.com](https://ocadointelligentautomation.com/systems/chuck-amr) · [archived copy](https://web.archive.org/web/20260607050002/https://ocadointelligentautomation.com/systems/chuck-amr)
 
 Listed by these directories (discovery only, never used as a spec source):
 

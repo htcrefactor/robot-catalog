@@ -22,7 +22,7 @@ The full spec sheet for this robot is still being researched; the catalog core f
 
 ## Sources
 
-- [co.bot](https://www.co.bot/proxie)
+- [co.bot](https://www.co.bot/proxie) · [archived copy](https://web.archive.org/web/20261123060441/https://www.co.bot/proxie)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -30,8 +30,8 @@ Maker product page (digit.com.cn, 星行侠P2) and the maker's own 31 Aug 2026 n
 
 ## Sources
 
-- Official page: [digit.com.cn](https://www.digit.com.cn/ProductsDetail/251.html)
-- [digit.com.cn](https://www.digit.com.cn/NewsDetail/245.html)
+- Official page: [digit.com.cn](https://www.digit.com.cn/ProductsDetail/251.html) · [archived copy](https://web.archive.org/web/20261113222623/https://www.digit.com.cn/ProductsDetail/251.html)
+- [digit.com.cn](https://www.digit.com.cn/NewsDetail/245.html) · [archived copy](https://web.archive.org/web/20261110160218/https://www.digit.com.cn/NewsDetail/245.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

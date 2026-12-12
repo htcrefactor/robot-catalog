@@ -29,7 +29,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Apptronik QDH project page](https://apptronik.com/our-work/qdh)
+- [Apptronik QDH project page](https://apptronik.com/our-work/qdh) · [archived copy](https://web.archive.org/web/20261102142257/https://apptronik.com/our-work/qdh)
 
 ## Notes
 
@@ -37,7 +37,7 @@ Maker page (checked 2026-11-22) calls QDH an upper-body humanoid platform that c
 
 ## Sources
 
-- Official page: [apptronik.com](https://apptronik.com/our-work/qdh)
+- Official page: [apptronik.com](https://apptronik.com/our-work/qdh) · [archived copy](https://web.archive.org/web/20261102142257/https://apptronik.com/our-work/qdh)
 
 Listed by these directories (discovery only, never used as a spec source):
 

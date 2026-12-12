@@ -29,7 +29,7 @@ Official page lists IP67, 25 kg rated payload and ≥5 h runtime; wheel/leg mode
 
 ## Sources
 
-- Official page: [agibot.com](https://www.agibot.com/products/D1_Max)
+- Official page: [agibot.com](https://www.agibot.com/products/D1_Max) · [archived copy](https://web.archive.org/web/20261207025113/https://www.agibot.com/products/D1_Max)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -38,7 +38,7 @@ Issue #1 (2026-11-24): 25 DoF (dual 7-DoF force-controlled arms, lifting torso, 
 ## Sources
 
 - Official page: [atomrobot.ai](https://www.atomrobot.ai/products/embodied-intelligent-robots/skyrise-ar-h2/)
-- [atomrobot.com](https://www.atomrobot.com/robot/163/1881)
+- [atomrobot.com](https://www.atomrobot.com/robot/163/1881) · [archived copy](https://web.archive.org/web/20261110160110/https://www.atomrobot.com/robot/163/1881)
 - [atomrobot.com](https://www.atomrobot.com/robot/163)
 
 Listed by these directories (discovery only, never used as a spec source):

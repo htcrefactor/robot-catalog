@@ -34,7 +34,7 @@ Maker materials - the company brochure submitted to WRC 2026 and its exhibitor p
 
 ## Sources
 
-- Official page: [daxrobotics.cn](https://www.daxrobotics.cn/)
+- Official page: [daxrobotics.cn](https://www.daxrobotics.cn/) · [archived copy](https://web.archive.org/web/20261206132746/https://www.daxrobotics.cn/)
 - [worldrobotconference.com](https://www.worldrobotconference.com/profile/robot/download/2026/07/23/20260723103929000694_20260723103929A287.pdf)
 - [worldrobotconference.com](https://www.worldrobotconference.com/expo/product/929.html)
 

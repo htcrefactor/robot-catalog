@@ -35,7 +35,7 @@ Battery LiFePO4 22.4 V/30 Ah. Runtime stated 8–15 h (lower bound used). Size '
 
 ## Sources
 
-- Official page: [anseboo.com](https://www.anseboo.com/en/products/amr-robot-load50kg-automatic-robot-logistics-app-api-pc-call-button-mulit-control-easy-deploy-for-pcb-factory-delivery)
+- Official page: [anseboo.com](https://www.anseboo.com/en/products/amr-robot-load50kg-automatic-robot-logistics-app-api-pc-call-button-mulit-control-easy-deploy-for-pcb-factory-delivery) · [archived copy](https://web.archive.org/web/20261211230824/https://www.anseboo.com/en/products/amr-robot-load50kg-automatic-robot-logistics-app-api-pc-call-button-mulit-control-easy-deploy-for-pcb-factory-delivery)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -30,8 +30,8 @@ The full spec sheet for this robot is still being researched; the catalog core f
 
 ## Sources
 
-- Official page: [agibot.com](https://www.agibot.com/products/D1Ultra)
-- [store.agibot.com](https://store.agibot.com/products/d1-ultra)
+- Official page: [agibot.com](https://www.agibot.com/products/D1Ultra) · [archived copy](https://web.archive.org/web/20261110195035/https://www.agibot.com/products/D1Ultra)
+- [store.agibot.com](https://store.agibot.com/products/d1-ultra) · [archived copy](https://web.archive.org/web/20261110181316/https://store.agibot.com/products/d1-ultra)
 
 Listed by these directories (discovery only, never used as a spec source):
 

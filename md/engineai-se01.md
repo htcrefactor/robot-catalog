@@ -74,8 +74,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – EngineAI SE01 (CC BY 4.0)](https://humanoidstore.co/robots/engineai-se01)
-- [EngineAI homepage (SE01 summary)](https://en.engineai.com.cn/)
+- [HumanoidStore datasheet – EngineAI SE01 (CC BY 4.0)](https://humanoidstore.co/robots/engineai-se01) · [archived copy](https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/engineai-se01)
+- [EngineAI homepage (SE01 summary)](https://en.engineai.com.cn/) · [archived copy](https://web.archive.org/web/20261209224445/https://en.engineai.com.cn/)
 
 ## Notes
 
@@ -83,9 +83,9 @@ Maker product page exists and describes SE01 as a full-size general-purpose bipe
 
 ## Sources
 
-- Official page: [en.engineai.com.cn](https://en.engineai.com.cn/product-se01.html)
-- [en.engineai.com.cn](https://en.engineai.com.cn/)
-- [humanoidstore.co](https://humanoidstore.co/robots/engineai-se01)
+- Official page: [en.engineai.com.cn](https://en.engineai.com.cn/product-se01.html) · [archived copy](https://web.archive.org/web/20261115084955/https://en.engineai.com.cn/product-se01.html)
+- [en.engineai.com.cn](https://en.engineai.com.cn/) · [archived copy](https://web.archive.org/web/20261209224445/https://en.engineai.com.cn/)
+- [humanoidstore.co](https://humanoidstore.co/robots/engineai-se01) · [archived copy](https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/engineai-se01)
 
 ---
 

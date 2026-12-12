@@ -83,9 +83,9 @@ Media (2026-11-17): 1X's EVE page shows the robot only inside its hero film; the
 
 ## Sources
 
-- Official page: [1x.tech](https://www.1x.tech/eve)
+- Official page: [1x.tech](https://www.1x.tech/eve) · [archived copy](https://web.archive.org/web/20261203014831/https://www.1x.tech/eve)
 - [humanoidstore.co](https://humanoidstore.co/robots/1x-technologies-eve)
-- [1x-tech.webflow.io](https://1x-tech.webflow.io/androids/eve)
+- [1x-tech.webflow.io](https://1x-tech.webflow.io/androids/eve) · [archived copy](https://web.archive.org/web/20261211222921/https://1x-tech.webflow.io/androids/eve)
 
 ---
 

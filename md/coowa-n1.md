@@ -28,7 +28,7 @@ Maker page (cowarobot.com/business/humanoid, checked 2026-11-17): full adult-sca
 
 ## Sources
 
-- Official page: [cowarobot.com](https://cowarobot.com/business/humanoid)
+- Official page: [cowarobot.com](https://cowarobot.com/business/humanoid) · [archived copy](https://web.archive.org/web/20260616125719/https://cowarobot.com/business/humanoid)
 
 Listed by these directories (discovery only, never used as a spec source):
 

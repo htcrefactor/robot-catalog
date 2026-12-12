@@ -27,8 +27,8 @@ Amap (Alibaba) '高德途途' quadruped guide robot, debuted Apr 2026; official 
 
 ## Sources
 
-- Official page: [abot.amap.com](https://abot.amap.com/)
-- [alibabagroup.com](https://www.alibabagroup.com/en-US/document-1985777930214572032)
+- Official page: [abot.amap.com](https://abot.amap.com/) · [archived copy](https://web.archive.org/web/20261102144306/https://abot.amap.com/)
+- [alibabagroup.com](https://www.alibabagroup.com/en-US/document-1985777930214572032) · [archived copy](https://web.archive.org/web/20260810111420/https://www.alibabagroup.com/en-US/document-1985777930214572032)
 
 Listed by these directories (discovery only, never used as a spec source):
 

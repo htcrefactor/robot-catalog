@@ -26,7 +26,7 @@ The full spec sheet for this robot is still being researched; the catalog core f
 
 ## Sources
 
-- Official page: [agibot.com](https://www.agibot.com/products/D1_MaxPro)
+- Official page: [agibot.com](https://www.agibot.com/products/D1_MaxPro) · [archived copy](https://web.archive.org/web/20261203183211/https://www.agibot.com/products/D1_MaxPro)
 
 Listed by these directories (discovery only, never used as a spec source):
 

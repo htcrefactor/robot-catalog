@@ -30,7 +30,7 @@ ETH Robotic Systems Lab page: 22 kg, 2 DoF per leg (8), hip height 500 mm (recor
 
 ## Sources
 
-- Official page: [rsl.ethz.ch](https://rsl.ethz.ch/robots-media/spacebok.html)
+- Official page: [rsl.ethz.ch](https://rsl.ethz.ch/robots-media/spacebok.html) · [archived copy](https://web.archive.org/web/20261117144221/https://rsl.ethz.ch/robots-media/spacebok.html)
 - [esa.int](https://www.esa.int/media/spacebok-robot)
 
 Listed by these directories (discovery only, never used as a spec source):

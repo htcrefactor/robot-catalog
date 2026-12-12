@@ -84,7 +84,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [cdn.robotshop.com](https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-Specification.pdf)
+- [cdn.robotshop.com](https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-Specification.pdf) · [archived copy](https://web.archive.org/web/20261206011056/https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-Specification.pdf)
 - [cdn.robotshop.com](https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-User-Manual.pdf)
 
 ---

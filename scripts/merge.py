@@ -16,7 +16,7 @@ HISTORY_DIR = os.path.join(ROOT, "data", "history")
 HISTORY_LIMIT = 100
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from catalog_data import CSV_COLUMNS, csv_row  # noqa: E402
+from catalog_data import CSV_COLUMNS, csv_row, archive_url_count  # noqa: E402
 
 
 def load(path):
@@ -133,12 +133,15 @@ def main(argv):
     with open(os.path.join(ROOT, "data", "robots.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     # CSV: UTF-8, comma separated, header row, one row per robot, sorted by id so a
-    # rebuild shows only the records that actually changed.
+    # rebuild shows only the records that actually changed. The last column counts the
+    # archived copies in data/archive.json (issue #167), the sidecar scripts/archive_sources.py writes.
+    archive_path = os.path.join(ROOT, "data", "archive.json")
+    archive = load(archive_path) if os.path.exists(archive_path) else {}
     with open(os.path.join(ROOT, "data", "robots.csv"), "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, lineterminator="\n")
         w.writerow(CSV_COLUMNS)
         for r in sorted(robots.values(), key=lambda r: r["id"]):
-            w.writerow(csv_row(r))
+            w.writerow(csv_row(r, archive_url_count(archive.get(r["id"]))))
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
     import build_feed
     import build_stale_queue

@@ -26,10 +26,10 @@ Scope review (#16, 2026-11-17): kept in scope, and kept under Humanoid because t
 
 ## Sources
 
-- Official page: [casivision.com](https://casivision.com/)
+- Official page: [casivision.com](https://casivision.com/) · [archived copy](https://web.archive.org/web/20251108031449/https://casivision.com/)
 - [stdaily.com](https://www.stdaily.com/web/gdxw/2025-08/20/content_387784.html)
-- [casivision.com](https://www.casivision.com/)
-- [en.zhongkehuiyuan.com](https://en.zhongkehuiyuan.com/)
+- [casivision.com](https://www.casivision.com/) · [archived copy](https://web.archive.org/web/20251108031449/https://www.casivision.com/)
+- [en.zhongkehuiyuan.com](https://en.zhongkehuiyuan.com/) · [archived copy](https://web.archive.org/web/20260606070226/https://en.zhongkehuiyuan.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

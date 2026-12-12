@@ -127,14 +127,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [Agility Robotics – Digit 5 product page (preliminary specs)](https://www.agilityrobotics.com/solutions/digit-5)
-- [Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale (press release, 2026-09-15)](https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale)
+- [Agility Robotics – Digit 5 product page (preliminary specs)](https://www.agilityrobotics.com/solutions/digit-5) · [archived copy](https://web.archive.org/web/20261209011433/https://www.agilityrobotics.com/solutions/digit-5)
+- [Agility Unveils Digit 5 Humanoid Robot Built for Cooperatively Safe Work at Scale (press release, 2026-09-15)](https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale) · [archived copy](https://web.archive.org/web/20261209210833/https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale)
 - [HumanoidStore datasheet – Agility Robotics Digit (CC BY 4.0)](https://humanoidstore.co/robots/agility-digit)
 
 ## Sources
 
-- Official page: [agilityrobotics.com](https://www.agilityrobotics.com/solutions/digit-5)
-- [agilityrobotics.com](https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale)
+- Official page: [agilityrobotics.com](https://www.agilityrobotics.com/solutions/digit-5) · [archived copy](https://web.archive.org/web/20261209011433/https://www.agilityrobotics.com/solutions/digit-5)
+- [agilityrobotics.com](https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale) · [archived copy](https://web.archive.org/web/20261209210833/https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale)
 
 ---
 

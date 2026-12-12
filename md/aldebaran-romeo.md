@@ -29,9 +29,9 @@ Aldebaran/SoftBank Robotics NAOqi 2.5 documentation (Romeo - Construction): heig
 
 ## Sources
 
-- Official page: [doc.aldebaran.com](http://doc.aldebaran.com/2-5/home_romeo.html)
-- [doc.aldebaran.com](http://doc.aldebaran.com/2-5/family/romeo/dimensions_romeo.html)
-- [doc.aldebaran.com](http://doc.aldebaran.com/2-5/family/romeo/joints_romeo.html)
+- Official page: [doc.aldebaran.com](http://doc.aldebaran.com/2-5/home_romeo.html) · [archived copy](https://web.archive.org/web/20261116175107/http://doc.aldebaran.com/2-5/home_romeo.html)
+- [doc.aldebaran.com](http://doc.aldebaran.com/2-5/family/romeo/dimensions_romeo.html) · [archived copy](https://web.archive.org/web/20250619190757/http://doc.aldebaran.com/2-5/family/romeo/dimensions_romeo.html)
+- [doc.aldebaran.com](http://doc.aldebaran.com/2-5/family/romeo/joints_romeo.html) · [archived copy](https://web.archive.org/web/20250619192556/http://doc.aldebaran.com/2-5/family/romeo/joints_romeo.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

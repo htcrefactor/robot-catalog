@@ -27,7 +27,7 @@ Issue #1 (2026-11-24): Asimov's Sayabot page gives features only — wheels on f
 
 ## Sources
 
-- Official page: [asimovrobotics.com](https://asimovrobotics.com/products.php?id=33)
+- Official page: [asimovrobotics.com](https://asimovrobotics.com/products.php?id=33) · [archived copy](https://web.archive.org/web/20250324042423/https://asimovrobotics.com/products.php?id=33)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -37,8 +37,8 @@ Rename: maker calls it Orca I (Cyan Robotics / 青心意创, formerly 青心创�
 
 ## Sources
 
-- Official page: [cyanborg.com](https://www.cyanborg.com/orca-product.html)
-- [cyanborg.com](https://www.cyanborg.com/)
+- Official page: [cyanborg.com](https://www.cyanborg.com/orca-product.html) · [archived copy](https://web.archive.org/web/20261102135828/https://www.cyanborg.com/orca-product.html)
+- [cyanborg.com](https://www.cyanborg.com/) · [archived copy](https://web.archive.org/web/20261206032007/https://www.cyanborg.com/)
 - [cyanborg.com](https://www.cyanborg.com/newsinfo/8474612.html)
 
 Listed by these directories (discovery only, never used as a spec source):

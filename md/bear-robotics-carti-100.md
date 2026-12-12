@@ -33,7 +33,7 @@ runtime_h uses lower bound of official '8-11 hours'.
 
 ## Sources
 
-- Official page: [bearrobotics.ai](https://www.bearrobotics.ai/carti100)
+- Official page: [bearrobotics.ai](https://www.bearrobotics.ai/carti100) · [archived copy](https://web.archive.org/web/20261102150139/https://www.bearrobotics.ai/carti100)
 
 Listed by these directories (discovery only, never used as a spec source):
 

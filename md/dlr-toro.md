@@ -33,7 +33,7 @@ Research robot at DLR Institute of Robotics and Mechatronics. Runtime stated as 
 
 ## Sources
 
-- Official page: [dlr.de](https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro)
+- Official page: [dlr.de](https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro) · [archived copy](https://web.archive.org/web/20261102140129/https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro)
 
 Listed by these directories (discovery only, never used as a spec source):
 

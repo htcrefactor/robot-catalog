@@ -35,8 +35,8 @@ First generation of the LYNX wheel-legged line. Superseded in DEEP's lineup by t
 
 ## Sources
 
-- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/deeproboticslynx.html)
-- [deeprobotics.us](https://www.deeprobotics.us/products/)
+- Official page: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/deeproboticslynx.html) · [archived copy](https://web.archive.org/web/20260709225210/https://www.deeprobotics.cn/en/index/deeproboticslynx.html)
+- [deeprobotics.us](https://www.deeprobotics.us/products/) · [archived copy](https://web.archive.org/web/20260226113140/https://www.deeprobotics.us/products/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

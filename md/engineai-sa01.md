@@ -30,8 +30,8 @@ Maker product page (meta description) states SA01 is an open-source, highly exte
 
 ## Sources
 
-- Official page: [en.engineai.com.cn](https://en.engineai.com.cn/product-sa01.html)
-- [en.engineai.com.cn](https://en.engineai.com.cn/product-purchase.html)
+- Official page: [en.engineai.com.cn](https://en.engineai.com.cn/product-sa01.html) · [archived copy](https://web.archive.org/web/20261110161904/https://en.engineai.com.cn/product-sa01.html)
+- [en.engineai.com.cn](https://en.engineai.com.cn/product-purchase.html) · [archived copy](https://web.archive.org/web/20261210070734/https://en.engineai.com.cn/product-purchase.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

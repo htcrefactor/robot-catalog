@@ -32,8 +32,8 @@ Maker's own DOF figures conflict: headline '≥37 DoF' vs 25 DoF (excluding hand
 
 ## Sources
 
-- Official page: [casbot.tech](https://casbot.tech/product/02)
-- [casbot.tech](https://casbot.tech/)
+- Official page: [casbot.tech](https://casbot.tech/product/02) · [archived copy](https://web.archive.org/web/20261102142744/https://casbot.tech/product/02)
+- [casbot.tech](https://casbot.tech/) · [archived copy](https://web.archive.org/web/20261102162009/https://casbot.tech/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

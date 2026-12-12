@@ -32,7 +32,7 @@ Overall size '90*50*50 cm' unlabeled, axes not assigned. Battery 20 Ah (voltage 
 
 ## Sources
 
-- Official page: [anseboo.com](https://www.anseboo.com/en/products/robot-server-delivery-hospital-hotel-office-delivery-amr-waiter-robot)
+- Official page: [anseboo.com](https://www.anseboo.com/en/products/robot-server-delivery-hospital-hotel-office-delivery-amr-waiter-robot) · [archived copy](https://web.archive.org/web/20261211231319/https://www.anseboo.com/en/products/robot-server-delivery-hospital-hotel-office-delivery-amr-waiter-robot)
 
 Listed by these directories (discovery only, never used as a spec source):
 

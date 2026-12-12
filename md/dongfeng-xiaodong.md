@@ -27,7 +27,7 @@ Maker-side announcements only (Dongfeng's procurement/news portal carrying the ä
 ## Sources
 
 - Official page: [etp.dfmc.com.cn](https://etp.dfmc.com.cn/xydt/002002/20260824/31848afc-4d5c-474f-94a0-960780ecc23f.html)
-- [nbd.com.cn](https://www.nbd.com.cn/articles/2026-09-14/4581099.html)
+- [nbd.com.cn](https://www.nbd.com.cn/articles/2026-09-14/4581099.html) Â· [archived copy](https://web.archive.org/web/20260916092831/https://www.nbd.com.cn/articles/2026-09-14/4581099.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

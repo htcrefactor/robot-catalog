@@ -71,7 +71,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Sources
 
-- [agile-robots.com](https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/)
+- [agile-robots.com](https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/) · [archived copy](https://web.archive.org/web/20261202180203/https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/)
 
 ---
 

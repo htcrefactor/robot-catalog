@@ -27,7 +27,7 @@ Model confirmed from the maker's own site via Wayback archive (cartwheelrobotics
 
 ## Sources
 
-- Official page: [cartwheelrobotics.com](https://www.cartwheelrobotics.com/yogi)
+- Official page: [cartwheelrobotics.com](https://www.cartwheelrobotics.com/yogi) · [archived copy](https://web.archive.org/web/20251211061237/https://www.cartwheelrobotics.com/yogi)
 - [web.archive.org](http://web.archive.org/web/20251211061237/https://www.cartwheelrobotics.com/yogi)
 - [web.archive.org](http://web.archive.org/web/20260119111809/https://www.cartwheelrobotics.com/)
 

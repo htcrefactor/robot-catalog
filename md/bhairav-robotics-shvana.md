@@ -29,7 +29,7 @@ Maker specifications panel: speed ~2-5 m/s (recorded as the 5 m/s top of the ran
 
 ## Sources
 
-- Official page: [bhairavrobotics.com](https://www.bhairavrobotics.com/shvana-robot/)
+- Official page: [bhairavrobotics.com](https://www.bhairavrobotics.com/shvana-robot/) · [archived copy](https://web.archive.org/web/20260517171653/https://www.bhairavrobotics.com/shvana-robot/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

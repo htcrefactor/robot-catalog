@@ -34,7 +34,7 @@ Wheeled-not-legged: differential-drive base, lift column and humanoid upper body
 
 ## Sources
 
-- Official page: [casbot.tech](https://casbot.tech/product/w1)
+- Official page: [casbot.tech](https://casbot.tech/product/w1) · [archived copy](https://web.archive.org/web/20261102162030/https://casbot.tech/product/w1)
 
 Listed by these directories (discovery only, never used as a spec source):
 

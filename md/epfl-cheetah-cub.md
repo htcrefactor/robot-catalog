@@ -27,7 +27,7 @@ Research platform (EPFL BIOROB, Spröwitz & Vespignani); tethered DC power, 8 Ko
 
 ## Sources
 
-- Official page: [epfl.ch](https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-past/cheetah-cub-2/)
+- Official page: [epfl.ch](https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-past/cheetah-cub-2/) · [archived copy](https://web.archive.org/web/20260720040210/https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-past/cheetah-cub-2/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

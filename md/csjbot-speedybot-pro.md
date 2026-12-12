@@ -35,7 +35,7 @@ Official page is Alpha Robotics (CSJBot / Suzhou Chuanshanjia). Battery 48V 20Ah
 
 ## Sources
 
-- Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html)
+- Official page: [alpharobotics.ai](https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html) · [archived copy](https://web.archive.org/web/20261122224220/https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

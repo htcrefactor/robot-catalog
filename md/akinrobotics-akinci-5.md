@@ -33,7 +33,7 @@ Official AKINCI-5 page: 42 kg, dimensions 52.5 x 27.5 x 129 cm (mapped to L x W 
 
 ## Sources
 
-- Official page: [akinrobotics.com](https://www.akinrobotics.com/en/humanoid-robot-akinci-5)
+- Official page: [akinrobotics.com](https://www.akinrobotics.com/en/humanoid-robot-akinci-5) · [archived copy](https://web.archive.org/web/20261211230428/https://www.akinrobotics.com/en/humanoid-robot-akinci-5)
 
 Listed by these directories (discovery only, never used as a spec source):
 

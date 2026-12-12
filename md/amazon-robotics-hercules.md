@@ -29,7 +29,7 @@ Amazon in-house drive unit (H Drive), not sold commercially; deployed only in Am
 
 ## Sources
 
-- Official page: [aboutamazon.com](https://www.aboutamazon.com/news/innovation-at-amazon/the-story-behind-amazons-next-generation-robot)
+- Official page: [aboutamazon.com](https://www.aboutamazon.com/news/innovation-at-amazon/the-story-behind-amazons-next-generation-robot) · [archived copy](https://web.archive.org/web/20261112044310/https://www.aboutamazon.com/news/innovation-at-amazon/the-story-behind-amazons-next-generation-robot)
 
 Listed by these directories (discovery only, never used as a spec source):
 

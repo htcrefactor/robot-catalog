@@ -26,8 +26,8 @@ Announced April 2026 as 'first all-terrain Level 3 autonomous quadruped'. No off
 
 ## Sources
 
-- Official page: [agibot.com](https://www.agibot.com/article/231/detail/63.html)
-- [prnewswire.com](https://www.prnewswire.com/news-releases/agibot-unveils-new-generation-of-embodied-ai-robots-and-models-accelerating-real-world-deployment-of-physical-ai-302746174.html)
+- Official page: [agibot.com](https://www.agibot.com/article/231/detail/63.html) · [archived copy](https://web.archive.org/web/20261103151023/https://www.agibot.com/article/231/detail/63.html)
+- [prnewswire.com](https://www.prnewswire.com/news-releases/agibot-unveils-new-generation-of-embodied-ai-robots-and-models-accelerating-real-world-deployment-of-physical-ai-302746174.html) · [archived copy](https://web.archive.org/web/20260417191712/https://www.prnewswire.com/news-releases/agibot-unveils-new-generation-of-embodied-ai-robots-and-models-accelerating-real-world-deployment-of-physical-ai-302746174.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

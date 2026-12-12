@@ -24,8 +24,8 @@ No maker page could be found. EncoSmart's own site (encosmart.com) presents kitc
 
 ## Sources
 
-- [encosmart.com](https://encosmart.com/)
-- [continentalgrandhotel.com](http://www.continentalgrandhotel.com/cn/news/8610.html)
+- [encosmart.com](https://encosmart.com/) · [archived copy](https://web.archive.org/web/20260815060814/https://encosmart.com/)
+- [continentalgrandhotel.com](http://www.continentalgrandhotel.com/cn/news/8610.html) · [archived copy](https://web.archive.org/web/20260614013535/http://www.continentalgrandhotel.com/cn/news/8610.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

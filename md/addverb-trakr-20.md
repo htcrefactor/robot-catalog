@@ -30,8 +30,8 @@ Heavy-duty Trakr variant (20 kg payload). Detailed T20 specs (weight/height/spee
 
 ## Sources
 
-- Official page: [addverb.ai](https://addverb.ai/quadruped-robot-trakr)
-- [addverb.ai](https://addverb.ai/blog/how-physical-ai-works-robot-stack)
+- Official page: [addverb.ai](https://addverb.ai/quadruped-robot-trakr) · [archived copy](https://web.archive.org/web/20261211223228/https://addverb.ai/quadruped-robot-trakr)
+- [addverb.ai](https://addverb.ai/blog/how-physical-ai-works-robot-stack) · [archived copy](https://web.archive.org/web/20261009183546/https://addverb.ai/blog/how-physical-ai-works-robot-stack)
 
 Listed by these directories (discovery only, never used as a spec source):
 

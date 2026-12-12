@@ -35,7 +35,7 @@ Official page is a lineup (Carti 400/600/1000/1500 low-profile lifters). Filled 
 
 ## Sources
 
-- Official page: [bearrobotics.ai](https://www.bearrobotics.ai/carti-low-profile)
+- Official page: [bearrobotics.ai](https://www.bearrobotics.ai/carti-low-profile) · [archived copy](https://web.archive.org/web/20261118065400/https://www.bearrobotics.ai/carti-low-profile)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -36,7 +36,7 @@ Overall size '52*51*93 cm' unlabeled; mapped height 930, footprint 520×510.
 
 ## Sources
 
-- Official page: [anseboo.com](https://www.anseboo.com/en/products/hotel-deliver-robot-cross-floor-control-elevator-intelligent-distribution-robot-with-lock-door-commercial-delivery-robot-1)
+- Official page: [anseboo.com](https://www.anseboo.com/en/products/hotel-deliver-robot-cross-floor-control-elevator-intelligent-distribution-robot-with-lock-door-commercial-delivery-robot-1) · [archived copy](https://web.archive.org/web/20261211231735/https://www.anseboo.com/en/products/hotel-deliver-robot-cross-floor-control-elevator-intelligent-distribution-robot-with-lock-door-commercial-delivery-robot-1)
 
 Listed by these directories (discovery only, never used as a spec source):
 

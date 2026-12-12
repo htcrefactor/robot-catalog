@@ -29,9 +29,9 @@ Body is an overseas OEM humanoid fitted with Donut's AI (maker says future model
 
 ## Sources
 
-- Official page: [donutrobotics.com](https://www.donutrobotics.com/en/blank-2)
-- [donutrobotics.com](https://www.donutrobotics.com/en/team)
-- [prtimes.jp](https://prtimes.jp/main/html/rd/p/000000041.000057944.html)
+- Official page: [donutrobotics.com](https://www.donutrobotics.com/en/blank-2) · [archived copy](https://web.archive.org/web/20261110164640/https://www.donutrobotics.com/en/blank-2)
+- [donutrobotics.com](https://www.donutrobotics.com/en/team) · [archived copy](https://web.archive.org/web/20261110164651/https://www.donutrobotics.com/en/team)
+- [prtimes.jp](https://prtimes.jp/main/html/rd/p/000000041.000057944.html) · [archived copy](https://web.archive.org/web/20261119032938/https://prtimes.jp/main/html/rd/p/000000041.000057944.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 

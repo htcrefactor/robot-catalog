@@ -35,8 +35,8 @@ Retrofit: Cyngn's DriveMod autonomy kit on a Motrec MT-160 tow tractor (vehicle 
 
 ## Sources
 
-- Official page: [cyngn.com](https://www.cyngn.com/vehicles/autonomous-tugger)
-- [cyngn.com](https://www.cyngn.com/hubfs/3.5.26%20DriveMod%20Tugger%20Specifications.pdf)
+- Official page: [cyngn.com](https://www.cyngn.com/vehicles/autonomous-tugger) · [archived copy](https://web.archive.org/web/20261127200003/https://www.cyngn.com/vehicles/autonomous-tugger)
+- [cyngn.com](https://www.cyngn.com/hubfs/3.5.26%20DriveMod%20Tugger%20Specifications.pdf) · [archived copy](https://web.archive.org/web/20260422112553/https://www.cyngn.com/hubfs/3.5.26%20DriveMod%20Tugger%20Specifications.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 

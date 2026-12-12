@@ -27,7 +27,7 @@ Correction: Taku is a WHEELED semi-humanoid (four steerable wheels, folding lowe
 
 ## Sources
 
-- Official page: [dyna.co](https://www.dyna.co/dyna-2.1)
+- Official page: [dyna.co](https://www.dyna.co/dyna-2.1) · [archived copy](https://web.archive.org/web/20261207062610/https://www.dyna.co/dyna-2.1)
 
 Listed by these directories (discovery only, never used as a spec source):
 

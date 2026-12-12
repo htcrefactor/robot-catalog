@@ -33,7 +33,7 @@ Cartken Courier = formerly Cartken Model C. Top speed 6 mph per Cartken (Hannove
 
 ## Sources
 
-- Official page: [cartken.com](https://www.cartken.com/)
+- Official page: [cartken.com](https://www.cartken.com/) · [archived copy](https://web.archive.org/web/20261022182444/https://www.cartken.com/)
 - [hannovermesse.de](https://www.hannovermesse.de/product/cartken-courier/519510/N1613321)
 - [cartken.com](https://www.cartken.com/mosaic)
 

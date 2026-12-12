@@ -30,10 +30,10 @@ Maker figures: 5'9" tall, 140 lb, lifts up to 35 lb (Agility GXO release, Dec 20
 
 ## Sources
 
-- Official page: [agilityrobotics.com](https://www.agilityrobotics.com/)
-- [agilityrobotics.com](https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot)
-- [agilityrobotics.com](http://agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work)
-- [agilityrobotics.com](https://www.agilityrobotics.com/solutions/digit-5)
+- Official page: [agilityrobotics.com](https://www.agilityrobotics.com/) · [archived copy](https://web.archive.org/web/20261210025420/https://www.agilityrobotics.com/)
+- [agilityrobotics.com](https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot) · [archived copy](https://web.archive.org/web/20260915113938/https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot)
+- [agilityrobotics.com](http://agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work) · [archived copy](https://web.archive.org/web/20261110170910/http://agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work)
+- [agilityrobotics.com](https://www.agilityrobotics.com/solutions/digit-5) · [archived copy](https://web.archive.org/web/20261209011433/https://www.agilityrobotics.com/solutions/digit-5)
 
 Listed by these directories (discovery only, never used as a spec source):
 

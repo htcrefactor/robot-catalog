@@ -34,7 +34,7 @@ Wheeled-not-legged: humanoid upper body on an 8-DOF wheeled base. Runtime stated
 
 ## Sources
 
-- Official page: [dlr.de](https://www.dlr.de/en/rm/research/robotic-systems/humanoids/rollin-justin)
+- Official page: [dlr.de](https://www.dlr.de/en/rm/research/robotic-systems/humanoids/rollin-justin) · [archived copy](https://web.archive.org/web/20261102152717/https://www.dlr.de/en/rm/research/robotic-systems/humanoids/rollin-justin)
 
 Listed by these directories (discovery only, never used as a spec source):
 

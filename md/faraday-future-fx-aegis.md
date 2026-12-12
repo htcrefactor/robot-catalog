@@ -44,7 +44,7 @@ Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic 
 
 ## Sources
 
-- Official page: [robotics.ff.com](https://robotics.ff.com/us/fx-aegis/)
+- Official page: [robotics.ff.com](https://robotics.ff.com/us/fx-aegis/) · [archived copy](https://web.archive.org/web/20261211004502/https://robotics.ff.com/us/fx-aegis/)
 - [shop.ff.com](https://shop.ff.com/products/aegis)
 
 Listed by these directories (discovery only, never used as a spec source):

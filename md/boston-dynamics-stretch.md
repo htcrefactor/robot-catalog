@@ -26,7 +26,7 @@ Wheeled box-handling mobile manipulator, not legged. Maker page gives no numeric
 
 ## Sources
 
-- Official page: [bostondynamics.com](https://bostondynamics.com/products/stretch/)
+- Official page: [bostondynamics.com](https://bostondynamics.com/products/stretch/) · [archived copy](https://web.archive.org/web/20261209223140/https://bostondynamics.com/products/stretch/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

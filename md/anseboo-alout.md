@@ -33,7 +33,7 @@ Battery listed only as 'LiFePO4 / 2100w' (unit ambiguous), range 80 km. Size 107
 
 ## Sources
 
-- Official page: [anseboo.com](https://www.anseboo.com/en/products/outdoor-delivery-robot-university-package-delivery-unmanned-automatic-self-driving)
+- Official page: [anseboo.com](https://www.anseboo.com/en/products/outdoor-delivery-robot-university-package-delivery-unmanned-automatic-self-driving) · [archived copy](https://web.archive.org/web/20261211231250/https://www.anseboo.com/en/products/outdoor-delivery-robot-university-package-delivery-unmanned-automatic-self-driving)
 
 Listed by these directories (discovery only, never used as a spec source):
 

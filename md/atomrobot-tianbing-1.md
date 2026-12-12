@@ -42,10 +42,10 @@ Model code AR-H1 / ATOM01 ('天兵一号'). Wheeled omnidirectional base with St
 ## Sources
 
 - Official page: [atomrobot.ai](https://www.atomrobot.ai/products/embodied-intelligent-robots/skybot-ar-h1/)
-- [atomrobot.com](https://www.atomrobot.com/product/163)
+- [atomrobot.com](https://www.atomrobot.com/product/163) · [archived copy](https://web.archive.org/web/20261102153432/https://www.atomrobot.com/product/163)
 - [atomrobot.com](https://www.atomrobot.com/detail/16/1900)
-- [atomrobot.com](https://www.atomrobot.com/detail/16/1771)
-- [atomrobot.com](https://www.atomrobot.com/detail/16/1430)
+- [atomrobot.com](https://www.atomrobot.com/detail/16/1771) · [archived copy](https://web.archive.org/web/20260710165743/https://www.atomrobot.com/detail/16/1771)
+- [atomrobot.com](https://www.atomrobot.com/detail/16/1430) · [archived copy](https://web.archive.org/web/20260518121022/https://www.atomrobot.com/detail/16/1430)
 - [atomrobot.ai](https://www.atomrobot.ai/products/embodied-intelligent-robots)
 
 Listed by these directories (discovery only, never used as a spec source):

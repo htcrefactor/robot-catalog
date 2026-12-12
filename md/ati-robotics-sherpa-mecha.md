@@ -32,8 +32,8 @@ Issue #1 (2026-11-24): maker figures — 12 kg payload, 19 DoF across two arms, 
 
 ## Sources
 
-- Official page: [atirobotics.ai](https://www.atirobotics.ai/products/humanoid/sherpa-mecha/)
-- [atirobotics.ai](https://www.atirobotics.ai/assets/downloads/sherpa-mecha.pdf)
+- Official page: [atirobotics.ai](https://www.atirobotics.ai/products/humanoid/sherpa-mecha/) · [archived copy](https://web.archive.org/web/20261001142141/https://www.atirobotics.ai/products/humanoid/sherpa-mecha/)
+- [atirobotics.ai](https://www.atirobotics.ai/assets/downloads/sherpa-mecha.pdf) · [archived copy](https://web.archive.org/web/20261204111046/https://www.atirobotics.ai/assets/downloads/sherpa-mecha.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -33,7 +33,7 @@ Maker page technical data (a family, so figures vary between versions): 0.40 x 0
 
 ## Sources
 
-- Official page: [dlr.de](https://www.dlr.de/en/rm/research/robotic-systems/legged/bert)
+- Official page: [dlr.de](https://www.dlr.de/en/rm/research/robotic-systems/legged/bert) · [archived copy](https://web.archive.org/web/20260807110449/https://www.dlr.de/en/rm/research/robotic-systems/legged/bert)
 
 Listed by these directories (discovery only, never used as a spec source):
 

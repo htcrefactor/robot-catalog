@@ -35,7 +35,7 @@ Wheeled dual-arm robot (4WD chassis), not legged; catalog category Humanoid is l
 
 ## Sources
 
-- Official page: [agibot.com](https://www.agibot.com/products/G1_MAX)
+- Official page: [agibot.com](https://www.agibot.com/products/G1_MAX) · [archived copy](https://web.archive.org/web/20261110195042/https://www.agibot.com/products/G1_MAX)
 
 Listed by these directories (discovery only, never used as a spec source):
 

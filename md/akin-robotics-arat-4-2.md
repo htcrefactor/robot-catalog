@@ -30,7 +30,7 @@ AKINROBOTICS (Konya, Turkey). Catalog: 27 kg, 12 joints, 67 sensors, Li-ion; ~9 
 
 ## Sources
 
-- Official page: [akinrobotics.com](https://www.akinrobotics.com/en/quadruped-robot-arat-4-2)
+- Official page: [akinrobotics.com](https://www.akinrobotics.com/en/quadruped-robot-arat-4-2) · [archived copy](https://web.archive.org/web/20260215180142/https://www.akinrobotics.com/en/quadruped-robot-arat-4-2)
 - [akinsoft.com.tr](https://www.akinsoft.com.tr/dist/pdf/akinrobotics/arat-katalog.pdf?v=246e952f)
 - [akinrobotics.com](https://www.akinrobotics.com/asset/download/AR_introduction_catalog_2025.pdf)
 

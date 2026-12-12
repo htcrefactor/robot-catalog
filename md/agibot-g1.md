@@ -34,7 +34,7 @@ Official name 'AGIBOT G1' (formerly Genie G1 / 精灵G1). Wheeled chassis (in-pl
 
 ## Sources
 
-- Official page: [agibot.com](https://www.agibot.com/products/G1)
+- Official page: [agibot.com](https://www.agibot.com/products/G1) · [archived copy](https://web.archive.org/web/20261121102402/https://www.agibot.com/products/G1)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -1,0 +1,5191 @@
+{
+ "_meta": {
+  "generated": "2026-12-12",
+  "tool": "scripts/archive_sources.py",
+  "archive": "Wayback Machine (Internet Archive)",
+  "apis": [
+   "https://archive.org/wayback/available",
+   "https://web.archive.org/save/"
+  ],
+  "rate_limit": "one request per second to archive.org; Save Page Now only for a URL with no snapshot",
+  "records": 235,
+  "entries": 512,
+  "note": "One entry per source URL and spec-sheet document an archived snapshot was found for, keyed by robot id. An archived copy is evidence beside the maker's own link: no record, source URL or spec value is changed by it, and a failed lookup never removes an entry.",
+  "last_run": {
+   "started": "2026-12-11T23:30:58Z",
+   "finished": null,
+   "records_selected": 260,
+   "urls_attempted": 7,
+   "available": 1,
+   "saved": 0,
+   "cached": 0,
+   "skipped_existing": 66,
+   "failed": 6,
+   "failed_urls": [
+    {
+     "id": "1x-technologies-eve",
+     "url": "https://humanoidstore.co/robots/1x-technologies-eve",
+     "reason": "HTTP 520"
+    },
+    {
+     "id": "1x-technologies-eve",
+     "url": "https://humanoidstore.co/robots/1x-technologies-eve",
+     "reason": "HTTP 520"
+    },
+    {
+     "id": "aeirobot-alice-4",
+     "url": "https://humanoidstore.co/robots/aeirobot-alice-4",
+     "reason": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "id": "aeirobot-alice-4",
+     "url": "https://humanoidstore.co/robots/aeirobot-alice-4",
+     "reason": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "id": "aeolus-aeo",
+     "url": "https://humanoidstore.co/robots/aeolus-aeo",
+     "reason": "URLError: <urlopen error [Errno 111] Connection refused>"
+    },
+    {
+     "id": "agibot-g2",
+     "url": "https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-User-Manual.pdf",
+     "reason": "URLError: <urlopen error [Errno 111] Connection refused>"
+    }
+   ],
+   "save_enabled": true
+  }
+ },
+ "1x-neo": {
+  "sources": [
+   {
+    "url": "https://www.1x.tech/neo",
+    "archive_url": "https://web.archive.org/web/20261207193924/https://www.1x.tech/neo",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.1x.tech/order",
+    "archive_url": "https://web.archive.org/web/20261210022026/https://www.1x.tech/order",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/1x-neo",
+    "archive_url": "https://web.archive.org/web/20261026204544/https://humanoidstore.co/robots/1x-neo",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.1x.tech/neo",
+    "archive_url": "https://web.archive.org/web/20261207193924/https://www.1x.tech/neo",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.1x.tech/order",
+    "archive_url": "https://web.archive.org/web/20261210022026/https://www.1x.tech/order",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "1x-technologies-eve": {
+  "sources": [
+   {
+    "url": "https://1x-tech.webflow.io/androids/eve",
+    "archive_url": "https://web.archive.org/web/20261211222921/https://1x-tech.webflow.io/androids/eve",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   },
+   {
+    "url": "https://www.1x.tech/eve",
+    "archive_url": "https://web.archive.org/web/20261203014831/https://www.1x.tech/eve",
+    "archived_at": "2026-12-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "6-river-systems-chuck": {
+  "sources": [
+   {
+    "url": "https://ocadointelligentautomation.com/systems/chuck-amr",
+    "archive_url": "https://web.archive.org/web/20260607050002/https://ocadointelligentautomation.com/systems/chuck-amr",
+    "archived_at": "2026-06-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://solutions.ocadogroup.com/hubfs/OIA_datasheet_2025_CHUCK-AMR.pdf?hsLang=en-us",
+    "archive_url": "https://web.archive.org/web/20261211223028/https://solutions.ocadogroup.com/hubfs/OIA_datasheet_2025_CHUCK-AMR.pdf?hsLang=en-us",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://solutions.ocadogroup.com/products/chuck-amr",
+    "archive_url": "https://web.archive.org/web/20261209200606/https://solutions.ocadogroup.com/products/chuck-amr",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "addverb-dynamo": {
+  "sources": [
+   {
+    "url": "https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-mobile-robot",
+    "archive_url": "https://web.archive.org/web/20261204105710/https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-mobile-robot",
+    "archived_at": "2026-12-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://addverb.com/wp-content/uploads/2023/10/Dynamo-100-Datasheet.pdf",
+    "archive_url": "https://web.archive.org/web/20261211223040/https://addverb.com/wp-content/uploads/2023/10/Dynamo-100-Datasheet.pdf",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "addverb-elixis": {
+  "sources": [
+   {
+    "url": "https://addverb.ai/blog/how-physical-ai-works-robot-stack",
+    "archive_url": "https://web.archive.org/web/20261009183546/https://addverb.ai/blog/how-physical-ai-works-robot-stack",
+    "archived_at": "2026-10-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://addverb.ai/elixis",
+    "archive_url": "https://web.archive.org/web/20260811151127/https://addverb.ai/elixis",
+    "archived_at": "2026-08-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://addverb.ai/humanoid-robot-elixis",
+    "archive_url": "https://web.archive.org/web/20261211223115/https://addverb.ai/humanoid-robot-elixis",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "addverb-elixis-w": {
+  "sources": [
+   {
+    "url": "https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb",
+    "archive_url": "https://web.archive.org/web/20260811145643/https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb",
+    "archived_at": "2026-08-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://addverb.ai/humanoid-robot-elixis",
+    "archive_url": "https://web.archive.org/web/20261211223115/https://addverb.ai/humanoid-robot-elixis",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "addverb-trakr-20": {
+  "sources": [
+   {
+    "url": "https://addverb.ai/blog/how-physical-ai-works-robot-stack",
+    "archive_url": "https://web.archive.org/web/20261009183546/https://addverb.ai/blog/how-physical-ai-works-robot-stack",
+    "archived_at": "2026-10-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://addverb.ai/quadruped-robot-trakr",
+    "archive_url": "https://web.archive.org/web/20261211223228/https://addverb.ai/quadruped-robot-trakr",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "addverb-trakr-5": {
+  "sources": [
+   {
+    "url": "https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped",
+    "archive_url": "https://web.archive.org/web/20260811144022/https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped",
+    "archived_at": "2026-08-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://addverb.ai/quadruped-robot-trakr",
+    "archive_url": "https://web.archive.org/web/20261211223228/https://addverb.ai/quadruped-robot-trakr",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://addverb.ai/trakr",
+    "archive_url": "https://web.archive.org/web/20260811150006/https://addverb.ai/trakr",
+    "archived_at": "2026-08-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "addverb-zippy": {
+  "sources": [
+   {
+    "url": "https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/",
+    "archive_url": "https://web.archive.org/web/20260922203045/https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/",
+    "archived_at": "2026-09-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aeirobot-aimy": {
+  "sources": [
+   {
+    "url": "http://eng.arobot4all.com/AIMY",
+    "archive_url": "https://web.archive.org/web/20260814005541/http://eng.arobot4all.com/AIMY",
+    "archived_at": "2026-08-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "http://www.arobot4all.com/",
+    "archive_url": "https://web.archive.org/web/20261120113911/http://www.arobot4all.com/",
+    "archived_at": "2026-11-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "http://www.arobot4all.com/AIMY",
+    "archive_url": "https://web.archive.org/web/20260718115723/http://www.arobot4all.com/AIMY",
+    "archived_at": "2026-07-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.arobot4all.com/history",
+    "archive_url": "https://web.archive.org/web/20260718122738/https://www.arobot4all.com/history",
+    "archived_at": "2026-07-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aeirobot-alice-3": {
+  "sources": [
+   {
+    "url": "https://eng.arobot4all.com/ALICE3",
+    "archive_url": "https://web.archive.org/web/20260914015012/https://eng.arobot4all.com/ALICE3",
+    "archived_at": "2026-09-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.arobot4all.com/",
+    "archive_url": "https://web.archive.org/web/20261120113911/https://www.arobot4all.com/",
+    "archived_at": "2026-11-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://eng.arobot4all.com/ALICE3",
+    "archive_url": "https://web.archive.org/web/20260914015012/https://eng.arobot4all.com/ALICE3",
+    "archived_at": "2026-09-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "aeirobot-alice-4": {
+  "sources": [
+   {
+    "url": "http://humanoid.robocup.org/wp-content/uploads/HERoEHS-specs-67938e21e04fd.pdf",
+    "archive_url": "https://web.archive.org/web/20260711104944/http://humanoid.robocup.org/wp-content/uploads/HERoEHS-specs-67938e21e04fd.pdf",
+    "archived_at": "2026-07-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "http://www.arobot4all.com/",
+    "archive_url": "https://web.archive.org/web/20261120113911/http://www.arobot4all.com/",
+    "archived_at": "2026-11-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://hsl.robocup.org/wp-content/uploads/2026/03/large_HERoEHS-specs-697d5d67a1742.pdf",
+    "archive_url": "https://web.archive.org/web/20260512064450/https://hsl.robocup.org/wp-content/uploads/2026/03/large_HERoEHS-specs-697d5d67a1742.pdf",
+    "archived_at": "2026-05-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aeirobot-alice-m1": {
+  "sources": [
+   {
+    "url": "http://eng.arobot4all.com/2069803258",
+    "archive_url": "https://web.archive.org/web/20261030143811/http://eng.arobot4all.com/2069803258",
+    "archived_at": "2026-10-30",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "http://eng.arobot4all.com/42",
+    "archive_url": "https://web.archive.org/web/20261029200747/http://eng.arobot4all.com/42",
+    "archived_at": "2026-10-30",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "http://www.arobot4all.com/",
+    "archive_url": "https://web.archive.org/web/20261120113911/http://www.arobot4all.com/",
+    "archived_at": "2026-11-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.advantech.com/en-us/resources/news/arobot-advantech",
+    "archive_url": "https://web.archive.org/web/20261211231054/https://www.advantech.com/en-us/resources/news/arobot-advantech",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.arobot4all.com/history",
+    "archive_url": "https://web.archive.org/web/20260718122738/https://www.arobot4all.com/history",
+    "archived_at": "2026-07-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "aeolus-aeo": {
+  "sources": [
+   {
+    "url": "https://www.hannovermesse.de/apollo/hannover_messe_2026/obs/Binary/A1509840/Aeobot%20Flyer.pdf",
+    "archive_url": "https://web.archive.org/web/20261211230204/https://www.hannovermesse.de/apollo/hannover_messe_2026/obs/Binary/A1509840/Aeobot%20Flyer.pdf",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "aeroarc-mule": {
+  "sources": [
+   {
+    "url": "https://aeroarc.in/company",
+    "archive_url": "https://web.archive.org/web/20260517123107/https://aeroarc.in/company",
+    "archived_at": "2026-05-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://aeroarc.in/products/",
+    "archive_url": "https://web.archive.org/web/20260721045805/https://aeroarc.in/products/",
+    "archived_at": "2026-07-21",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aethon-t3": {
+  "sources": [
+   {
+    "url": "https://aethon.com/t3",
+    "archive_url": "https://web.archive.org/web/20261117031028/https://aethon.com/t3",
+    "archived_at": "2026-11-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://aethon.com/wp-content/uploads/2025/06/Aethon_SpecSheet_T3-1.pdf",
+    "archive_url": "https://web.archive.org/web/20260213135024/https://aethon.com/wp-content/uploads/2025/06/Aethon_SpecSheet_T3-1.pdf",
+    "archived_at": "2026-02-13",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aethon-zena": {
+  "sources": [
+   {
+    "url": "https://aethon.com/hospitality-robot-zena/",
+    "archive_url": "https://web.archive.org/web/20261004031952/https://aethon.com/hospitality-robot-zena/",
+    "archived_at": "2026-10-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://aethon.com/wp-content/uploads/2025/06/Aethon_SpecSheet_Zena-1.pdf",
+    "archive_url": "https://web.archive.org/web/20260213134833/https://aethon.com/wp-content/uploads/2025/06/Aethon_SpecSheet_Zena-1.pdf",
+    "archived_at": "2026-02-13",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-a2": {
+  "sources": [
+   {
+    "url": "https://humanoidstore.co/robots/agibot-a2",
+    "archive_url": "https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/agibot-a2",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://store.agibot.com/products/a2-lite",
+    "archive_url": "https://web.archive.org/web/20261112043706/https://store.agibot.com/products/a2-lite",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agibot.com.cn/products/A2_Ultra",
+    "archive_url": "https://web.archive.org/web/20261114111823/https://www.agibot.com.cn/products/A2_Ultra",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/agibot-a2",
+    "archive_url": "https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/agibot-a2",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.agibot.com.cn/products/A2_Ultra",
+    "archive_url": "https://web.archive.org/web/20261114111823/https://www.agibot.com.cn/products/A2_Ultra",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agibot-a2-ultra": {
+  "sources": [
+   {
+    "url": "https://www.agibot.com/products/A2_Ultra",
+    "archive_url": "https://web.archive.org/web/20261208090018/https://www.agibot.com/products/A2_Ultra",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.agibot.com/products/A2_Ultra",
+    "archive_url": "https://web.archive.org/web/20261208090018/https://www.agibot.com/products/A2_Ultra",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agibot-a3": {
+  "sources": [
+   {
+    "url": "https://open.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview",
+    "archive_url": "https://web.archive.org/web/20261110203437/https://open.agibot.com/docs/en/aimdk/a3/v3_2/dev_guide/01-a3_overview",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://store.agibot.com/products/a3",
+    "archive_url": "https://web.archive.org/web/20261110164012/https://store.agibot.com/products/a3",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agibot.com/products/A3",
+    "archive_url": "https://web.archive.org/web/20261207150714/https://www.agibot.com/products/A3",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/agibot-a3",
+    "archive_url": "https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/agibot-a3",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-d1-max": {
+  "sources": [
+   {
+    "url": "https://www.agibot.com/products/D1_Max",
+    "archive_url": "https://web.archive.org/web/20261207025113/https://www.agibot.com/products/D1_Max",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-d1-maxpro": {
+  "sources": [
+   {
+    "url": "https://www.agibot.com/products/D1_MaxPro",
+    "archive_url": "https://web.archive.org/web/20261203183211/https://www.agibot.com/products/D1_MaxPro",
+    "archived_at": "2026-12-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-d1-pro": {
+  "sources": [
+   {
+    "url": "https://store.agibot.com/products/d1-edu",
+    "archive_url": "https://web.archive.org/web/20261013132932/https://store.agibot.com/products/d1-edu",
+    "archived_at": "2026-10-13",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://store.agibot.com/products/d1-pro",
+    "archive_url": "https://web.archive.org/web/20261110182317/https://store.agibot.com/products/d1-pro",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-d1-ultra": {
+  "sources": [
+   {
+    "url": "https://store.agibot.com/products/d1-ultra",
+    "archive_url": "https://web.archive.org/web/20261110181316/https://store.agibot.com/products/d1-ultra",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agibot.com/products/D1Ultra",
+    "archive_url": "https://web.archive.org/web/20261110195035/https://www.agibot.com/products/D1Ultra",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-d2-max": {
+  "sources": [
+   {
+    "url": "https://www.agibot.com/article/231/detail/63.html",
+    "archive_url": "https://web.archive.org/web/20261103151023/https://www.agibot.com/article/231/detail/63.html",
+    "archived_at": "2026-11-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/agibot-unveils-new-generation-of-embodied-ai-robots-and-models-accelerating-real-world-deployment-of-physical-ai-302746174.html",
+    "archive_url": "https://web.archive.org/web/20260417191712/https://www.prnewswire.com/news-releases/agibot-unveils-new-generation-of-embodied-ai-robots-and-models-accelerating-real-world-deployment-of-physical-ai-302746174.html",
+    "archived_at": "2026-04-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-g1": {
+  "sources": [
+   {
+    "url": "https://www.agibot.com/products/G1",
+    "archive_url": "https://web.archive.org/web/20261121102402/https://www.agibot.com/products/G1",
+    "archived_at": "2026-11-21",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-g1-max": {
+  "sources": [
+   {
+    "url": "https://www.agibot.com/products/G1_MAX",
+    "archive_url": "https://web.archive.org/web/20261110195042/https://www.agibot.com/products/G1_MAX",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-g2": {
+  "sources": [
+   {
+    "url": "https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-Specification.pdf",
+    "archive_url": "https://web.archive.org/web/20261206011056/https://cdn.robotshop.com/media/A/Agb/RB-Agb-09/pdf/AgiBot-G2-Specification.pdf",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-quester1-q1": {
+  "sources": [
+   {
+    "url": "https://www.primebot.com/q1.html",
+    "archive_url": "https://web.archive.org/web/20261201181809/https://www.primebot.com/q1.html",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.primebot.com/q1.html",
+    "archive_url": "https://web.archive.org/web/20261201181809/https://www.primebot.com/q1.html",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agibot-raise-a1": {
+  "sources": [
+   {
+    "url": "https://www.agibot.com.cn/products/A1",
+    "archive_url": "https://web.archive.org/web/20260416143815/https://www.agibot.com.cn/products/A1",
+    "archived_at": "2026-04-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agibot-x1": {
+  "sources": [
+   {
+    "url": "https://www.agibot.com.cn/products/X1",
+    "archive_url": "https://web.archive.org/web/20261116191944/https://www.agibot.com.cn/products/X1",
+    "archived_at": "2026-11-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.agibot.com.cn/products/X1",
+    "archive_url": "https://web.archive.org/web/20261116191944/https://www.agibot.com.cn/products/X1",
+    "archived_at": "2026-11-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agibot-x2": {
+  "sources": [
+   {
+    "url": "https://humanoidstore.co/robots/agibot-x2",
+    "archive_url": "https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/agibot-x2",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://store.agibot.com/products/x2",
+    "archive_url": "https://web.archive.org/web/20261207235618/https://store.agibot.com/products/x2",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agibot.com.cn/products/X2",
+    "archive_url": "https://web.archive.org/web/20261008222811/https://www.agibot.com.cn/products/X2",
+    "archived_at": "2026-10-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/agibot-x2",
+    "archive_url": "https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/agibot-x2",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.agibot.com.cn/products/X2",
+    "archive_url": "https://web.archive.org/web/20261008222811/https://www.agibot.com.cn/products/X2",
+    "archived_at": "2026-10-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agile-robots-agile-one": {
+  "sources": [
+   {
+    "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+    "archive_url": "https://web.archive.org/web/20261210083053/https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj",
+    "archive_url": "https://web.archive.org/web/20260211095935/https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj",
+    "archived_at": "2026-02-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agile-robots-agile-one-s": {
+  "sources": [
+   {
+    "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/",
+    "archive_url": "https://web.archive.org/web/20261025122731/https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/",
+    "archived_at": "2026-10-25",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/",
+    "archive_url": "https://web.archive.org/web/20261025122731/https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/",
+    "archived_at": "2026-10-25",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agile-robots-agile-one-sn": {
+  "sources": [
+   {
+    "url": "https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/",
+    "archive_url": "https://web.archive.org/web/20261202180203/https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/",
+    "archived_at": "2026-12-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agile-robots-h10-w": {
+  "sources": [
+   {
+    "url": "https://www.agile-robots.cn/en/product/29",
+    "archive_url": "https://web.archive.org/web/20260904171904/https://www.agile-robots.cn/en/product/29",
+    "archived_at": "2026-09-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agile-robots.cn/product/29",
+    "archive_url": "https://web.archive.org/web/20260929031054/https://www.agile-robots.cn/product/29",
+    "archived_at": "2026-09-29",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agilex-bunker-pro-2-0": {
+  "sources": [
+   {
+    "url": "https://github.com/agilexrobotics/bunker_ros2",
+    "archive_url": "https://web.archive.org/web/20261211222716/https://github.com/agilexrobotics/bunker_ros2",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "archive_url": "https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk",
+    "archived_at": "2024-06-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://global.agilex.ai/products/bunker-pro",
+    "archive_url": "https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/bunker-pro",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://global.agilex.ai/products/bunker-pro",
+    "archive_url": "https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/bunker-pro",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agilex-cobot-magic": {
+  "sources": [
+   {
+    "url": "https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha",
+    "archive_url": "https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/cobot-magic-bimanual-teleoperation-platform-mobile-aloha",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agilex.ai/products/cobotmagic",
+    "archive_url": "https://web.archive.org/web/20261119141603/https://www.agilex.ai/products/cobotmagic",
+    "archived_at": "2026-11-19",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agilex-ranger-mini-3-0": {
+  "sources": [
+   {
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "archive_url": "https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk",
+    "archived_at": "2024-06-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://global.agilex.ai/products/ranger-mini-3",
+    "archive_url": "https://web.archive.org/web/20260917212411/https://global.agilex.ai/products/ranger-mini-3",
+    "archived_at": "2026-09-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agilex.ai/products/ranger-mini",
+    "archive_url": "https://web.archive.org/web/20260810051844/https://www.agilex.ai/products/ranger-mini",
+    "archived_at": "2026-08-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://global.agilex.ai/products/ranger-mini-3",
+    "archive_url": "https://web.archive.org/web/20260917212411/https://global.agilex.ai/products/ranger-mini-3",
+    "archived_at": "2026-09-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agilex-scout-2-0": {
+  "sources": [
+   {
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "archive_url": "https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk",
+    "archived_at": "2024-06-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://global.agilex.ai/products/scout-2-0",
+    "archive_url": "https://web.archive.org/web/20260308064725/https://global.agilex.ai/products/scout-2-0",
+    "archived_at": "2026-03-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://global.agilex.ai/products/scout-2-0",
+    "archive_url": "https://web.archive.org/web/20260308064725/https://global.agilex.ai/products/scout-2-0",
+    "archived_at": "2026-03-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agilex-scout-mini": {
+  "sources": [
+   {
+    "url": "https://github.com/agilexrobotics/scout_ros",
+    "archive_url": "https://web.archive.org/web/20250816202008/https://github.com/agilexrobotics/scout_ros",
+    "archived_at": "2025-08-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "archive_url": "https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk",
+    "archived_at": "2024-06-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://global.agilex.ai/products/scout-mini",
+    "archive_url": "https://web.archive.org/web/20261001184152/https://global.agilex.ai/products/scout-mini",
+    "archived_at": "2026-10-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://global.agilex.ai/products/scout-mini",
+    "archive_url": "https://web.archive.org/web/20261001184152/https://global.agilex.ai/products/scout-mini",
+    "archived_at": "2026-10-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agilex-tracer-2-0": {
+  "sources": [
+   {
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "archive_url": "https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk",
+    "archived_at": "2024-06-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot",
+    "archive_url": "https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot",
+    "archive_url": "https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agility-digit-5": {
+  "sources": [
+   {
+    "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+    "archive_url": "https://web.archive.org/web/20261209210833/https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agilityrobotics.com/solutions/digit-5",
+    "archive_url": "https://web.archive.org/web/20261209011433/https://www.agilityrobotics.com/solutions/digit-5",
+    "archived_at": "2026-12-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+    "archive_url": "https://web.archive.org/web/20261209210833/https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.agilityrobotics.com/solutions/digit-5",
+    "archive_url": "https://web.archive.org/web/20261209011433/https://www.agilityrobotics.com/solutions/digit-5",
+    "archived_at": "2026-12-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agility-robotics-digit-v4": {
+  "sources": [
+   {
+    "url": "http://agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work",
+    "archive_url": "https://web.archive.org/web/20261110170910/http://agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agilityrobotics.com/",
+    "archive_url": "https://web.archive.org/web/20261210025420/https://www.agilityrobotics.com/",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot",
+    "archive_url": "https://web.archive.org/web/20260915113938/https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot",
+    "archived_at": "2026-09-15",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agilityrobotics.com/solutions/digit-5",
+    "archive_url": "https://web.archive.org/web/20261209011433/https://www.agilityrobotics.com/solutions/digit-5",
+    "archived_at": "2026-12-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "agilox-ocf": {
+  "sources": [
+   {
+    "url": "https://www.agilox.net/en/product/agilox-ocf",
+    "archive_url": "https://web.archive.org/web/20260917212413/https://www.agilox.net/en/product/agilox-ocf",
+    "archived_at": "2026-09-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "agilox-one": {
+  "sources": [
+   {
+    "url": "https://www.agilox.net/en/product/agilox-one",
+    "archive_url": "https://web.archive.org/web/20261112043917/https://www.agilox.net/en/product/agilox-one",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.agilox.net/media/data_sheet_one_a4_en.pdf",
+    "archive_url": "https://web.archive.org/web/20220709134126/https://www.agilox.net/media/data_sheet_one_a4_en.pdf",
+    "archived_at": "2022-07-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "ai2-robotics-alphabot-2": {
+  "sources": [
+   {
+    "url": "https://ai2robotics.com/en/%E6%99%BA%E5%B9%B3%E6%96%B9%E5%8F%91%E5%B8%83%E5%85%A8%E6%96%B0%E4%B8%80%E4%BB%A3%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BAalphabot-2%E5%BC%80%E5%90%AFagi%E7%BB%88%E7%AB%AF%E6%96%B0/",
+    "archive_url": "https://web.archive.org/web/20261104221358/https://ai2robotics.com/en/%E6%99%BA%E5%B9%B3%E6%96%B9%E5%8F%91%E5%B8%83%E5%85%A8%E6%96%B0%E4%B8%80%E4%BB%A3%E6%99%BA%E8%83%BD%E6%9C%BA%E5%99%A8%E4%BA%BAalphabot-2%E5%BC%80%E5%90%AFagi%E7%BB%88%E7%AB%AF%E6%96%B0/",
+    "archived_at": "2026-11-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aidol-aidol": {
+  "sources": [
+   {
+    "url": "https://aidoltech.ru/en",
+    "archive_url": "https://web.archive.org/web/20260731215901/https://aidoltech.ru/en",
+    "archived_at": "2026-08-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://aidoltech.ru/en/desktop",
+    "archive_url": "https://web.archive.org/web/20260731215542/https://aidoltech.ru/en/desktop",
+    "archived_at": "2026-08-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://aidoltech.ru/en/walking",
+    "archive_url": "https://web.archive.org/web/20260731215542/https://aidoltech.ru/en/walking",
+    "archived_at": "2026-08-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aimoga-argos": {
+  "sources": [
+   {
+    "url": "https://www.omodajaecoo.nl/en/news/2026-5-8-omoda-jaecoo-breidt-verder-uit,-c-,-nieuwe-omoda-4-komt-begin-2027-naar-nederland",
+    "archive_url": "https://web.archive.org/web/20261211230237/https://www.omodajaecoo.nl/en/news/2026-5-8-omoda-jaecoo-breidt-verder-uit,-c-,-nieuwe-omoda-4-komt-begin-2027-naar-nederland",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "aimoga-intelligent-police-r001": {
+  "sources": [
+   {
+    "url": "https://www.prnewswire.com/apac/news-releases/aimogas-intelligent-police-unit-r001-makes-official-debut-ushering-in-a-new-era-of-smart-traffic-management-302660635.html",
+    "archive_url": "https://web.archive.org/web/20261108025733/https://www.prnewswire.com/apac/news-releases/aimogas-intelligent-police-unit-r001-makes-official-debut-ushering-in-a-new-era-of-smart-traffic-management-302660635.html",
+    "archived_at": "2026-11-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aimoga-mobo": {
+  "sources": [
+   {
+    "url": "https://www.globenewswire.com/news-release/2026/10/23/3387030/0/en/mobo-makes-global-debut-and-opens-pre-orders-as-aimoga-unveils-its-new-path-to-industrialization.html",
+    "archive_url": "https://web.archive.org/web/20261105182418/https://www.globenewswire.com/news-release/2026/10/23/3387030/0/en/mobo-makes-global-debut-and-opens-pre-orders-as-aimoga-unveils-its-new-path-to-industrialization.html",
+    "archived_at": "2026-11-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aimoga-mornine-m1": {
+  "sources": [
+   {
+    "url": "https://www.aimoga-robot.com/global/en/mornine/",
+    "archive_url": "https://web.archive.org/web/20261112043911/https://www.aimoga-robot.com/global/en/mornine/",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/aimoga-mornine-m1",
+    "archive_url": "https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/aimoga-mornine-m1",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aist-hrp-1": {
+  "sources": [
+   {
+    "url": "https://www.aist.go.jp/aist_j/press_release/pr2002/pr20020319_1/pr20020319_1.html",
+    "archive_url": "https://web.archive.org/web/20260807110249/https://www.aist.go.jp/aist_j/press_release/pr2002/pr20020319_1/pr20020319_1.html",
+    "archived_at": "2026-08-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.aist.go.jp/aist_j/press_release/pr2003/pr20030226/pr20030226.html",
+    "archive_url": "https://web.archive.org/web/20260810134716/https://www.aist.go.jp/aist_j/press_release/pr2003/pr20030226/pr20030226.html",
+    "archived_at": "2026-08-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aist-hrp-2": {
+  "sources": [
+   {
+    "url": "https://nextage.kawadarobot.co.jp/4391926",
+    "archive_url": "https://web.archive.org/web/20261102161203/https://nextage.kawadarobot.co.jp/4391926",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.aist.go.jp/aist_e/list/latest_research/2002/20020919/20020919.html",
+    "archive_url": "https://web.archive.org/web/20260812054722/https://www.aist.go.jp/aist_e/list/latest_research/2002/20020919/20020919.html",
+    "archived_at": "2026-08-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.aist.go.jp/aist_j/press_release/pr2004/pr20040415/pr20040415.html",
+    "archive_url": "https://web.archive.org/web/20260122133334/https://www.aist.go.jp/aist_j/press_release/pr2004/pr20040415/pr20040415.html",
+    "archived_at": "2026-01-22",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aist-hrp-3": {
+  "sources": [
+   {
+    "url": "https://archive.iar.kit.edu/workshops/humanoids2010/talks/Kazuhito-Yokoi-Humanoids2010.pdf",
+    "archive_url": "https://web.archive.org/web/20250525224656/https://archive.iar.kit.edu/workshops/humanoids2010/talks/Kazuhito-Yokoi-Humanoids2010.pdf",
+    "archived_at": "2025-05-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://nextage.kawadarobot.co.jp/4391926",
+    "archive_url": "https://web.archive.org/web/20261102161203/https://nextage.kawadarobot.co.jp/4391926",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.aist.go.jp/aist_j/press_release/pr2007/pr20070621/pr20070621.html",
+    "archive_url": "https://web.archive.org/web/20260818013556/https://www.aist.go.jp/aist_j/press_release/pr2007/pr20070621/pr20070621.html",
+    "archived_at": "2026-08-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aist-hrp-4": {
+  "sources": [
+   {
+    "url": "https://nextage.kawadarobot.co.jp/4391926",
+    "archive_url": "https://web.archive.org/web/20261102161203/https://nextage.kawadarobot.co.jp/4391926",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.aist.go.jp/aist_e/list/latest_research/2010/20101108/20101108.html",
+    "archive_url": "https://web.archive.org/web/20261201181806/https://www.aist.go.jp/aist_e/list/latest_research/2010/20101108/20101108.html",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.aist.go.jp/aist_j/press_release/pr2010/pr20100915/pr20100915.html",
+    "archive_url": "https://web.archive.org/web/20260716141642/https://www.aist.go.jp/aist_j/press_release/pr2010/pr20100915/pr20100915.html",
+    "archived_at": "2026-07-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aist-hrp-4c": {
+  "sources": [
+   {
+    "url": "https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html",
+    "archive_url": "https://web.archive.org/web/20261201181806/https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html",
+    "archive_url": "https://web.archive.org/web/20261201012858/https://www.aist.go.jp/aist_j/press_release/pr2009/pr20090316/pr20090316.html",
+    "archived_at": "2026-12-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aist-hrp-5p": {
+  "sources": [
+   {
+    "url": "https://www.aist.go.jp/aist_e/list/latest_research/2018/20181116/en20181116.html",
+    "archive_url": "https://web.archive.org/web/20261201181806/https://www.aist.go.jp/aist_e/list/latest_research/2018/20181116/en20181116.html",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.aist.go.jp/aist_j/press_release/pr2018/pr20180927/pr20180927.html",
+    "archive_url": "https://web.archive.org/web/20260812070644/https://www.aist.go.jp/aist_j/press_release/pr2018/pr20180927/pr20180927.html",
+    "archived_at": "2026-08-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aitu-r1": {
+  "sources": [
+   {
+    "url": "https://www.aitu-sewing.com/products/robot.html",
+    "archive_url": "https://web.archive.org/web/20260719145434/https://www.aitu-sewing.com/products/robot.html",
+    "archived_at": "2026-07-19",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://zjnews.zjol.com.cn/zjnews/202608/t20260825_31867648.shtml",
+    "archive_url": "https://web.archive.org/web/20260825093845/https://zjnews.zjol.com.cn/zjnews/202608/t20260825_31867648.shtml",
+    "archived_at": "2026-08-25",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "akin-robotics-arat-4-2": {
+  "sources": [
+   {
+    "url": "https://www.akinrobotics.com/en/quadruped-robot-arat-4-2",
+    "archive_url": "https://web.archive.org/web/20260215180142/https://www.akinrobotics.com/en/quadruped-robot-arat-4-2",
+    "archived_at": "2026-02-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "akinrobotics-ada-7": {
+  "sources": [
+   {
+    "url": "https://www.akinrobotics.com/asset/pdf/kilavuz/social-robot-ada-7-manual-user-guide.pdf",
+    "archive_url": "https://web.archive.org/web/20250214195641/https://www.akinrobotics.com/asset/pdf/kilavuz/social-robot-ada-7-manual-user-guide.pdf",
+    "archived_at": "2025-02-15",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.akinrobotics.com/en/social-robot-ada-7",
+    "archive_url": "https://web.archive.org/web/20261017111037/https://www.akinrobotics.com/en/social-robot-ada-7",
+    "archived_at": "2026-10-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "akinrobotics-akinci-2": {
+  "sources": [
+   {
+    "url": "https://www.akinrobotics.com/en/humanoid-robot-akinci-2-pictures",
+    "archive_url": "https://web.archive.org/web/20261211230414/https://www.akinrobotics.com/en/humanoid-robot-akinci-2-pictures",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "204",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "akinrobotics-akinci-5": {
+  "sources": [
+   {
+    "url": "https://www.akinrobotics.com/en/humanoid-robot-akinci-5",
+    "archive_url": "https://web.archive.org/web/20261211230428/https://www.akinrobotics.com/en/humanoid-robot-akinci-5",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "204",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aldebaran-pepper": {
+  "sources": [
+   {
+    "url": "https://www.softbankrobotics.com/jp/product/pepper/spec/",
+    "archive_url": "https://web.archive.org/web/20261009102706/https://www.softbankrobotics.com/jp/product/pepper/spec/",
+    "archived_at": "2026-10-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/aldebaran-pepper",
+    "archive_url": "https://web.archive.org/web/20261026204537/https://humanoidstore.co/robots/aldebaran-pepper",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "aldebaran-romeo": {
+  "sources": [
+   {
+    "url": "http://doc.aldebaran.com/2-5/family/romeo/dimensions_romeo.html",
+    "archive_url": "https://web.archive.org/web/20250619190757/http://doc.aldebaran.com/2-5/family/romeo/dimensions_romeo.html",
+    "archived_at": "2025-06-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "http://doc.aldebaran.com/2-5/family/romeo/joints_romeo.html",
+    "archive_url": "https://web.archive.org/web/20250619192556/http://doc.aldebaran.com/2-5/family/romeo/joints_romeo.html",
+    "archived_at": "2025-06-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "http://doc.aldebaran.com/2-5/home_romeo.html",
+    "archive_url": "https://web.archive.org/web/20261116175107/http://doc.aldebaran.com/2-5/home_romeo.html",
+    "archived_at": "2026-11-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "all3-mantis-gen-2": {
+  "sources": [
+   {
+    "url": "https://all3.com/mantis",
+    "archive_url": "https://web.archive.org/web/20261205023906/https://all3.com/mantis",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://all3.com/news/next-generation-mantis-revealed",
+    "archive_url": "https://web.archive.org/web/20261013222910/https://all3.com/news/next-generation-mantis-revealed",
+    "archived_at": "2026-10-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.all3.com/news/mantis-the-robot-built-for-construction",
+    "archive_url": "https://web.archive.org/web/20261013222507/https://www.all3.com/news/mantis-the-robot-built-for-construction",
+    "archived_at": "2026-10-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "alpha-robotics-ailisi": {
+  "sources": [
+   {
+    "url": "https://www.alpha-robot.com.cn/productalsjj/3/detail/7.html",
+    "archive_url": "https://web.archive.org/web/20260609121023/https://www.alpha-robot.com.cn/productalsjj/3/detail/7.html",
+    "archived_at": "2026-06-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.alpharobotics.ai/",
+    "archive_url": "https://web.archive.org/web/20261123032324/https://www.alpharobotics.ai/",
+    "archived_at": "2026-11-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "alpha-robotics-aimi": {
+  "sources": [
+   {
+    "url": "https://alpha-robot.com.cn/product/1.html",
+    "archive_url": "https://web.archive.org/web/20260813180131/https://alpha-robot.com.cn/product/1.html",
+    "archived_at": "2026-08-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "alpha-robotics-ciao": {
+  "sources": [
+   {
+    "url": "https://alpha-robot.com.cn/product/1.html",
+    "archive_url": "https://web.archive.org/web/20260813180131/https://alpha-robot.com.cn/product/1.html",
+    "archived_at": "2026-08-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "alpha-robotics-xiaoyu": {
+  "sources": [
+   {
+    "url": "http://www.alpha-robot.com.cn/product/103.html",
+    "archive_url": "https://web.archive.org/web/20260813184106/http://www.alpha-robot.com.cn/product/103.html",
+    "archived_at": "2026-08-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.csjbot.com/",
+    "archive_url": "https://web.archive.org/web/20240616100218/https://www.csjbot.com/",
+    "archived_at": "2024-06-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "amap-tutu": {
+  "sources": [
+   {
+    "url": "https://abot.amap.com/",
+    "archive_url": "https://web.archive.org/web/20261102144306/https://abot.amap.com/",
+    "archived_at": "2026-11-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.alibabagroup.com/en-US/document-1985777930214572032",
+    "archive_url": "https://web.archive.org/web/20260810111420/https://www.alibabagroup.com/en-US/document-1985777930214572032",
+    "archived_at": "2026-08-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "amazon-robotics-hercules": {
+  "sources": [
+   {
+    "url": "https://www.aboutamazon.com/news/innovation-at-amazon/the-story-behind-amazons-next-generation-robot",
+    "archive_url": "https://web.archive.org/web/20261112044310/https://www.aboutamazon.com/news/innovation-at-amazon/the-story-behind-amazons-next-generation-robot",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "amazon-robotics-proteus": {
+  "sources": [
+   {
+    "url": "https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support",
+    "archive_url": "https://web.archive.org/web/20261127185315/https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support",
+    "archived_at": "2026-11-28",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "andromeda-robotics-abi": {
+  "sources": [
+   {
+    "url": "https://andromedarobotics.ai/post/genesis-abi-officially-launches-and-rolls-into-more-mecwacare-homes",
+    "archive_url": "https://web.archive.org/web/20261205224505/https://andromedarobotics.ai/post/genesis-abi-officially-launches-and-rolls-into-more-mecwacare-homes",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://andromedarobotics.ai/product",
+    "archive_url": "https://web.archive.org/web/20261110181809/https://andromedarobotics.ai/product",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "anigon-fa-l": {
+  "sources": [
+   {
+    "url": "https://anigon.ch/",
+    "archive_url": "https://web.archive.org/web/20261204180411/https://anigon.ch/",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://anigon.ch/robot-platform",
+    "archive_url": "https://web.archive.org/web/20261204180747/https://anigon.ch/robot-platform",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://anigon.ch/robot-platform",
+    "archive_url": "https://web.archive.org/web/20261204180747/https://anigon.ch/robot-platform",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "anseboo-alout": {
+  "sources": [
+   {
+    "url": "https://www.anseboo.com/en/products/outdoor-delivery-robot-university-package-delivery-unmanned-automatic-self-driving",
+    "archive_url": "https://web.archive.org/web/20261211231250/https://www.anseboo.com/en/products/outdoor-delivery-robot-university-package-delivery-unmanned-automatic-self-driving",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "anseboo-as09": {
+  "sources": [
+   {
+    "url": "https://www.anseboo.com/en/products/robot-server-delivery-hospital-hotel-office-delivery-amr-waiter-robot",
+    "archive_url": "https://web.archive.org/web/20261211231319/https://www.anseboo.com/en/products/robot-server-delivery-hospital-hotel-office-delivery-amr-waiter-robot",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "anseboo-as10": {
+  "sources": [
+   {
+    "url": "https://www.anseboo.com/en/products/hotel-deliver-robot-cross-floor-control-elevator-intelligent-distribution-robot-with-lock-door-commercial-delivery-robot-1",
+    "archive_url": "https://web.archive.org/web/20261211231735/https://www.anseboo.com/en/products/hotel-deliver-robot-cross-floor-control-elevator-intelligent-distribution-robot-with-lock-door-commercial-delivery-robot-1",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "anseboo-fd06": {
+  "sources": [
+   {
+    "url": "https://www.anseboo.com/en/products/agv-transport-handling-robot-industrial-logistics-transmission-delivery-robot-factory-delivery-robot-workshop-amr",
+    "archive_url": "https://web.archive.org/web/20261211231819/https://www.anseboo.com/en/products/agv-transport-handling-robot-industrial-logistics-transmission-delivery-robot-factory-delivery-robot-workshop-amr",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "anseboo-fd10": {
+  "sources": [
+   {
+    "url": "https://www.anseboo.com/en/products/amr-robot-load50kg-automatic-robot-logistics-app-api-pc-call-button-mulit-control-easy-deploy-for-pcb-factory-delivery",
+    "archive_url": "https://web.archive.org/web/20261211230824/https://www.anseboo.com/en/products/amr-robot-load50kg-automatic-robot-logistics-app-api-pc-call-button-mulit-control-easy-deploy-for-pcb-factory-delivery",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "anybotics-anymal-b": {
+  "sources": [
+   {
+    "url": "https://github.com/ANYbotics/anymal_b_simple_description",
+    "archive_url": "https://web.archive.org/web/20260424075355/https://github.com/ANYbotics/anymal_b_simple_description",
+    "archived_at": "2026-04-24",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.anybotics.com/hazardex_december_2018.pdf",
+    "archive_url": "https://web.archive.org/web/20261208074207/https://www.anybotics.com/hazardex_december_2018.pdf",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "anybotics-anymal-c": {
+  "sources": [
+   {
+    "url": "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
+    "archive_url": "https://web.archive.org/web/20261012140717/https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
+    "archived_at": "2026-10-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+    "archive_url": "https://web.archive.org/web/20250531143730/https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+    "archived_at": "2025-05-31",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.anybotics.com/news/advancing-legged-robotics-research",
+    "archive_url": "https://web.archive.org/web/20260508084631/https://www.anybotics.com/news/advancing-legged-robotics-research",
+    "archived_at": "2026-05-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
+    "archive_url": "https://web.archive.org/web/20261111031722/https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "anybotics-anymal-d": {
+  "sources": [
+   {
+    "url": "https://www.anybotics.com/anymal-technical-specifications.pdf",
+    "archive_url": "https://web.archive.org/web/20261201181817/https://www.anybotics.com/anymal-technical-specifications.pdf",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.anybotics.com/robotics/anymal/",
+    "archive_url": "https://web.archive.org/web/20261126051211/https://www.anybotics.com/robotics/anymal/",
+    "archived_at": "2026-11-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.anybotics.com/anymal-technical-specifications.pdf",
+    "archive_url": "https://web.archive.org/web/20261201181817/https://www.anybotics.com/anymal-technical-specifications.pdf",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.anybotics.com/robotics/anymal/",
+    "archive_url": "https://web.archive.org/web/20261126051211/https://www.anybotics.com/robotics/anymal/",
+    "archived_at": "2026-11-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "anybotics-anymal-x": {
+  "sources": [
+   {
+    "url": "https://www.anybotics.com/robotics/anymal-x/",
+    "archive_url": "https://web.archive.org/web/20261112043743/https://www.anybotics.com/robotics/anymal-x/",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.anybotics.com/robotics/anymal-x/",
+    "archive_url": "https://web.archive.org/web/20261112043743/https://www.anybotics.com/robotics/anymal-x/",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "anyverse-dynamics-k15": {
+  "sources": [
+   {
+    "url": "https://anyverse.com/",
+    "archive_url": "https://web.archive.org/web/20261110175315/https://anyverse.com/",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://anyverse.com/",
+    "archive_url": "https://web.archive.org/web/20261110175315/https://anyverse.com/",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "apptronik-apollo-2": {
+  "sources": [
+   {
+    "url": "https://apptronik.com/apollo/apollo-2",
+    "archive_url": "https://web.archive.org/web/20261208062603/https://apptronik.com/apollo/apollo-2",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://apptronik.com/apollo/apollo-2",
+    "archive_url": "https://web.archive.org/web/20261208062603/https://apptronik.com/apollo/apollo-2",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+    "archive_url": "https://web.archive.org/web/20261210070803/https://apptronik.com/news-collection/welcome-to-robot-park-where-apptroniks-apollo-goes-to-work",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "apptronik-qdh": {
+  "sources": [
+   {
+    "url": "https://apptronik.com/our-work/qdh",
+    "archive_url": "https://web.archive.org/web/20261102142257/https://apptronik.com/our-work/qdh",
+    "archived_at": "2026-11-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://apptronik.com/our-work/qdh",
+    "archive_url": "https://web.archive.org/web/20261102142257/https://apptronik.com/our-work/qdh",
+    "archived_at": "2026-11-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "arkshel-mx01": {
+  "sources": [
+   {
+    "url": "https://arkshel.com/en/sys-nd/94.html",
+    "archive_url": "https://web.archive.org/web/20261028192015/https://arkshel.com/en/sys-nd/94.html",
+    "archived_at": "2026-10-29",
+    "snapshot_status": "204",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "arl-llama": {
+  "sources": [
+   {
+    "url": "https://www.jpl.nasa.gov/robotics-at-jpl/llama/",
+    "archive_url": "https://web.archive.org/web/20260427044540/https://www.jpl.nasa.gov/robotics-at-jpl/llama/",
+    "archived_at": "2026-04-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "asc-arjun": {
+  "sources": [
+   {
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217905&reg=3&lang=1",
+    "archive_url": "https://web.archive.org/web/20260124042651/https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217905&reg=3&lang=1",
+    "archived_at": "2026-01-24",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "ascento-guard": {
+  "sources": [
+   {
+    "url": "https://www.ascento.ai/",
+    "archive_url": "https://web.archive.org/web/20261106023652/https://www.ascento.ai/",
+    "archived_at": "2026-11-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/",
+    "archive_url": "https://web.archive.org/web/20260606122952/https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/",
+    "archived_at": "2026-06-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.ascento.ai/",
+    "archive_url": "https://web.archive.org/web/20261106023652/https://www.ascento.ai/",
+    "archived_at": "2026-11-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.therobotreport.com/ascento-guard-2-0-ready-security-duty-large-facilities/",
+    "archive_url": "https://web.archive.org/web/20261112043753/https://www.therobotreport.com/ascento-guard-2-0-ready-security-duty-large-facilities/",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/",
+    "archive_url": "https://web.archive.org/web/20260606122952/https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/",
+    "archived_at": "2026-06-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "asimov-robotics-sayabot": {
+  "sources": [
+   {
+    "url": "https://asimovrobotics.com/products.php?id=33",
+    "archive_url": "https://web.archive.org/web/20250324042423/https://asimovrobotics.com/products.php?id=33",
+    "archived_at": "2025-03-24",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "astrall-dynamics-hypertron-t01": {
+  "sources": [
+   {
+    "url": "https://astralldynamics.com/project-Hypertron-T01.html",
+    "archive_url": "https://web.archive.org/web/20260812024412/https://astralldynamics.com/project-Hypertron-T01.html",
+    "archived_at": "2026-08-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "astribot-s1": {
+  "sources": [
+   {
+    "url": "https://www.astribot.com/product",
+    "archive_url": "https://web.archive.org/web/20261203215651/https://www.astribot.com/product",
+    "archived_at": "2026-12-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "astribot-t1": {
+  "sources": [
+   {
+    "url": "https://english.news.cn/20260528/75e55832dd9245b9ae69a6d60a5f532b/c.html",
+    "archive_url": "https://web.archive.org/web/20261101030406/https://english.news.cn/20260528/75e55832dd9245b9ae69a6d60a5f532b/c.html",
+    "archived_at": "2026-11-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/astribot-t1",
+    "archive_url": "https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/astribot-t1",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.astribot.com/en",
+    "archive_url": "https://web.archive.org/web/20261112044150/https://www.astribot.com/en",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.astribot.com/product",
+    "archive_url": "https://web.archive.org/web/20261203215651/https://www.astribot.com/product",
+    "archived_at": "2026-12-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/astribot-t1",
+    "archive_url": "https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/astribot-t1",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "ati-robotics-sherpa-mecha": {
+  "sources": [
+   {
+    "url": "https://www.atirobotics.ai/assets/downloads/sherpa-mecha.pdf",
+    "archive_url": "https://web.archive.org/web/20261204111046/https://www.atirobotics.ai/assets/downloads/sherpa-mecha.pdf",
+    "archived_at": "2026-12-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.atirobotics.ai/products/humanoid/sherpa-mecha/",
+    "archive_url": "https://web.archive.org/web/20261001142141/https://www.atirobotics.ai/products/humanoid/sherpa-mecha/",
+    "archived_at": "2026-10-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "atomrobot-skyrise-ar-h2": {
+  "sources": [
+   {
+    "url": "https://www.atomrobot.com/robot/163/1881",
+    "archive_url": "https://web.archive.org/web/20261110160110/https://www.atomrobot.com/robot/163/1881",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "atomrobot-tianbing-1": {
+  "sources": [
+   {
+    "url": "https://www.atomrobot.com/detail/16/1430",
+    "archive_url": "https://web.archive.org/web/20260518121022/https://www.atomrobot.com/detail/16/1430",
+    "archived_at": "2026-05-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.atomrobot.com/detail/16/1771",
+    "archive_url": "https://web.archive.org/web/20260710165743/https://www.atomrobot.com/detail/16/1771",
+    "archived_at": "2026-07-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.atomrobot.com/product/163",
+    "archive_url": "https://web.archive.org/web/20261102153432/https://www.atomrobot.com/product/163",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "avic-fengxing-001": {
+  "sources": [
+   {
+    "url": "https://www.thepaper.cn/newsDetail_forward_34327587",
+    "archive_url": "https://web.archive.org/web/20261211231443/https://www.thepaper.cn/newsDetail_forward_34327587",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "avride-delivery-robot": {
+  "sources": [
+   {
+    "url": "https://www.avride.ai/robot",
+    "archive_url": "https://web.archive.org/web/20261207020324/https://www.avride.ai/robot",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.avride.ai/robot",
+    "archive_url": "https://web.archive.org/web/20261207020324/https://www.avride.ai/robot",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "axl-imperial-mark-one": {
+  "sources": [
+   {
+    "url": "https://markone.gr/",
+    "archive_url": "https://web.archive.org/web/20260618005841/https://markone.gr/",
+    "archived_at": "2026-06-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "bear-robotics-carti-100": {
+  "sources": [
+   {
+    "url": "https://www.bearrobotics.ai/carti100",
+    "archive_url": "https://web.archive.org/web/20261102150139/https://www.bearrobotics.ai/carti100",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "bear-robotics-carti-low-profile": {
+  "sources": [
+   {
+    "url": "https://www.bearrobotics.ai/carti-low-profile",
+    "archive_url": "https://web.archive.org/web/20261118065400/https://www.bearrobotics.ai/carti-low-profile",
+    "archived_at": "2026-11-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "bear-robotics-servi-plus": {
+  "sources": [
+   {
+    "url": "https://www.bearrobotics.ai/servi-plus",
+    "archive_url": "https://web.archive.org/web/20261118065400/https://www.bearrobotics.ai/servi-plus",
+    "archived_at": "2026-11-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.bearrobotics.ai/servi-plus",
+    "archive_url": "https://web.archive.org/web/20261118065400/https://www.bearrobotics.ai/servi-plus",
+    "archived_at": "2026-11-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "bear-robotics-servi-q": {
+  "sources": [
+   {
+    "url": "https://www.bearrobotics.ai/servi-q",
+    "archive_url": "https://web.archive.org/web/20260823032848/https://www.bearrobotics.ai/servi-q",
+    "archived_at": "2026-08-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "beijing-huiwen-iben-a03": {
+  "sources": [
+   {
+    "url": "https://www.ibenrobot.com/lists/238.html",
+    "archive_url": "https://web.archive.org/web/20261105123812/https://www.ibenrobot.com/lists/238.html",
+    "archived_at": "2026-11-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "berkeley-humanoid-lite": {
+  "sources": [
+   {
+    "url": "https://lite.berkeley-humanoid.org/",
+    "archive_url": "https://web.archive.org/web/20261205193654/https://lite.berkeley-humanoid.org/",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "beyond-imagination-beomni-1": {
+  "sources": [
+   {
+    "url": "https://beomni.ai/",
+    "archive_url": "https://web.archive.org/web/20261202155256/https://beomni.ai/",
+    "archived_at": "2026-12-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.beyondimagination.com/",
+    "archive_url": "https://web.archive.org/web/20260809224552/https://www.beyondimagination.com/",
+    "archived_at": "2026-08-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "bhairav-robotics-shvana": {
+  "sources": [
+   {
+    "url": "https://www.bhairavrobotics.com/shvana-robot/",
+    "archive_url": "https://web.archive.org/web/20260517171653/https://www.bhairavrobotics.com/shvana-robot/",
+    "archived_at": "2026-05-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "blue-worm-mantis-standard": {
+  "sources": [
+   {
+    "url": "https://www.bluewormrobotics.com/products/mantis-standard",
+    "archive_url": "https://web.archive.org/web/20261103100107/https://www.bluewormrobotics.com/products/mantis-standard",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "bonn-nimbro-op": {
+  "sources": [
+   {
+    "url": "https://www.ais.uni-bonn.de/nimbro/OP/NimbRo-OP.html",
+    "archive_url": "https://web.archive.org/web/20190803201733/https://www.ais.uni-bonn.de/nimbro/OP/NimbRo-OP.html",
+    "archived_at": "2019-08-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.ais.uni-bonn.de/papers/HSR12_NimbRo-OP.pdf",
+    "archive_url": "https://web.archive.org/web/20261017024018/https://www.ais.uni-bonn.de/papers/HSR12_NimbRo-OP.pdf",
+    "archived_at": "2026-10-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "bonn-nimbro-op2": {
+  "sources": [
+   {
+    "url": "https://github.com/NimbRo/nimbro-op2",
+    "archive_url": "https://web.archive.org/web/20260617044058/https://github.com/NimbRo/nimbro-op2",
+    "archived_at": "2026-06-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.ais.uni-bonn.de/nimbro/Humanoid/papers/Specs_NimbRo_AdultSize_2024.pdf",
+    "archive_url": "https://web.archive.org/web/20260515073559/https://www.ais.uni-bonn.de/nimbro/Humanoid/papers/Specs_NimbRo_AdultSize_2024.pdf",
+    "archived_at": "2026-05-15",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.ais.uni-bonn.de/nimbro/Humanoid/robots.html",
+    "archive_url": "https://web.archive.org/web/20261201181816/https://www.ais.uni-bonn.de/nimbro/Humanoid/robots.html",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.ais.uni-bonn.de/papers/Humanoids_2017_Ficht_NimbRo-OP2.pdf",
+    "archive_url": "https://web.archive.org/web/20250701040117/https://www.ais.uni-bonn.de/papers/Humanoids_2017_Ficht_NimbRo-OP2.pdf",
+    "archived_at": "2025-07-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "booster-k1": {
+  "sources": [
+   {
+    "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications",
+    "archive_url": "https://web.archive.org/web/20261108101639/https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications",
+    "archived_at": "2026-11-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.booster.tech/booster-k1",
+    "archive_url": "https://web.archive.org/web/20260914015012/https://www.booster.tech/booster-k1",
+    "archived_at": "2026-09-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications",
+    "archive_url": "https://web.archive.org/web/20261108101639/https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications",
+    "archived_at": "2026-11-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/booster-k1",
+    "archive_url": "https://web.archive.org/web/20261026204534/https://humanoidstore.co/robots/booster-k1",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "booster-t1": {
+  "sources": [
+   {
+    "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/",
+    "archive_url": "https://web.archive.org/web/20261203074104/https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/",
+    "archived_at": "2026-12-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/BoosterRobotics/booster_robotics_sdk",
+    "archive_url": "https://web.archive.org/web/20261104102333/https://github.com/BoosterRobotics/booster_robotics_sdk",
+    "archived_at": "2026-11-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/booster-t1",
+    "archive_url": "https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t1",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.booster.tech/booster-t1/",
+    "archive_url": "https://web.archive.org/web/20260914015013/https://www.booster.tech/booster-t1/",
+    "archived_at": "2026-09-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/overview/",
+    "archive_url": "https://web.archive.org/web/20261201082452/https://docs.booster.tech/docs/product-manual/t1/getting-started/overview/",
+    "archived_at": "2026-12-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/",
+    "archive_url": "https://web.archive.org/web/20261205124746/https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/safety-warnings/",
+    "archive_url": "https://web.archive.org/web/20261202200003/https://docs.booster.tech/docs/product-manual/t1/getting-started/safety-warnings/",
+    "archived_at": "2026-12-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/",
+    "archive_url": "https://web.archive.org/web/20261203074104/https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/",
+    "archived_at": "2026-12-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/booster-t1",
+    "archive_url": "https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t1",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "booster-t2": {
+  "sources": [
+   {
+    "url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications",
+    "archive_url": "https://web.archive.org/web/20261013180722/https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications",
+    "archived_at": "2026-10-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/booster-t2",
+    "archive_url": "https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t2",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.booster.tech/booster-t2/",
+    "archive_url": "https://web.archive.org/web/20260914015012/https://www.booster.tech/booster-t2/",
+    "archived_at": "2026-09-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications",
+    "archive_url": "https://web.archive.org/web/20261013180722/https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications",
+    "archived_at": "2026-10-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/booster-t2",
+    "archive_url": "https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t2",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.booster.tech/booster-t2/",
+    "archive_url": "https://web.archive.org/web/20260914015012/https://www.booster.tech/booster-t2/",
+    "archived_at": "2026-09-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "boshiac-dexbot": {
+  "sources": [
+   {
+    "url": "https://humanoid.guide/product/dexbot/",
+    "archive_url": "https://web.archive.org/web/20261205213738/https://humanoid.guide/product/dexbot/",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.boshi.cn/",
+    "archive_url": "https://web.archive.org/web/20260817194919/https://www.boshi.cn/",
+    "archived_at": "2026-08-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "boston-dynamics-atlas": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/atlas/",
+    "archive_url": "https://web.archive.org/web/20261208162903/https://bostondynamics.com/atlas/",
+    "archived_at": "2026-12-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://bostondynamics.com/news/introducing-electric-atlas/",
+    "archive_url": "https://web.archive.org/web/20261107095356/https://bostondynamics.com/news/introducing-electric-atlas/",
+    "archived_at": "2026-11-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "archive_url": "https://web.archive.org/web/20261112043736/https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://bostondynamics.com/atlas/",
+    "archive_url": "https://web.archive.org/web/20261208162903/https://bostondynamics.com/atlas/",
+    "archived_at": "2026-12-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry",
+    "archive_url": "https://web.archive.org/web/20261210102913/https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://bostondynamics.com/blog/enterprise-robotics-redefined/",
+    "archive_url": "https://web.archive.org/web/20261027194440/https://bostondynamics.com/blog/enterprise-robotics-redefined/",
+    "archived_at": "2026-10-28",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/",
+    "archive_url": "https://web.archive.org/web/20261206201922/https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "archive_url": "https://web.archive.org/web/20261112043736/https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "boston-dynamics-atlas-hydraulic": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/news/introducing-electric-atlas/",
+    "archive_url": "https://web.archive.org/web/20261107095356/https://bostondynamics.com/news/introducing-electric-atlas/",
+    "archived_at": "2026-11-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.darpa.mil/about/innovation-timeline/atlas-robot-debut",
+    "archive_url": "https://web.archive.org/web/20260730045123/https://www.darpa.mil/about/innovation-timeline/atlas-robot-debut",
+    "archived_at": "2026-07-30",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.darpa.mil/news/2013/atlas-robot-unveiled",
+    "archive_url": "https://web.archive.org/web/20261204205043/https://www.darpa.mil/news/2013/atlas-robot-unveiled",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "boston-dynamics-atlas-on-wheels": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/blog/atlas-on-a-roll/",
+    "archive_url": "https://web.archive.org/web/20261203100852/https://bostondynamics.com/blog/atlas-on-a-roll/",
+    "archived_at": "2026-12-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=NL65Awuv8gU",
+    "archive_url": "https://web.archive.org/web/20261114014407/https://www.youtube.com/watch?v=NL65Awuv8gU",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "boston-dynamics-bigdog": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/legacy/",
+    "archive_url": "https://web.archive.org/web/20260105071326/https://bostondynamics.com/legacy/",
+    "archived_at": "2026-01-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://skoge.folk.ntnu.no/prost/proceedings/ifac2008/data/papers/4278.pdf",
+    "archive_url": "https://web.archive.org/web/20261205123229/https://skoge.folk.ntnu.no/prost/proceedings/ifac2008/data/papers/4278.pdf",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "boston-dynamics-cheetah": {
+  "sources": [
+   {
+    "url": "https://www.youtube.com/watch?v=chPanW0QWhA",
+    "archive_url": "https://web.archive.org/web/20261011074146/https://www.youtube.com/watch?v=chPanW0QWhA",
+    "archived_at": "2026-10-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "boston-dynamics-littledog": {
+  "sources": [
+   {
+    "url": "http://www.cs.cmu.edu/~cga/bdi/LittleDog_User_Guide_V1.0.0.pdf",
+    "archive_url": "https://web.archive.org/web/20261211231514/http://www.cs.cmu.edu/~cga/bdi/LittleDog_User_Guide_V1.0.0.pdf",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "boston-dynamics-ls3": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/legacy/",
+    "archive_url": "https://web.archive.org/web/20260105071326/https://bostondynamics.com/legacy/",
+    "archived_at": "2026-01-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "boston-dynamics-petman": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/blog/ask-a-roboticist-qa-with-josh-a-mechanical-engineer-at-boston-dynamics/",
+    "archive_url": "https://web.archive.org/web/20261121172229/https://bostondynamics.com/blog/ask-a-roboticist-qa-with-josh-a-mechanical-engineer-at-boston-dynamics/",
+    "archived_at": "2026-11-22",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "boston-dynamics-spot": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
+    "archive_url": "https://web.archive.org/web/20261027074040/https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://bostondynamics.com/products/spot/",
+    "archive_url": "https://web.archive.org/web/20261208111104/https://bostondynamics.com/products/spot/",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://dev.bostondynamics.com/",
+    "archive_url": "https://web.archive.org/web/20261202074728/https://dev.bostondynamics.com/",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/boston-dynamics/spot-sdk",
+    "archive_url": "https://web.archive.org/web/20261026223402/https://github.com/boston-dynamics/spot-sdk",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://bostondynamics.com/products/spot/",
+    "archive_url": "https://web.archive.org/web/20261208111104/https://bostondynamics.com/products/spot/",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
+    "archive_url": "https://web.archive.org/web/20261026222047/https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://support.bostondynamics.com/s/article/spot-specifications",
+    "archive_url": "https://web.archive.org/web/20261111031533/https://support.bostondynamics.com/s/article/spot-specifications",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "boston-dynamics-stretch": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/products/stretch/",
+    "archive_url": "https://web.archive.org/web/20261209223140/https://bostondynamics.com/products/stretch/",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "boston-dynamics-wildcat": {
+  "sources": [
+   {
+    "url": "https://bostondynamics.com/legacy/",
+    "archive_url": "https://web.archive.org/web/20260105071326/https://bostondynamics.com/legacy/",
+    "archived_at": "2026-01-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "bracket-bot-bracketbot-2-5": {
+  "sources": [
+   {
+    "url": "https://www.bracketbot.com/",
+    "archive_url": "https://web.archive.org/web/20260905071619/https://www.bracketbot.com/",
+    "archived_at": "2026-09-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "brightpick-autopicker": {
+  "sources": [
+   {
+    "url": "https://brightpick.ai/autopicker/",
+    "archive_url": "https://web.archive.org/web/20261208194742/https://brightpick.ai/autopicker/",
+    "archived_at": "2026-12-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.brightpick.ai/pricing",
+    "archive_url": "https://web.archive.org/web/20261202103425/https://www.brightpick.ai/pricing",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "bxi-robotics-elf-3": {
+  "sources": [
+   {
+    "url": "https://wiki.bxirobotics.com/",
+    "archive_url": "https://web.archive.org/web/20261103073323/https://wiki.bxirobotics.com/",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.bxirobotics.com/blog/elf3-humanoid-robot-specifications",
+    "archive_url": "https://web.archive.org/web/20261103073323/https://www.bxirobotics.com/blog/elf3-humanoid-robot-specifications",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.bxirobotics.com/robots/humanoid-robot",
+    "archive_url": "https://web.archive.org/web/20261103073157/https://www.bxirobotics.com/robots/humanoid-robot",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cadi-ayyad-shama": {
+  "sources": [
+   {
+    "url": "https://morocco.unfpa.org/fr/news/unfpa-sassocie-au-robot-femme-shama-contre-la-violence-bas%C3%A9e-sur-le-genre",
+    "archive_url": "https://web.archive.org/web/20261211231902/https://morocco.unfpa.org/fr/news/unfpa-sassocie-au-robot-femme-shama-contre-la-violence-bas%C3%A9e-sur-le-genre",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "cartken-courier": {
+  "sources": [
+   {
+    "url": "https://www.cartken.com/",
+    "archive_url": "https://web.archive.org/web/20261022182444/https://www.cartken.com/",
+    "archived_at": "2026-10-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cartken-hauler": {
+  "sources": [
+   {
+    "url": "https://www.cartken.com/",
+    "archive_url": "https://web.archive.org/web/20261022182444/https://www.cartken.com/",
+    "archived_at": "2026-10-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.cartken.com/press-release/cartken-launches-cartken-hauler---autonomous-robot-for-seamless-indoor-and-outdoor-material-handling",
+    "archive_url": "https://web.archive.org/web/20260618112901/https://www.cartken.com/press-release/cartken-launches-cartken-hauler---autonomous-robot-for-seamless-indoor-and-outdoor-material-handling",
+    "archived_at": "2026-06-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cartwheel-robotics-yogi": {
+  "sources": [
+   {
+    "url": "https://www.cartwheelrobotics.com/yogi",
+    "archive_url": "https://web.archive.org/web/20251211061237/https://www.cartwheelrobotics.com/yogi",
+    "archived_at": "2025-12-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "casbot-02": {
+  "sources": [
+   {
+    "url": "https://casbot.tech/",
+    "archive_url": "https://web.archive.org/web/20261102162009/https://casbot.tech/",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://casbot.tech/product/02",
+    "archive_url": "https://web.archive.org/web/20261102142744/https://casbot.tech/product/02",
+    "archived_at": "2026-11-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "casbot-w1": {
+  "sources": [
+   {
+    "url": "https://casbot.tech/product/w1",
+    "archive_url": "https://web.archive.org/web/20261102162030/https://casbot.tech/product/w1",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "casivision-casivibot": {
+  "sources": [
+   {
+    "url": "https://casivision.com/",
+    "archive_url": "https://web.archive.org/web/20251108031449/https://casivision.com/",
+    "archived_at": "2025-11-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://en.zhongkehuiyuan.com/",
+    "archive_url": "https://web.archive.org/web/20260606070226/https://en.zhongkehuiyuan.com/",
+    "archived_at": "2026-06-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.casivision.com/",
+    "archive_url": "https://web.archive.org/web/20251108031449/https://www.casivision.com/",
+    "archived_at": "2025-11-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "changan-xiaoan": {
+  "sources": [
+   {
+    "url": "http://static.cninfo.com.cn/finalpage/2025-11-23/1224821559.PDF",
+    "archive_url": "https://web.archive.org/web/20260309164358/http://static.cninfo.com.cn/finalpage/2025-11-23/1224821559.PDF",
+    "archived_at": "2026-03-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "chengdu-humanoid-j-panda": {
+  "sources": [
+   {
+    "url": "https://wrc.cie.org.cn/expo/product/1267.html",
+    "archive_url": "https://web.archive.org/web/20261211230951/https://wrc.cie.org.cn/expo/product/1267.html",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "clearpath-dingo-o": {
+  "sources": [
+   {
+    "url": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
+    "archive_url": "https://web.archive.org/web/20261030233704/https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
+    "archived_at": "2026-10-31",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
+    "archive_url": "https://web.archive.org/web/20260811104804/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
+    "archived_at": "2026-08-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
+    "archive_url": "https://web.archive.org/web/20261030233704/https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
+    "archived_at": "2026-10-31",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
+    "archive_url": "https://web.archive.org/web/20260811104804/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
+    "archived_at": "2026-08-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "clearpath-husky-a300": {
+  "sources": [
+   {
+    "url": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/",
+    "archive_url": "https://web.archive.org/web/20261121120551/https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/",
+    "archived_at": "2026-11-21",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://clearpathrobotics.com/husky-spec-comparison/",
+    "archive_url": "https://web.archive.org/web/20261119151242/https://clearpathrobotics.com/husky-spec-comparison/",
+    "archived_at": "2026-11-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
+    "archive_url": "https://web.archive.org/web/20260811112114/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
+    "archived_at": "2026-08-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/",
+    "archive_url": "https://web.archive.org/web/20261121120551/https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/",
+    "archived_at": "2026-11-21",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://clearpathrobotics.com/husky-spec-comparison/",
+    "archive_url": "https://web.archive.org/web/20261119151242/https://clearpathrobotics.com/husky-spec-comparison/",
+    "archived_at": "2026-11-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
+    "archive_url": "https://web.archive.org/web/20260811112114/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
+    "archived_at": "2026-08-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "clearpath-jackal": {
+  "sources": [
+   {
+    "url": "https://clearpathrobotics.com/husky-spec-comparison/",
+    "archive_url": "https://web.archive.org/web/20261119151242/https://clearpathrobotics.com/husky-spec-comparison/",
+    "archived_at": "2026-11-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/",
+    "archive_url": "https://web.archive.org/web/20261126131213/https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/",
+    "archived_at": "2026-11-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal",
+    "archive_url": "https://web.archive.org/web/20260718032703/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal",
+    "archived_at": "2026-07-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/",
+    "archive_url": "https://web.archive.org/web/20261126131213/https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/",
+    "archived_at": "2026-11-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal",
+    "archive_url": "https://web.archive.org/web/20260718032703/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal",
+    "archived_at": "2026-07-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "clearpath-ridgeback": {
+  "sources": [
+   {
+    "url": "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/",
+    "archive_url": "https://web.archive.org/web/20261117031034/https://clearpathrobotics.com/ridgeback-indoor-robot-platform/",
+    "archived_at": "2026-11-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback",
+    "archive_url": "https://web.archive.org/web/20260811114652/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback",
+    "archived_at": "2026-08-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/",
+    "archive_url": "https://web.archive.org/web/20261117031034/https://clearpathrobotics.com/ridgeback-indoor-robot-platform/",
+    "archived_at": "2026-11-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback",
+    "archive_url": "https://web.archive.org/web/20260811114652/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback",
+    "archived_at": "2026-08-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "clearpath-turtlebot-4": {
+  "sources": [
+   {
+    "url": "https://github.com/turtlebot/turtlebot4",
+    "archive_url": "https://web.archive.org/web/20260328210723/https://github.com/turtlebot/turtlebot4",
+    "archived_at": "2026-03-29",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/turtlebot/turtlebot4_simulator",
+    "archive_url": "https://web.archive.org/web/20260422200830/https://github.com/turtlebot/turtlebot4_simulator",
+    "archived_at": "2026-04-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+    "archive_url": "https://web.archive.org/web/20261018050159/https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+    "archived_at": "2026-10-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://iroboteducation.github.io/create3_docs/hw/overview/",
+    "archive_url": "https://web.archive.org/web/20261203213919/https://iroboteducation.github.io/create3_docs/hw/overview/",
+    "archived_at": "2026-12-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://turtlebot.github.io/turtlebot4-user-manual/electrical/create3.html",
+    "archive_url": "https://web.archive.org/web/20251206185803/https://turtlebot.github.io/turtlebot4-user-manual/electrical/create3.html",
+    "archived_at": "2025-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://turtlebot.github.io/turtlebot4-user-manual/electrical/power_budget.html",
+    "archive_url": "https://web.archive.org/web/20260419022927/https://turtlebot.github.io/turtlebot4-user-manual/electrical/power_budget.html",
+    "archived_at": "2026-04-19",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://turtlebot.github.io/turtlebot4-user-manual/electrical/rpi4.html",
+    "archive_url": "https://web.archive.org/web/20251206183029/https://turtlebot.github.io/turtlebot4-user-manual/electrical/rpi4.html",
+    "archived_at": "2025-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://turtlebot.github.io/turtlebot4-user-manual/mechanical/turtlebot4.html",
+    "archive_url": "https://web.archive.org/web/20260419011505/https://turtlebot.github.io/turtlebot4-user-manual/mechanical/turtlebot4.html",
+    "archived_at": "2026-04-19",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+    "archive_url": "https://web.archive.org/web/20261018050159/https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+    "archived_at": "2026-10-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "clone-robotics-clone-alpha-protoclone": {
+  "sources": [
+   {
+    "url": "https://www.clonerobotics.com/",
+    "archive_url": "https://web.archive.org/web/20261209234955/https://www.clonerobotics.com/",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.clonerobotics.com/android",
+    "archive_url": "https://web.archive.org/web/20261206055152/https://www.clonerobotics.com/android",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=H7dhwFcuUn0",
+    "archive_url": "https://web.archive.org/web/20260114030313/https://www.youtube.com/watch?v=H7dhwFcuUn0",
+    "archived_at": "2026-01-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cobalt-robot": {
+  "sources": [
+   {
+    "url": "https://cobaltrobotics.com/wp-content/uploads/2020/06/Cobalt-Robot-Spec-Sheet.pdf",
+    "archive_url": "https://web.archive.org/web/20240701073346/https://cobaltrobotics.com/wp-content/uploads/2020/06/Cobalt-Robot-Spec-Sheet.pdf",
+    "archived_at": "2024-07-01",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.cobaltai.com/security-robots",
+    "archive_url": "https://web.archive.org/web/20261017020600/https://www.cobaltai.com/security-robots",
+    "archived_at": "2026-10-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "coco-robotics-coco-2": {
+  "sources": [
+   {
+    "url": "https://www.cocodelivery.com/coco2",
+    "archive_url": "https://web.archive.org/web/20261207093844/https://www.cocodelivery.com/coco2",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.cocodelivery.com/blog/coco-robotics-launches-next-gen-autonomous-robots-for-urban-deliveries",
+    "archive_url": "https://web.archive.org/web/20261205191745/https://www.cocodelivery.com/blog/coco-robotics-launches-next-gen-autonomous-robots-for-urban-deliveries",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.cocodelivery.com/coco2",
+    "archive_url": "https://web.archive.org/web/20261207093844/https://www.cocodelivery.com/coco2",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "collaborative-robotics-proxie-gen-2": {
+  "sources": [
+   {
+    "url": "https://www.co.bot/proxie",
+    "archive_url": "https://web.archive.org/web/20261123060441/https://www.co.bot/proxie",
+    "archived_at": "2026-11-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "coowa-c0": {
+  "sources": [
+   {
+    "url": "https://cowarobot.com/business/robodog",
+    "archive_url": "https://web.archive.org/web/20261211231617/https://cowarobot.com/business/robodog",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "coowa-n1": {
+  "sources": [
+   {
+    "url": "https://cowarobot.com/business/humanoid",
+    "archive_url": "https://web.archive.org/web/20260616125719/https://cowarobot.com/business/humanoid",
+    "archived_at": "2026-06-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "coowa-x0": {
+  "sources": [
+   {
+    "url": "https://cowarobot.com/business/robodog",
+    "archive_url": "https://web.archive.org/web/20261211231617/https://cowarobot.com/business/robodog",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "corenetic-monte01": {
+  "sources": [
+   {
+    "url": "https://www.corenetic.ai/en/product",
+    "archive_url": "https://web.archive.org/web/20261110154113/https://www.corenetic.ai/en/product",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "corenetic-monte02": {
+  "sources": [
+   {
+    "url": "https://www.corenetic.ai/en/product",
+    "archive_url": "https://web.archive.org/web/20261110154113/https://www.corenetic.ai/en/product",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "csiro-magneto": {
+  "sources": [
+   {
+    "url": "https://research.csiro.au/robotics/wp-content/uploads/sites/96/2018/09/Magneto_IROS18_Paper.pdf",
+    "archive_url": "https://web.archive.org/web/20261019170022/https://research.csiro.au/robotics/wp-content/uploads/sites/96/2018/09/Magneto_IROS18_Paper.pdf",
+    "archived_at": "2026-10-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.csiro.au/en/research/technology-space/robotics/magneto",
+    "archive_url": "https://web.archive.org/web/20261116010227/https://www.csiro.au/en/research/technology-space/robotics/magneto",
+    "archived_at": "2026-11-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "csjbot-alphabot-king-g1": {
+  "sources": [
+   {
+    "url": "https://www.alpharobotics.ai/product-detail2/g1.html",
+    "archive_url": "https://web.archive.org/web/20261123074150/https://www.alpharobotics.ai/product-detail2/g1.html",
+    "archived_at": "2026-11-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "csjbot-amy-delivery": {
+  "sources": [
+   {
+    "url": "https://www.alpharobotics.ai/product-detail1/amy-delivery-robot.html",
+    "archive_url": "https://web.archive.org/web/20261123071858/https://www.alpharobotics.ai/product-detail1/amy-delivery-robot.html",
+    "archived_at": "2026-11-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "csjbot-panda": {
+  "sources": [
+   {
+    "url": "https://www.alpharobotics.ai/product-detail1/panda-delivery-robot.html",
+    "archive_url": "https://web.archive.org/web/20261123085859/https://www.alpharobotics.ai/product-detail1/panda-delivery-robot.html",
+    "archived_at": "2026-11-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "csjbot-panda-amr-f300": {
+  "sources": [
+   {
+    "url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+    "archive_url": "https://web.archive.org/web/20261122224053/https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+    "archived_at": "2026-11-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "csjbot-panda-ultra": {
+  "sources": [
+   {
+    "url": "https://www.alpharobotics.ai/product-detail2/panda-ultra.html",
+    "archive_url": "https://web.archive.org/web/20261122231257/https://www.alpharobotics.ai/product-detail2/panda-ultra.html",
+    "archived_at": "2026-11-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "csjbot-renwoxing": {
+  "sources": [
+   {
+    "url": "https://www.alpha-robot.com.cn/productrwx/139/detail/14.html",
+    "archive_url": "https://web.archive.org/web/20260904173558/https://www.alpha-robot.com.cn/productrwx/139/detail/14.html",
+    "archived_at": "2026-09-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "csjbot-speedybot-pro": {
+  "sources": [
+   {
+    "url": "https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html",
+    "archive_url": "https://web.archive.org/web/20261122224220/https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html",
+    "archived_at": "2026-11-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cvte-maxhub-x7": {
+  "sources": [
+   {
+    "url": "https://www.cvte.com/en/product/quadrupedrobot",
+    "archive_url": "https://web.archive.org/web/20261110172948/https://www.cvte.com/en/product/quadrupedrobot",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cyan-robotics-orca": {
+  "sources": [
+   {
+    "url": "https://www.cyanborg.com/",
+    "archive_url": "https://web.archive.org/web/20261206032007/https://www.cyanborg.com/",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.cyanborg.com/orca-product.html",
+    "archive_url": "https://web.archive.org/web/20261102135828/https://www.cyanborg.com/orca-product.html",
+    "archived_at": "2026-11-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cyborg-robotics-r01": {
+  "sources": [
+   {
+    "url": "https://www.cyb-org.cn/index.php?id=36",
+    "archive_url": "https://web.archive.org/web/20260904195857/https://www.cyb-org.cn/index.php?id=36",
+    "archived_at": "2026-09-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.cyb-org.cn/index.php?id=6",
+    "archive_url": "https://web.archive.org/web/20261201181814/https://www.cyb-org.cn/index.php?id=6",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cyborg-robotics-w01": {
+  "sources": [
+   {
+    "url": "https://www.cyb-org.cn/index.php?id=38",
+    "archive_url": "https://web.archive.org/web/20260904192259/https://www.cyb-org.cn/index.php?id=38",
+    "archived_at": "2026-09-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.cyb-org.cn/index.php?id=4",
+    "archive_url": "https://web.archive.org/web/20261201181813/https://www.cyb-org.cn/index.php?id=4",
+    "archived_at": "2026-12-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "cyngn-drivemod-tugger": {
+  "sources": [
+   {
+    "url": "https://www.cyngn.com/hubfs/3.5.26%20DriveMod%20Tugger%20Specifications.pdf",
+    "archive_url": "https://web.archive.org/web/20260422112553/https://www.cyngn.com/hubfs/3.5.26%20DriveMod%20Tugger%20Specifications.pdf",
+    "archived_at": "2026-04-22",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.cyngn.com/vehicles/autonomous-tugger",
+    "archive_url": "https://web.archive.org/web/20261127200003/https://www.cyngn.com/vehicles/autonomous-tugger",
+    "archived_at": "2026-11-28",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dataa-cloud-ginger-1": {
+  "sources": [
+   {
+    "url": "https://www.dataarobotics.com/zh/product-44",
+    "archive_url": "https://web.archive.org/web/20260807163244/https://www.dataarobotics.com/zh/product-44",
+    "archived_at": "2026-08-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "daxai-qiji-x1": {
+  "sources": [
+   {
+    "url": "https://www.daxrobotics.cn/",
+    "archive_url": "https://web.archive.org/web/20261206132746/https://www.daxrobotics.cn/",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "daxai-qiji-xs": {
+  "sources": [
+   {
+    "url": "https://www.daxrobotics.cn/",
+    "archive_url": "https://web.archive.org/web/20261206132746/https://www.daxrobotics.cn/",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "daxai-x7-pro": {
+  "sources": [
+   {
+    "url": "https://www.daxrobotics.cn/",
+    "archive_url": "https://web.archive.org/web/20261206132746/https://www.daxrobotics.cn/",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "deep-robotics-dr01": {
+  "sources": [
+   {
+    "url": "https://www.deeprobotics.cn/en/",
+    "archive_url": "https://web.archive.org/web/20261129110751/https://www.deeprobotics.cn/en/",
+    "archived_at": "2026-11-29",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/en/wap/humanoid.html",
+    "archive_url": "https://web.archive.org/web/20260723205734/https://www.deeprobotics.cn/en/wap/humanoid.html",
+    "archived_at": "2026-07-24",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.us/products/",
+    "archive_url": "https://web.archive.org/web/20260226113140/https://www.deeprobotics.us/products/",
+    "archived_at": "2026-02-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "deep-robotics-dr02": {
+  "sources": [
+   {
+    "url": "https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E4%B8%AD%E6%96%87.pdf",
+    "archive_url": "https://web.archive.org/web/20260422091220/https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E4%B8%AD%E6%96%87.pdf",
+    "archived_at": "2026-04-22",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E8%8B%B1%E6%96%87.pdf",
+    "archive_url": "https://web.archive.org/web/20260709225349/https://deep-website.oss-cn-hangzhou.aliyuncs.com/app/DR02%E5%8D%95%E9%A1%B5202602-%E8%8B%B1%E6%96%87.pdf",
+    "archived_at": "2026-07-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/en/products/detail/5.html",
+    "archive_url": "https://web.archive.org/web/20261210082935/https://www.deeprobotics.cn/en/products/detail/5.html",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/index.php/products/detail/5.html",
+    "archive_url": "https://web.archive.org/web/20261113224345/https://www.deeprobotics.cn/index.php/products/detail/5.html",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "deep-robotics-jueying-lite2": {
+  "sources": [
+   {
+    "url": "https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Lite2.pdf",
+    "archive_url": "https://web.archive.org/web/20260709225349/https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Lite2.pdf",
+    "archived_at": "2026-07-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/",
+    "archive_url": "https://web.archive.org/web/20261209223737/https://www.deeprobotics.cn/",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "deep-robotics-jueying-mini": {
+  "sources": [
+   {
+    "url": "https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Mini.pdf",
+    "archive_url": "https://web.archive.org/web/20260709225349/https://deep-website.oss-cn-hangzhou.aliyuncs.com/file/Jueying%20Mini.pdf",
+    "archived_at": "2026-07-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/en/index/product2.html",
+    "archive_url": "https://web.archive.org/web/20251212114734/https://www.deeprobotics.cn/en/index/product2.html",
+    "archived_at": "2025-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/products/index/2.html",
+    "archive_url": "https://web.archive.org/web/20261113190341/https://www.deeprobotics.cn/products/index/2.html",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "deep-robotics-jueying-pro": {
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/20210623084540/http://www.deeprobotics.cn/en/products_jy_303.html",
+    "archive_url": "https://web.archive.org/web/20210623084540/https://web.archive.org/web/20210623084540/http://www.deeprobotics.cn/en/products_jy_303.html",
+    "archived_at": "2021-06-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "deep-robotics-jueying-x50": {
+  "sources": [
+   {
+    "url": "https://www.deeprobotics.cn/products/detail/10.html",
+    "archive_url": "https://web.archive.org/web/20261211232239/https://www.deeprobotics.cn/products/detail/10.html",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "deep-robotics-lite3": {
+  "sources": [
+   {
+    "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
+    "archive_url": "https://web.archive.org/web/20261112105233/https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/DeepRoboticsLab/Lite3_ROS",
+    "archive_url": "https://web.archive.org/web/20261114112029/https://github.com/DeepRoboticsLab/Lite3_ROS",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model",
+    "archive_url": "https://web.archive.org/web/20261113074432/https://github.com/DeepRoboticsLab/deep_robotics_model",
+    "archived_at": "2026-11-13",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf",
+    "archive_url": "https://web.archive.org/web/20261113074222/https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf",
+    "archived_at": "2026-11-13",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://github.com/DeepRoboticsLab/rl_training",
+    "archive_url": "https://web.archive.org/web/20261112104340/https://github.com/DeepRoboticsLab/rl_training",
+    "archived_at": "2026-11-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.us/products/lite-3/",
+    "archive_url": "https://web.archive.org/web/20260125034645/https://www.deeprobotics.us/products/lite-3/",
+    "archived_at": "2026-01-25",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.deeprobotics.us/products/lite-3/",
+    "archive_url": "https://web.archive.org/web/20260125034645/https://www.deeprobotics.us/products/lite-3/",
+    "archived_at": "2026-01-25",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf",
+    "archive_url": "https://web.archive.org/web/20251130081043/https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf",
+    "archived_at": "2025-11-30",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf",
+    "archive_url": "https://web.archive.org/web/20251130083758/https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf",
+    "archived_at": "2025-11-30",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "deep-robotics-lynx": {
+  "sources": [
+   {
+    "url": "https://www.deeprobotics.cn/en/index/deeproboticslynx.html",
+    "archive_url": "https://web.archive.org/web/20260709225210/https://www.deeprobotics.cn/en/index/deeproboticslynx.html",
+    "archived_at": "2026-07-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.us/products/",
+    "archive_url": "https://web.archive.org/web/20260226113140/https://www.deeprobotics.us/products/",
+    "archived_at": "2026-02-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "deep-robotics-lynx-m20": {
+  "sources": [
+   {
+    "url": "https://www.deeprobotics.cn/en/index/lynx.html",
+    "archive_url": "https://web.archive.org/web/20261020150110/https://www.deeprobotics.cn/en/index/lynx.html",
+    "archived_at": "2026-10-21",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.us/products/lynx-m20",
+    "archive_url": "https://web.archive.org/web/20260226113131/https://www.deeprobotics.us/products/lynx-m20",
+    "archived_at": "2026-02-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+    "archive_url": "https://web.archive.org/web/20251130084818/https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+    "archived_at": "2025-11-30",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.deeprobotics.us/products/lynx-m20",
+    "archive_url": "https://web.archive.org/web/20260226113131/https://www.deeprobotics.us/products/lynx-m20",
+    "archived_at": "2026-02-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+    "archive_url": "https://web.archive.org/web/20251130084818/https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+    "archived_at": "2025-11-30",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "deep-robotics-lynx-s10": {
+  "sources": [
+   {
+    "url": "https://www.deeprobotics.cn/en/products/detail/2.html",
+    "archive_url": "https://web.archive.org/web/20261211232011/https://www.deeprobotics.cn/en/products/detail/2.html",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "deep-robotics-x10": {
+  "sources": [
+   {
+    "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf",
+    "archive_url": "https://web.archive.org/web/20261104134346/https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf",
+    "archived_at": "2026-11-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/",
+    "archive_url": "https://web.archive.org/web/20261209223737/https://www.deeprobotics.cn/",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/products/index/2.html",
+    "archive_url": "https://web.archive.org/web/20261113190341/https://www.deeprobotics.cn/products/index/2.html",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "deep-robotics-x20": {
+  "sources": [
+   {
+    "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf",
+    "archive_url": "https://web.archive.org/web/20261104134346/https://static.sse.com.cn/stock/disclosure/announcement/c/202609/002190_20260928_NSDJ.pdf",
+    "archived_at": "2026-11-04",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/en/",
+    "archive_url": "https://web.archive.org/web/20261129110751/https://www.deeprobotics.cn/en/",
+    "archived_at": "2026-11-29",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/en/index/product.html",
+    "archive_url": "https://web.archive.org/web/20260910235115/https://www.deeprobotics.cn/en/index/product.html",
+    "archived_at": "2026-09-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "deep-robotics-x30-pro": {
+  "sources": [
+   {
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf",
+    "archive_url": "https://web.archive.org/web/20261113074534/https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf",
+    "archived_at": "2026-11-13",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.cn/en/index/product3.html",
+    "archive_url": "https://web.archive.org/web/20261019115613/https://www.deeprobotics.cn/en/index/product3.html",
+    "archived_at": "2026-10-19",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://developer.deeprobotics.cn/docs/x30/guide/communication/architecture/",
+    "archive_url": "https://web.archive.org/web/20261108100239/https://developer.deeprobotics.cn/docs/x30/guide/communication/architecture/",
+    "archived_at": "2026-11-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://developer.deeprobotics.cn/docs/x30/guide/software/network/",
+    "archive_url": "https://web.archive.org/web/20261114115804/https://developer.deeprobotics.cn/docs/x30/guide/software/network/",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.deeprobotics.us/products/x30/",
+    "archive_url": "https://web.archive.org/web/20260125034934/https://www.deeprobotics.us/products/x30/",
+    "archived_at": "2026-01-25",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "devanthro-robody": {
+  "sources": [
+   {
+    "url": "https://www.devanthro.com/",
+    "archive_url": "https://web.archive.org/web/20261102191717/https://www.devanthro.com/",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.devanthro.com/technology/",
+    "archive_url": "https://web.archive.org/web/20261103063640/https://www.devanthro.com/technology/",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dexforce-w1-pro": {
+  "sources": [
+   {
+    "url": "https://www.dexforce.com/products/W1",
+    "archive_url": "https://web.archive.org/web/20261110170044/https://www.dexforce.com/products/W1",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dexmate-vega": {
+  "sources": [
+   {
+    "url": "https://humanoidstore.co/robots/dexmate-vega",
+    "archive_url": "https://web.archive.org/web/20261026204558/https://humanoidstore.co/robots/dexmate-vega",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://shop.dexmate.ai/products/vega",
+    "archive_url": "https://web.archive.org/web/20260915113940/https://shop.dexmate.ai/products/vega",
+    "archived_at": "2026-09-15",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.dexmate.com/product/vega-1-pro",
+    "archive_url": "https://web.archive.org/web/20261206150544/https://www.dexmate.com/product/vega-1-pro",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/dexmate-vega",
+    "archive_url": "https://web.archive.org/web/20261026204558/https://humanoidstore.co/robots/dexmate-vega",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "dexterity-mech": {
+  "sources": [
+   {
+    "url": "https://dexterity.ai/mech",
+    "archive_url": "https://web.archive.org/web/20261010215444/https://dexterity.ai/mech",
+    "archived_at": "2026-10-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dfki-quad-b12": {
+  "sources": [
+   {
+    "url": "https://robotik.dfki-bremen.de/en/research/robot-systems/quad-b12",
+    "archive_url": "https://web.archive.org/web/20260614164726/https://robotik.dfki-bremen.de/en/research/robot-systems/quad-b12",
+    "archived_at": "2026-06-15",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dfki-rh5-manus": {
+  "sources": [
+   {
+    "url": "https://robotik.dfki-bremen.de/en/research/publications/12231",
+    "archive_url": "https://web.archive.org/web/20260511063930/https://robotik.dfki-bremen.de/en/research/publications/12231",
+    "archived_at": "2026-05-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://robotik.dfki-bremen.de/en/research/robot-systems/rh5-manus",
+    "archive_url": "https://web.archive.org/web/20260218081424/https://robotik.dfki-bremen.de/en/research/robot-systems/rh5-manus",
+    "archived_at": "2026-02-18",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://robotik.dfki-bremen.de/fileadmin/content/ric/research/robots/RH5_Manus/Systemblatt_RH5_Manus_eng.pdf",
+    "archive_url": "https://web.archive.org/web/20240415214014/https://robotik.dfki-bremen.de/fileadmin/content/ric/research/robots/RH5_Manus/Systemblatt_RH5_Manus_eng.pdf",
+    "archived_at": "2024-04-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "diden-robotics-diden-spider": {
+  "sources": [
+   {
+    "url": "https://www.didenrobotics.com/",
+    "archive_url": "https://web.archive.org/web/20261016123925/https://www.didenrobotics.com/",
+    "archived_at": "2026-10-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.didenrobotics.com/en/products",
+    "archive_url": "https://web.archive.org/web/20261008121659/https://www.didenrobotics.com/en/products",
+    "archived_at": "2026-10-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://www.didenrobotics.com/en/products",
+    "archive_url": "https://web.archive.org/web/20261008121659/https://www.didenrobotics.com/en/products",
+    "archived_at": "2026-10-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.hani.co.kr/arti/economy/marketing/1285758.html",
+    "archive_url": "https://web.archive.org/web/20261109084341/https://www.hani.co.kr/arti/economy/marketing/1285758.html",
+    "archived_at": "2026-11-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "diden-robotics-walker": {
+  "sources": [
+   {
+    "url": "https://www.didenrobotics.com/",
+    "archive_url": "https://web.archive.org/web/20261016123925/https://www.didenrobotics.com/",
+    "archived_at": "2026-10-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://www.didenrobotics.com/en/products",
+    "archive_url": "https://web.archive.org/web/20261008121659/https://www.didenrobotics.com/en/products",
+    "archived_at": "2026-10-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "digit-robotics-nezha-p01": {
+  "sources": [
+   {
+    "url": "https://www.digit.com.cn/ProductsDetail/171.html",
+    "archive_url": "https://web.archive.org/web/20261110161712/https://www.digit.com.cn/ProductsDetail/171.html",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "digit-robotics-xialan-s0": {
+  "sources": [
+   {
+    "url": "https://humanoid.guide/product/xialan-s0/",
+    "archive_url": "https://web.archive.org/web/20261205213744/https://humanoid.guide/product/xialan-s0/",
+    "archived_at": "2026-12-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.digit.com.cn/",
+    "archive_url": "https://web.archive.org/web/20261104190758/https://www.digit.com.cn/",
+    "archived_at": "2026-11-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "digit-robotics-xiaqi-x02": {
+  "sources": [
+   {
+    "url": "https://www.digit.com.cn/ProductsDetail/93.html",
+    "archive_url": "https://web.archive.org/web/20261210082935/https://www.digit.com.cn/ProductsDetail/93.html",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "digital-huaxia-xingxingxia-p02": {
+  "sources": [
+   {
+    "url": "https://www.digit.com.cn/NewsDetail/245.html",
+    "archive_url": "https://web.archive.org/web/20261110160218/https://www.digit.com.cn/NewsDetail/245.html",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.digit.com.cn/ProductsDetail/251.html",
+    "archive_url": "https://web.archive.org/web/20261113222623/https://www.digit.com.cn/ProductsDetail/251.html",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "diligent-robotics-moxi": {
+  "sources": [
+   {
+    "url": "https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20",
+    "archive_url": "https://web.archive.org/web/20261006015259/https://www.diligentrobots.com/blog/diligent-robotics-a-serve-robotics-company-begins-rolling-out-moxi-20",
+    "archived_at": "2026-10-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.diligentrobots.com/blog/moxi2-0",
+    "archive_url": "https://web.archive.org/web/20261121003547/https://www.diligentrobots.com/blog/moxi2-0",
+    "archived_at": "2026-11-21",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.diligentrobots.com/faq",
+    "archive_url": "https://web.archive.org/web/20261007003414/https://www.diligentrobots.com/faq",
+    "archived_at": "2026-10-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.diligentrobots.com/moxi",
+    "archive_url": "https://web.archive.org/web/20261116042120/https://www.diligentrobots.com/moxi",
+    "archived_at": "2026-11-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "direct-drive-tech-diablo": {
+  "documents": [
+   {
+    "url": "https://en.directdrive.com/product_diablo",
+    "archive_url": "https://web.archive.org/web/20260606123631/https://en.directdrive.com/product_diablo",
+    "archived_at": "2026-06-06",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot",
+    "archive_url": "https://web.archive.org/web/20261203140347/https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot",
+    "archived_at": "2026-12-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dlr-bert": {
+  "sources": [
+   {
+    "url": "https://www.dlr.de/en/rm/research/robotic-systems/legged/bert",
+    "archive_url": "https://web.archive.org/web/20260807110449/https://www.dlr.de/en/rm/research/robotic-systems/legged/bert",
+    "archived_at": "2026-08-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dlr-rollin-justin": {
+  "sources": [
+   {
+    "url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/rollin-justin",
+    "archive_url": "https://web.archive.org/web/20261102152717/https://www.dlr.de/en/rm/research/robotic-systems/humanoids/rollin-justin",
+    "archived_at": "2026-11-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dlr-toro": {
+  "sources": [
+   {
+    "url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro",
+    "archive_url": "https://web.archive.org/web/20261102140129/https://www.dlr.de/en/rm/research/robotic-systems/humanoids/toro",
+    "archived_at": "2026-11-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dobot-atom": {
+  "sources": [
+   {
+    "url": "https://humanoidstore.co/robots/dobot-atom",
+    "archive_url": "https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/dobot-atom",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.dobot-robots.com/products/humanoid-robots/atom.html",
+    "archive_url": "https://web.archive.org/web/20261210082933/https://www.dobot-robots.com/products/humanoid-robots/atom.html",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/dobot-atom",
+    "archive_url": "https://web.archive.org/web/20261026204559/https://humanoidstore.co/robots/dobot-atom",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "dobot-lumo": {
+  "sources": [
+   {
+    "url": "https://www.dobot-robots.com/insights/case-studies/1283.html",
+    "archive_url": "https://web.archive.org/web/20261110154743/https://www.dobot-robots.com/insights/case-studies/1283.html",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.dobot-robots.com/insights/news/dobot-unveils-three-new-products-at-its-2026-robotics-ecosystem-conference.html",
+    "archive_url": "https://web.archive.org/web/20261110170959/https://www.dobot-robots.com/insights/news/dobot-unveils-three-new-products-at-its-2026-robotics-ecosystem-conference.html",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dongfeng-xiaodong": {
+  "sources": [
+   {
+    "url": "https://www.nbd.com.cn/articles/2026-09-14/4581099.html",
+    "archive_url": "https://web.archive.org/web/20260916092831/https://www.nbd.com.cn/articles/2026-09-14/4581099.html",
+    "archived_at": "2026-09-16",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "donut-robotics-cinnamon-1": {
+  "sources": [
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000041.000057944.html",
+    "archive_url": "https://web.archive.org/web/20261119032938/https://prtimes.jp/main/html/rd/p/000000041.000057944.html",
+    "archived_at": "2026-11-19",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.donutrobotics.com/en/blank-2",
+    "archive_url": "https://web.archive.org/web/20261110164640/https://www.donutrobotics.com/en/blank-2",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.donutrobotics.com/en/team",
+    "archive_url": "https://web.archive.org/web/20261110164651/https://www.donutrobotics.com/en/team",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dreame-universal-humanoid": {
+  "sources": [
+   {
+    "url": "https://www.dreame.tech/",
+    "archive_url": "https://web.archive.org/web/20261204192247/https://www.dreame.tech/",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "droidup-moya": {
+  "sources": [
+   {
+    "url": "https://droidup.com/",
+    "archive_url": "https://web.archive.org/web/20261208074021/https://droidup.com/",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.droidup.com/product/7",
+    "archive_url": "https://web.archive.org/web/20261210083007/https://www.droidup.com/product/7",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "droidup-xingzhe-2": {
+  "sources": [
+   {
+    "url": "https://www.droidup.com/",
+    "archive_url": "https://web.archive.org/web/20261208074021/https://www.droidup.com/",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "duatic-dxtr": {
+  "sources": [
+   {
+    "url": "https://www.duatic.com/dxtr",
+    "archive_url": "https://web.archive.org/web/20261211232053/https://www.duatic.com/dxtr",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "dyna-robotics-taku": {
+  "sources": [
+   {
+    "url": "https://www.dyna.co/dyna-2.1",
+    "archive_url": "https://web.archive.org/web/20261207062610/https://www.dyna.co/dyna-2.1",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "eir-technology-aiq": {
+  "sources": [
+   {
+    "url": "https://cbgc.scol.com.cn/news/7869112",
+    "archive_url": "https://web.archive.org/web/20260822170557/https://cbgc.scol.com.cn/news/7869112",
+    "archived_at": "2026-08-23",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.eir.com.cn/aiq",
+    "archive_url": "https://web.archive.org/web/20261110162005/https://www.eir.com.cn/aiq",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "eir-technology-skywalker-2": {
+  "sources": [
+   {
+    "url": "https://www.eir.com.cn/",
+    "archive_url": "https://web.archive.org/web/20261110160446/https://www.eir.com.cn/",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "elephant-robotics-mercury-x1": {
+  "sources": [
+   {
+    "url": "https://www.elephantrobotics.com/en/mercury-specifications-en/",
+    "archive_url": "https://web.archive.org/web/20260305084018/https://www.elephantrobotics.com/en/mercury-specifications-en/",
+    "archived_at": "2026-03-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.elephantrobotics.com/en/mercury-x1-en/",
+    "archive_url": "https://web.archive.org/web/20261105131528/https://www.elephantrobotics.com/en/mercury-x1-en/",
+    "archived_at": "2026-11-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "elite-robots-centaur-g1": {
+  "sources": [
+   {
+    "url": "https://www.elibot.com/about/news/centaur-g1-wheeled-humanoid-robot",
+    "archive_url": "https://web.archive.org/web/20261113191306/https://www.elibot.com/about/news/centaur-g1-wheeled-humanoid-robot",
+    "archived_at": "2026-11-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.elibot.com/product/wheeled",
+    "archive_url": "https://web.archive.org/web/20261110165237/https://www.elibot.com/product/wheeled",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "embodied-ai-air": {
+  "sources": [
+   {
+    "url": "https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf",
+    "archive_url": "https://web.archive.org/web/20261204204536/https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://embodiedai.ch/",
+    "archive_url": "https://web.archive.org/web/20261208014243/https://embodiedai.ch/",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "embodied-ai-air01": {
+  "sources": [
+   {
+    "url": "https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf",
+    "archive_url": "https://web.archive.org/web/20261204204536/https://cdn.prod.website-files.com/696e4d2b681829764d29ce1c/6aed7eac45a2f3ef02919537_2026%20Press%20Release%20-%20Embodied%20AI%20AIR%20Launch_v2%20LOOK%20AI.pdf",
+    "archived_at": "2026-12-05",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://embodiedai.ch/",
+    "archive_url": "https://web.archive.org/web/20261208014243/https://embodiedai.ch/",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://embodiedai.ch/",
+    "archive_url": "https://web.archive.org/web/20261208014243/https://embodiedai.ch/",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://roboticsandautomationnews.com/2026/11/15/embodied-ai-unveils-air-humanoid-robot-designed-to-learn-factory-tasks-on-the-job/107133/",
+    "archive_url": "https://web.archive.org/web/20261207072736/https://roboticsandautomationnews.com/2026/11/15/embodied-ai-unveils-air-humanoid-robot-designed-to-learn-factory-tasks-on-the-job/107133/",
+    "archived_at": "2026-12-07",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "enchanted-tools-mirokai": {
+  "sources": [
+   {
+    "url": "https://enchanted.tools/",
+    "archive_url": "https://web.archive.org/web/20261122043102/https://enchanted.tools/",
+    "archived_at": "2026-11-22",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://enchanted.tools/buy-mirokai",
+    "archive_url": "https://web.archive.org/web/20261026204525/https://enchanted.tools/buy-mirokai",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "encosmart-nico": {
+  "sources": [
+   {
+    "url": "http://www.continentalgrandhotel.com/cn/news/8610.html",
+    "archive_url": "https://web.archive.org/web/20260614013535/http://www.continentalgrandhotel.com/cn/news/8610.html",
+    "archived_at": "2026-06-14",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://encosmart.com/",
+    "archive_url": "https://web.archive.org/web/20260815060814/https://encosmart.com/",
+    "archived_at": "2026-08-15",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "engineai-js01": {
+  "sources": [
+   {
+    "url": "https://en.engineai.com.cn/product-js01.html",
+    "archive_url": "https://web.archive.org/web/20261209211611/https://en.engineai.com.cn/product-js01.html",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.engineai.com.cn/about-process-jso1.html",
+    "archive_url": "https://web.archive.org/web/20261110154408/https://www.engineai.com.cn/about-process-jso1.html",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.engineai.com.cn/product-js01.html",
+    "archive_url": "https://web.archive.org/web/20261110154401/https://www.engineai.com.cn/product-js01.html",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "engineai-pm01": {
+  "sources": [
+   {
+    "url": "https://en.engineai.com.cn/product-pm01.html",
+    "archive_url": "https://web.archive.org/web/20261207202617/https://en.engineai.com.cn/product-pm01.html",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/engineai-pm01",
+    "archive_url": "https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/engineai-pm01",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.engineai.com.cn/product-pm01.html",
+    "archive_url": "https://web.archive.org/web/20261210082933/https://www.engineai.com.cn/product-pm01.html",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://en.engineai.com.cn/product-pm01.html",
+    "archive_url": "https://web.archive.org/web/20261207202617/https://en.engineai.com.cn/product-pm01.html",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/engineai-pm01",
+    "archive_url": "https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/engineai-pm01",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "engineai-sa01": {
+  "sources": [
+   {
+    "url": "https://en.engineai.com.cn/product-purchase.html",
+    "archive_url": "https://web.archive.org/web/20261210070734/https://en.engineai.com.cn/product-purchase.html",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://en.engineai.com.cn/product-sa01.html",
+    "archive_url": "https://web.archive.org/web/20261110161904/https://en.engineai.com.cn/product-sa01.html",
+    "archived_at": "2026-11-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "engineai-sa02": {
+  "sources": [
+   {
+    "url": "https://en.engineai.com.cn/about-news-media/16.html",
+    "archive_url": "https://web.archive.org/web/20261115084941/https://en.engineai.com.cn/about-news-media/16.html",
+    "archived_at": "2026-11-15",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "engineai-se01": {
+  "sources": [
+   {
+    "url": "https://en.engineai.com.cn/",
+    "archive_url": "https://web.archive.org/web/20261209224445/https://en.engineai.com.cn/",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://en.engineai.com.cn/product-se01.html",
+    "archive_url": "https://web.archive.org/web/20261115084955/https://en.engineai.com.cn/product-se01.html",
+    "archived_at": "2026-11-15",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/engineai-se01",
+    "archive_url": "https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/engineai-se01",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://en.engineai.com.cn/",
+    "archive_url": "https://web.archive.org/web/20261209224445/https://en.engineai.com.cn/",
+    "archived_at": "2026-12-10",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/engineai-se01",
+    "archive_url": "https://web.archive.org/web/20261026204536/https://humanoidstore.co/robots/engineai-se01",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "engineai-t800": {
+  "sources": [
+   {
+    "url": "https://en.engineai.com.cn/product-t800",
+    "archive_url": "https://web.archive.org/web/20261208134300/https://en.engineai.com.cn/product-t800",
+    "archived_at": "2026-12-08",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://humanoidstore.co/robots/engineai-t800",
+    "archive_url": "https://web.archive.org/web/20261026204537/https://humanoidstore.co/robots/engineai-t800",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ],
+  "documents": [
+   {
+    "url": "https://humanoidstore.co/robots/engineai-t800",
+    "archive_url": "https://web.archive.org/web/20261026204537/https://humanoidstore.co/robots/engineai-t800",
+    "archived_at": "2026-10-27",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "cached"
+   }
+  ]
+ },
+ "epfl-cheetah-cub": {
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-past/cheetah-cub-2/",
+    "archive_url": "https://web.archive.org/web/20260720040210/https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-past/cheetah-cub-2/",
+    "archived_at": "2026-07-20",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "epfl-oncilla": {
+  "sources": [
+   {
+    "url": "https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-active/oncilla/",
+    "archive_url": "https://web.archive.org/web/20260803080110/https://www.epfl.ch/labs/biorob/research/quadruped/quadruped-active/oncilla/",
+    "archived_at": "2026-08-03",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00067/full",
+    "archive_url": "https://web.archive.org/web/20261012060634/https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2018.00067/full",
+    "archived_at": "2026-10-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "esa-spacebok": {
+  "sources": [
+   {
+    "url": "https://rsl.ethz.ch/robots-media/spacebok.html",
+    "archive_url": "https://web.archive.org/web/20261117144221/https://rsl.ethz.ch/robots-media/spacebok.html",
+    "archived_at": "2026-11-17",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "estun-codroid-02": {
+  "sources": [
+   {
+    "url": "https://www.codroid.ai/en/robot-humanoid",
+    "archive_url": "https://web.archive.org/web/20261102142649/https://www.codroid.ai/en/robot-humanoid",
+    "archived_at": "2026-11-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "eth-starleth": {
+  "sources": [
+   {
+    "url": "https://rsl.ethz.ch/robots-media/starleth.html",
+    "archive_url": "https://web.archive.org/web/20260920221706/https://rsl.ethz.ch/robots-media/starleth.html",
+    "archived_at": "2026-09-21",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "exotec-skypod": {
+  "sources": [
+   {
+    "url": "https://www.exotec.com/system/automated-warehouse-robots",
+    "archive_url": "https://web.archive.org/web/20261026075147/https://www.exotec.com/system/automated-warehouse-robots",
+    "archived_at": "2026-10-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://www.exotec.com/system/automated-warehouse-robots/",
+    "archive_url": "https://web.archive.org/web/20261026075147/https://www.exotec.com/system/automated-warehouse-robots/",
+    "archived_at": "2026-10-26",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "exrobotics-exr-2-5": {
+  "sources": [
+   {
+    "url": "https://www.exrobotics.com/products",
+    "archive_url": "https://web.archive.org/web/20261211232907/https://www.exrobotics.com/products",
+    "archived_at": "2026-12-12",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "saved"
+   }
+  ]
+ },
+ "faraday-future-ff-master": {
+  "sources": [
+   {
+    "url": "https://robotics.ff.com/us/",
+    "archive_url": "https://web.archive.org/web/20261211004502/https://robotics.ff.com/us/",
+    "archived_at": "2026-12-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://robotics.ff.com/us/ff-master",
+    "archive_url": "https://web.archive.org/web/20261211004502/https://robotics.ff.com/us/ff-master",
+    "archived_at": "2026-12-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://shop.ff.com/products/master",
+    "archive_url": "https://web.archive.org/web/20261001200908/https://shop.ff.com/products/master",
+    "archived_at": "2026-10-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "faraday-future-futurist": {
+  "sources": [
+   {
+    "url": "https://robotics.faradayfuturecn.com/cn/ff-all-new-futurist/",
+    "archive_url": "https://web.archive.org/web/20261211004543/https://robotics.faradayfuturecn.com/cn/ff-all-new-futurist/",
+    "archived_at": "2026-12-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://robotics.ff.com/us/futurist/",
+    "archive_url": "https://web.archive.org/web/20261211004529/https://robotics.ff.com/us/futurist/",
+    "archived_at": "2026-12-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   },
+   {
+    "url": "https://shop.ff.com/products/ff-all-new-futurist",
+    "archive_url": "https://web.archive.org/web/20261001200907/https://shop.ff.com/products/ff-all-new-futurist",
+    "archived_at": "2026-10-02",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "faraday-future-fx-aegis": {
+  "sources": [
+   {
+    "url": "https://robotics.ff.com/us/fx-aegis/",
+    "archive_url": "https://web.archive.org/web/20261211004502/https://robotics.ff.com/us/fx-aegis/",
+    "archived_at": "2026-12-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "faraday-future-fx-aegis-hyper": {
+  "sources": [
+   {
+    "url": "https://robotics.ff.com/us/fx-aegis-hyper/",
+    "archive_url": "https://web.archive.org/web/20261208210245/https://robotics.ff.com/us/fx-aegis-hyper/",
+    "archived_at": "2026-12-09",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ },
+ "faraday-future-fx-aegis-mega": {
+  "sources": [
+   {
+    "url": "http://robotics.ff.com/us/fx-aegis-mega/",
+    "archive_url": "https://web.archive.org/web/20261211004534/http://robotics.ff.com/us/fx-aegis-mega/",
+    "archived_at": "2026-12-11",
+    "snapshot_status": "200",
+    "checked": "2026-12-12",
+    "method": "available"
+   }
+  ]
+ }
+}

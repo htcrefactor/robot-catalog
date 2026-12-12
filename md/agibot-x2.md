@@ -133,14 +133,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [HumanoidStore datasheet – AgiBot X2 Neo (CC BY 4.0)](https://humanoidstore.co/robots/agibot-x2)
-- [AgiBot official X2 product page (specs, accessed 2026-11-13)](https://www.agibot.com.cn/products/X2)
+- [HumanoidStore datasheet – AgiBot X2 Neo (CC BY 4.0)](https://humanoidstore.co/robots/agibot-x2) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/agibot-x2)
+- [AgiBot official X2 product page (specs, accessed 2026-11-13)](https://www.agibot.com.cn/products/X2) · [archived copy](https://web.archive.org/web/20261008222811/https://www.agibot.com.cn/products/X2)
 
 ## Sources
 
-- Official page: [agibot.com.cn](https://www.agibot.com.cn/products/X2)
-- [humanoidstore.co](https://humanoidstore.co/robots/agibot-x2)
-- [store.agibot.com](https://store.agibot.com/products/x2)
+- Official page: [agibot.com.cn](https://www.agibot.com.cn/products/X2) · [archived copy](https://web.archive.org/web/20261008222811/https://www.agibot.com.cn/products/X2)
+- [humanoidstore.co](https://humanoidstore.co/robots/agibot-x2) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/agibot-x2)
+- [store.agibot.com](https://store.agibot.com/products/x2) · [archived copy](https://web.archive.org/web/20261207235618/https://store.agibot.com/products/x2)
 
 ---
 
