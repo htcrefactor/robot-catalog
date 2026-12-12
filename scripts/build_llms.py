@@ -357,6 +357,9 @@ def build_llms(data, specs):
       "channel or with a Korean name, with counts and a link to each maker's page." % BASE)
     a("- [Mega table](%stable.html): every robot and every field in one sortable table, with CSV download."
       % BASE)
+    a("- [Will it fit?](%ssitefit.html): the catalog filtered by a site's door width, aisle width, "
+      "lift car size, payload and ramp limits, with the clearance left as a plain number and robots "
+      "whose maker publishes no value listed separately as cannot check." % BASE)
     a("- [Dashboard](%sdashboard.html): speed, payload, wheel diameter, IP rating and feature coverage "
       "across the catalog." % BASE)
     a("- [All specs](%sspecs.html): every spec field in the catalog, with the robots that publish it."
