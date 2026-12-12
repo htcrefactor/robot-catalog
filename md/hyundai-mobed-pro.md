@@ -19,6 +19,8 @@
 | Payload | 47 kg |
 | Max speed | 2.8 m/s (10.1 km/h) |
 | Wheels | 4 |
+| Max slope | 8 ° |
+| Max step height | 100 mm |
 | Runtime | 4 h |
 | Battery | 1,470 Wh |
 | IP rating | IP54 |
@@ -157,14 +159,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Pro up to 750 x 1150 x 650 mm incl. antenna, tare weight up to 88 kg, maximum payload up to 47 kg, autonomous (Autonomous/Smart Assist) plus manual modes, up to 0.3 m/s in inward posture and up to 2.8 m/s otherwise, 1.47 kWh at 36-49.2 V, >=4 h, charge <=2 h 30 min, IP54, 0-40 C, Ethernet API. Sensor set from the HMG Journal piece: GPS, two 3D LiDARs, three cameras, eight radars and an IMU.
+Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Pro up to 750 x 1150 x 650 mm incl. antenna, tare weight up to 88 kg, maximum payload up to 47 kg, autonomous (Autonomous/Smart Assist) plus manual modes, up to 0.3 m/s in inward posture and up to 2.8 m/s otherwise, 1.47 kWh at 36-49.2 V, >=4 h, charge <=2 h 30 min, IP54, 0-40 C, Ethernet API. Sensor set from the HMG Journal piece: GPS, two 3D LiDARs, three cameras, eight radars and an IMU. Terrain (issue #166): the newsroom states ±10°; the product page's ±8° is kept. Obstacle height stated as 100–200 mm, kept at the lower bound.
 
 ## Sources
 
 - Official page: [hyundai.com](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082)
 - [hyundaimotorgroup.com](https://www.hyundaimotorgroup.com/en/story/mobed-next-gen-mobility-robot-platform)
 - [robotics.hyundai.com](https://robotics.hyundai.com/story/log/view.do?seq=181)
+- [robotics.hyundai.com](https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

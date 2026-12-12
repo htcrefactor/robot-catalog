@@ -11,6 +11,10 @@ KINDS = {"list","from","rental","edu"}
 PRECISIONS = {"INT8","INT4","FP8","FP4","FP16","BF16","FP32"}
 err, ids, records, warn = [], {}, {}, []
 KR_KINDS = {"direct", "distributor", "reseller"}
+# Terrain and mobility (issue #166): numeric fields whose key carries the unit, and their sane range.
+TERRAIN_NUM = {"max_slope_deg": (0, 60), "max_step_height_mm": (0, 1200), "stairs_max_riser_mm": (0, 600),
+               "min_turning_radius_mm": (0, 10000), "ground_clearance_mm": (0, 600), "min_door_width_mm": (300, 5000)}
+TERRAIN_STAIRS = {"yes", "no", "unspecified"}
 SDK_KEYS = {"languages", "open_source", "license", "url"}
 SIM_KEYS = {"urdf", "mjcf", "usd", "isaac", "mujoco", "gazebo"}
 def is_url(v): return isinstance(v, str) and v.startswith(("http://", "https://"))
@@ -135,6 +139,29 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
                 err.append(f"{i}: safety_source {ssrc} is not listed in sources")
         elif has_safety:
             err.append(f"{i}: safety fields set but safety_source is null")
+        # Terrain and mobility (issue #166): numbers in a sane range with the unit in the key name,
+        # the stairs vocabulary, a riser only with stairs "yes", and a terrain_source in `sources`.
+        for k, (lo, hi) in TERRAIN_NUM.items():
+            v = r.get(k)
+            if v is None:
+                continue
+            if isinstance(v, bool) or not isinstance(v, (int, float)):
+                err.append(f"{i}: {k} must be a number (the key carries the unit), got {v!r}")
+            elif not (lo <= v <= hi):
+                err.append(f"{i}: {k}={v} outside the sane range {lo}–{hi}")
+        stairs = r.get("stairs")
+        if stairs is not None and stairs not in TERRAIN_STAIRS:
+            err.append(f"{i}: stairs must be one of {sorted(TERRAIN_STAIRS)}, got {stairs!r}")
+        if r.get("stairs_max_riser_mm") is not None and stairs != "yes":
+            err.append(f"{i}: stairs_max_riser_mm is set but stairs is {stairs!r} (must be \"yes\")")
+        tsrc = r.get("terrain_source")
+        if tsrc is not None:
+            if not is_url(tsrc):
+                err.append(f"{i}: terrain_source must be an http(s) URL")
+            elif tsrc not in (r.get("sources") or []):
+                err.append(f"{i}: terrain_source {tsrc} is not listed in sources")
+            if not any(k in r and r[k] is not None for k in list(TERRAIN_NUM) + ["stairs"]):
+                err.append(f"{i}: terrain_source is set but no terrain value is recorded")
         for k in ("name_ko", "manufacturer_ko"):
             if r.get(k) is not None and not (isinstance(r[k], str) and r[k].strip()): err.append(f"{i}: {k} must be a non-empty string")
         if r.get("kr_note") is not None and not (isinstance(r["kr_note"], str) and r["kr_note"].strip()): err.append(f"{i}: kr_note must be a non-empty string")

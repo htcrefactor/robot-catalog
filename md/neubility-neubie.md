@@ -20,6 +20,7 @@
 | Max speed | 1.6 m/s (5.8 km/h) |
 | Wheel diameter | 206 mm |
 | Wheels | 4 |
+| Max slope | 15 ° |
 | Runtime | 8 h |
 | Battery | 1,500 Wh |
 | Status | Commercial |
@@ -158,4 +159,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

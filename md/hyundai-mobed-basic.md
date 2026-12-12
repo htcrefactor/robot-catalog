@@ -19,6 +19,8 @@
 | Payload | 57 kg |
 | Max speed | 2.8 m/s (10.1 km/h) |
 | Wheels | 4 |
+| Max slope | 10 ° |
+| Max step height | 100 mm |
 | Runtime | 4 h |
 | Battery | 1,470 Wh |
 | IP rating | IP54 |
@@ -151,7 +153,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Basic up to 750 x 1150 x 430 mm, tare weight up to 78 kg, maximum payload up to 57 kg, manual drive only (Basic/Freestyle/Zigzag, no autonomous mode), up to 2.8 m/s outside the inward posture, battery rated capacity 1.47 kWh at 36-49.2 V, operating time >=4 h (BMS 90->10 %), charge <=2 h 30 min, IP54, 0-40 C, RS422 API, no pre-installed autonomy. No degrees of freedom are published.
+Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table: Basic up to 750 x 1150 x 430 mm, tare weight up to 78 kg, maximum payload up to 57 kg, manual drive only (Basic/Freestyle/Zigzag, no autonomous mode), up to 2.8 m/s outside the inward posture, battery rated capacity 1.47 kWh at 36-49.2 V, operating time >=4 h (BMS 90->10 %), charge <=2 h 30 min, IP54, 0-40 C, RS422 API, no pre-installed autonomy. No degrees of freedom are published. Terrain (issue #166): obstacle height stated as 100–200 mm, kept at the lower bound.
 
 ## Sources
 
@@ -160,4 +162,4 @@ Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table:
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

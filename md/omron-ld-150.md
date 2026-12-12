@@ -18,6 +18,9 @@
 | Weight | 91 kg |
 | Payload | 150 kg |
 | Max speed | 2.1 m/s (7.6 km/h) |
+| Max slope | 5 ° |
+| Max step height | 15 mm |
+| Min turning radius | 0 mm |
 | Runtime | 7 h |
 | Battery | 1,074 Wh |
 | IP rating | IP22 |
@@ -188,4 +191,4 @@ Announced and opened for orders 2026-11-18 (Americas and Europe first); shipment
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

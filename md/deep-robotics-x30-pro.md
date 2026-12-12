@@ -19,6 +19,9 @@
 | Payload | 20 kg |
 | Max speed | 2.5 m/s (9.0 km/h) |
 | Degrees of freedom | 12 |
+| Max slope | 30 ° |
+| Stairs | yes |
+| Max stair riser | 200 mm |
 | Runtime | 2.5 h |
 | Battery | 1612.8 Wh |
 | IP rating | IP67 |
@@ -203,4 +206,4 @@ Maker X30 page: X30 Pro is ~1000 x 470 x 715 mm and ~59 kg (X30: 695 mm, ~56 kg)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

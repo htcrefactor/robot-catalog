@@ -21,6 +21,9 @@ en:{
  home_title:"Mobile robot catalog",home_sub:"Wheeled, wheel-legged and legged robots: AMRs, AGVs, humanoids, quadrupeds, delivery robots and development platforms, with sourced specs.",
  robots:"robots",manufacturers:"manufacturers",categories:"categories",search:"Search name or maker…",all:"All",no_match:"No robots match.",
  max_speed:"Max speed",min_speed:"Min speed",payload:"Payload",ip:"IP rating",
+ terrain_title:"Terrain & mobility",t_max_slope:"Max slope",t_max_step:"Max step height",t_stairs:"Stairs",t_stairs_riser:"Max stair riser",t_turn:"Min turning radius",t_clearance:"Ground clearance",t_door:"Min door width",
+ stairs_yes:"Yes",stairs_no:"No",stairs_unspecified:"Not specified",
+ terrain_note:"Only what the maker publishes. An empty value means the maker states none, and a step or slope figure is the maker's stated limit, not a test result.",
  back:"← All robots",not_found:"Robot not found",nf_title:"Page not found",nf_sub:"This address does not match any page of the catalog. Search a robot or maker below, or start from the full list.",nf_path:"Requested address",nf_see_all:"See all robots",body_motion:"Body & motion",power_env:"Power & environment",
  dims:"Dimensions (L × W × H)",weight:"Weight",wheel_d:"Wheel diameter",wheels:"Wheels",dof:"Degrees of freedom",runtime:"Runtime",battery:"Battery",released:"Released",price:"Price",
  api:"API",sdk:"SDK",ros:"ROS",onboard:"On-board compute",compute:"Compute",sensors:"Sensors",sources:"Sources",official:"Official page ↗",other_in:"Other robots in this category",misc_why:"Why Misc:",variants:"Variants",
@@ -87,7 +90,7 @@ en:{
  cl_live_title:"Recent data changes",cl_live_sub:"Field-level changes from every merge, newest first — read from the change feed (its latest 100 events).",cl_live_count:"{a} added · {u} updated · {r} removed in this feed",cl_live_none:"No change events in the feed yet.",
  ch_title:"Changes",ch_sub:"Field-level changes recorded for this robot: old value → new value, with the source.",
  ch_none:"No changes recorded for this robot yet. Updates to this record are listed here from now on.",ch_source:"Source",ch_feed:"Change feed (Atom)",ch_all:"All catalog changes",
- f_name:"Name",f_length:"Length",f_width:"Width",f_height:"Height",f_summary:"Summary",f_official:"Official page",f_origcat:"Original category",f_verification:"Verification",f_last_verified:"Last verified",f_note:"Note",f_datasource:"Data source",f_image:"Image",f_imagesrc:"Image source",f_videos:"Videos",f_seenon:"Also listed on"
+ f_name:"Name",f_length:"Length",f_width:"Width",f_height:"Height",f_summary:"Summary",f_official:"Official page",f_origcat:"Original category",f_verification:"Verification",f_last_verified:"Last verified",f_note:"Note",f_datasource:"Data source",f_terrain_source:"Terrain source",f_image:"Image",f_imagesrc:"Image source",f_videos:"Videos",f_seenon:"Also listed on"
 },
 ko:{
  brand:"로봇 카탈로그",nav_robots:"로봇",nav_korea:"한국 시장",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",nav_fresh:"데이터 신선도",
@@ -109,6 +112,9 @@ ko:{
  home_title:"모바일 로봇 카탈로그",home_sub:"바퀴형, 바퀴-다리형, 보행형 로봇: AMR, AGV, 휴머노이드, 4족 보행, 배송 로봇, 개발용 플랫폼의 출처 있는 사양.",
  robots:"대",manufacturers:"제조사",categories:"카테고리",search:"이름 또는 제조사 검색…",all:"전체",no_match:"조건에 맞는 로봇이 없습니다.",
  max_speed:"최고 속도",min_speed:"최저 속도",payload:"가반하중",ip:"IP 등급",
+ terrain_title:"지형·주행 능력",t_max_slope:"최대 경사",t_max_step:"최대 단차",t_stairs:"계단 주행",t_stairs_riser:"최대 계단 높이",t_turn:"최소 회전 반경",t_clearance:"지상고",t_door:"최소 문 폭",
+ stairs_yes:"가능",stairs_no:"불가",stairs_unspecified:"미기재",
+ terrain_note:"제조사가 공개한 값만 담았습니다. 값이 없으면 제조사가 밝히지 않은 것이며, 단차·경사 수치는 시험 결과가 아니라 제조사가 공개한 한계입니다.",
  back:"← 전체 로봇",not_found:"로봇을 찾을 수 없습니다",nf_title:"페이지를 찾을 수 없습니다",nf_sub:"이 주소는 카탈로그의 어떤 페이지와도 맞지 않습니다. 아래에서 로봇이나 제조사를 검색하거나 전체 목록에서 시작하세요.",nf_path:"요청한 주소",nf_see_all:"전체 로봇 보기",body_motion:"차체 및 이동",power_env:"전원 및 환경",
  dims:"크기 (L × W × H)",weight:"무게",wheel_d:"바퀴 지름",wheels:"바퀴 수",dof:"자유도",runtime:"구동 시간",battery:"배터리",released:"출시",price:"가격",
  api:"API",sdk:"SDK",ros:"ROS",onboard:"온보드 컴퓨팅",compute:"컴퓨터",sensors:"센서",sources:"출처",official:"공식 페이지 ↗",other_in:"같은 카테고리의 다른 로봇",misc_why:"기타 분류 사유:",variants:"파생 모델",
@@ -175,7 +181,7 @@ ko:{
  cl_live_title:"최근 데이터 변경",cl_live_sub:"머지할 때마다 기록된 필드 단위 변경입니다. 최신순이며 변경 피드의 최근 100건을 읽습니다.",cl_live_count:"이 피드에서 추가 {a}건 · 변경 {u}건 · 제외 {r}건",cl_live_none:"아직 피드에 변경 기록이 없습니다.",
  ch_title:"변경 이력",ch_sub:"이 로봇에 기록된 항목별 변경 내역입니다. 이전 값 → 새 값과 출처를 함께 보여줍니다.",
  ch_none:"이 로봇에 아직 기록된 변경 내역이 없습니다. 이후 갱신부터 이 레코드의 변경이 여기에 쌓입니다.",ch_source:"출처",ch_feed:"변경 피드 (Atom)",ch_all:"전체 변경 기록",
- f_name:"이름",f_length:"길이",f_width:"너비",f_height:"높이",f_summary:"설명",f_official:"공식 페이지",f_origcat:"원래 카테고리",f_verification:"검증 상태",f_last_verified:"마지막 확인일",f_note:"비고",f_datasource:"데이터 출처",f_image:"이미지",f_imagesrc:"이미지 출처",f_videos:"영상",f_seenon:"경쟁 카탈로그 게재"
+ f_name:"이름",f_length:"길이",f_width:"너비",f_height:"높이",f_summary:"설명",f_official:"공식 페이지",f_origcat:"원래 카테고리",f_verification:"검증 상태",f_last_verified:"마지막 확인일",f_note:"비고",f_datasource:"데이터 출처",f_terrain_source:"지형 출처",f_image:"이미지",f_imagesrc:"이미지 출처",f_videos:"영상",f_seenon:"경쟁 카탈로그 게재"
 }
 };
 const VALUE_KO={"AMR":"AMR","AGV":"AGV","Humanoid":"휴머노이드","Quadruped":"4족 보행","Wheel-legged":"바퀴-다리형","Indoor delivery":"실내 배송","Outdoor delivery":"실외 배송","Mobile platform":"모바일 플랫폼","Misc":"기타",
@@ -188,6 +194,8 @@ const FIELD_LABEL={name:"f_name",manufacturer:"col_maker",country:"col_country",
  price_usd:"price",price_note:"col_pricenote",api_support:"api",sdk_available:"sdk",sdk_name:"col_sdkname",ros_support:"ros",onboard_compute:"onboard",
  compute_detail:"compute",sensors:"sensors",summary:"f_summary",official_url:"f_official",sources:"sources",variants:"variants",misc_reason:"misc_why",
  original_category:"f_origcat",verification:"f_verification",last_verified:"f_last_verified",note:"f_note",data_source:"f_datasource",image_url:"f_image",image_source:"f_imagesrc",
- videos:"f_videos",seen_on:"f_seenon",id:"f_name"};
+ videos:"f_videos",seen_on:"f_seenon",id:"f_name",
+ max_slope_deg:"t_max_slope",max_step_height_mm:"t_max_step",stairs:"t_stairs",stairs_max_riser_mm:"t_stairs_riser",min_turning_radius_mm:"t_turn",ground_clearance_mm:"t_clearance",min_door_width_mm:"t_door",terrain_source:"f_terrain_source"};
 // Units shown next to a changed value in the change lists.
-const FIELD_UNIT={length_mm:"mm",width_mm:"mm",height_mm:"mm",wheel_diameter_mm:"mm",weight_kg:"kg",payload_kg:"kg",max_speed_mps:"m/s",min_speed_mps:"m/s",runtime_h:"h",battery_wh:"Wh",price_usd:"USD"};
+const FIELD_UNIT={length_mm:"mm",width_mm:"mm",height_mm:"mm",wheel_diameter_mm:"mm",weight_kg:"kg",payload_kg:"kg",max_speed_mps:"m/s",min_speed_mps:"m/s",runtime_h:"h",battery_wh:"Wh",price_usd:"USD",
+ max_slope_deg:"°",max_step_height_mm:"mm",stairs_max_riser_mm:"mm",min_turning_radius_mm:"mm",ground_clearance_mm:"mm",min_door_width_mm:"mm"};

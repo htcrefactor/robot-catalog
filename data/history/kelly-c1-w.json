@@ -2,13 +2,40 @@
  "id": "kelly-c1-w",
  "name": "C1-W",
  "manufacturer": "Foshan Kelly Robot Co., Ltd.",
- "updated": "2026-11-19",
+ "updated": "2026-12-12",
  "events": [
   {
    "date": "2026-11-19",
    "type": "added",
    "source": "https://www.kellyrobot.com/news/kelly-c1-w-wheeled-legged-quadruped-robot/",
    "changes": []
+  },
+  {
+   "date": "2026-12-12",
+   "type": "updated",
+   "source": "https://www.kellyrobot.com/news/kelly-c1-w-wheeled-legged-quadruped-robot/",
+   "changes": [
+    {
+     "field": "max_slope_deg",
+     "from": null,
+     "to": 30
+    },
+    {
+     "field": "max_step_height_mm",
+     "from": null,
+     "to": 200
+    },
+    {
+     "field": "note",
+     "from": "Launched 2026-11-18 (maker news post). Payload 12 kg continuous, 15 kg peak. Runtime up to 5 h unloaded, about 3 h under load (3 h used). Maker publishes no size, weight, DoF or price; availability not stated.",
+     "to": "Launched 2026-11-18 (maker news post). Payload 12 kg continuous, 15 kg peak. Runtime up to 5 h unloaded, about 3 h under load (3 h used). Maker publishes no size, weight, DoF or price; availability not stated. Terrain (issue #166): the maker states slopes steeper than 30°, so 30° is the floor."
+    },
+    {
+     "field": "terrain_source",
+     "from": null,
+     "to": "https://www.kellyrobot.com/news/kelly-c1-w-wheeled-legged-quadruped-robot/"
+    }
+   ]
   }
  ]
 }

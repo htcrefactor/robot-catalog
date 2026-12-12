@@ -21,6 +21,10 @@
 | Wheel diameter | 190 mm |
 | Wheels | 4 |
 | Degrees of freedom | 16 |
+| Max slope | 45 ° |
+| Max step height | 300 mm |
+| Stairs | yes |
+| Max stair riser | 300 mm |
 | Runtime | 3.5 h |
 | Battery | 907.2 Wh |
 | IP rating | IP56 |
@@ -181,7 +185,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Unitree A2-W page (checked 2026-11-17): standing 900 x 440 x 625 mm, 52 kg with battery (45 kg without), tyre 190 mm diameter, 16 joint motors, single 9000 mAh (453.6 Wh) / dual (907.2 Wh) battery, 0-3 m/s up to ~6 m/s, battery life >3.5 h unloaded and >1.5 h with 25 kg, 25 kg walking load, IP56 (A2-W Pro IP56-IP67).
+Unitree A2-W page (checked 2026-11-17): standing 900 x 440 x 625 mm, 52 kg with battery (45 kg without), tyre 190 mm diameter, 16 joint motors, single 9000 mAh (453.6 Wh) / dual (907.2 Wh) battery, 0-3 m/s up to ~6 m/s, battery life >3.5 h unloaded and >1.5 h with 25 kg, 25 kg walking load, IP56 (A2-W Pro IP56-IP67). Terrain (issue #166): stair step height 30 cm; the page also states a maximum climb height of 0.5–1 m for platform climbing.
 
 ## Sources
 
@@ -190,4 +194,4 @@ Unitree A2-W page (checked 2026-11-17): standing 900 x 440 x 625 mm, 52 kg with 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

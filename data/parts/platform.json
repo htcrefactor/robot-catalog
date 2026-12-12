@@ -42,7 +42,7 @@
   ],
   "summary": "Rugged all-terrain 4-wheel skid-steer UGV for outdoor robotics research and field prototyping, shipped with ROS 2.",
   "verification": "official",
-  "notes": "Maker page: 990 x 698 x 381 mm, 80 kg, 100 kg payload, 2 m/s, IP54, 30 deg climb, four in-wheel brushless motors, ROS 2 Jazzy. Page runtime is 8 h typical, 16 h upgraded and 24 h extended, while the October 2024 datasheet gives 4 h with the 1.02 kWh standard pack, so 4 h is kept. Page height is 381 mm including the rear e-ink display; the datasheet gives 372 mm.",
+  "notes": "Maker page: 990 x 698 x 381 mm, 80 kg, 100 kg payload, 2 m/s, IP54, 30 deg climb, four in-wheel brushless motors, ROS 2 Jazzy. Page runtime is 8 h typical, 16 h upgraded and 24 h extended, while the October 2024 datasheet gives 4 h with the 1.02 kWh standard pack, so 4 h is kept. Page height is 381 mm including the rear e-ink display; the datasheet gives 372 mm. Terrain (issue #166): 150 mm is the maximum obstacle at 0.1 m/s; 13 mm is cleared without lowering speed or payload, and the manual advises operating in environments free of grades above 15°.",
   "ros2_support": true,
   "sdk": {
    "languages": [
@@ -87,7 +87,11 @@
   "compute_memory_gb": null,
   "compute_source": null,
   "compute_tops": null,
-  "compute_soc": "Intel Core i3-13100TE"
+  "compute_soc": "Intel Core i3-13100TE",
+  "ground_clearance_mm": 130,
+  "terrain_source": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
+  "max_step_height_mm": 150,
+  "max_slope_deg": 30
  },
  {
   "id": "clearpath-jackal",
@@ -164,7 +168,9 @@
   "compute_memory_gb": 16,
   "compute_source": null,
   "compute_tops": null,
-  "compute_soc": "Intel Core i3-9100TE"
+  "compute_soc": "Intel Core i3-9100TE",
+  "ground_clearance_mm": 65,
+  "terrain_source": "https://storage.pardot.com/92812/1748526832JH1SIJ41/JACKAL_DATA_SHEET_May2025.pdf"
  },
  {
   "id": "clearpath-ridgeback",
@@ -210,7 +216,7 @@
   ],
   "summary": "Indoor omnidirectional mecanum-wheel base for carrying manipulators and heavy payloads in mobile-manipulation research.",
   "verification": "official",
-  "notes": "Maker page: 960 x 793 x 311 mm, 135 kg, 100 kg payload, 1.1 m/s, mecanum omnidirectional drive with 35840 pulses-per-revolution encoders, front LIDAR with optional rear unit, IMU, ROS 2 Jazzy with MoveIt and MoveIt Pro. The 15 h runtime and 2.4 kWh battery come from the May 2025 datasheet.",
+  "notes": "Maker page: 960 x 793 x 311 mm, 135 kg, 100 kg payload, 1.1 m/s, mecanum omnidirectional drive with 35840 pulses-per-revolution encoders, front LIDAR with optional rear unit, IMU, ROS 2 Jazzy with MoveIt and MoveIt Pro. The 15 h runtime and 2.4 kWh battery come from the May 2025 datasheet. Terrain (issue #166): ground clearance from the data sheet; door width from the product page's standard 32 in (80 cm) door.",
   "ros2_support": true,
   "sdk": {
    "languages": [
@@ -228,7 +234,9 @@
     "license": "BSD-3-Clause"
    }
   ],
-  "ros2_url": "https://github.com/clearpathrobotics/clearpath_robot"
+  "ros2_url": "https://github.com/clearpathrobotics/clearpath_robot",
+  "ground_clearance_mm": 18,
+  "min_door_width_mm": 800
  },
  {
   "id": "clearpath-dingo-o",
@@ -265,7 +273,8 @@
   "sources": [
    "https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
    "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
-   "https://github.com/clearpathrobotics/clearpath_robot"
+   "https://github.com/clearpathrobotics/clearpath_robot",
+   "https://storage.pardot.com/92812/1784208851BERynha7/DINGO_Datasheet_07162026.pdf"
   ],
   "summary": "Lightweight, low-profile indoor omnidirectional (mecanum) base for robotics research and education; a differential Dingo-D variant also exists.",
   "verification": "official",
@@ -287,7 +296,9 @@
     "license": "BSD-3-Clause"
    }
   ],
-  "ros2_url": "https://github.com/clearpathrobotics/clearpath_robot"
+  "ros2_url": "https://github.com/clearpathrobotics/clearpath_robot",
+  "ground_clearance_mm": 16,
+  "terrain_source": "https://storage.pardot.com/92812/1784208851BERynha7/DINGO_Datasheet_07162026.pdf"
  },
  {
   "id": "agilex-scout-2-0",
@@ -331,7 +342,7 @@
   ],
   "summary": "Heavy-duty four-wheel-differential off-road UGV chassis for outdoor patrol, inspection, agriculture and field research builds.",
   "verification": "official",
-  "notes": "Maker page: 930 x 699 x 337 mm, 67 kg, 50 kg payload, 1.67 m/s, 2.5 h at full load, IP22, 30 deg climb, 115 mm ground clearance, differential drive with double-wishbone suspension. Battery capacity is not on the page; the 720 Wh figure comes from the user manual.",
+  "notes": "Maker page: 930 x 699 x 337 mm, 67 kg, 50 kg payload, 1.67 m/s, 2.5 h at full load, IP22, 30 deg climb, 115 mm ground clearance, differential drive with double-wishbone suspension. Battery capacity is not on the page; the 720 Wh figure comes from the user manual. Terrain (issue #166): ground clearance 115 mm from the product page (user manual: 135 mm).",
   "ros2_support": true,
   "sdk": {
    "languages": [
@@ -359,7 +370,11 @@
     "license": "Apache-2.0"
    }
   ],
-  "ros2_url": "https://github.com/agilexrobotics/scout_ros2"
+  "ros2_url": "https://github.com/agilexrobotics/scout_ros2",
+  "ground_clearance_mm": 115,
+  "max_step_height_mm": 110,
+  "max_slope_deg": 30,
+  "min_turning_radius_mm": 0
  },
  {
   "id": "agilex-scout-mini",
@@ -402,7 +417,7 @@
   ],
   "summary": "Compact 4WD hub-motor differential base for outdoor navigation research, sensor integration and mobile manipulation.",
   "verification": "official",
-  "notes": "Maker page: 612 x 580 x 245 mm, 23 kg, 10 kg payload, 1.5 m/s, 1 h at full load, IP22, 20 deg climb, 115 mm ground clearance, four-wheel differential drive. Battery capacity is not on the page; the 360 Wh figure comes from the user manual.",
+  "notes": "Maker page: 612 x 580 x 245 mm, 23 kg, 10 kg payload, 1.5 m/s, 1 h at full load, IP22, 20 deg climb, 115 mm ground clearance, four-wheel differential drive. Battery capacity is not on the page; the 360 Wh figure comes from the user manual. Terrain (issue #166): slope 15° from the user manual (product page: 20°).",
   "sdk": {
    "languages": [
     "C++"
@@ -417,7 +432,11 @@
     "url": "https://github.com/agilexrobotics/ugv_sdk",
     "license": "Apache-2.0"
    }
-  ]
+  ],
+  "ground_clearance_mm": 115,
+  "max_step_height_mm": 40,
+  "max_slope_deg": 15,
+  "min_turning_radius_mm": 0
  },
  {
   "id": "agilex-bunker-pro-2-0",
@@ -455,11 +474,12 @@
    "https://global.agilex.ai/products/bunker-pro",
    "https://github.com/agilexrobotics/ugv_sdk",
    "https://github.com/agilexrobotics/bunker_ros2",
-   "https://github.com/agilexrobotics/pyagxrobots"
+   "https://github.com/agilexrobotics/pyagxrobots",
+   "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826"
   ],
   "summary": "Heavy-duty IP67 tracked chassis for industrial inspection, emergency response and material transport over rugged terrain.",
   "verification": "official",
-  "notes": "Maker page: 1080 x 785 x 470 mm, 225 kg, 120 kg rated payload, 1.5 m/s, 2.5 h at full load, IP67, 25 deg climb, 150 mm obstacle clearance, 120 mm ground clearance, -20 to 60 C, dual 1800 W brushless servos. CAN, SDK and ROS development resources.",
+  "notes": "Maker page: 1080 x 785 x 470 mm, 225 kg, 120 kg rated payload, 1.5 m/s, 2.5 h at full load, IP67, 25 deg climb, 150 mm obstacle clearance, 120 mm ground clearance, -20 to 60 C, dual 1800 W brushless servos. CAN, SDK and ROS development resources. Terrain (issue #166): the user manual states a 30° slope and a 180 mm obstacle height; the product page's 25°/150 mm are kept.",
   "ros2_support": true,
   "sdk": {
    "languages": [
@@ -481,7 +501,12 @@
     "license": "Apache-2.0"
    }
   ],
-  "ros2_url": "https://github.com/agilexrobotics/bunker_ros2"
+  "ros2_url": "https://github.com/agilexrobotics/bunker_ros2",
+  "ground_clearance_mm": 120,
+  "max_step_height_mm": 150,
+  "stairs": "yes",
+  "max_slope_deg": 25,
+  "min_turning_radius_mm": 0
  },
  {
   "id": "agilex-ranger-mini-3-0",
@@ -520,11 +545,12 @@
    "https://www.agilex.ai/products/ranger-mini",
    "https://github.com/agilexrobotics/ugv_sdk",
    "https://github.com/agilexrobotics/ranger_ros2",
-   "https://github.com/agilexrobotics/pyagxrobots"
+   "https://github.com/agilexrobotics/pyagxrobots",
+   "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/RANGER_MINI_3.0_USER_MANUAL_56669f58-ac26-4984-8aed-4ab40f7b6c74.pdf?v=1792566920"
   ],
   "summary": "Four-wheel-drive, four-wheel-steer omnidirectional base for delivery, logistics and indoor-outdoor AMR development.",
   "verification": "official",
-  "notes": "Maker page: 720 x 500 x 345 mm, 73 kg, 120 kg rated payload, 2 m/s, 3 h at full load, IP54, 20 deg climb, 75 mm obstacle clearance, four-wheel drive and four-wheel steering with independent suspension. Battery capacity is not on the page; the 1152 Wh figure comes from the user manual. AgileX UGV SDK, CAN and ROS 1/ROS 2 resources.",
+  "notes": "Maker page: 720 x 500 x 345 mm, 73 kg, 120 kg rated payload, 2 m/s, 3 h at full load, IP54, 20 deg climb, 75 mm obstacle clearance, four-wheel drive and four-wheel steering with independent suspension. Battery capacity is not on the page; the 1152 Wh figure comes from the user manual. AgileX UGV SDK, CAN and ROS 1/ROS 2 resources. Terrain (issue #166): slope 15° with a 25 kg load from the user manual (product page: 20°); turning radius 0 mm in spin mode, 810 mm in Ackermann mode.",
   "ros2_support": true,
   "sdk": {
    "languages": [
@@ -546,7 +572,11 @@
     "license": "BSD-3-Clause"
    }
   ],
-  "ros2_url": "https://github.com/agilexrobotics/ranger_ros2"
+  "ros2_url": "https://github.com/agilexrobotics/ranger_ros2",
+  "ground_clearance_mm": 105,
+  "max_step_height_mm": 75,
+  "max_slope_deg": 15,
+  "min_turning_radius_mm": 0
  },
  {
   "id": "agilex-tracer-2-0",
@@ -584,7 +614,8 @@
    "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot",
    "https://github.com/agilexrobotics/ugv_sdk",
    "https://github.com/agilexrobotics/tracer_ros2",
-   "https://github.com/agilexrobotics/pyagxrobots"
+   "https://github.com/agilexrobotics/pyagxrobots",
+   "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/TRACER_2.0_User_Manual_AgileX.pdf?v=1792611905"
   ],
   "summary": "Low-profile two-wheel-differential indoor base (54–56 kg) for AGV/AMR material transport and line-side delivery development.",
   "verification": "official",
@@ -610,7 +641,11 @@
     "license": "Apache-2.0"
    }
   ],
-  "ros2_url": "https://github.com/agilexrobotics/tracer_ros2"
+  "ros2_url": "https://github.com/agilexrobotics/tracer_ros2",
+  "ground_clearance_mm": 27,
+  "max_step_height_mm": 10,
+  "max_slope_deg": 8,
+  "min_turning_radius_mm": 0
  },
  {
   "id": "clearpath-turtlebot-4",
@@ -692,7 +727,9 @@
   "compute_memory_gb": 4,
   "compute_source": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
   "compute_tops": null,
-  "compute_soc": "Raspberry Pi 4B"
+  "compute_soc": "Raspberry Pi 4B",
+  "ground_clearance_mm": 4.5,
+  "terrain_source": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html"
  },
  {
   "id": "hello-robot-stretch-3",
@@ -826,11 +863,17 @@
   "price_note": null,
   "official_url": "https://robotics.segway.com/rmp",
   "sources": [
-   "https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf"
+   "https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf",
+   "https://robotics.segway.com/wp-content/uploads/2023/10/RMP220-User-Manual-v1.0.pdf"
   ],
   "summary": "IP65 differential hub-motor chassis for indoor/outdoor delivery, patrol and AGV builds; base of NVIDIA's Carter reference robot.",
   "verification": "official",
-  "notes": "Maker datasheet: 730 x 499 x 280 mm, 33 kg, 50 kg payload, 3 m/s, 48 V 20 Ah or 24 Ah battery (1152 Wh at 24 Ah, derived), 10 h operation and 80 km range, IP65, 280 mm hub-motor wheels, front-wheel differential drive, 5 cm obstacle and 8 deg slope, UART/CAN with C/C++ and ROS support, Gazebo and RViz models."
+  "notes": "Maker datasheet: 730 x 499 x 280 mm, 33 kg, 50 kg payload, 3 m/s, 48 V 20 Ah or 24 Ah battery (1152 Wh at 24 Ah, derived), 10 h operation and 80 km range, IP65, 280 mm hub-motor wheels, front-wheel differential drive, 5 cm obstacle and 8 deg slope, UART/CAN with C/C++ and ROS support, Gazebo and RViz models. Terrain (issue #166): the user manual gives 68 mm clearance and a 4 cm obstacle.",
+  "max_slope_deg": 8,
+  "ground_clearance_mm": 69,
+  "terrain_source": "https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf",
+  "min_turning_radius_mm": 0,
+  "max_step_height_mm": 50
  },
  {
   "id": "kuwa-x1",

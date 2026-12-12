@@ -18,6 +18,8 @@
 | Weight | 42 kg |
 | Payload | 15 kg |
 | Max speed | 3.89 m/s (14.0 km/h) |
+| Stairs | yes |
+| Max stair riser | 250 mm |
 | Runtime | 2 h |
 | IP rating | IP54 |
 | Status | Commercial |
@@ -305,4 +307,4 @@ Maker page: 98 x 43 x 62 cm, 42 kg, 15 kg payload, walking 6 km/h and running 14
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

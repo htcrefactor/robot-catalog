@@ -13,6 +13,7 @@
 | Field | Value |
 |---|---|
 | Max speed | 5.83 m/s (21.0 km/h) |
+| Min turning radius | 0 mm |
 | Released | 2026 |
 | Status | Commercial |
 | Price | 21 km/h top speed (bike lanes/roads where permitted), 32 km range, 30% max grade |
@@ -105,4 +106,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -14,6 +14,7 @@
 |---|---|
 | Payload | 3,000 kg |
 | Max speed | 1.58 m/s (5.7 km/h) |
+| Max slope | 7 ° |
 | IP rating | IP67 |
 | Status | Commercial |
 | Sensors | LiDAR, Camera, Ultrasonic sensors, Bumper sensor |
@@ -111,7 +112,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 m/s), 7° slope, ±20 mm positioning, IP67, -20 to 50 °C. A high-power option (20 km/h, 10° slope) and 5/7/10 t models (planned for 2026) are mentioned but have no full spec table.
+Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 m/s), 7° slope, ±20 mm positioning, IP67, -20 to 50 °C. A high-power option (20 km/h, 10° slope) and 5/7/10 t models (planned for 2026) are mentioned but have no full spec table. Terrain (issue #166): 7° standard, 10° with the high-output option.
 
 ## Sources
 
@@ -120,4 +121,4 @@ Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

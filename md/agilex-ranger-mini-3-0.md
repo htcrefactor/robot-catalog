@@ -19,6 +19,10 @@
 | Payload | 120 kg |
 | Max speed | 2 m/s (7.2 km/h) |
 | Wheels | 4 |
+| Max slope | 15 ° |
+| Max step height | 75 mm |
+| Min turning radius | 0 mm |
+| Ground clearance | 105 mm |
 | Runtime | 3 h |
 | Battery | 1,152 Wh |
 | IP rating | IP54 |
@@ -176,7 +180,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - [github.com](https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/ranger_ros2)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
+- [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/RANGER_MINI_3.0_USER_MANUAL_56669f58-ac26-4984-8aed-4ab40f7b6c74.pdf?v=1792566920)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

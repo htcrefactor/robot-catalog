@@ -19,6 +19,8 @@
 | Payload | 40 kg |
 | Max speed | 1.2 m/s (4.3 km/h) |
 | Min speed | 0.5 m/s |
+| Max slope | 5 ° |
+| Max step height | 10 mm |
 | Runtime | 13 h |
 | Status | Commercial |
 | Sensors | LiDAR, 3x RGBD camera, Visual SLAM camera, Infrared tray sensors |
@@ -154,7 +156,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 - Official page: [pudurobotics.com](https://www.pudurobotics.com/en/products/bellabot)
 - [pudurobotics.com](https://www.pudurobotics.com/products/bellabot)
+- [academy.pudutech.com](https://academy.pudutech.com/en/docs/chan-pin-jie-shao)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

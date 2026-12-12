@@ -69,6 +69,48 @@
 }
 Rules: never guess; unknown = null. Prefer manufacturer spec pages/datasheets. Numbers as numbers.
 
+## Terrain and mobility (`max_slope_deg`, `max_step_height_mm`, `stairs`, …)
+
+The catalog keeps six optional terrain values plus the stairs flag (Issue #166). Every key carries its
+unit, and every value is what the maker states — never a test result, a competitor figure or a guess
+from a photo or from another field.
+
+```json
+"max_slope_deg": 30,            // steepest grade the maker says it drives/climbs, degrees
+"max_step_height_mm": 220,      // tallest single step or obstacle the robot crosses, mm
+"stairs": "yes",                // "yes", "no" or "unspecified", in the maker's own statement; absent when the maker says nothing
+"stairs_max_riser_mm": 180,     // tallest stair riser it climbs; only with stairs "yes"
+"min_turning_radius_mm": 0,     // 0 when the maker states it turns in place
+"ground_clearance_mm": 25,
+"min_door_width_mm": 800        // narrowest doorway the maker says it passes
+"terrain_source": "https://…"   // maker URL that states these values; always also in `sources`
+```
+
+- **Official maker sources only**: the maker's page, datasheet, brochure, manual or press release.
+  A distributor page, a store listing, a competitor catalogue or a news article is never used, and a
+  field with no maker value stays absent (not `null`, not zero).
+- **Sane ranges** (`scripts/validate.py` fails outside them): `max_slope_deg` 0–60, `max_step_height_mm`
+  0–1200, `stairs_max_riser_mm` 0–600, `min_turning_radius_mm` 0–10000, `ground_clearance_mm` 0–600,
+  `min_door_width_mm` 300–5000.
+- **`stairs`** is a statement, not a deduction. `yes` only when the maker says it climbs stairs (a stair
+  step height, a stair slope or the words itself); `no` only when the maker says it cannot. A published
+  step height on a wheeled robot does not make `stairs` "no"; leave it absent.
+- **Ranges**: when the maker states a range ("20–25 cm stairs", "100–200 mm obstacles", "clearance
+  25–28 mm"), the value is the lower bound — the figure a buyer can count on — and the full range is
+  written in the record's `note`/`notes`.
+- **Two maker documents that disagree**: keep the more conservative value (or the one the robot's own
+  page states where the other is a general brochure) and record the other in `note`/`notes`, as AGENTS.md
+  requires for any conflict.
+- **Percent grade to degrees**: some makers publish a grade in percent. It is converted with
+  `degrees = atan(percent / 100)` and the original figure is kept in the note (for example "±5% at
+  0.5 m/s (2.86°)"). No conversion is stored for anything else.
+- **`terrain_source`** is the single maker URL that states the terrain values, and it is always listed in
+  the record's `sources`. It is omitted when the values come from more than one maker document (for
+  example a product page and a user manual); the record's `sources` then hold them all.
+- **`stairs_max_riser_mm` requires `stairs: "yes"`** — a riser height with stairs "no" or absent is a
+  contradiction and fails validation.
+- These fields are filters, never a score or a ranking, and an empty value is never filled in by the site.
+
 ## Dated price observations (`price_observations`)
 A price is a dated observation, not a standing fact: maker prices change, and a number without the
 day it was checked cannot be compared with another. Each entry is

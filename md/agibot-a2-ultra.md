@@ -19,6 +19,7 @@
 | Payload | 2 kg |
 | Max speed | 1.2 m/s (4.3 km/h) |
 | Degrees of freedom | 40 |
+| Max slope | 10 ° |
 | Runtime | 1.5 h |
 | Status | Commercial |
 | On-board compute | yes |
@@ -164,4 +165,4 @@ Checked 2026-11-22 against agibot.com/products/A2_Ultra: 169 cm, ~69 kg, 40 DoF,
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

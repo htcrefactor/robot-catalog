@@ -12,6 +12,8 @@ CSV_COLUMNS = [
     "length_mm", "width_mm", "height_mm", "weight_kg", "payload_kg",
     "max_speed_mps", "min_speed_mps", "wheel_diameter_mm", "wheel_count",
     "dof", "runtime_h", "battery_wh", "ip_rating",
+    "max_slope_deg", "max_step_height_mm", "stairs", "stairs_max_riser_mm",
+    "min_turning_radius_mm", "ground_clearance_mm", "min_door_width_mm", "terrain_source",
     "api_support", "sdk_available", "sdk_name", "onboard_compute",
     "compute_detail", "ros_support", "sensors",
     "price_usd", "price_note", "official_url", "summary",

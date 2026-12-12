@@ -19,6 +19,8 @@
 | Payload | 7 kg |
 | Max speed | 2.5 m/s (9.0 km/h) |
 | Degrees of freedom | 12 |
+| Max slope | 30 ° |
+| Max step height | 150 mm |
 | Runtime | 1 h |
 | Status | Commercial |
 | SDK | no |
@@ -178,7 +180,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 x 31 x 40 cm, about 15 kg, payload about 7 kg (max ~10 kg), 0-2.5 m/s, 12 joint motors, battery 8000 mAh at 28-33.6 V, battery life about 1-2 h, max climb 30 deg, $1,600 tax and freight excluded. No IP rating is given for any Go2 version and no battery Wh figure is published, so both stay empty.
+Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 x 31 x 40 cm, about 15 kg, payload about 7 kg (max ~10 kg), 0-2.5 m/s, 12 joint motors, battery 8000 mAh at 28-33.6 V, battery life about 1-2 h, max climb 30 deg, $1,600 tax and freight excluded. No IP rating is given for any Go2 version and no battery Wh figure is published, so both stay empty. Terrain (issue #166): maximum climb drop height about 15 cm.
 
 ## Sources
 
@@ -191,4 +193,4 @@ Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

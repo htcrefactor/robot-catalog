@@ -19,6 +19,7 @@
 | Payload | 3 kg |
 | Max speed | 1.69 m/s (6.1 km/h) |
 | Degrees of freedom | 55 |
+| Max slope | 15 ° |
 | Runtime | 3 h |
 | Battery | 936 Wh |
 | Status | Commercial |
@@ -208,4 +209,4 @@ Media (2026-11-17): product render gr3-mb.png and the demo clips (walk, terrain-
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

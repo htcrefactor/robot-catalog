@@ -15,6 +15,9 @@
 | Weight | 506 kg |
 | Payload | 1,500 kg |
 | Max speed | 1.8 m/s (6.5 km/h) |
+| Max slope | 5 ° |
+| Max step height | 10 mm |
+| Min turning radius | 0 mm |
 | Runtime | 9 h |
 | Battery | 3,590 Wh |
 | IP rating | IP20 |
@@ -202,4 +205,4 @@ Checked 2026-11-19 against OMRON datasheet I855: 506 kg with battery, 1,500 kg, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

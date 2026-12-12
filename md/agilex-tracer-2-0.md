@@ -18,6 +18,10 @@
 | Weight | 55 kg |
 | Payload | 150 kg |
 | Max speed | 2 m/s (7.2 km/h) |
+| Max slope | 8 ° |
+| Max step height | 10 mm |
+| Min turning radius | 0 mm |
+| Ground clearance | 27 mm |
 | Runtime | 3.5 h |
 | IP rating | IP22 |
 | Status | Commercial |
@@ -168,7 +172,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - [github.com](https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/tracer_ros2)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
+- [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/TRACER_2.0_User_Manual_AgileX.pdf?v=1792611905)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

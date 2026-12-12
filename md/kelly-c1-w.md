@@ -14,6 +14,8 @@
 |---|---|
 | Payload | 12 kg |
 | Max speed | 5 m/s (18.0 km/h) |
+| Max slope | 30 ° |
+| Max step height | 200 mm |
 | Runtime | 3 h |
 | IP rating | IP67 |
 | Released | 2026 |
@@ -93,7 +95,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Notes
 
-Launched 2026-11-18 (maker news post). Payload 12 kg continuous, 15 kg peak. Runtime up to 5 h unloaded, about 3 h under load (3 h used). Maker publishes no size, weight, DoF or price; availability not stated.
+Launched 2026-11-18 (maker news post). Payload 12 kg continuous, 15 kg peak. Runtime up to 5 h unloaded, about 3 h under load (3 h used). Maker publishes no size, weight, DoF or price; availability not stated. Terrain (issue #166): the maker states slopes steeper than 30°, so 30° is the floor.
 
 ## Sources
 
@@ -101,4 +103,4 @@ Launched 2026-11-18 (maker news post). Payload 12 kg continuous, 15 kg peak. Run
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

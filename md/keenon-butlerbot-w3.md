@@ -18,6 +18,7 @@
 | Weight | 48 kg |
 | Payload | 20 kg |
 | Max speed | 0.8 m/s (2.9 km/h) |
+| Max slope | 5 ° |
 | Runtime | 12 h |
 | Status | Commercial |
 
@@ -173,7 +174,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Sources
 
 - Official page: [keenon.com](https://www.keenon.com/en/product/W3)
+- [store.todsystem.com](https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -1,0 +1,40 @@
+{
+ "id": "clearpath-husky-a300",
+ "name": "Husky A300",
+ "manufacturer": "Clearpath Robotics (Rockwell Automation)",
+ "updated": "2026-12-12",
+ "events": [
+  {
+   "date": "2026-12-12",
+   "type": "updated",
+   "source": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/",
+   "changes": [
+    {
+     "field": "ground_clearance_mm",
+     "from": null,
+     "to": 130
+    },
+    {
+     "field": "max_slope_deg",
+     "from": null,
+     "to": 30
+    },
+    {
+     "field": "max_step_height_mm",
+     "from": null,
+     "to": 150
+    },
+    {
+     "field": "notes",
+     "from": "Maker page: 990 x 698 x 381 mm, 80 kg, 100 kg payload, 2 m/s, IP54, 30 deg climb, four in-wheel brushless motors, ROS 2 Jazzy. Page runtime is 8 h typical, 16 h upgraded and 24 h extended, while the October 2024 datasheet gives 4 h with the 1.02 kWh standard pack, so 4 h is kept. Page height is 381 mm including the rear e-ink display; the datasheet gives 372 mm.",
+     "to": "Maker page: 990 x 698 x 381 mm, 80 kg, 100 kg payload, 2 m/s, IP54, 30 deg climb, four in-wheel brushless motors, ROS 2 Jazzy. Page runtime is 8 h typical, 16 h upgraded and 24 h extended, while the October 2024 datasheet gives 4 h with the 1.02 kWh standard pack, so 4 h is kept. Page height is 381 mm including the rear e-ink display; the datasheet gives 372 mm. Terrain (issue #166): 150 mm is the maximum obstacle at 0.1 m/s; 13 mm is cleared without lowering speed or payload, and the manual advises operating in environments free of grades above 15°."
+    },
+    {
+     "field": "terrain_source",
+     "from": null,
+     "to": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky"
+    }
+   ]
+  }
+ ]
+}

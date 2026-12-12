@@ -18,6 +18,10 @@
 | Weight | 21 kg |
 | Payload | 8 kg |
 | Max speed | 2 m/s (7.2 km/h) |
+| Max slope | 40 ° |
+| Max step height | 500 mm |
+| Stairs | yes |
+| Max stair riser | 200 mm |
 | Runtime | 3 h |
 | IP rating | IP66 |
 | Status | Commercial |
@@ -51,4 +55,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-11). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*
