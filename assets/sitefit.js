@@ -71,7 +71,7 @@ function sfDoorCheck(r, c) {
 }
 
 // Slope: compare grades in percent. The maker's degree figure is converted with tan(); a margin
-// under SF_EPS counts as meeting the limit because the page prints two decimals.
+// under SF_EPS counts as meeting the limit because the page prints one decimal.
 function sfSlopeCheck(r, c) {
   var deg = sfNum(r.max_slope_deg);
   if (deg === null) return sfCheck("slope", SF_UNKNOWN, null, "%", ["max_slope_deg"]);
