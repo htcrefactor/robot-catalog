@@ -403,6 +403,66 @@ if not os.path.isdir(md_dir):
     err.append("md/ is missing: run python3 scripts/build_llms.py")
 else:
     report_set_gap("md/", {f[:-3] for f in os.listdir(md_dir) if f.endswith(".md")}, "build_llms.py")
+# Use-case landing pages (issue #171): data/usecases.json must be sound — every rule on a
+# filterable field, every filter with an equivalent mega-table control, no page with 0 robots —
+# and use/<slug>.html plus use/<slug>.ko.html must equal a fresh build, byte for byte.
+import build_usecases  # noqa: E402
+try:
+    uc_cfg = build_usecases.load_config()
+except Exception as e:
+    err.append(f"data/usecases.json: missing or invalid ({e})")
+    uc_cfg = None
+if uc_cfg is not None:
+    uc_robots = list(records.values())
+    try:
+        uc_strings, uc_value_ko = build_usecases.load_strings()
+    except Exception as e:
+        uc_strings = uc_value_ko = None
+        err.append(f"assets/i18n.js: could not read the use-case strings ({e})")
+    err += build_usecases.check_config(uc_cfg, uc_robots, uc_strings)
+    uc_ok = not any(e.startswith("data/usecases.json") for e in err)
+    uc_meta = {"updated": robots_json["meta"].get("updated")}
+    sitemap_text = open(sitemap_path, encoding="utf-8").read() if os.path.exists(sitemap_path) else ""
+    llms_path = os.path.join(root, "llms.txt")
+    llms_text = open(llms_path, encoding="utf-8").read() if os.path.exists(llms_path) else ""
+    for uc in uc_cfg.get("usecases") or []:
+        if not isinstance(uc, dict) or not isinstance(uc.get("slug"), str):
+            continue
+        if not build_usecases.matched(uc_robots, uc):
+            err.append(f"data/usecases.json {uc['slug']!r}: the rule matches 0 robots")
+        for lang in ("en", "ko"):
+            name = build_usecases.page_file(uc["slug"], lang)
+            path = os.path.join(root, "use", name)
+            if not os.path.exists(path):
+                err.append(f"use/{name} is missing: run python3 scripts/build_usecases.py")
+            elif uc_ok and uc_strings is not None:
+                try:
+                    want = build_usecases.render_page(uc, lang, uc_robots, uc_meta, uc_strings, uc_value_ko)
+                except Exception as e:
+                    err.append(f"use/{name} could not be rebuilt from the config ({e})")
+                else:
+                    if open(path, encoding="utf-8").read() != want:
+                        err.append(f"use/{name} does not match data/usecases.json and data/robots.json: "
+                                   f"run python3 scripts/build_usecases.py")
+            if ("use/" + name) not in sitemap_text:
+                err.append(f"sitemap.xml does not list use/{name}: run python3 scripts/build_sitemap.py")
+            if ("use/" + name) not in llms_text:
+                err.append(f"llms.txt does not list use/{name}: run python3 scripts/build_llms.py")
+    for lang in ("en", "ko"):
+        name = "index" + (".ko" if lang == "ko" else "") + ".html"
+        path = os.path.join(root, "use", name)
+        if not os.path.exists(path):
+            err.append(f"use/{name} is missing: run python3 scripts/build_usecases.py")
+        elif uc_ok and uc_strings is not None:
+            try:
+                want = build_usecases.render_index(lang, uc_cfg, uc_robots, uc_meta, uc_strings, uc_value_ko)
+            except Exception as e:
+                err.append(f"use/{name} could not be rebuilt from the config ({e})")
+            else:
+                if open(path, encoding="utf-8").read() != want:
+                    err.append(f"use/{name} does not match data/usecases.json: run python3 scripts/build_usecases.py")
+        if ("use/" + name) not in sitemap_text:
+            err.append(f"sitemap.xml does not list use/{name}: run python3 scripts/build_sitemap.py")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

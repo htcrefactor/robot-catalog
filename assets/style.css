@@ -119,3 +119,14 @@ dialog.citedlg{max-width:740px;width:calc(100% - 32px);border:1px solid var(--li
 dialog.citedlg::backdrop{background:rgba(0,0,0,.45)}
 dialog.citedlg h3{font-size:14px;margin:16px 0 6px}
 dialog.citedlg pre.citebox{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px;margin:0 0 8px;font-size:12px;white-space:pre-wrap;word-break:break-word}
+/* Use-case landing pages (issue #171): a static list per rule — a plain table, not the sortable mega table. */
+table.use{border-collapse:collapse;width:100%;font-size:13px;background:var(--card)}
+table.use th,table.use td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+table.use th{background:var(--th);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+table.use td.num{text-align:right;font-variant-numeric:tabular-nums}
+table.use tr:nth-child(even) td{background:var(--zebra)}
+.useconds{list-style:none;padding:0;margin:8px 0 12px}
+.useconds>li{padding:5px 0;border-top:1px solid var(--line)}
+.useconds>li:first-child{border-top:0}
+.ucgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:14px}
+.ucgrid .card .nm{font-weight:650;font-size:16px;color:var(--ink)}

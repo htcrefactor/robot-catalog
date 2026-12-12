@@ -17,7 +17,10 @@ import glob
 import json
 import os
 import re
+import sys
 from urllib.parse import urlparse
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 BASE = "https://htcrefactor.github.io/robot-catalog/"
 REPO = "https://github.com/htcrefactor/robot-catalog"
@@ -308,6 +311,20 @@ def robot_md(r, meta, spec, archive=None):
     return "\n".join(out)
 
 
+def load_usecases():
+    """The use-case landing pages (issue #171), from data/usecases.json."""
+    path = os.path.join(ROOT, "data", "usecases.json")
+    if not os.path.exists(path):
+        return []
+    return json.load(open(path, encoding="utf-8")).get("usecases") or []
+
+
+def use_case_count(robots, uc):
+    """How many robots a use-case rule lists — the same rule the page is built from."""
+    import build_usecases
+    return len(build_usecases.matched(robots, uc))
+
+
 def short_summary(r, limit=110):
     s = plain(r.get("summary") or "")
     if len(s) <= limit:
@@ -368,6 +385,20 @@ def build_llms(data, specs):
       "text file." % BASE)
     a("- [Full spec sheets as JSON](%sdata/specs/): one file per robot, keyed by the same id."
       % BASE)
+    use_cases = load_usecases()
+    if use_cases:
+        a("")
+        a("## Use cases")
+        a("")
+        a("Static landing pages for the task a visitor arrives with. Each page lists every robot "
+          "whose published specs match one plain-language rule, with the count, the rule in words, "
+          "the maker source behind each value and the same filters in the mega table. Alphabetical, "
+          "no score, no ranking. The Korean page is listed beside each English one.")
+        a("")
+        for uc in use_cases:
+            n = use_case_count(robots, uc)
+            a("- [%s](%suse/%s.html): %d robots — Korean: %suse/%s.ko.html"
+              % (uc["title"]["en"], BASE, uc["slug"], n, BASE, uc["slug"]))
     a("")
     a("## Robots")
     a("")
