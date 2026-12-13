@@ -463,6 +463,63 @@ if uc_cfg is not None:
                     err.append(f"use/{name} does not match data/usecases.json: run python3 scripts/build_usecases.py")
         if ("use/" + name) not in sitemap_text:
             err.append(f"sitemap.xml does not list use/{name}: run python3 scripts/build_sitemap.py")
+# Pipeline view (issue #175): pipeline.html groups the Announced / Prototype / Pre-order records by
+# the release year the record itself states. The page is hand-written code, not a generated file, so
+# this checks that it exists with the house head (GTM snippet, meta description, canonical), is linked
+# from the nav, listed in sitemap.xml and llms.txt, and that every string it uses exists in both
+# languages — and, on the data side, that the statuses it groups on are statuses with at least one
+# record each, so the view cannot silently go empty when the data changes, and that no grouped record
+# carries a release_year that is not a year.
+PIPE_PAGE = os.path.join(root, "pipeline.html")
+PIPE_JS = os.path.join(root, "assets", "pipeline.js")
+if not os.path.exists(PIPE_PAGE):
+    err.append("pipeline.html is missing (issue #175)")
+else:
+    page_text = open(PIPE_PAGE, encoding="utf-8").read()
+    for needle, why in (("GTM-N5QZLXVX", "the GTM snippet"), ('<meta name="description"', "a meta description"),
+                        ('rel="canonical"', "a canonical link"), ("assets/pipeline.js", "the pipeline logic"),
+                        ("assets/i18n.js", "the string table"), ('nav("pipeline.html")', "the shared nav")):
+        if needle not in page_text:
+            err.append(f"pipeline.html has no {why}")
+    if '["pipeline.html","nav_pipeline"]' not in open(os.path.join(root, "assets", "app.js"), encoding="utf-8").read():
+        err.append("assets/app.js: the nav does not link pipeline.html with nav_pipeline")
+    for path, label in ((sitemap_path, "sitemap.xml"), (os.path.join(root, "llms.txt"), "llms.txt")):
+        if os.path.exists(path) and "pipeline.html" not in open(path, encoding="utf-8").read():
+            err.append(f"{label} does not list pipeline.html: {'run python3 scripts/build_sitemap.py' if label == 'sitemap.xml' else 'run python3 scripts/build_llms.py'}")
+    if not os.path.exists(PIPE_JS):
+        err.append("assets/pipeline.js is missing (issue #175)")
+    else:
+        js = open(PIPE_JS, encoding="utf-8").read()
+        def js_list(name):
+            m = re.search(name + r"\s*=\s*\[([^\]]*)\]", js)
+            return re.findall(r'"([^"]+)"', m.group(1)) if m else []
+        def js_map(name):
+            m = re.search(name + r"\s*=\s*\{([^}]*)\}", js)
+            return dict(re.findall(r'"([^"]+)"\s*:\s*"([^"]+)"', m.group(1))) if m else {}
+        pl_status, pl_alias = js_list("PL_STATUS"), js_map("PL_ALIAS")
+        if pl_status != ["Announced", "Prototype", "Pre-order"]:
+            err.append(f"assets/pipeline.js: PL_STATUS must be the schema values Announced, Prototype, Pre-order, got {pl_status}")
+        for s in pl_status:
+            if not any(r.get("status") == s for r in records.values()):
+                err.append(f"assets/pipeline.js: status {s!r} matches no record — update PL_STATUS to the statuses the data uses (an empty group is a broken view)")
+        for rid, r in records.items():
+            if r.get("status") in set(pl_status) | set(pl_alias):
+                y = r.get("release_year")
+                if y is not None and (isinstance(y, bool) or not isinstance(y, int) or not (1990 <= y <= 2100)):
+                    err.append(f"{rid}: release_year {y!r} is not a year, so the pipeline view cannot group it")
+    # Every string the page uses has to exist in EN and KO (AGENTS.md 4). The blocks are read from
+    # assets/i18n.js directly, so a missing KO string fails here and not on the live page.
+    i18n_text = open(os.path.join(root, "assets", "i18n.js"), encoding="utf-8").read()
+    ko_at = i18n_text.find("\nko:{")
+    en_text, ko_text = (i18n_text[:ko_at], i18n_text[ko_at:]) if ko_at > 0 else (i18n_text, "")
+    used = set(re.findall(r'data-i18n="([A-Za-z0-9_]+)"', page_text)) | set(re.findall(r't\("([A-Za-z0-9_]+)"', page_text))
+    used |= set(re.findall(r'"((?:pl|kind)_[a-z0-9_]+)"', page_text))
+    for k in sorted(used):
+        pat = r'(?<![A-Za-z0-9_])' + re.escape(k) + r'\s*:'
+        if not re.search(pat, en_text):
+            err.append(f"assets/i18n.js: no EN string for {k!r}, which pipeline.html uses")
+        if not re.search(pat, ko_text):
+            err.append(f"assets/i18n.js: no KO string for {k!r}, which pipeline.html uses")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

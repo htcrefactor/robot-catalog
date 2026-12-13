@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><style>
+/* Pipeline (issue #175): the group count sits on the heading line; a price note may wrap. */
+.plcount{font-weight:400;font-size:13px;color:var(--muted);margin-left:6px}
+table.mega td.plprice{white-space:normal;min-width:150px;max-width:260px}
+</style><script src="assets/i18n.js"></script><script src="assets/app.js"></script><script src="assets/price.js"></script><script src="assets/pipeline.js"></script><meta name="description" content="Robots the Robot Catalog records as announced, in prototype or on pre-order, grouped by the release year each record states, with maker, category, published price and source. A record with no stated year is grouped as unspecified, never guessed; nothing is scored or ranked."><title>Pipeline — Robot Catalog</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/pipeline.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="Pipeline — Robot Catalog"><meta property="og:description" content="Robots the Robot Catalog records as announced, in prototype or on pre-order, grouped by the release year each record states, with maker, category, published price and source. A record with no stated year is grouped as unspecified, never guessed; nothing is scored or ranked."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/pipeline.html"><meta name="twitter:card" content="summary"></head>
+<body><script>nav("pipeline.html")</script>
+<main>
+<h1 data-i18n="pl_title"></h1>
+<p class="muted" data-i18n="pl_sub"></p>
+<div class="controls" id="f"></div>
+<div class="stats" id="stats" aria-live="polite"></div>
+<div id="groups"><p class="muted" id="wait"></p></div>
+<p class="small muted" data-i18n="pl_rules"></p>
+
+<div class="panel">
+<h2 data-i18n="pl_recent_h"></h2><p class="small muted" data-i18n="pl_recent_sub"></p>
+<div class="tablewrap"><table class="mega" id="recentT"></table></div>
+<p class="small"><a href="feed.xml" data-i18n="ch_feed"></a> · <a href="changelog.html" data-i18n="ch_all"></a></p>
+</div>
+</main><div id="foot"></div>
+<script>
+// Pipeline view (issue #175). The catalog records where a robot is in its life in `status` and when
+// it is expected in `release_year`; this page groups the announced, prototype and pre-order records
+// by that stated year and lists the records with no year in an "unspecified" group. The grouping,
+// the filters and the feed reading live in assets/pipeline.js (pure, and run by
+// scripts/test_pipeline.py); nothing here fills a value in, scores or ranks a robot, and the only
+// order is the year group and, inside it, the robot's name.
+document.title=t("pl_title")+" — "+t("brand");
+const P=new URLSearchParams(location.search);
+let F=plRead(k=>P.get(k));
+let ALL=[];
+const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return"";}};
+const rowName=r=>LANG==="ko"?(r.name_ko||r.name):r.name;
+const rowMaker=r=>LANG==="ko"?(r.manufacturer_ko||r.manufacturer):r.manufacturer;
+const clip=(s,n)=>String(s).length>n?String(s).slice(0,n-1)+"…":String(s);
+// The record's own maker link, else the first source it lists. Never a competitor or an aggregator.
+const srcOf=r=>r.official_url||(r.sources||[])[0]||"";
+// The existing unconfirmed label, as on the cards and the Korean-market page (issue #26 wording).
+const unconf=r=>r.verification!=="official"?` <span class="tag plain" title="${esc(r.verification==="unconfirmed"?t("pv_unconfirmed_t"):t("pv_unchecked_t"))}">${t("pv_unconfirmed")}</span>`:"";
+const catTag=r=>`<span class="tag" style="background:${CAT_COLORS[r.category]||"#667085"}22;color:${CAT_COLORS[r.category]||"#667085"}">${esc(tv(r.category))}</span>`;
+// The price exactly as the record states it: a dated observation in its own currency, the older
+// undated price_usd, or the maker's own price note. No conversion and no "contact us" filler.
+function priceCell(r){
+ const p=plPrice(r);
+ if(p){
+  const kind=p.kind==="from"?t("kind_from"):p.kind==="rental"?t("kind_rental"):p.kind==="edu"?t("kind_edu"):"";
+  return `<td class="num plprice">${esc(money(p.amount,p.currency))} ${p.legacy?`<span class="muted small">${esc(t("price_legacy"))}</span>`:`<span class="muted small">${esc(kind)}</span>`}</td>`;
+ }
+ if(r.price_note)return `<td class="plprice small" title="${esc(r.price_note)}">${esc(clip(r.price_note,70))}</td>`;
+ return `<td class="num plprice muted">—</td>`;
+}
+function writeURL(){const q=plParams(F);history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);}
+// Values in the query that the data does not have are dropped from the view (and so the select shows
+// what is really applied); no value is ever rewritten to a "close" one.
+function clamp(){const pipe=ALL.filter(plIsPipeline);
+ if(F.cat&&!pipe.some(r=>r.category===F.cat))F.cat="";
+ if(F.country&&!pipe.some(r=>r.country===F.country))F.country="";
+ if(F.status&&!pipe.some(r=>plStatus(r)===F.status))F.status="";}
+function controls(){
+ const f=document.getElementById("f"),pipe=ALL.filter(plIsPipeline);
+ const cats=CATS.filter(c=>pipe.some(r=>r.category===c)).concat([...new Set(pipe.map(r=>r.category).filter(c=>c&&!CATS.includes(c)))]);
+ const countries=[...new Set(pipe.map(r=>r.country).filter(Boolean))].sort((a,b)=>tv(a).localeCompare(tv(b)));
+ const statuses=PL_STATUS.filter(s=>pipe.some(r=>plStatus(r)===s));
+ const opts=(list,cur,label)=>`<option value="">${esc(t("all"))}</option>`+list.map(v=>typeof v==="string"
+  ?`<option value="${esc(v)}"${v===cur?" selected":""}>${esc(label(v))}</option>`:v).join("");
+ f.innerHTML=`<select id="fcat" aria-label="${esc(t("category"))}">${opts(cats,F.cat,v=>tv(v))}</select>`+
+  `<select id="fcountry" aria-label="${esc(t("col_country"))}">${opts(countries,F.country,v=>tv(v))}</select>`+
+  `<select id="fstatus" aria-label="${esc(t("col_status"))}">${opts(statuses,F.status,s=>`${tv(s)} (${pipe.filter(r=>plStatus(r)===s).length})`)}</select>`+
+  `<button class="btn" id="freset">${esc(t("pl_reset"))}</button><button class="btn" id="fcopy">${esc(t("pl_copy"))}</button>`;
+ const on=(id,k)=>{document.getElementById(id).onchange=e=>{F[k]=e.target.value;writeURL();render();};};
+ on("fcat","cat");on("fcountry","country");on("fstatus","status");
+ document.getElementById("freset").onclick=()=>{F={cat:"",country:"",status:""};controls();writeURL();render();};
+ document.getElementById("fcopy").onclick=async ev=>{const b=ev.currentTarget,old=t("pl_copy");
+  try{await navigator.clipboard.writeText(location.href);b.textContent=t("pl_copied");}
+  catch(e){b.textContent=t("pl_copy_fail");}
+  setTimeout(()=>{b.textContent=old;},1600);};
+}
+const head=()=>`<thead><tr><th>${esc(t("robot"))}</th><th>${esc(t("col_maker"))}</th><th>${esc(t("category"))}</th><th>${esc(t("col_status"))}</th><th>${esc(t("col_country"))}</th><th class="num">${esc(t("uc_col_price"))}</th><th>${esc(t("ch_source"))}</th></tr></thead>`;
+function row(r){const s=srcOf(r);
+ return `<tr><td><a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(rowName(r))}</a>${unconf(r)}</td><td class="small">${esc(rowMaker(r))}</td>`+
+  `<td>${catTag(r)}</td><td><span class="tag plain">${esc(tv(plStatus(r)))}</span></td><td class="small">${esc(tv(r.country))}</td>`+
+  priceCell(r)+`<td class="small">${s?`<a href="${esc(s)}" target="_blank" rel="noopener" title="${esc(s)}">${esc(hostOf(s))} ↗</a>`:"—"}</td></tr>`;}
+function render(){
+ const groups=plGroups(ALL,F),total=ALL.filter(plIsPipeline).length;
+ const shown=groups.reduce((n,g)=>n+g.rows.length,0);
+ const years=groups.filter(g=>g.year!==null).length;
+ const nostated=groups.filter(g=>g.year===null).reduce((n,g)=>n+g.rows.length,0);
+ document.getElementById("stats").innerHTML=[[total,t("pl_stat_pipeline")],[shown,t("pl_stat_shown")],[years,t("pl_stat_years")],[nostated,t("pl_stat_nostated")]]
+  .map(([a,b])=>`<div class="stat"><b>${a}</b>${esc(b)}</div>`).join("");
+ document.getElementById("groups").innerHTML=groups.length?groups.map(g=>{
+  const h=g.year===null?t("pl_unspecified_h"):t("pl_year_h",{y:g.year});
+  const sub=g.year===null?t("pl_unspecified_sub"):t("pl_year_sub",{y:g.year});
+  return `<div class="panel"><h2>${esc(h)}<span class="plcount">${esc(t("uc_n",{n:g.rows.length}))}</span></h2><p class="small muted">${esc(sub)}</p>`+
+   `<div class="tablewrap"><table class="mega">${head()}<tbody>${g.rows.map(row).join("")}</tbody></table></div></div>`;}).join(""):`<p class="muted">${esc(t("pl_none"))}</p>`;
+}
+// Recently added: the "added" events in feed.xml (the change feed build_feed.py rebuilds on every
+// merge) inside 30 days of its newest event, each with the record's own history from
+// data/history/<id>.json. A history file that cannot be read shows "—" rather than a number.
+async function recent(){
+ const el=document.getElementById("recentT");
+ let entries=[];
+ try{const res=await fetch("feed.xml",{cache:"no-cache"});if(res.ok)entries=plFeedEntries(await res.text());}catch(e){}
+ const rows=plRecentAdded(entries).slice(0,PL_RECENT_MAX);
+ if(!rows.length){el.innerHTML=`<tbody><tr><td class="muted">${esc(t("pl_recent_none"))}</td></tr></tbody>`;return;}
+ const R=Object.fromEntries(ALL.map(r=>[r.id,r]));
+ const infos=await Promise.all(rows.map(async e=>{if(!e.id)return null;
+  try{const res=await fetch("data/history/"+encodeURIComponent(e.id)+".json",{cache:"no-cache"});if(!res.ok)return null;return plHistoryInfo(await res.json());}catch(err){return null;}}));
+ el.innerHTML=`<thead><tr><th>${esc(t("pl_recent_col_date"))}</th><th>${esc(t("robot"))}</th><th>${esc(t("col_maker"))}</th><th>${esc(t("category"))}</th><th>${esc(t("col_status"))}</th><th>${esc(t("pl_recent_col_changes"))}</th></tr></thead><tbody>`+
+  rows.map((e,i)=>{const r=R[e.id]||null,info=infos[i];
+   const nm=r?`<a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(rowName(r))}</a>${unconf(r)}`:`<a href="${esc(e.link)}">${esc(e.title.replace(/^New robot:\s*/,""))}</a>`;
+   const ch=!info?`<span class="muted">—</span>`:(info.updates?`${esc(t("pl_recent_updates",{n:info.updates}))} <span class="muted">· ${esc(info.last||"")}</span>`:`<span class="muted">${esc(t("pl_recent_nochange"))}</span>`);
+   return `<tr><td class="small">${esc(e.date)}</td><td>${nm}</td><td class="small">${r?esc(rowMaker(r)):"—"}</td><td>${r?catTag(r):"—"}</td>`+
+    `<td>${r?`<span class="tag plain">${esc(tv(r.status||""))}</span>`:"—"}</td><td class="small">${ch}</td></tr>`;}).join("")+`</tbody>`;
+}
+document.getElementById("wait").textContent=t("sf_loading");
+(async()=>{
+ try{const d=await loadData();ALL=d.robots;document.getElementById("foot").innerHTML=footer(d.meta);}
+ catch(e){document.getElementById("groups").innerHTML=`<p class="muted">${esc(t("sf_error"))}</p>`;return;}
+ clamp();controls();writeURL();render();recent();
+})();
+</script></body></html>
