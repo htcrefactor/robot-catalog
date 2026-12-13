@@ -110,7 +110,7 @@ async function recent(){
    const nm=r?`<a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(rowName(r))}</a>${unconf(r)}`:`<a href="${esc(e.link)}">${esc(e.title.replace(/^New robot:\s*/,""))}</a>`;
    const ch=!info?`<span class="muted">—</span>`:(info.updates?`${esc(info.updates===1?t("pl_recent_update_1"):t("pl_recent_updates",{n:info.updates}))} <span class="muted">· ${esc(info.last||"")}</span>`:`<span class="muted">${esc(t("pl_recent_nochange"))}</span>`);
    return `<tr><td class="small">${esc(e.date)}</td><td>${nm}</td><td class="small">${r?esc(rowMaker(r)):"—"}</td><td>${r?catTag(r):"—"}</td>`+
-    `<td>${r?`<span class="tag plain">${esc(tv(r.status||""))}</span>`:"—"}</td><td class="small">${ch}</td></tr>`;}).join("")+`</tbody>`;
+    `<td>${r&&r.status?`<span class="tag plain">${esc(tv(r.status))}</span>`:"—"}</td><td class="small">${ch}</td></tr>`;}).join("")+`</tbody>`;
 }
 document.getElementById("wait").textContent=t("sf_loading");
 (async()=>{
