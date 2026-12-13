@@ -28,6 +28,17 @@ function latestObs(r) {
   return same[0] || null;
 }
 
+// The record's published USD purchase price for a price ceiling (issue #171): the legacy
+// price_usd where the record still carries it, otherwise the amount of its headline dated
+// observation when that observation is in US dollars and is not a rental rate. An amount in
+// another currency is never converted here, and a rental rate is not a purchase price.
+function usdPrice(r) {
+  if (!r) return null;
+  if (r.price_usd != null) return r.price_usd;
+  const o = latestObs(r);
+  return o && o.currency === "USD" && o.kind !== "rental" ? o.amount : null;
+}
+
 async function loadFx() {
   try { const res = await fetch("data/fx.json", {cache: "no-cache"}); if (!res.ok) return null; const j = await res.json(); return j && j.rates ? j : null; }
   catch (e) { return null; }

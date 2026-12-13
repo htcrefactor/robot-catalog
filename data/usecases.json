@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "issue": 171,
+    "note": "Use-case landing pages. Each entry is one static page use/<slug>.html (English) plus use/<slug>.ko.html (Korean), built by scripts/build_usecases.py from the filters below. A filter is one condition on a field a record carries from a maker source, so a rule reads the same on the page as it does in the data. Every condition must also be expressible as a mega-table filter (see scripts/build_usecases.py TABLE_PARAMS), so the page can link to the same view in table.html. Filters never fill in a missing value, never score and never rank: a robot whose maker publishes no value for a field in the rule is not listed. Add a page by adding an entry here and running python3 scripts/build_usecases.py.",
+    "version": 1
+  },
+  "usecases": [
+    {
+      "slug": "stair-climbing",
+      "title": {
+        "en": "Stair-climbing robots",
+        "ko": "계단 주행 로봇"
+      },
+      "intro": {
+        "en": "Robots whose maker states that they climb stairs. The stairs value in a record is the maker's own statement — a stated riser height or the words themselves — and is never inferred from a photo or from another spec. Where a maker publishes a riser height, the robot's own page shows it.",
+        "ko": "제조사가 계단을 오를 수 있다고 밝힌 로봇입니다. 레코드의 계단 주행 값은 제조사가 직접 밝힌 문장이나 계단 높이에서 가져오며, 사진이나 다른 사양에서 추정하지 않습니다. 제조사가 계단 높이를 공개한 경우 각 로봇 페이지에 그 값이 표시됩니다."
+      },
+      "filters": [
+        {
+          "field": "stairs",
+          "op": "eq",
+          "value": "yes"
+        }
+      ]
+    },
+    {
+      "slug": "outdoor-inspection",
+      "title": {
+        "en": "Outdoor inspection robots",
+        "ko": "실외 점검 로봇"
+      },
+      "intro": {
+        "en": "The catalog's Outdoor delivery category: the robots a maker lists for work outside — routes, perimeters, yards and sites, with the patrol and inspection platforms among them. The rule filters on the category alone, so the page never claims a use the record does not state.",
+        "ko": "카탈로그의 '실외 배송' 카테고리입니다. 제조사가 실외 작업용으로 공개한 로봇으로, 순찰·점검 플랫폼이 여기에 포함됩니다. 규칙은 카테고리만 보므로, 레코드에 적혀 있지 않은 용도를 이 페이지가 주장하지 않습니다."
+      },
+      "filters": [
+        {
+          "field": "category",
+          "op": "eq",
+          "value": "Outdoor delivery"
+        }
+      ]
+    },
+    {
+      "slug": "hospital-hotel-delivery",
+      "title": {
+        "en": "Hospital and hotel delivery robots",
+        "ko": "병원·호텔 배송 로봇"
+      },
+      "intro": {
+        "en": "The catalog's Indoor delivery category: robots that carry food, linen, medicine, samples and documents inside buildings — hospitals, hotels, offices and care homes. The rule filters on the category a maker files the robot under, and on nothing else.",
+        "ko": "카탈로그의 '실내 배송' 카테고리입니다. 병원·호텔·사무실·요양시설 같은 건물 안에서 음식, 린넨, 약품, 검체, 서류를 나르는 로봇을 제조사가 이 카테고리로 공개합니다. 규칙은 제조사가 붙인 카테고리만 보고, 다른 것은 보지 않습니다."
+      },
+      "filters": [
+        {
+          "field": "category",
+          "op": "eq",
+          "value": "Indoor delivery"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant-serving",
+      "title": {
+        "en": "Restaurant serving robots",
+        "ko": "음식점 서빙 로봇"
+      },
+      "intro": {
+        "en": "Indoor delivery robots whose maker publishes a payload of at least 5 kg — the tray- and trolley-carrying class used in restaurants, cafeterias and food courts. A robot whose maker states no payload is not listed, because the rule cannot confirm it.",
+        "ko": "제조사가 가반하중 5 kg 이상을 공개한 '실내 배송' 로봇입니다. 음식점·구내식당·푸드코트에서 쟁반과 트롤리를 나르는 등급입니다. 가반하중을 밝히지 않은 로봇은 규칙으로 확인할 수 없어 넣지 않습니다."
+      },
+      "filters": [
+        {
+          "field": "category",
+          "op": "eq",
+          "value": "Indoor delivery"
+        },
+        {
+          "field": "payload_kg",
+          "op": "gte",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "slug": "warehouse-amr",
+      "title": {
+        "en": "Warehouse AMRs",
+        "ko": "물류창고 AMR"
+      },
+      "intro": {
+        "en": "Autonomous mobile robots whose maker publishes a payload of at least 100 kg — the class that carries pallets, racks, totes and carts through a warehouse. Only the maker's stated payload is used, and a robot with no stated payload is not listed.",
+        "ko": "제조사가 가반하중 100 kg 이상을 공개한 자율주행 모바일 로봇(AMR)입니다. 창고에서 팔레트·랙·토트·카트를 나르는 등급입니다. 제조사가 밝힌 가반하중만 쓰고, 밝히지 않은 로봇은 넣지 않습니다."
+      },
+      "filters": [
+        {
+          "field": "category",
+          "op": "eq",
+          "value": "AMR"
+        },
+        {
+          "field": "payload_kg",
+          "op": "gte",
+          "value": 100
+        }
+      ]
+    },
+    {
+      "slug": "research-humanoids",
+      "title": {
+        "en": "Humanoids for research",
+        "ko": "연구용 휴머노이드"
+      },
+      "intro": {
+        "en": "Humanoids whose record status is Research: the state a maker uses for a robot it offers to labs and universities rather than as a shipping commercial product. The page orders them by name and does not rank them.",
+        "ko": "레코드 상태가 '연구용'인 휴머노이드입니다. 제조사가 상용 출하 제품이 아니라 연구실·대학에 제공하는 로봇을 이 상태로 표시합니다. 순위 없이 이름순으로만 나열합니다."
+      },
+      "filters": [
+        {
+          "field": "category",
+          "op": "eq",
+          "value": "Humanoid"
+        },
+        {
+          "field": "status",
+          "op": "eq",
+          "value": "Research"
+        }
+      ]
+    },
+    {
+      "slug": "education-low-cost",
+      "title": {
+        "en": "Education and low-cost robots",
+        "ko": "교육·저가 로봇"
+      },
+      "intro": {
+        "en": "Robots with a purchase price at or under US$3,500 as the maker publishes it: the list or starting price on the maker's own shop, or the price the record carries from one. An amount in another currency is not converted, and a rental rate is not a purchase price, so neither is used here.",
+        "ko": "제조사가 공개한 구매 가격이 US$3,500 이하인 로봇입니다. 제조사 자체 스토어의 정가나 최저가, 또는 그 값에서 기록한 가격을 씁니다. 다른 통화로 공개된 금액은 환산하지 않고, 대여 요금은 구매 가격으로 보지 않으므로 이 페이지에서 쓰지 않습니다."
+      },
+      "filters": [
+        {
+          "field": "price_max_usd",
+          "op": "price_max_usd",
+          "value": 3500
+        }
+      ]
+    },
+    {
+      "slug": "korean-makers",
+      "title": {
+        "en": "Robots from Korean makers",
+        "ko": "한국 제조사 로봇"
+      },
+      "intro": {
+        "en": "Robots whose maker's headquarters country is South Korea. This is the maker side of the Korean market view: that page also gathers robots sold through a Korean sales channel or carrying a Korean name.",
+        "ko": "제조사 본사 국가가 한국인 로봇입니다. 국내 시장 페이지의 제조사 쪽 기준이며, 그 페이지는 국내 판매·유통 채널이 있거나 한국어 이름이 있는 로봇도 함께 모읍니다."
+      },
+      "filters": [
+        {
+          "field": "country",
+          "op": "eq",
+          "value": "South Korea"
+        }
+      ]
+    }
+  ]
+}

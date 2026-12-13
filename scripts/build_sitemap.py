@@ -10,9 +10,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 data = json.load(open(os.path.join(ROOT, "data", "robots.json"), encoding="utf-8"))
 updated = data["meta"].get("updated")
 
+
+def load_usecases():
+    """The use-case pages to list (issue #171), from data/usecases.json."""
+    path = os.path.join(ROOT, "data", "usecases.json")
+    if not os.path.exists(path):
+        return []
+    return json.load(open(path, encoding="utf-8")).get("usecases") or []
+
 urls = [(BASE, "1.0"), (BASE + "chips.html", "0.8"), (BASE + "korea.html", "0.8"), (BASE + "table.html", "0.8"),
         (BASE + "specs.html", "0.8"), (BASE + "sitefit.html", "0.8"), (BASE + "data.html", "0.8"), (BASE + "freshness.html", "0.6"),
         (BASE + "dashboard.html", "0.6"), (BASE + "changelog.html", "0.6")]
+# Use-case landing pages (issue #171): built from data/usecases.json by scripts/build_usecases.py.
+use_cases = load_usecases()
+if use_cases:
+    urls.append((BASE + "use/index.html", "0.8"))
+    urls.append((BASE + "use/index.ko.html", "0.6"))
+    for uc in use_cases:
+        urls.append((BASE + "use/" + uc["slug"] + ".html", "0.8"))
+        urls.append((BASE + "use/" + uc["slug"] + ".ko.html", "0.6"))
 for r in sorted(data["robots"], key=lambda r: r["id"]):
     urls.append((BASE + "robot.html?id=" + quote(r["id"]), "0.7"))
 

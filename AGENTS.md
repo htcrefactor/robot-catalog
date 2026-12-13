@@ -12,6 +12,7 @@ Several AI agents (Hark, Codex, Claude Code and others) work on this repo at onc
 ## 2. Ownership of data files
 - Source of truth: `data/parts/*.json` (one file per category, plus `misc.json`). `data/robots.json`, `sitemap.xml`, `llms.txt`, `llms-full.txt` and `md/*.md` are **generated**; never edit them by hand.
 - After changing parts, run `python3 scripts/merge.py --notes "<what changed>"`, `python3 scripts/build_sitemap.py`, `python3 scripts/build_llms.py` and `python3 scripts/validate.py`. CI (.github/workflows/validate.yml) runs the same check on every PR and blocks an unexplained drop in robot count (add the label `count-drop-ok` only for an explained merge or move).
+- `scripts/build_usecases.py` reads `data/usecases.json` and writes the `use/` pages; run it after `build_llms.py` whenever the data or the config changes (see section 6).
 - `merge.py` also appends field-level diffs to `data/history/<id>.json` and rebuilds `feed.xml` (Atom: new robots and spec changes). Both are generated: never edit them by hand, and commit them with the data change. `feed.xml` lists robots added by older imports too, from `data/CHANGELOG.json`.
 - `data/archive.json` (issue #167) is written only by `scripts/archive_sources.py`: a Wayback Machine snapshot per source URL and spec-sheet document, keyed by robot id. It never changes a record or a spec value, and a failed lookup never removes an entry. After it runs, `python3 scripts/merge.py` so `data/robots.csv`'s `archive_url_count` follows it.
 - **Edit records by `id` only.** Never replace a whole parts file with an older or remote copy. Merge by id. On 2026-11-15, 734 records were lost when a sync overwrote local files.
@@ -39,3 +40,62 @@ Several AI agents (Hark, Codex, Claude Code and others) work on this repo at onc
 
 ## 5. Hark's scheduled jobs
 Hark runs automated jobs on this data: a daily sweep at 12:00 KST and verification batches. Issues they own are labelled `agent:hark`. Don't claim those issues.
+
+## 6. Use-case landing pages (`use/`, issue #171)
+
+`use/<slug>.html` (English) and `use/<slug>.ko.html` (Korean) are the indexable pages for the task a
+visitor arrives with, plus the two index pages `use/index.html` and `use/index.ko.html`. **They are
+generated — never edit them by hand.** CI fails when a page differs from a fresh build.
+
+**Every page is one entry in `data/usecases.json`:**
+
+```json
+{"slug": "stair-climbing",
+ "title": {"en": "Stair-climbing robots", "ko": "계단 주행 로봇"},
+ "intro": {"en": "…", "ko": "…"},
+ "filters": [{"field": "stairs", "op": "eq", "value": "yes"}]}
+```
+
+- `slug` — lowercase words separated by hyphens; it is the file name and the URL.
+- `title`, `intro` — both languages, both required. A page text in only one language is rejected.
+- `filters` — every condition must hold (AND). A robot is listed only on a value its maker publishes,
+  so a record with the field empty never matches: no value is filled in, nothing is scored, nothing is
+  ranked, and the list is alphabetical by robot name.
+
+**Filter fields and the only op each one takes.** Only record fields that carry a maker-stated value
+are filterable (see `data/SCHEMA.md`); a summary, a note or a computed value is not.
+
+| field | op | value |
+| --- | --- | --- |
+| `category`, `locomotion`, `status`, `country` | `eq` | the exact value, as in the record |
+| `stairs` | `eq` | `yes`, `no` or `unspecified` |
+| `ip_rating` | `ip_at_least` | `IP54` |
+| `sdk_available`, `ros_support`, `api_support`, `onboard_compute` | `eq` | `true` or `false` |
+| `payload_kg`, `weight_kg`, `runtime_h`, `battery_wh`, `max_speed_mps`, `release_year`, `max_slope_deg`, `max_step_height_mm`, `stairs_max_riser_mm`, `min_turning_radius_mm`, `ground_clearance_mm`, `min_door_width_mm` | `gte` or `lte` | a number, in the field's unit |
+| `price_max_usd` | `price_max_usd` | a number of US dollars |
+
+`price_max_usd` is the one field that is not stored: it reads the record's `price_usd`, or the amount
+of its headline `price_observations` entry when that entry is in USD and is not a rental rate. No
+amount is ever converted for it.
+
+**Each filter must also exist as a mega-table control**, because every page links to the same view in
+`table.html`. `scripts/build_usecases.py` maps the rule to that URL (`category`→`cat`, `status`,
+`country`, `stairs`, `ip_rating`→`ip_min`, `payload_kg`→`payload_min`, `runtime_h`→`runtime_min`,
+`max_speed_mps`→`speed_min`, `max_slope_deg`→`slope_min`, `max_step_height_mm`→`step_min`,
+`price_max_usd`→`pmax`). A filter with no such control is rejected, so a page's table link can never
+show a different set.
+
+**To add a use case:** add an entry to `data/usecases.json`, put any new page text in
+`assets/i18n.js` in **both** languages (the shared labels are `uc_rule`, `uc_rule_sub`, `uc_cond_*`,
+`uc_table`, `uc_table_sub`, `uc_order`, `uc_unconf`, `uc_n`, `uc_col_price`, `uc_pmax`), then run
+
+```
+python3 scripts/build_usecases.py
+python3 scripts/build_sitemap.py     # lists the use/ pages
+python3 scripts/build_llms.py        # lists the use/ pages under "Use cases"
+python3 scripts/validate.py
+```
+
+`scripts/validate.py` fails if a rule uses an unknown field, an op its field does not take, a filter
+that matches no record, a page that would list 0 robots, a page that does not match a fresh build, or
+a `use/` page missing from `sitemap.xml` or `llms.txt`.

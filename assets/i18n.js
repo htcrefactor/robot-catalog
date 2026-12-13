@@ -108,7 +108,12 @@ en:{
  cl_live_title:"Recent data changes",cl_live_sub:"Field-level changes from every merge, newest first — read from the change feed (its latest 100 events).",cl_live_count:"{a} added · {u} updated · {r} removed in this feed",cl_live_none:"No change events in the feed yet.",
  ch_title:"Changes",ch_sub:"Field-level changes recorded for this robot: old value → new value, with the source.",
  ch_none:"No changes recorded for this robot yet. Updates to this record are listed here from now on.",ch_source:"Source",ch_feed:"Change feed (Atom)",ch_all:"All catalog changes",
- f_name:"Name",f_length:"Length",f_width:"Width",f_height:"Height",f_summary:"Summary",f_official:"Official page",f_origcat:"Original category",f_verification:"Verification",f_last_verified:"Last verified",f_note:"Note",f_datasource:"Data source",f_terrain_source:"Terrain source",f_image:"Image",f_imagesrc:"Image source",f_videos:"Videos",f_seenon:"Also listed on"
+ f_name:"Name",f_length:"Length",f_width:"Width",f_height:"Height",f_summary:"Summary",f_official:"Official page",f_origcat:"Original category",f_verification:"Verification",f_last_verified:"Last verified",f_note:"Note",f_datasource:"Data source",f_terrain_source:"Terrain source",f_image:"Image",f_imagesrc:"Image source",f_videos:"Videos",f_seenon:"Also listed on",
+ nav_use:"Use cases",
+ uc_n:"{n} robots",uc_rule:"The filter rule in plain words",uc_rule_sub:"A robot is listed only when every line below holds, and only on a value its maker publishes. A robot whose maker does not publish a value for one of these fields is not listed here; the catalog never fills a value in.",uc_cond_eq:"{label}: {value}",uc_cond_gte:"{label} at least {value}",uc_cond_lte:"{label} at most {value}",uc_cond_ip:"IP rating at least {value}, with both digits stated",uc_cond_price:"a published purchase price at or under US${value} (a list or starting price the maker states; a rental rate is not a purchase price, and an amount in another currency is not converted)",
+ uc_table:"Open the same filters in the mega table",uc_table_sub:"The mega table applies these filters to the whole catalog, with every column and a CSV download.",uc_col_price:"Price (as published)",uc_pmax:"Purchase price ≤ US$",
+ uc_order:"Listed alphabetically by robot name — an order, not a ranking. The page gives no score and no recommendation.",uc_unconf:"The unconfirmed label marks a record with no maker source found yet. It stays in the list and is marked, never dropped.",uc_empty:"No record in the catalog matches this rule right now.",
+ uc_more:"Other use cases",uc_index_title:"Use cases",uc_index_sub:"Landing pages built around the task a visitor arrives with. Each page lists the robots whose published specs match one plain-language rule, with the count, the rule itself and the same filters in the mega table. A robot added to the catalog appears on these pages the next time they are built."
 },
 ko:{
  brand:"로봇 카탈로그",nav_robots:"로봇",nav_korea:"한국 시장",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",nav_fresh:"데이터 신선도",nav_sitefit:"공간 적합성",sf_table_link:"공간에 맞을까요? 출입문·통로·엘리베이터·가반하중으로 걸러 보기 ↗",
@@ -217,7 +222,12 @@ ko:{
  cl_live_title:"최근 데이터 변경",cl_live_sub:"머지할 때마다 기록된 필드 단위 변경입니다. 최신순이며 변경 피드의 최근 100건을 읽습니다.",cl_live_count:"이 피드에서 추가 {a}건 · 변경 {u}건 · 제외 {r}건",cl_live_none:"아직 피드에 변경 기록이 없습니다.",
  ch_title:"변경 이력",ch_sub:"이 로봇에 기록된 항목별 변경 내역입니다. 이전 값 → 새 값과 출처를 함께 보여줍니다.",
  ch_none:"이 로봇에 아직 기록된 변경 내역이 없습니다. 이후 갱신부터 이 레코드의 변경이 여기에 쌓입니다.",ch_source:"출처",ch_feed:"변경 피드 (Atom)",ch_all:"전체 변경 기록",
- f_name:"이름",f_length:"길이",f_width:"너비",f_height:"높이",f_summary:"설명",f_official:"공식 페이지",f_origcat:"원래 카테고리",f_verification:"검증 상태",f_last_verified:"마지막 확인일",f_note:"비고",f_datasource:"데이터 출처",f_terrain_source:"지형 출처",f_image:"이미지",f_imagesrc:"이미지 출처",f_videos:"영상",f_seenon:"경쟁 카탈로그 게재"
+ f_name:"이름",f_length:"길이",f_width:"너비",f_height:"높이",f_summary:"설명",f_official:"공식 페이지",f_origcat:"원래 카테고리",f_verification:"검증 상태",f_last_verified:"마지막 확인일",f_note:"비고",f_datasource:"데이터 출처",f_terrain_source:"지형 출처",f_image:"이미지",f_imagesrc:"이미지 출처",f_videos:"영상",f_seenon:"경쟁 카탈로그 게재",
+ nav_use:"활용 사례",
+ uc_n:"{n}대",uc_rule:"쉬운 말로 쓴 필터 규칙",uc_rule_sub:"아래 조건을 모두 만족하면서, 그 값을 제조사가 공개한 로봇만 표시합니다. 이 항목 가운데 하나라도 제조사가 밝히지 않은 로봇은 목록에 넣지 않으며, 빈 값을 채워 넣지 않습니다.",uc_cond_eq:"{label}: {value}",uc_cond_gte:"{label} {value} 이상",uc_cond_lte:"{label} {value} 이하",uc_cond_ip:"IP 등급 {value} 이상 (두 자리 모두 공개)",uc_cond_price:"제조사가 공개한 구매 가격 US${value} 이하 (정가 또는 최저가 기준이며, 대여 요금은 구매 가격으로 보지 않고 다른 통화 금액은 환산하지 않습니다)",
+ uc_table:"같은 조건으로 전체 표 열기",uc_table_sub:"전체 표에서 이 조건을 카탈로그 전체에 적용해 모든 항목과 CSV 다운로드를 볼 수 있습니다.",uc_col_price:"가격 (공개된 값)",uc_pmax:"구매 가격 US$ 이하",
+ uc_order:"로봇 이름 알파벳순으로 나열했습니다. 순서일 뿐 순위가 아니며, 이 페이지는 점수를 매기지도 추천하지도 않습니다.",uc_unconf:"미확인 표시는 아직 제조사 출처를 찾지 못한 레코드입니다. 목록에서 빼지 않고 표시만 합니다.",uc_empty:"지금은 이 규칙에 맞는 레코드가 없습니다.",
+ uc_more:"다른 활용 사례",uc_index_title:"활용 사례",uc_index_sub:"방문자가 찾는 작업을 기준으로 만든 안내 페이지입니다. 각 페이지는 공개된 사양이 쉬운 말 규칙 하나에 맞는 로봇을 개수·규칙·전체 표 링크와 함께 보여줍니다. 카탈로그에 로봇이 추가되면 이 페이지들을 다시 만들 때 목록에 반영됩니다."
 }
 };
 const VALUE_KO={"AMR":"AMR","AGV":"AGV","Humanoid":"휴머노이드","Quadruped":"4족 보행","Wheel-legged":"바퀴-다리형","Indoor delivery":"실내 배송","Outdoor delivery":"실외 배송","Mobile platform":"모바일 플랫폼","Misc":"기타",
