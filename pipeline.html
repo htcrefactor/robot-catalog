@@ -78,7 +78,7 @@ function controls(){
 const head=()=>`<thead><tr><th>${esc(t("robot"))}</th><th>${esc(t("col_maker"))}</th><th>${esc(t("category"))}</th><th>${esc(t("col_status"))}</th><th>${esc(t("col_country"))}</th><th class="num">${esc(t("uc_col_price"))}</th><th>${esc(t("ch_source"))}</th></tr></thead>`;
 function row(r){const s=srcOf(r);
  return `<tr><td><a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(rowName(r))}</a>${unconf(r)}</td><td class="small">${esc(rowMaker(r))}</td>`+
-  `<td>${catTag(r)}</td><td><span class="tag plain">${esc(tv(plStatus(r)))}</span></td><td class="small">${esc(tv(r.country))}</td>`+
+  `<td>${catTag(r)}</td><td><span class="tag plain">${esc(tv(plStatus(r)))}</span></td><td class="small">${r.country?esc(tv(r.country)):"—"}</td>`+
   priceCell(r)+`<td class="small">${s?`<a href="${esc(s)}" target="_blank" rel="noopener" title="${esc(s)}">${esc(hostOf(s))} ↗</a>`:"—"}</td></tr>`;}
 function render(){
  const groups=plGroups(ALL,F),total=ALL.filter(plIsPipeline).length;
@@ -90,7 +90,7 @@ function render(){
  document.getElementById("groups").innerHTML=groups.length?groups.map(g=>{
   const h=g.year===null?t("pl_unspecified_h"):t("pl_year_h",{y:g.year});
   const sub=g.year===null?t("pl_unspecified_sub"):t("pl_year_sub",{y:g.year});
-  return `<div class="panel"><h2>${esc(h)}<span class="plcount">${esc(t("uc_n",{n:g.rows.length}))}</span></h2><p class="small muted">${esc(sub)}</p>`+
+  return `<div class="panel"><h2>${esc(h)}<span class="plcount">· ${esc(t("uc_n",{n:g.rows.length}))}</span></h2><p class="small muted">${esc(sub)}</p>`+
    `<div class="tablewrap"><table class="mega">${head()}<tbody>${g.rows.map(row).join("")}</tbody></table></div></div>`;}).join(""):`<p class="muted">${esc(t("pl_none"))}</p>`;
 }
 // Recently added: the "added" events in feed.xml (the change feed build_feed.py rebuilds on every
@@ -108,7 +108,7 @@ async function recent(){
  el.innerHTML=`<thead><tr><th>${esc(t("pl_recent_col_date"))}</th><th>${esc(t("robot"))}</th><th>${esc(t("col_maker"))}</th><th>${esc(t("category"))}</th><th>${esc(t("col_status"))}</th><th>${esc(t("pl_recent_col_changes"))}</th></tr></thead><tbody>`+
   rows.map((e,i)=>{const r=R[e.id]||null,info=infos[i];
    const nm=r?`<a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(rowName(r))}</a>${unconf(r)}`:`<a href="${esc(e.link)}">${esc(e.title.replace(/^New robot:\s*/,""))}</a>`;
-   const ch=!info?`<span class="muted">—</span>`:(info.updates?`${esc(t("pl_recent_updates",{n:info.updates}))} <span class="muted">· ${esc(info.last||"")}</span>`:`<span class="muted">${esc(t("pl_recent_nochange"))}</span>`);
+   const ch=!info?`<span class="muted">—</span>`:(info.updates?`${esc(info.updates===1?t("pl_recent_update_1"):t("pl_recent_updates",{n:info.updates}))} <span class="muted">· ${esc(info.last||"")}</span>`:`<span class="muted">${esc(t("pl_recent_nochange"))}</span>`);
    return `<tr><td class="small">${esc(e.date)}</td><td>${nm}</td><td class="small">${r?esc(rowMaker(r)):"—"}</td><td>${r?catTag(r):"—"}</td>`+
     `<td>${r?`<span class="tag plain">${esc(tv(r.status||""))}</span>`:"—"}</td><td class="small">${ch}</td></tr>`;}).join("")+`</tbody>`;
 }
