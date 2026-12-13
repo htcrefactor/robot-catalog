@@ -90,7 +90,7 @@ function render(){
  document.getElementById("groups").innerHTML=groups.length?groups.map(g=>{
   const h=g.year===null?t("pl_unspecified_h"):t("pl_year_h",{y:g.year});
   const sub=g.year===null?t("pl_unspecified_sub"):t("pl_year_sub",{y:g.year});
-  return `<div class="panel"><h2>${esc(h)}<span class="plcount">· ${esc(t("uc_n",{n:g.rows.length}))}</span></h2><p class="small muted">${esc(sub)}</p>`+
+  return `<div class="panel"><h2>${esc(h)}<span class="plcount">· ${esc(g.rows.length===1?t("pl_group_n1"):t("uc_n",{n:g.rows.length}))}</span></h2><p class="small muted">${esc(sub)}</p>`+
    `<div class="tablewrap"><table class="mega">${head()}<tbody>${g.rows.map(row).join("")}</tbody></table></div></div>`;}).join(""):`<p class="muted">${esc(t("pl_none"))}</p>`;
 }
 // Recently added: the "added" events in feed.xml (the change feed build_feed.py rebuilds on every
