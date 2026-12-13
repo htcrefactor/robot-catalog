@@ -13,7 +13,7 @@ Product specs for mobile robots of all kinds — AMRs, AGVs, humanoids, quadrupe
 - `index.html` (all robots) · `robot.html?id=…` (one robot) · `dashboard.html` (charts) · `table.html` (mega table)
 - `research/disagreements.json` + `review.html` — maintainer-only cross-catalogue review aid (below)
 - `data/robots.csv` — the same records, one row per robot, written by the same `merge.py`
-- `index.html` (all robots) · `korea.html` (Korean-market view) · `use/<slug>.html` + `use/<slug>.ko.html` (use-case landing pages, EN/KO, generated from `data/usecases.json` by `scripts/build_usecases.py`) · `robot.html?id=…` (one robot) · `chips.html` (robots by compute chip) · `dashboard.html` (charts) · `table.html` (mega table) · `specs.html` (every spec field) · `data.html` (open data) · `embed.html?id=…` (embeddable spec card, noindex; reached from a robot page's “Embed / cite” button)
+- `index.html` (all robots) · `korea.html` (Korean-market view) · `use/<slug>.html` + `use/<slug>.ko.html` (use-case landing pages, EN/KO, generated from `data/usecases.json` by `scripts/build_usecases.py`) · `maker/<slug>.html` + `maker/<slug>.ko.html` (one page per manufacturer with its models, EN/KO, plus `maker/index.html`, generated from `data/robots.json` by `scripts/build_makers.py`) · `robot.html?id=…` (one robot) · `chips.html` (robots by compute chip) · `dashboard.html` (charts) · `table.html` (mega table) · `specs.html` (every spec field) · `data.html` (open data) · `embed.html?id=…` (embeddable spec card, noindex; reached from a robot page's “Embed / cite” button)
 
 ## Open data
 - **Download page:** https://htcrefactor.github.io/robot-catalog/data.html — the files, every field with its unit, the license, the version and example fetch code.

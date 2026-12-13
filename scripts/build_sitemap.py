@@ -18,6 +18,12 @@ def load_usecases():
         return []
     return json.load(open(path, encoding="utf-8")).get("usecases") or []
 
+
+def maker_pages(robots):
+    """The maker profile pages (issue #174), from the same rule scripts/build_makers.py builds."""
+    import build_makers
+    return [e["slug"] for e in build_makers.maker_entries(robots) if e["slug"]]
+
 urls = [(BASE, "1.0"), (BASE + "chips.html", "0.8"), (BASE + "korea.html", "0.8"), (BASE + "table.html", "0.8"),
         (BASE + "specs.html", "0.8"), (BASE + "sitefit.html", "0.8"), (BASE + "data.html", "0.8"), (BASE + "freshness.html", "0.6"),
         (BASE + "dashboard.html", "0.6"), (BASE + "changelog.html", "0.6")]
@@ -31,6 +37,14 @@ if use_cases:
         urls.append((BASE + "use/" + uc["slug"] + ".ko.html", "0.6"))
 for r in sorted(data["robots"], key=lambda r: r["id"]):
     urls.append((BASE + "robot.html?id=" + quote(r["id"]), "0.7"))
+# Maker profile pages (issue #174): built from data/robots.json by scripts/build_makers.py.
+makers = maker_pages(data["robots"])
+if makers:
+    urls.append((BASE + "maker/index.html", "0.8"))
+    urls.append((BASE + "maker/index.ko.html", "0.6"))
+    for slug in makers:
+        urls.append((BASE + "maker/" + slug + ".html", "0.7"))
+        urls.append((BASE + "maker/" + slug + ".ko.html", "0.5"))
 
 out = ['<?xml version="1.0" encoding="UTF-8"?>',
        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

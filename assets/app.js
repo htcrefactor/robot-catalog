@@ -24,12 +24,28 @@ const fmt=(v,u="")=>v===null||v===undefined||v===""?"—":(typeof v==="number"?(
 const yn=v=>v===true?`<span class="badge yes">${t("yes")}</span>`:v===false?`<span class="badge no">${t("no")}</span>`:`<span class="badge unk">${t("ns")}</span>`;
 const kmh=mps=>mps==null?null:mps*3.6;
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-function nav(on){const links=[["index.html","nav_robots"],["korea.html","nav_korea"],["use/index.html","nav_use"],["chips.html","nav_chips"],["dashboard.html","nav_dash"],["table.html","nav_table"],["sitefit.html","nav_sitefit"],["specs.html","nav_specs"],["freshness.html","nav_fresh"],["data.html","nav_data"]];
+function nav(on){const links=[["index.html","nav_robots"],["korea.html","nav_korea"],["use/index.html","nav_use"],["maker/index.html","nav_makers"],["chips.html","nav_chips"],["dashboard.html","nav_dash"],["table.html","nav_table"],["sitefit.html","nav_sitefit"],["specs.html","nav_specs"],["freshness.html","nav_fresh"],["data.html","nav_data"]];
 document.write(`<header class="top"><a class="brand" href="index.html">🤖 ${t("brand")}</a><nav>${links.map(([h,k])=>`<a href="${h}" class="${on===h?"on":""}">${t(k)}</a>`).join("")}</nav>
 <div class="tools"><div class="seg">${Object.entries(LANGS).map(([k,l])=>`<button class="${k===LANG?"on":""}" onclick="setLang('${k}')">${l}</button>`).join("")}</div>
 <button class="iconbtn" id="themeBtn" title="${t("theme_dark")} / ${t("theme_light")}" onclick="toggleTheme()">${THEME==="dark"?"☀️":"🌙"}</button></div></header>`);}
-function footer(meta){return `<footer>${t("footer")} ${meta&&meta.updated?t("updated",{d:esc(meta.updated)}):""}</footer>`}
+function footer(meta){const ko=LANG==="ko";return `<footer>${t("footer")} ${meta&&meta.updated?t("updated",{d:esc(meta.updated)}):""}<div class="small" style="margin-top:6px"><a href="use/index${ko?".ko":""}.html">${t("nav_use")}</a> · <a href="maker/index${ko?".ko":""}.html">${t("nav_makers")}</a></div></footer>`}
 async function loadData(){return (await fetch("data/robots.json",{cache:"no-cache"})).json();}
+// ---- maker profile pages (issue #174) ----
+// scripts/build_makers.py writes one page per manufacturer with at least MAKER_MIN models, English
+// and Korean. Its file name is the maker name lowercased with every run of other characters turned
+// into one hyphen — the same rule as makerSlug() here. Two names that slugify alike (a spelling
+// difference such as "UBTECH Robotics" / "UBTech Robotics") keep their own page: the one that sorts
+// later gets a "-2" suffix, in the same alphabetical order as the builder.
+const MAKER_MIN=2;
+const makerSlug=n=>String(n||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+function makerPage(robots,name){const counts={};
+ robots.forEach(r=>{if(r.manufacturer)counts[r.manufacturer]=(counts[r.manufacturer]||0)+1});
+ if((counts[name]||0)<MAKER_MIN)return "";
+ const used=new Set();let slug="";
+ Object.keys(counts).sort().forEach(n=>{if(counts[n]<MAKER_MIN)return;let s=makerSlug(n);
+  if(used.has(s)){let i=2;while(used.has(s+"-"+i))i++;s=s+"-"+i;}
+  used.add(s);if(n===name)slug=s;});
+ return slug?"maker/"+slug+(LANG==="ko"?".ko":"")+".html":"";}
 // ---- data completeness and per-value provenance (issue #26) ----
 // Core fields: the values this catalog keeps for every robot. A core field is a group of record
 // keys that count as one: 'dims' needs all three of L/W/H (every); 'price' is any one of a USD

@@ -325,6 +325,12 @@ def use_case_count(robots, uc):
     return len(build_usecases.matched(robots, uc))
 
 
+def maker_entries(robots):
+    """The maker profile pages (issue #174), from the same rule scripts/build_makers.py builds."""
+    import build_makers
+    return [e for e in build_makers.maker_entries(robots) if e["slug"]]
+
+
 def short_summary(r, limit=110):
     s = plain(r.get("summary") or "")
     if len(s) <= limit:
@@ -402,6 +408,22 @@ def build_llms(data, specs):
             n = use_case_count(robots, uc)
             a("- [%s](%suse/%s.html): %d robots — Korean: %suse/%s.ko.html"
               % (uc["title"]["en"], BASE, uc["slug"], n, BASE, uc["slug"]))
+    maker_pages = maker_entries(robots)
+    if maker_pages:
+        a("")
+        a("## Makers")
+        a("")
+        a("One page per manufacturer, built from the catalog's own records: the models the maker "
+          "holds, each model's category, status, release year and published price, its Korean sales "
+          "channels and the official page each record states. A maker with two or more models has a "
+          "page of its own. Alphabetical, no score, no ranking. The Korean page is listed beside "
+          "each English one.")
+        a("")
+        a("- [Makers index](%smaker/index.html): every maker with its model count — Korean: "
+          "%smaker/index.ko.html" % (BASE, BASE))
+        for e in maker_pages:
+            a("- [%s](%smaker/%s.html): %d models — Korean: %smaker/%s.ko.html"
+              % (e["name"], BASE, e["slug"], e["count"], BASE, e["slug"]))
     a("")
     a("## Robots")
     a("")
