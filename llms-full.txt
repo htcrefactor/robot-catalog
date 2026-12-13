@@ -1,13 +1,13 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1004) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1005) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-12. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-13. No scoring, no ranking.
 
-## AMR (96)
+## AMR (97)
 
 ### 6 River Systems (Ocado Intelligent Automation) Chuck
 
@@ -466,6 +466,16 @@
 - Summary: Chain-lift tote shuttle AMR reaching up to 6 m for high-density bin storage.
 - Specs: Length 1,560 mm; Width 880 mm; Height 6,000 mm; Payload 300 kg; Max speed 1.6 m/s (5.8 km/h); Status Commercial
 - Sources: https://www.mushiny.com/Shuttle-AMR.html, https://www.mushiny.com/products.html
+
+### NEURA Mobile Robots TROLLEY MOVE
+
+- id: `neura-mobile-robots-trolley-move`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neura-mobile-robots-trolley-move
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/neura-mobile-robots-trolley-move.md
+- AMR · Wheeled · Commercial · Germany · released 2026
+- Summary: Narrow (405 mm wide) indoor AMR that picks up floor dollies carrying small load carriers with an integrated 260 kg lifting platform; laser natural-landmark navigation, VDA 5050 fleet support.
+- Specs: Length 1,046 mm; Width 405 mm; Height 912 mm; Weight 88 kg; Payload 260 kg; Max speed 1 m/s (3.6 km/h); Runtime 5.5 h; Battery 1,502 Wh; Released 2026; Status Commercial; Sensors Safety laser scanner (front and rear), 2 stereo cameras (3D obstacle detection), Inductive dolly-detection sensor
+- Sources: https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/, https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf, https://www.pressebox.de/pressemitteilung/neura-mobile-robots-gmbh/TROLLEY-MOVE-automatisiert-die-Montageversorgung/boxid/1324438
 
 ### NEURA Robotics MAV (MAV 1500)
 

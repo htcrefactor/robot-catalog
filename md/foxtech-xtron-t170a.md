@@ -18,13 +18,48 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Full spec sheet
 
-1 values from 1 document, checked against maker sources on 2026-11-22.
+11 values from 1 document, checked against maker sources on 2026-12-13.
+
+### Dimensions & Mass
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Height | 170 cm | Key Features | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+| Weight | 50 kg | Key Features; the product description says 48 kg | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+| Weight | 48 kg | Product description text (conflicts with 50 kg in Key Features) | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+
+### Power & Battery
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Supply voltage note | 24 V to 12 V voltage conversion module included; 60 V 20 A DC supply (Mestec) included | package contents, not a battery rating | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+
+### Sensors & Perception
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Vision | Binocular (dual-camera) vision plus LiDAR |  | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+
+### Compute & Software
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Controller | NVIDIA Jetson AGX Orin 64GB |  | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+| Storage in package | SSD 512 GB | included in purchase | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
 
 ### Manipulation
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Arm payload | 5 kg | Each arm up to 5 kg | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+| Payload per arm | 5 kg | one hand | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+
+### Actuation & Joints
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Degrees of freedom | 44 |  | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
+| Leg joint torque density | 220 Nm/kg | maker claim: 2-3x industry average; enables single-leg jumps | [foxtechrobotics.com](https://www.foxtechrobotics.com/xtron-t170a-bipedal-humanoid-research-platform.html) |
 
 ## Documents
 
@@ -44,4 +79,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-12). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-13). Source repository: https://github.com/htcrefactor/robot-catalog*

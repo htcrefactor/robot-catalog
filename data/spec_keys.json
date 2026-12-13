@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12",
- "robots_with_specs": 209,
+ "updated": "2026-12-13",
+ "robots_with_specs": 210,
  "keys": [
   {
    "key": "max_joint_torque",
@@ -421,6 +421,17 @@
    "numeric": 0
   },
   {
+   "key": "leg_joint_torque_density",
+   "group": "Actuation & Joints",
+   "label": "Leg joint torque density",
+   "unit": "Nm/kg",
+   "dim": "",
+   "base": "Nm/kg",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 1
+  },
+  {
    "key": "max_joint_tension",
    "group": "Actuation & Joints",
    "label": "M107 max tension",
@@ -626,7 +637,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 29,
+   "robots": 30,
    "numeric": 0
   },
   {
@@ -868,8 +879,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 1,
-   "robots": 53,
-   "numeric": 56
+   "robots": 54,
+   "numeric": 57
   },
   {
    "key": "charging_method",
@@ -1770,7 +1781,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 24,
+   "robots": 25,
    "numeric": 0
   },
   {
@@ -1840,6 +1851,17 @@
    "numeric": 12
   },
   {
+   "key": "storage",
+   "group": "Compute & Software",
+   "label": "Storage",
+   "unit": "GB",
+   "dim": "bytes",
+   "base": "GB",
+   "f2b": 1,
+   "robots": 13,
+   "numeric": 8
+  },
+  {
    "key": "optional_compute",
    "group": "Compute & Software",
    "label": "Optional compute",
@@ -1849,17 +1871,6 @@
    "f2b": 1,
    "robots": 12,
    "numeric": 0
-  },
-  {
-   "key": "storage",
-   "group": "Compute & Software",
-   "label": "Storage",
-   "unit": "GB",
-   "dim": "bytes",
-   "base": "GB",
-   "f2b": 1,
-   "robots": 12,
-   "numeric": 8
   },
   {
    "key": "ai_performance_tops",
@@ -2118,6 +2129,17 @@
    "key": "attachment_software_updates",
    "group": "Compute & Software",
    "label": "Attachment software updates",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
+   "key": "onboard_compute",
+   "group": "Compute & Software",
+   "label": "Controller",
    "unit": "",
    "dim": "",
    "base": "",
@@ -2386,7 +2408,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 42,
+   "robots": 43,
    "numeric": 0
   },
   {
@@ -2709,6 +2731,17 @@
    "numeric": 1
   },
   {
+   "key": "fleet_protocol",
+   "group": "Connectivity & Interfaces",
+   "label": "Fleet interface",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
    "key": "integration_interfaces",
    "group": "Connectivity & Interfaces",
    "label": "Integration interfaces",
@@ -2894,6 +2927,17 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 1
+  },
+  {
+   "key": "wifi_security",
+   "group": "Connectivity & Interfaces",
+   "label": "WLAN security standards",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
   },
   {
    "key": "workflow_integrations",
@@ -3226,6 +3270,17 @@
    "numeric": 1
   },
   {
+   "key": "commissioning",
+   "group": "Controls & Operation",
+   "label": "Commissioning",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
    "key": "control_method",
    "group": "Controls & Operation",
    "label": "Control method",
@@ -3457,6 +3512,17 @@
    "numeric": 0
   },
   {
+   "key": "order_triggering",
+   "group": "Controls & Operation",
+   "label": "Order triggering",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
    "key": "controller_battery",
    "group": "Controls & Operation",
    "label": "Remote battery",
@@ -3618,8 +3684,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 165,
-   "numeric": 182
+   "robots": 167,
+   "numeric": 185
   },
   {
    "key": "height_standing",
@@ -3629,8 +3695,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 10,
-   "robots": 130,
-   "numeric": 142
+   "robots": 131,
+   "numeric": 143
   },
   {
    "key": "width",
@@ -3640,8 +3706,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 70,
-   "numeric": 80
+   "robots": 71,
+   "numeric": 81
   },
   {
    "key": "length",
@@ -3651,8 +3717,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 69,
-   "numeric": 80
+   "robots": 70,
+   "numeric": 81
   },
   {
    "key": "height",
@@ -3662,8 +3728,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 60,
-   "numeric": 66
+   "robots": 61,
+   "numeric": 67
   },
   {
    "key": "weight_with_battery",
@@ -4102,8 +4168,8 @@
    "dim": "temp",
    "base": "°C",
    "f2b": 1,
-   "robots": 53,
-   "numeric": 43
+   "robots": 54,
+   "numeric": 44
   },
   {
    "key": "ip_rating",
@@ -4135,8 +4201,8 @@
    "dim": "rh",
    "base": "% RH",
    "f2b": 1,
-   "robots": 26,
-   "numeric": 7
+   "robots": 27,
+   "numeric": 8
   },
   {
    "key": "charging_temperature",
@@ -4168,7 +4234,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 9,
+   "robots": 10,
    "numeric": 0
   },
   {
@@ -4447,6 +4513,17 @@
    "numeric": 0
   },
   {
+   "key": "manufacturer",
+   "group": "Identity",
+   "label": "Manufacturer",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 22,
+   "numeric": 0
+  },
+  {
    "key": "release_date",
    "group": "Identity",
    "label": "Unveiled",
@@ -4456,17 +4533,6 @@
    "f2b": 1,
    "robots": 22,
    "numeric": 1
-  },
-  {
-   "key": "manufacturer",
-   "group": "Identity",
-   "label": "Manufacturer",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 21,
-   "numeric": 0
   },
   {
    "key": "manufacturer_address",
@@ -4487,7 +4553,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 16,
+   "robots": 17,
    "numeric": 1
   },
   {
@@ -4546,6 +4612,17 @@
    "numeric": 2
   },
   {
+   "key": "country_of_origin",
+   "group": "Identity",
+   "label": "Country of origin",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
    "key": "generation",
    "group": "Identity",
    "label": "Generation",
@@ -4571,17 +4648,6 @@
    "key": "base_platform",
    "group": "Identity",
    "label": "Base platform",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
-   "key": "country_of_origin",
-   "group": "Identity",
-   "label": "Country of origin",
    "unit": "",
    "dim": "",
    "base": "",
@@ -4719,7 +4785,7 @@
    "base": "kg",
    "f2b": 1,
    "robots": 15,
-   "numeric": 15
+   "numeric": 16
   },
   {
    "key": "hand_dof",
@@ -4993,8 +5059,8 @@
    "dim": "speed",
    "base": "m/s",
    "f2b": 1,
-   "robots": 146,
-   "numeric": 172
+   "robots": 147,
+   "numeric": 173
   },
   {
    "key": "degrees_of_freedom",
@@ -5004,8 +5070,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 131,
-   "numeric": 145
+   "robots": 132,
+   "numeric": 146
   },
   {
    "key": "rated_payload",
@@ -5026,8 +5092,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 68,
-   "numeric": 71
+   "robots": 69,
+   "numeric": 72
   },
   {
    "key": "turning_radius",
@@ -5065,12 +5131,12 @@
   {
    "key": "positioning_accuracy",
    "group": "Mobility & Performance",
-   "label": "Stop position repeatability (single AMR)",
+   "label": "Positioning accuracy",
    "unit": "mm",
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 14,
+   "robots": 15,
    "numeric": 2
   },
   {
@@ -5767,6 +5833,17 @@
    "numeric": 0
   },
   {
+   "key": "cargo_dimensions",
+   "group": "Payload & Mounting",
+   "label": "Max cargo L × W × H",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 4,
+   "numeric": 0
+  },
+  {
    "key": "optional_payloads",
    "group": "Payload & Mounting",
    "label": "Optional sensors",
@@ -5844,15 +5921,15 @@
    "numeric": 3
   },
   {
-   "key": "cargo_dimensions",
+   "key": "lift_stroke",
    "group": "Payload & Mounting",
-   "label": "Max cargo L × W × H",
-   "unit": "",
-   "dim": "",
-   "base": "",
+   "label": "Lift stroke",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
    "f2b": 1,
    "robots": 3,
-   "numeric": 0
+   "numeric": 3
   },
   {
    "key": "mounting_points",
@@ -5877,17 +5954,6 @@
    "numeric": 0
   },
   {
-   "key": "lift_stroke",
-   "group": "Payload & Mounting",
-   "label": "Lift height",
-   "unit": "mm",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 2
-  },
-  {
    "key": "lift_speed",
    "group": "Payload & Mounting",
    "label": "Lifting speed",
@@ -5897,6 +5963,17 @@
    "f2b": 0.001,
    "robots": 2,
    "numeric": 2
+  },
+  {
+   "key": "lift_platform_size",
+   "group": "Payload & Mounting",
+   "label": "Lifting tray dimension",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
   },
   {
    "key": "max_payload_height",
@@ -6161,17 +6238,6 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 1
-  },
-  {
-   "key": "lift_platform_size",
-   "group": "Payload & Mounting",
-   "label": "Lifting tray dimension",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
   },
   {
    "key": "lift_type",
@@ -6566,8 +6632,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 0.0166666667,
-   "robots": 152,
-   "numeric": 164
+   "robots": 153,
+   "numeric": 165
   },
   {
    "key": "battery_voltage",
@@ -6577,8 +6643,8 @@
    "dim": "volt",
    "base": "V",
    "f2b": 1,
-   "robots": 51,
-   "numeric": 50
+   "robots": 53,
+   "numeric": 51
   },
   {
    "key": "battery_capacity",
@@ -6588,8 +6654,8 @@
    "dim": "energy",
    "base": "Wh",
    "f2b": 1,
-   "robots": 42,
-   "numeric": 33
+   "robots": 43,
+   "numeric": 34
   },
   {
    "key": "battery_swappable",
@@ -6610,7 +6676,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 37,
+   "robots": 38,
    "numeric": 0
   },
   {
@@ -6621,8 +6687,8 @@
    "dim": "charge",
    "base": "Ah",
    "f2b": 1,
-   "robots": 36,
-   "numeric": 38
+   "robots": 37,
+   "numeric": 39
   },
   {
    "key": "range_per_charge",
@@ -6911,6 +6977,17 @@
    "numeric": 0
   },
   {
+   "key": "battery_safety_level",
+   "group": "Power & Battery",
+   "label": "Battery performance level",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
    "key": "battery_soc_indicator",
    "group": "Power & Battery",
    "label": "Battery state-of-charge indicator",
@@ -7098,9 +7175,9 @@
    "numeric": 0
   },
   {
-   "key": "obstacle_avoidance",
+   "key": "certifications",
    "group": "Safety & Compliance",
-   "label": "Obstacle avoidance",
+   "label": "Certification",
    "unit": "",
    "dim": "",
    "base": "",
@@ -7109,14 +7186,14 @@
    "numeric": 0
   },
   {
-   "key": "certifications",
+   "key": "obstacle_avoidance",
    "group": "Safety & Compliance",
-   "label": "Certification",
+   "label": "Obstacle avoidance",
    "unit": "",
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 25,
+   "robots": 26,
    "numeric": 0
   },
   {
@@ -7252,6 +7329,17 @@
    "numeric": 0
   },
   {
+   "key": "personnel_detection",
+   "group": "Safety & Compliance",
+   "label": "Personnel detection safety function",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 4,
+   "numeric": 0
+  },
+  {
    "key": "battery_standards",
    "group": "Safety & Compliance",
    "label": "Standards (battery)",
@@ -7283,17 +7371,6 @@
    "f2b": 1,
    "robots": 3,
    "numeric": 3
-  },
-  {
-   "key": "personnel_detection",
-   "group": "Safety & Compliance",
-   "label": "Personnel detection safety function",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 3,
-   "numeric": 0
   },
   {
    "key": "fall_recovery",
@@ -7791,6 +7868,17 @@
    "numeric": 1
   },
   {
+   "key": "esd_surface_resistance",
+   "group": "Safety & Compliance",
+   "label": "Load-surface discharge resistance",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
    "key": "low_occurrence_exposure_limit",
    "group": "Safety & Compliance",
    "label": "Low-occurrence condition exposure limit",
@@ -8084,7 +8172,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 37,
+   "robots": 38,
    "numeric": 1
   },
   {
@@ -8183,7 +8271,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 11,
+   "robots": 12,
    "numeric": 0
   },
   {
@@ -8572,6 +8660,17 @@
    "numeric": 0
   },
   {
+   "key": "obstacle_detection_3d",
+   "group": "Sensors & Perception",
+   "label": "3D obstacle detection",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
    "key": "force_torque_sensors",
    "group": "Sensors & Perception",
    "label": "6-axis force sensors",
@@ -8746,6 +8845,17 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 1
+  },
+  {
+   "key": "dolly_detection",
+   "group": "Sensors & Perception",
+   "label": "Dolly detection",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
   },
   {
    "key": "state_estimator_rate",
@@ -9129,7 +9239,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 25,
+   "robots": 26,
    "numeric": 0
   },
   {
@@ -9232,6 +9342,17 @@
    "numeric": 4
   },
   {
+   "key": "localization_method",
+   "group": "Terrain & Navigation Limits",
+   "label": "Localization",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 6,
+   "numeric": 0
+  },
+  {
    "key": "corridor_width_two_robots_passing",
    "group": "Terrain & Navigation Limits",
    "label": "Corridor width for two robots passing",
@@ -9241,17 +9362,6 @@
    "f2b": 1000,
    "robots": 5,
    "numeric": 5
-  },
-  {
-   "key": "localization_method",
-   "group": "Terrain & Navigation Limits",
-   "label": "Localization",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 5,
-   "numeric": 0
   },
   {
    "key": "max_stair_slope",
@@ -9461,6 +9571,17 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 0
+  },
+  {
+   "key": "max_gradient",
+   "group": "Terrain & Navigation Limits",
+   "label": "Gradient / slope forward",
+   "unit": "%",
+   "dim": "",
+   "base": "%",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 1
   },
   {
    "key": "ground_height_detection",

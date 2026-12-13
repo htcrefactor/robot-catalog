@@ -1,8 +1,8 @@
 {
  "meta": {
-  "version": "2026.12.12",
-  "updated": "2026-12-12",
-  "count": 1004,
+  "version": "2026.12.13",
+  "updated": "2026-12-13",
+  "count": 1005,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "homepage": "https://htcrefactor.github.io/robot-catalog/data.html"
@@ -3089,6 +3089,63 @@
    ],
    "verification": "official",
    "note": "Height 6,000 mm is the mast's maximum; maker lists max load 300 kg."
+  },
+  {
+   "id": "neura-mobile-robots-trolley-move",
+   "name": "TROLLEY MOVE",
+   "manufacturer": "NEURA Mobile Robots",
+   "country": "Germany",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": 2026,
+   "status": "Commercial",
+   "length_mm": 1046,
+   "width_mm": 405,
+   "height_mm": 912,
+   "weight_kg": 88,
+   "payload_kg": 260,
+   "max_speed_mps": 1,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 5.5,
+   "battery_wh": 1502,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "Safety laser scanner (front and rear)",
+    "2 stereo cameras (3D obstacle detection)",
+    "Inductive dolly-detection sensor"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/",
+   "sources": [
+    "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/",
+    "https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf",
+    "https://www.pressebox.de/pressemitteilung/neura-mobile-robots-gmbh/TROLLEY-MOVE-automatisiert-die-Montageversorgung/boxid/1324438"
+   ],
+   "summary": "Narrow (405 mm wide) indoor AMR that picks up floor dollies carrying small load carriers with an integrated 260 kg lifting platform; laser natural-landmark navigation, VDA 5050 fleet support.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [],
+   "verification": "official",
+   "note": "Series production started and first units are being delivered (NEURA press release, 10 Dec 2026); datasheet V1 dated 17 Nov 2026. Speed is forward speed; runtime is \"up to 5.5 h\".",
+   "safety_note": null,
+   "safety_standards": [],
+   "safety_source": "https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf",
+   "safety_pl": "PL d",
+   "certifications": [
+    "CE",
+    "ESD"
+   ]
   },
   {
    "id": "neura-mav",
