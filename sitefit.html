@@ -1,0 +1,125 @@
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><style>
+/* Site-fit (issue #170): a margin that fails is red; the group badges stay on one line. */
+table.mega td.sffail{color:var(--no);font-weight:600}
+.sfchk{display:flex;gap:4px;flex-wrap:wrap}
+.sfcount{font-weight:400;font-size:13px;color:var(--muted);margin-left:6px}
+</style><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/sitefit.js"></script><meta name="description" content="Filter mobile robots by your site's door width, aisle width, lift car size, payload, ramp grade and stairs. Clearance is shown as a plain number, and a robot whose maker publishes no value is listed separately as cannot check."><title>Will it fit? — Robot Catalog</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/sitefit.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="Will it fit? — Robot Catalog"><meta property="og:description" content="Filter mobile robots by your site's door width, aisle width, lift car size, payload, ramp grade and stairs. Clearance is shown as a plain number, and a robot whose maker publishes no value is listed separately as cannot check."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/sitefit.html"><meta name="twitter:card" content="summary"></head>
+<body><script>nav("sitefit.html")</script>
+<main>
+<h1 data-i18n="sf_title"></h1>
+<p class="muted" data-i18n="sf_sub"></p>
+<div class="controls reqbar" id="f"></div>
+<div class="stats" id="stats" aria-live="polite"></div>
+<div class="panel" id="fitPanel"><h2 id="fitH"></h2><p class="small muted" id="fitSub"></p><div class="tablewrap"><table class="mega" id="fitT"></table></div></div>
+<div class="panel" id="canPanel"><h2 id="canH"></h2><p class="small muted" id="canSub"></p><div class="tablewrap"><table class="mega" id="canT"></table></div></div>
+<details class="panel" id="noPanel"><summary id="noH"></summary><p class="small muted" id="noSub"></p><div class="tablewrap"><table class="mega" id="noT"></table></div></details>
+<p class="small muted" data-i18n="sf_math_note"></p>
+<p class="small muted" data-i18n="sf_rules"></p>
+<p class="small muted" data-i18n="sf_share_note"></p>
+</main><div id="foot"></div>
+<script>
+// Will it fit? (issue #170) — filter the catalog by the site's fixed limits.
+// Every answer compares a limit the user types with a value the maker publishes. A check that the
+// maker's data cannot answer is "unknown": the robot goes to the "cannot check" group and is never
+// silently dropped, passed or failed. The arithmetic lives in assets/sitefit.js, which the unit test
+// scripts/test_sitefit.py runs too. No value is filled in, nothing is scored or ranked, and the list
+// is alphabetical.
+document.title=t("sf_title")+" — "+t("brand");
+const FIELDS=[["door","sf_door","mm"],["aisle","sf_aisle","mm"],["lift_w","sf_lift_w","mm"],["lift_d","sf_lift_d","mm"],["payload","sf_payload","kg"],["slope","sf_slope","%"]];
+const SHORT={door:"sf_door",aisle:"sf_aisle",lift_w:"sf_lift_w",lift_d:"sf_lift_d",payload:"sf_payload",slope:"sf_slope",stairs:"sf_stairs"};
+const P=new URLSearchParams(location.search);
+let C=sfRead(k=>P.get(k));
+let all=[];
+// Numbers are formatted here rather than with toLocaleString so the page reads the same in every
+// browser and engine: grouped thousands, fixed decimals, no reliance on Intl data.
+const fmtNum=(v,d)=>{if(v===null||v===undefined||v==="")return "—";const n=+v;if(!isFinite(n))return "—";
+ d=d===undefined?0:d;const p=Math.pow(10,d);let s=(Math.round(n*p)/p).toFixed(d);
+ if(d&&s.indexOf(".")>=0){while(s.length>1&&s.charAt(s.length-1)==="0")s=s.slice(0,-1);if(s.charAt(s.length-1)===".")s=s.slice(0,-1);}
+ const neg=s.charAt(0)==="-",body=neg?s.slice(1):s,parts=body.split(".");let g="",c=0;
+ for(let i=parts[0].length-1;i>=0;i--){g=parts[0].charAt(i)+g;c++;if(c%3===0&&i>0)g=","+g;}
+ return (neg?"-":"")+g+(parts.length>1?"."+parts[1]:"");};
+const badge=(cls,txt)=>`<span class="badge ${cls}">${esc(txt)}</span>`;
+function writeURL(){const q=sfParams(C);history.replaceState(null,"",location.pathname+(q?"?"+q:"")+location.hash);}
+function controls(){
+ const f=document.getElementById("f");
+ f.innerHTML=`<span class="small muted">${esc(t("sf_hint"))}</span>`+
+  FIELDS.map(([k,l,u])=>`<label class="small">${esc(t(l))} <input type="number" min="0" step="any" inputmode="decimal" data-c="${k}" value="${C[k]===null?"":C[k]}" aria-label="${esc(t(l))} (${u})" title="${esc(t(l))} (${u})"> ${u}</label>`).join("")+
+  `<label class="small">${esc(t("sf_stairs"))} <select data-c="stairs" aria-label="${esc(t("sf_stairs"))}"><option value="">${esc(t("sf_stairs_any"))}</option><option value="1"${C.stairs?" selected":""}>${esc(t("sf_stairs_yes"))}</option></select></label>`+
+  `<button class="btn" data-clear>${esc(t("sf_clear"))}</button><button class="btn" data-copy>${esc(t("sf_copy"))}</button>`;
+ f.querySelectorAll("[data-c]").forEach(el=>{const k=el.dataset.c;
+  const h=()=>{ if(k==="stairs"){C.stairs=el.value==="1";}
+   else{const v=el.value.trim();C[k]=(v===""||isNaN(+v))?null:+v;}
+   writeURL();render(); };
+  if(el.tagName==="SELECT")el.onchange=h;else el.oninput=h;});
+ f.querySelector("[data-clear]").onclick=()=>{C={door:null,aisle:null,lift_w:null,lift_d:null,payload:null,slope:null,stairs:false};
+  f.querySelectorAll("[data-c]").forEach(el=>{el.value="";});
+  writeURL();render();};
+ f.querySelector("[data-copy]").onclick=async ev=>{const b=ev.currentTarget;const old=t("sf_copy");
+  try{await navigator.clipboard.writeText(location.href);b.textContent=t("sf_copied");}
+  catch(e){b.textContent=t("sf_copy_fail");}
+  setTimeout(()=>{b.textContent=old;},1600);};
+}
+const dims=r=>`${fmtNum(r.width_mm,1)} × ${fmtNum(r.length_mm,1)} × ${fmtNum(r.height_mm,1)}`;
+const slopeCell=r=>r.max_slope_deg==null?"—":`${fmtNum(r.max_slope_deg,1)}° <span class="small muted">(${fmtNum(sfSlopePctFromDeg(r.max_slope_deg),1)}%)</span>`;
+const limitOf=k=>k==="lift_w"?C.lift_w:k==="lift_d"?C.lift_d:k==="stairs"?null:C[k];
+function mcell(ch){
+ if(!ch)return "<td></td>";
+ if(ch.key==="stairs"){
+  if(ch.state==="pass")return `<td>${badge("yes",t("stairs_yes"))}</td>`;
+  if(ch.state==="fail")return `<td>${badge("no",t("stairs_no"))}</td>`;
+  return `<td>${badge("unk",t("sf_unknown"))}</td>`;}
+ if(ch.state==="unknown")return `<td class="num">${badge("unk",t("sf_unknown"))}</td>`;
+ const v=Math.abs(ch.margin)<0.005?0:ch.margin;
+ const d=fmtNum(Math.abs(v),ch.unit==="%" ? 1 : 0);
+ let title;
+ if(ch.key==="slope")title=t("sf_deg_tt",{d:fmtNum(ch.published,2),p:fmtNum(sfSlopePctFromDeg(ch.published),1)});
+ else title=t("sf_pub_tt",{v:fmtNum(ch.published),u:ch.unit,l:fmtNum(limitOf(ch.key)),u:ch.unit});
+ if(ch.note==="min_door_width_mm")title+=" — "+t("sf_min_door_tt",{v:fmtNum(ch.published)});
+ return `<td class="num${ch.state==="fail"?" sffail":""}" title="${esc(title)}">${v>=0?"+":"−"}${d}</td>`;
+}
+function tableHead(keys,last){
+ const base=[[t("robot")],[t("col_maker")],[t("category")],[t("sf_wlh")],[`${t("payload")} (kg)`],[`${t("t_max_slope")} (°)`]];
+ const num=new Set([4,5]);
+ return `<thead><tr>${base.map((b,i)=>`<th${num.has(i)?' class="num"':""}>${esc(b[0])}</th>`).join("")}`+
+  keys.map(k=>`<th class="num">${esc(t("sf_m_"+k))}</th>`).join("")+
+  (last?`<th>${esc(t(last))}</th>`:"")+`</tr></thead>`;
+}
+function rowHTML(x,keys,group){
+ const r=x.r,f=x.f,by={};f.checks.forEach(c=>by[c.key]=c);
+ let last="";
+ if(group==="cannot")last=`<td><span class="sfchk">${f.unknown.map(k=>`<span class="tag plain">${esc(t(SHORT[k]))}</span>`).join("")}</span></td>`;
+ else if(group==="nofit")last=`<td><span class="sfchk">${f.fail.map(k=>`<span class="tag plain">${esc(t(SHORT[k]))}</span>`).join("")}</span></td>`;
+ return `<tr><td><a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(r.name)}</a></td><td class="small">${esc(r.manufacturer)}</td>`+
+  `<td><span class="tag" style="background:${(CAT_COLORS[r.category]||"#667085")}22;color:${CAT_COLORS[r.category]||"#667085"}">${esc(tv(r.category))}</span></td>`+
+  `<td class="num">${dims(r)}</td><td class="num">${fmtNum(r.payload_kg,1)}</td><td class="num">${slopeCell(r)}</td>`+
+  keys.map(k=>mcell(by[k])).join("")+last+`</tr>`;
+}
+function draw(id,rows,keys,group,last,empty){const el=document.getElementById(id);
+ el.innerHTML=tableHead(keys,last)+(rows.length?`<tbody>${rows.map(x=>rowHTML(x,keys,group)).join("")}</tbody>`:`<tbody><tr><td colspan="${6+keys.length+(last?1:0)}" class="muted">${esc(empty)}</td></tr></tbody>`);}
+function render(){
+ if(!all.length)return;
+ const active=sfActive(C),showAll=!active.length;
+ const rows=all.map(r=>({r:r,f:sfFit(r,C)})).sort((a,b)=>a.r.name.localeCompare(b.r.name)||a.r.id.localeCompare(b.r.id));
+ const fit=rows.filter(x=>x.f.state==="fit"),cannot=rows.filter(x=>x.f.state==="cannot"),nofit=rows.filter(x=>x.f.state==="nofit");
+ document.getElementById("stats").innerHTML=(showAll
+  ?[[all.length,t("sf_stat_total")]]
+  :[[fit.length,t("sf_stat_fit")],[cannot.length,t("sf_stat_cannot")],[nofit.length,t("sf_stat_nofit")],[all.length,t("sf_stat_total")]])
+  .map(([a,b])=>`<div class="stat"><b>${a}</b>${esc(b)}</div>`).join("");
+ const fitH=document.getElementById("fitH"),fitSub=document.getElementById("fitSub");
+ fitH.innerHTML=(showAll?esc(t("sf_all_h")):esc(t("sf_fits_h")))+`<span class="sfcount">${esc(t("sf_count",{n:fit.length,m:all.length}))}</span>`;
+ fitSub.textContent=showAll?t("sf_all_sub"):t("sf_fits_sub");
+ draw("fitT",showAll?rows:fit,showAll?[]:active,"fit","",t("sf_none_match"));
+ document.getElementById("canPanel").hidden=showAll;
+ document.getElementById("canH").innerHTML=esc(t("sf_cannot_h"))+`<span class="sfcount">${esc(t("sf_count",{n:cannot.length,m:all.length}))}</span>`;
+ document.getElementById("canSub").textContent=t("sf_cannot_sub");
+ draw("canT",cannot,active,"cannot","sf_col_missing",t("sf_group_none"));
+ document.getElementById("noPanel").hidden=showAll;
+ document.getElementById("noH").innerHTML=esc(t("sf_nofit_h"))+`<span class="sfcount">${esc(t("sf_count",{n:nofit.length,m:all.length}))}</span>`;
+ document.getElementById("noSub").textContent=t("sf_nofit_sub");
+ draw("noT",nofit,active,"nofit","sf_col_fails",t("sf_group_none"));
+}
+controls();writeURL();
+document.getElementById("fitSub").textContent=t("sf_loading");
+(async()=>{try{const d=await loadData();all=d.robots;document.getElementById("foot").innerHTML=footer(d.meta);render();}
+ catch(e){document.getElementById("fitPanel").innerHTML=`<p class="muted">${esc(t("sf_error"))}</p>`;}})();
+</script></body></html>
