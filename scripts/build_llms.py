@@ -377,6 +377,10 @@ def build_llms(data, specs):
     a("- [Will it fit?](%ssitefit.html): the catalog filtered by a site's door width, aisle width, "
       "lift car size, payload and ramp limits, with the clearance left as a plain number and robots "
       "whose maker publishes no value listed separately as cannot check." % BASE)
+    a("- [Pipeline](%spipeline.html): the robots the catalog records as announced, in prototype or on "
+      "pre-order, grouped by the release year the record states, with maker, category, the price "
+      "only where the maker states one, and the source. A record that states no year is grouped as "
+      "unspecified, never guessed." % BASE)
     a("- [Dashboard](%sdashboard.html): speed, payload, wheel diameter, IP rating and feature coverage "
       "across the catalog." % BASE)
     a("- [All specs](%sspecs.html): every spec field in the catalog, with the robots that publish it."
