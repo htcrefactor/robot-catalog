@@ -579,6 +579,80 @@ if os.path.isdir(mk_dir):
     if stale:
         err.append(f"maker/ holds {len(stale)} page(s) no maker has any more: {', '.join(stale[:5])}"
                    f" — run python3 scripts/build_makers.py")
+# Spec glossary (issue #179): data/glossary.json must give every key in data/spec_keys.json an EN and
+# a KO entry, and the two generated pages must equal a fresh build, sit in sitemap.xml and llms.txt,
+# carry the house head (GTM snippet, meta description, canonical) and be linked from the nav. The
+# record fields the page defines must be the same list robot.html links, so a label cannot point at
+# an anchor the page does not have.
+import build_glossary  # noqa: E402
+# The use-case block above defines these only when data/usecases.json loads, so read the files here
+# when it did not.
+gl_sitemap_text = globals().get("sitemap_text") or (open(sitemap_path, encoding="utf-8").read()
+                                                   if os.path.exists(sitemap_path) else "")
+gl_llms_path = os.path.join(root, "llms.txt")
+gl_llms_text = globals().get("llms_text") or (open(gl_llms_path, encoding="utf-8").read()
+                                             if os.path.exists(gl_llms_path) else "")
+gl_ok = True
+try:
+    gl_sk = json.load(open(os.path.join(root, "data", "spec_keys.json"), encoding="utf-8"))
+    gl_data = json.load(open(os.path.join(root, "data", "glossary.json"), encoding="utf-8"))
+except Exception as e:
+    err.append(f"data/glossary.json: missing or invalid ({e})")
+    gl_ok = False
+    gl_sk = gl_data = None
+if gl_ok:
+    try:
+        gl_strings, gl_value_ko = build_usecases.load_strings()
+    except Exception as e:
+        gl_strings = gl_value_ko = None
+        err.append(f"assets/i18n.js: could not read the glossary strings ({e})")
+    err += build_glossary.check(gl_sk, gl_data, gl_strings)
+    gl_ok = not any(e.startswith("data/glossary.json") or e.startswith("assets/i18n.js: en is missing gl_")
+                    for e in err)
+    gl_meta = {"updated": robots_json["meta"].get("updated")}
+    try:
+        gl_group_ko = build_glossary.group_labels(gl_strings or {"en": {}, "ko": {}})
+    except Exception as e:
+        gl_group_ko = {}
+        err.append(f"assets/specs-i18n.js: could not read the group names ({e})")
+    for lang in ("en", "ko"):
+        name = build_glossary.page_file(lang)
+        path = os.path.join(root, name)
+        if not os.path.exists(path):
+            err.append(f"{name} is missing: run python3 scripts/build_glossary.py")
+            continue
+        page = open(path, encoding="utf-8").read()
+        for needle, why in (("GTM-N5QZLXVX", "the GTM snippet"), ('<meta name="description"', "a meta description"),
+                            ('rel="canonical"', "a canonical link"), ("assets/glossary.js", "the search script"),
+                            ('nav("glossary.html")', "the shared nav"), ('<script src="assets/i18n.js">', "the string table")):
+            if needle not in page:
+                err.append(f"{name} has no {why}")
+        if gl_ok and gl_strings is not None:
+            try:
+                want = build_glossary.render_page(lang, gl_sk, gl_data, gl_meta, gl_strings, gl_value_ko, gl_group_ko)
+            except Exception as e:
+                err.append(f"{name} could not be rebuilt from data/glossary.json ({e})")
+            else:
+                if page != want:
+                    err.append(f"{name} does not match data/glossary.json and data/spec_keys.json: "
+                               f"run python3 scripts/build_glossary.py")
+        if name not in gl_sitemap_text:
+            err.append(f"sitemap.xml does not list {name}: run python3 scripts/build_sitemap.py")
+        if name not in gl_llms_text:
+            err.append(f"llms.txt does not list {name}: run python3 scripts/build_llms.py")
+    app_js = open(os.path.join(root, "assets", "app.js"), encoding="utf-8").read()
+    if '["glossary.html","nav_glossary"]' not in app_js:
+        err.append("assets/app.js: the nav does not link glossary.html with nav_glossary")
+    robot_page = open(os.path.join(root, "robot.html"), encoding="utf-8").read()
+    m = re.search(r"const GLF=new Set\(\[([^\]]*)\]\)", robot_page)
+    linked = re.findall(r'"([a-z0-9_]+)"', m.group(1)) if m else []
+    if not m:
+        err.append("robot.html: no GLF field list, so spec and field labels do not link to the glossary")
+    elif linked != [f for f, _, _ in build_glossary.FIELDS]:
+        err.append("robot.html: GLF and scripts/build_glossary.py FIELDS differ — the labels a robot page "
+                   "links and the entries the glossary defines must be the same list")
+    if 'href="${glHref(' not in robot_page:
+        err.append("robot.html: spec labels are not linked through glHref()")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

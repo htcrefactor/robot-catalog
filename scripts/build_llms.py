@@ -391,6 +391,10 @@ def build_llms(data, specs):
       "across the catalog." % BASE)
     a("- [All specs](%sspecs.html): every spec field in the catalog, with the robots that publish it."
       % BASE)
+    a("- [Spec glossary](%sglossary.html): what every spec field means — the definition, the unit it is "
+      "shown in, the usual measurement ambiguity and the maker-stated conditions kept in the record's "
+      "note — plus how the catalog records a value and the standards it cites. Every spec label on a "
+      "robot page links to its entry — Korean: %sglossary.ko.html" % (BASE, BASE))
     a("- [Data freshness](%sfreshness.html): when each record was last checked against a maker source, "
       "by age bucket per category, with the oldest records to re-check first — a work queue, not a ranking."
       % BASE)
