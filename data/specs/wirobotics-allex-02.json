@@ -1,0 +1,236 @@
+{
+ "id": "wirobotics-allex-02",
+ "checked": "2026-12-14",
+ "documents": [
+  {
+   "title": "VentureSquare: ALLEX-02 press release coverage (14 Dec 2026)",
+   "url": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "title": "ZDNet Korea (14 Dec 2026)",
+   "url": "https://zdnet.co.kr/view/?no=20261214101904"
+  },
+  {
+   "title": "Seoul Economic Daily (14 Dec 2026)",
+   "url": "https://en.sedaily.com/business/2026/12/14/wirobotics-unveils-wheeled-humanoid-robot"
+  }
+ ],
+ "specs": [
+  {
+   "group": "Identity",
+   "key": "manufacturer",
+   "label": "Manufacturer",
+   "value": "WIRobotics",
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "height_standing",
+   "label": "Height (upright)",
+   "value": 1800,
+   "unit": "mm",
+   "note": "approx. ('약 180cm')",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "weight",
+   "label": "Weight",
+   "value": 120,
+   "unit": "kg",
+   "note": "approx. ('약 120kg')",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "height_adjustment_range",
+   "label": "Working height range",
+   "value": "floor level to 2+ m",
+   "unit": "",
+   "note": "lower-body height adjustment; reach to objects above 2 m",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "degrees_of_freedom",
+   "label": "Degrees of freedom",
+   "value": 52,
+   "unit": "",
+   "note": "arms 7 x 2, hands 15 x 2, neck/waist/lower body 5, mobile base 3 (kinematic)",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "hand_dof",
+   "label": "Hand DoF",
+   "value": 15,
+   "unit": "",
+   "note": "per hand",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "drive_type",
+   "label": "Drive",
+   "value": "4WD / 4WS (each of four wheels driven and steered)",
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "wheel_count",
+   "label": "Wheel count",
+   "value": 4,
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "max_speed",
+   "label": "Top speed",
+   "value": 1.5,
+   "unit": "m/s",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "drive_options",
+   "label": "Motion modes",
+   "value": "forward/backward, lateral, in-place rotation (omnidirectional)",
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Terrain & Navigation Limits",
+   "key": "max_slope",
+   "label": "Maximum slope",
+   "value": 7,
+   "unit": "°",
+   "note": "press release; bogie suspension keeps wheel contact on uneven floors",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Terrain & Navigation Limits",
+   "key": "max_step_height",
+   "label": "Step",
+   "value": 20,
+   "unit": "mm",
+   "note": "press release",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Manipulation",
+   "key": "arm_payload",
+   "label": "Arm payload",
+   "value": 3,
+   "unit": "kg",
+   "note": "per press release; low-friction, low-inertia arm drive",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Manipulation",
+   "key": "hook_grip_load",
+   "label": "Hook-grip load",
+   "value": "30+",
+   "unit": "kg",
+   "note": "fingers bent into a hook",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Manipulation",
+   "key": "fingertip_force_max",
+   "label": "Fingertip force (max)",
+   "value": 40,
+   "unit": "N",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Manipulation",
+   "key": "hand_force_sensing_range",
+   "label": "Fingertip force sensing resolution",
+   "value": "~50",
+   "unit": "gf",
+   "note": "without separate tactile sensors",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "depth_camera_type",
+   "label": "Head cameras",
+   "value": "stereo-vision RGB-D camera + ToF depth camera",
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "lidar_count",
+   "label": "2D LiDAR count",
+   "value": 3,
+   "unit": "",
+   "note": "mobile base",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "imu",
+   "label": "IMU",
+   "value": "6-axis",
+   "unit": "",
+   "note": "mobile base",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "backdrivability",
+   "label": "Backdrivability",
+   "value": "whole-body backdrivable with proprioceptive force sensing",
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Safety & Compliance",
+   "key": "power_loss_behaviour",
+   "label": "Behaviour on power loss",
+   "value": "mechanical gravity compensation in neck, waist and lower body holds posture without power",
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_hot_swap",
+   "label": "Hot-swap battery",
+   "value": "planned for the production version",
+   "unit": "",
+   "note": "not on the CES prototype",
+   "source": "https://www.venturesquare.net/1136931/"
+  },
+  {
+   "group": "Commercial",
+   "key": "availability",
+   "label": "Availability",
+   "value": "Orders in Korea from 2027; US research upper-body platform first; production ALLEX-02 and bipedal ALLEX research platform in 2028",
+   "unit": "",
+   "note": "",
+   "source": "https://www.venturesquare.net/1136931/"
+  }
+ ]
+}

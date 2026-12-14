@@ -1,18 +1,18 @@
 {
  "meta": {
-  "generated": "2026-12-13",
-  "reference_date": "2026-12-13",
-  "total": 1005,
+  "generated": "2026-12-14",
+  "reference_date": "2026-12-14",
+  "total": 1006,
   "buckets": {
-   "lt30": 0,
+   "lt30": 1,
    "d30_90": 0,
    "gt90": 0,
    "never": 1005
   },
   "never_checked": 1005,
-  "dated": 0,
-  "oldest_verified": null,
-  "newest_verified": null,
+  "dated": 1,
+  "oldest_verified": "2026-12-14",
+  "newest_verified": "2026-12-14",
   "by_category": {
    "AGV": {
     "lt30": 0,
@@ -29,11 +29,11 @@
     "total": 97
    },
    "Humanoid": {
-    "lt30": 0,
+    "lt30": 1,
     "d30_90": 0,
     "gt90": 0,
     "never": 564,
-    "total": 564
+    "total": 565
    },
    "Indoor delivery": {
     "lt30": 0,
@@ -78,7 +78,7 @@
     "total": 32
    }
   },
-  "queue_length": 1005,
+  "queue_length": 1006,
   "dead_source": 0,
   "dead_after": 2,
   "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
@@ -9129,6 +9129,15 @@
    "last_verified": null,
    "age_days": null,
    "source": "https://www.zoomlion.com/content/details20_34088.html"
+  },
+  {
+   "id": "wirobotics-allex-02",
+   "name": "ALLEX-02",
+   "manufacturer": "WIRobotics",
+   "category": "Humanoid",
+   "last_verified": "2026-12-14",
+   "age_days": 0,
+   "source": "https://corp.wirobotics.com/en/product/allex"
   }
  ]
 }

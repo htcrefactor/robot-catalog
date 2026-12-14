@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1005) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1006) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-13. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-14. No scoring, no ranking.
 
 ## AMR (97)
 
@@ -1115,7 +1115,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (564)
+## Humanoid (565)
 
 ### 1X Technologies EVE
 
@@ -6260,6 +6260,16 @@
 - Summary: Full-size general-purpose humanoid on in-house BEAR actuators with force-controlled motion, aimed at research, service and industrial work.
 - Specs: Height 1,600 mm; Weight 36.5 kg; Payload 15 kg; Max speed 1.39 m/s (5.0 km/h); Degrees of freedom 42; Runtime 2 h; Battery 518.4 Wh; Status Commercial; On-board compute yes; Compute AMD Ryzen 7840 / Radeon 780M main computer; head Jetson Orin; dual units up to 314 TOPS combined; Sensors ZED 2i stereo camera (head), ZED X Mini stereo camera (body, optional), Tactical-grade 9-DoF IMU
 - Sources: https://www.westwoodrobotics.io/themis/, http://westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf, https://docs.westwoodrobotics.io/files/themis/THEMIS-User-Manual.pdf
+
+### WIRobotics ALLEX-02
+
+- id: `wirobotics-allex-02`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=wirobotics-allex-02
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/wirobotics-allex-02.md
+- Humanoid · Wheeled · Pre-order · South Korea · released 2026
+- Summary: Mobile humanoid platform: redesigned ALLEX upper body on a four-wheel-drive, four-wheel-steer omnidirectional base with adjustable lower-body height (floor to 2 m+); 52 DoF, gravity-compensated so it holds posture without power.
+- Specs: Height 1,800 mm; Weight 120 kg; Max speed 1.5 m/s (5.4 km/h); Wheels 4; Degrees of freedom 52; Released 2026; Status Pre-order; Sensors Stereo RGB-D camera (head), ToF depth camera (head), 3x 2D LiDAR (mobile base), 6-axis IMU
+- Sources: https://corp.wirobotics.com/en/product/allex, https://www.venturesquare.net/1136931/, https://zdnet.co.kr/view/?no=20261214101904, https://en.sedaily.com/business/2026/12/14/wirobotics-unveils-wheeled-humanoid-robot
 
 ### WorkFar Syntro
 
