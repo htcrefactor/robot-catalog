@@ -90,6 +90,18 @@ function pvBadge(r,fields){const fs=Array.isArray(fields)?fields:[fields];
  return ` <span class="pv ${p.l}" title="${esc(p.why)}">${t("pv_"+p.l)}</span>`;}
 function pvLegend(){return `<div class="pvlegend">${[["official","pv_official_s"],["derived","pv_derived_s"],["unconfirmed","pv_unconfirmed_s"]].map(([l,k])=>`<span><span class="pv ${l}">${t("pv_"+l)}</span> ${t(k)}</span>`).join("")}</div>`;}
 const makerVerified=r=>r.verification==="official";
+// ---- availability and where to buy (issue #178) ----
+// A record's `availability` block holds only what the maker's own page states: the ISO 3166-1
+// alpha-2 countries the robot is sold or supported in, how a buyer can order it, and the
+// distributors the maker publishes. Nothing is filled in here, and a record without the block
+// shows no availability panel and matches no country filter.
+const ORDER_MODES=["direct","distributor-only","quote-only","pre-order","research-program"];
+const orderKey=v=>"ord_"+String(v||"").replace(/-/g,"_");
+function countryName(code){try{return new Intl.DisplayNames([LANG==="ko"?"ko":"en"],{type:"region"}).of(String(code))||String(code)}catch(e){return String(code)}}
+function countryFlag(code){return String(code||"").toUpperCase().replace(/[A-Z]/g,c=>String.fromCodePoint(127397+c.charCodeAt(0)))}
+function availBlock(r){return (r&&r.availability)||null;}
+function soldIn(r){const a=availBlock(r);return (a&&a.sold_in)||[];}
+function availSource(r){const a=availBlock(r);return a?(a.source||(a.sources||[])[0]||""):"";}
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

@@ -78,7 +78,10 @@ en:{
  cpl_title:"Data completeness",cpl_sub_n:"The median robot publishes {m}% of its core fields, and {a} of {b} robots ({p}%) publish 60% or more.",cpl_bins:"Share of core fields published",cpl_note:"Core fields are the values the catalog keeps for every robot. A field that cannot apply — wheel size on a legged robot, degrees of freedom on a wheeled one — is left out of that robot's own total, so the shares can be compared across categories.",
  not_stated:"Not stated",robot:"Robot",category:"Category",slowest:"slowest",fastest:"fastest",
  table_title:"Mega table",table_sub:"Every robot and every field. Click a column to sort.",filter:"Filter…",csv:"Download CSV",
- col_maker:"Maker",col_country:"Country",col_loco:"Locomotion",col_status:"Status",col_year:"Year",col_sdkname:"SDK name",col_pricenote:"Price note",col_name_ko:"Korean name",col_kr:"Korean channels",
+ col_maker:"Maker",col_country:"Country",col_loco:"Locomotion",col_status:"Status",col_year:"Year",col_sdkname:"SDK name",col_pricenote:"Price note",col_name_ko:"Korean name",col_kr:"Korean channels",col_avail_sold:"Available in",col_ordering:"Ordering",
+ avail_title:"Availability and where to buy",avail_sold_in:"Sold in",avail_ordering:"Ordering",avail_distributors:"Distributors the maker lists",avail_support:"Support in",avail_source:"Maker source",avail_all:"Any country",avail_filter:"Available in",avail_filter_see:"Show every robot sold in {c}",
+ avail_note:"Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in, and a robot without the block means the maker states none of this.",
+ ord_direct:"Direct — the maker's own store",ord_distributor_only:"Distributors only",ord_quote_only:"Quote only",ord_pre_order:"Pre-order",ord_research_program:"Research Programme",
  price_history:"Price history",price_krw:"KRW",price_obs_n:"{n} observations",price_obs_1:"1 observation",price_no_obs:"No dated price yet.",
  price_legacy:"(recorded price, undated)",price_legacy_why:"The KRW figure and the chart only use dated observations. A price recorded before dated observation was added stays as stated, without a date, and is not converted.",
  price_same_date:"Also stated on {d}:",price_fx:"KRW at the ECB reference rate of {d}: US$1 = ₩{r}.",price_fx_missing:"KRW conversion unavailable (FX table not loaded).",
@@ -203,7 +206,10 @@ ko:{
  cpl_title:"데이터 완성도",cpl_sub_n:"핵심 항목 공개율의 중앙값은 {m}%이고, 60% 이상을 공개한 로봇은 {b}대 중 {a}대({p}%)입니다.",cpl_bins:"핵심 항목 공개 비율",cpl_note:"핵심 항목은 카탈로그가 모든 로봇에 대해 기록하는 값입니다. 적용될 수 없는 항목(다리 로봇의 바퀴 지름, 바퀴 로봇의 자유도)은 그 로봇의 분모에서 빠지므로 카테고리끼리 비율을 비교할 수 있습니다.",
  not_stated:"미공개",robot:"로봇",category:"카테고리",slowest:"가장 느림",fastest:"가장 빠름",
  table_title:"전체 표",table_sub:"모든 로봇의 모든 항목. 열을 누르면 정렬됩니다.",filter:"필터…",csv:"CSV 다운로드",
- col_maker:"제조사",col_country:"국가",col_loco:"이동 방식",col_status:"상태",col_year:"연도",col_sdkname:"SDK 이름",col_pricenote:"가격 비고",col_name_ko:"한국어 이름",col_kr:"국내 유통",
+ col_maker:"제조사",col_country:"국가",col_loco:"이동 방식",col_status:"상태",col_year:"연도",col_sdkname:"SDK 이름",col_pricenote:"가격 비고",col_name_ko:"한국어 이름",col_kr:"국내 유통",col_avail_sold:"판매 국가",col_ordering:"주문 방식",
+ avail_title:"판매 국가와 구매처",avail_sold_in:"판매 국가",avail_ordering:"주문 방식",avail_distributors:"제조사가 밝힌 유통사",avail_support:"지원 국가",avail_source:"제조사 출처",avail_all:"전체 국가",avail_filter:"판매 국가",avail_filter_see:"{c}에서 판매하는 로봇 전체 보기",
+ avail_note:"제조사 자체 페이지에 적힌 내용만 담았습니다. 제조사가 판매·지원 채널을 밝힌 국가, 주문 방식, 제조사가 밝힌 유통사입니다. 제조사가 밝히지 않은 국가는 채우지 않으며, 이 항목이 없는 로봇은 제조사가 관련 내용을 밝히지 않았다는 뜻입니다.",
+ ord_direct:"직판 — 제조사 자체 스토어",ord_distributor_only:"유통사 전용",ord_quote_only:"견적 문의",ord_pre_order:"사전 주문",ord_research_program:"연구 프로그램",
  price_history:"가격 이력",price_krw:"원화",price_obs_n:"{n}건 기록",price_obs_1:"1건 기록",price_no_obs:"아직 날짜가 있는 가격 기록이 없습니다.",
  price_legacy:"(기록된 가격, 날짜 없음)",price_legacy_why:"원화 표기와 차트는 날짜가 있는 관측 기록만 사용합니다. 날짜 있는 기록이 생기기 전에 입력된 가격은 날짜 없이 그대로 두고 환산하지 않습니다.",
  price_same_date:"{d}에 함께 공개된 가격:",price_fx:"원화는 ECB 기준환율 {d} 기준입니다: US$1 = {r}원.",price_fx_missing:"환율표를 불러오지 못해 원화 환산을 표시할 수 없습니다.",
@@ -263,7 +269,7 @@ const FIELD_LABEL={name:"f_name",manufacturer:"col_maker",country:"col_country",
  compute_detail:"compute",sensors:"sensors",summary:"f_summary",official_url:"f_official",sources:"sources",variants:"variants",misc_reason:"misc_why",
  original_category:"f_origcat",verification:"f_verification",last_verified:"f_last_verified",note:"f_note",data_source:"f_datasource",image_url:"f_image",image_source:"f_imagesrc",
  videos:"f_videos",seen_on:"f_seenon",id:"f_name",
- max_slope_deg:"t_max_slope",max_step_height_mm:"t_max_step",stairs:"t_stairs",stairs_max_riser_mm:"t_stairs_riser",min_turning_radius_mm:"t_turn",ground_clearance_mm:"t_clearance",min_door_width_mm:"t_door",terrain_source:"f_terrain_source"};
+ max_slope_deg:"t_max_slope",max_step_height_mm:"t_max_step",stairs:"t_stairs",stairs_max_riser_mm:"t_stairs_riser",min_turning_radius_mm:"t_turn",ground_clearance_mm:"t_clearance",min_door_width_mm:"t_door",terrain_source:"f_terrain_source",availability:"avail_title"};
 // Units shown next to a changed value in the change lists.
 const FIELD_UNIT={length_mm:"mm",width_mm:"mm",height_mm:"mm",wheel_diameter_mm:"mm",weight_kg:"kg",payload_kg:"kg",max_speed_mps:"m/s",min_speed_mps:"m/s",runtime_h:"h",battery_wh:"Wh",price_usd:"USD",
  max_slope_deg:"°",max_step_height_mm:"mm",stairs_max_riser_mm:"mm",min_turning_radius_mm:"mm",ground_clearance_mm:"mm",min_door_width_mm:"mm"};

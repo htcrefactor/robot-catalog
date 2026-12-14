@@ -29,6 +29,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): KR, US
+- Maker source: [rainbow-robotics.com](https://rainbow-robotics.com/en/company/contact-location/)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 151 values from 22 documents, checked against maker sources on 2026-11-04.
@@ -304,7 +311,8 @@ Maker page: 98 x 43 x 62 cm, 42 kg, 15 kg payload, walking 6 km/h and running 14
 - [rainbowrobotics.github.io](https://rainbowrobotics.github.io/RBQ/manual/product-descriptions/general-specification.html)
 - [hani.co.kr](https://www.hani.co.kr/arti/economy/marketing/1285758.html)
 - [rainbow-robotics.com](https://rainbow-robotics.com/)
+- [rainbow-robotics.com](https://rainbow-robotics.com/en/company/contact-location/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

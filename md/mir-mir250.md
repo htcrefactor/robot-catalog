@@ -29,6 +29,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): BR, CA, ES, FI, FR, GB, IE, IT, KR, LV, NL, RO, US
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 102 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -215,7 +223,8 @@ Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 25
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/robots/mir250/specifications)
 - [ai.motion.com](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

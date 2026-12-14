@@ -137,3 +137,54 @@ python3 scripts/test_makers.py       # app.js and build_makers.py slug agreement
 `scripts/validate.py` fails if a maker page does not match a fresh build, if `maker/` holds a page no
 maker has any more, if a `maker/` page is missing from `sitemap.xml` or `llms.txt`, if a slug is empty
 or shared by two makers, or if an `mk_*` key is missing in one language.
+
+## 8. Availability and where to buy (`availability`, issue #178)
+
+Buyers need to know where a robot can be bought and supported, which differs by country: many Chinese
+humanoids and AMRs are sold through a local distributor, or not at all, in Korea, the EU or the US. Each
+record may carry one `availability` object. **Every field is optional**, and a record without any of the
+values omits the object entirely — the catalog never fills one in.
+
+```json
+"availability": {
+  "sold_in": ["JP", "KR"],
+  "ordering": "distributor-only",
+  "distributors": [{"name": "Clobot", "country": "KR",
+                    "url": "https://spot.clobot.co.kr/",
+                    "source": "https://bostondynamics.com/partners/"}],
+  "support_regions": ["KR"],
+  "source": "https://bostondynamics.com/partners/"
+}
+```
+
+- **`sold_in`** — ISO 3166-1 alpha-2 codes, in capitals, sorted. A country goes in only when the maker's
+own page or document names it as a place a buyer can order from: the maker's headquarters, office or
+subsidiary there, an official online store that sells into it, or an authorized distributor or approved
+system integrator the maker lists. A contact form's country dropdown, a "we ship worldwide" line without
+countries, or a country the catalog infers from a phone prefix is **not** a source. `support_regions` is the
+same list for support or service when the maker states it separately from sales.
+- **`ordering`** — one of `direct` (the maker's own store takes the order), `distributor-only` (the
+maker names distributors as the sales channel), `quote-only` (the maker asks for a quote or sales contact
+and publishes neither a store nor a distributor list), `pre-order` or `research-program`. Filled only
+where the maker's own page states it; otherwise omitted.
+- **`distributors`** — the entries on the maker's own distributor, partner or reseller listing: `name`,
+`country` (ISO code), `url` (the distributor's page) and `source` (the maker page that lists it). A
+competitor, marketplace or search result is never a source for this.
+- **`source`** — the one maker URL that states `sold_in`, `ordering` and `support_regions`; when they come
+from more than one maker page, use `sources` (a list) instead. Either way every URL is also listed in the
+record's `sources`, and `distributors` entries carry their own `source`.
+- No ranking, no score and no recommendation: the fields say where a robot can be bought, nothing about
+whether it is worth buying. The count of records stays the same, and a record whose maker states nothing
+keeps no block at all.
+
+`python3 scripts/validate.py` fails on an unknown key, a country code that is not ISO 3166-1 alpha-2, an
+`ordering` value outside the five, a distributor entry without name/country/https url/source, a source URL
+that is not in the record's `sources`, an `https` URL that is not `https://`, a distributor country that
+`sold_in` does not list, or a block that states values without a source URL.
+
+**Where it shows.** `robot.html` prints the block as "Availability and where to buy" with one link per
+country to the mega table; `index.html` and `table.html` filter on it ("Available in"), the choice kept in
+the address as `?avail=<code>`, and the mega table shows it in the `Available in` and `Ordering` columns.
+The CSV holds `sold_in`, `ordering`, `distributors`, `support_regions` and `availability_source`;
+`md/<id>.md`, `llms-full.txt` and `llms.txt` carry it too. Every UI string is in `assets/i18n.js` in both
+languages (the `avail_*`, `ord_*` and `col_avail_*` keys).

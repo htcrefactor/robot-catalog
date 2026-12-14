@@ -32,6 +32,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): JP, KR
+- Distributor: Clobot (KR) https://spot.clobot.co.kr/
+- Maker source: [bostondynamics.com](https://bostondynamics.com/partners/)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 319 values from 4 documents, checked against maker sources on 2026-11-04.
@@ -464,7 +472,8 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 - [bostondynamics.com](https://bostondynamics.com/blog/expanding-our-reach-in-korea/) · [archived copy](https://web.archive.org/web/20261027074040/https://bostondynamics.com/blog/expanding-our-reach-in-korea/)
 - [spot.clobot.co.kr](https://spot.clobot.co.kr/)
 - [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf)
+- [bostondynamics.com](https://bostondynamics.com/partners/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

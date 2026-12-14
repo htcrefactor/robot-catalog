@@ -26,6 +26,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): BR, CA, ES, FI, FR, GB, IE, IT, KR, LV, NL, RO, US
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -39,6 +47,7 @@ Runtime 9 h 50 min with no payload (6 h 45 min at max payload); 'up to 10 h' hea
 - Official page: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/robots/mir1350)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/robots/mir1350/specifications)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -46,4 +55,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

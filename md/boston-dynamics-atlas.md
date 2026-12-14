@@ -23,6 +23,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): JP, KR
+- Distributor: Clobot (KR) https://spot.clobot.co.kr/
+- Maker source: [bostondynamics.com](https://bostondynamics.com/partners/)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 43 values from 6 documents, checked against maker sources on 2026-11-04.
@@ -164,7 +172,8 @@ Maker Atlas spec sheet (Rev 10/15/2026, bostondynamics.com/wp-content/uploads/20
 - [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf) · [archived copy](https://web.archive.org/web/20261112043736/https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf)
 - [bostondynamics.com](https://bostondynamics.com/news/introducing-electric-atlas/) · [archived copy](https://web.archive.org/web/20261107095356/https://bostondynamics.com/news/introducing-electric-atlas/)
 - [humanoidstore.co](https://humanoidstore.co/robots/bostondynamics-atlas)
+- [bostondynamics.com](https://bostondynamics.com/partners/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

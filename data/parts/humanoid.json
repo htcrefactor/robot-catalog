@@ -495,12 +495,28 @@
       "https://bostondynamics.com/atlas/",
       "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
       "https://bostondynamics.com/news/introducing-electric-atlas/",
-      "https://humanoidstore.co/robots/bostondynamics-atlas"
+      "https://humanoidstore.co/robots/bostondynamics-atlas",
+      "https://bostondynamics.com/partners/"
     ],
     "summary": "Boston Dynamics' electric Atlas: a 1.9 m, 56-DoF humanoid built for factory part sequencing, machine tending and order fulfilment, with autonomous battery swap.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): confirmed on bostondynamics.com/atlas and the Atlas spec sheet - 1.9 m, 90 kg, 56 DoF, 30 kg sustained / 50 kg instant lift, 4 h battery, IP67. HumanoidStore rows dropped.",
-    "note": "Maker Atlas spec sheet (Rev 10/15/2026, bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf): height 1.9 m, 90 kg, 56 DoF, weight capacity 50 kg instant / 30 kg sustained / 20 kg one-handed (payload_kg = the sustained figure), reach 2.3 m, battery life 4 h (2 h with heavy lifting), autonomous battery swap in 3 min with 1.5 h charge at 110 V (220 V optional), IP67, -20 to 40 C. Sensing is tactile fingers and palm plus a 360-degree camera view; a barcode scanner and RFID are listed as workflow integrations, not sensors, and fenceless guarding with human detection plus autonomous / VR-teleoperated / tablet control modes are stated. Status kept at Pilot: the maker sells into pilot plants and publishes a volume-production spec sheet, but no public price or order page exists. Price figure is the HumanoidStore listing."
+    "note": "Maker Atlas spec sheet (Rev 10/15/2026, bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf): height 1.9 m, 90 kg, 56 DoF, weight capacity 50 kg instant / 30 kg sustained / 20 kg one-handed (payload_kg = the sustained figure), reach 2.3 m, battery life 4 h (2 h with heavy lifting), autonomous battery swap in 3 min with 1.5 h charge at 110 V (220 V optional), IP67, -20 to 40 C. Sensing is tactile fingers and palm plus a 360-degree camera view; a barcode scanner and RFID are listed as workflow integrations, not sensors, and fenceless guarding with human detection plus autonomous / VR-teleoperated / tablet control modes are stated. Status kept at Pilot: the maker sells into pilot plants and publishes a volume-production spec sheet, but no public price or order page exists. Price figure is the HumanoidStore listing.",
+    "availability": {
+      "sold_in": [
+        "JP",
+        "KR"
+      ],
+      "distributors": [
+        {
+          "name": "Clobot",
+          "country": "KR",
+          "url": "https://spot.clobot.co.kr/",
+          "source": "https://bostondynamics.com/partners/"
+        }
+      ],
+      "source": "https://bostondynamics.com/partners/"
+    }
   },
   {
     "id": "apptronik-apollo-2",
@@ -3318,12 +3334,25 @@
     "sources": [
       "https://www.ivixrobotics.com/en/products/xman-f1/",
       "https://www.keenon.com/en/product/XMAN-F1",
-      "https://www.keenon.com/en/news/keenon-debuts-first-bipedal-humanoid-service-robot-at-waic-showcasing-role-specific-embodied-ai-solutions"
+      "https://www.keenon.com/en/news/keenon-debuts-first-bipedal-humanoid-service-robot-at-waic-showcasing-role-specific-embodied-ai-solutions",
+      "https://www.keenon.com/about"
     ],
     "summary": "KEENON's first bipedal service humanoid (1.75 m, 68 kg, 43 DoF), demonstrated at WAIC 2025 making drinks, popcorn and presentations.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): KEENON XMAN-F1 - 175 cm, 68 kg, 43 DoF (arms 7x2, legs 6x2, waist 3, head 2, hands 6x2), 275 TOPS and 3D LiDAR, per KEENON's datasheet.",
-    "note": "Maker product page: 175 cm, 68 kg, 43 DoF across the body (dual 7-DoF arms, dual 6-DoF hands, 6-DoF bipedal legs x2 and the rest in torso/head), 3D LiDAR for forward/rearward perception, 4 depth vision cameras, 4 HD wide-angle cameras, 275 TOPS with 64 GB VRAM, VR dual-arm teleoperation, VLA model. Premiered at WAIC 2025 on 26 Jul 2025. Payload, runtime, battery and price are not published."
+    "note": "Maker product page: 175 cm, 68 kg, 43 DoF across the body (dual 7-DoF arms, dual 6-DoF hands, 6-DoF bipedal legs x2 and the rest in torso/head), 3D LiDAR for forward/rearward perception, 4 depth vision cameras, 4 HD wide-angle cameras, 275 TOPS with 64 GB VRAM, VR dual-arm teleoperation, VLA model. Premiered at WAIC 2025 on 26 Jul 2025. Payload, runtime, battery and price are not published.",
+    "availability": {
+      "sold_in": [
+        "AE",
+        "CN",
+        "HK",
+        "JP",
+        "KR",
+        "NL",
+        "US"
+      ],
+      "source": "https://www.keenon.com/about"
+    }
   },
   {
     "id": "kondo-khr-3hv",
@@ -4227,13 +4256,23 @@
     "price_note": null,
     "official_url": "https://pal-robotics.com/robot/kangaroo/",
     "sources": [
-      "https://pal-robotics.com/robot/kangaroo/"
+      "https://pal-robotics.com/robot/kangaroo/",
+      "https://pal-robotics.com/contact/"
     ],
     "summary": "PAL's configurable biped for locomotion research: 1.6 m, 50-65 kg, 14-40 DoF depending on arm and leg configuration, with a 976 Wh pack and ROS 2 tooling.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): Kangaroo - 1.60 m, 50-65 kg depending on configuration, 14-40 DoF and 3-7 kg arm payload by arm configuration (lowest values taken: 14 DoF, 3 kg), 63 V 15 Ah (976 Wh). PAL publishes no single runtime, so that field was emptied. [replaced dof: 28 -> 14; payload_kg: 5 -> 3; battery_wh: None -> 976 | emptied (no maker value) weight_kg=55; runtime_h=3.0]",
     "note": "PAL's Kangaroo page (checked 2026-11-17): 1.60 m, 50-65 kg (recorded at 50 kg), total DoF 14-40 depending on platform configuration with 6 DoF per leg, 2 torso DoF and 4, 5 or 7 DoF arms; 3 kg payload with 7-DoF arms fully extended and 25 kg bimanual; 15 Ah 63 V battery (976 Wh), EtherCAT loop at 2 kHz, Ubuntu LTS with ROS 2. Speed and runtime are not published.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "availability": {
+      "sold_in": [
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "ordering": "quote-only",
+      "source": "https://pal-robotics.com/contact/"
+    }
   },
   {
     "id": "pal-reemc",
@@ -4274,13 +4313,23 @@
     "official_url": "https://pal-robotics.com/robot/reem-c/",
     "sources": [
       "https://pal-robotics.com/robot/reem-c/",
-      "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-REEMC.pdf"
+      "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-REEMC.pdf",
+      "https://pal-robotics.com/contact/"
     ],
     "summary": "PAL's research biped REEM-C: 1.65 m, 80 kg, 68 DoF, walking up to 2.5 km/h and 3 h of autonomy, fully ROS based with 19-DoF underactuated hands.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): REEM-C - 165 cm, 80 kg, 68 DoF with hands, 10 kg both arms / 1 kg per stretched arm, 2.5 km/h (0.69 m/s), 1225 Wh, 3 h walking / 6 h standby. [replaced payload_kg: 1 -> 10; battery_wh: None -> 1225]",
     "note": "PAL's REEM-C page and datasheet (checked 2026-11-17): 165 cm, 60 cm wide, 80 kg, 68 DoF (6 per leg, 7 per arm, 19-DoF hands driven by 3 actuators, 2 waist, 2 neck), hand payload 1 kg with the arm stretched, walking speed up to 2.5 km/h, 3 h walking or 6 h standby on a 48 V 1,225 Wh lithium-ion pack, Linux/Ubuntu/ROS.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "availability": {
+      "sold_in": [
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "ordering": "quote-only",
+      "source": "https://pal-robotics.com/contact/"
+    }
   },
   {
     "id": "pal-talos",
@@ -4321,13 +4370,23 @@
     "sources": [
       "https://pal-robotics.com/robot/talos/",
       "https://pal-robotics.com/wp-content/uploads/2025/09/TALOS-DataSheet-1.pdf",
-      "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf"
+      "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+      "https://pal-robotics.com/contact/"
     ],
     "summary": "PAL's torque-controlled industrial research humanoid: 1.75 m, 95 kg, 32 DoF, 6 kg per arm and 1.5 h of walking, with EtherCAT control at 2 kHz.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): TALOS - 175 cm, 95 kg, 32 DoF, 6 kg per stretched arm, 1080 Wh, 1.5 h walking / 3 h standby. PAL publishes no walking speed, so that field was emptied. [replaced battery_wh: None -> 1080] HumanoidStore price (US$1122500) removed: no maker list price confirmed.",
     "note": "PAL's TALOS page and datasheet (checked 2026-11-17): 175 cm, 95 kg, 32 DoF (6 per leg, 7 per arm, 1 per gripper, 2 waist, 2 neck), 6 kg arm payload fully extended, 1.5 h walking or 3 h standby on a 1,080 Wh lithium-ion pack, Ubuntu LTS, ROS and ros_control. The 3 km/h walking speed recorded here comes from PAL's 2016 launch post; the product page itself lists no speed.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "availability": {
+      "sold_in": [
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "ordering": "quote-only",
+      "source": "https://pal-robotics.com/contact/"
+    }
   },
   {
     "id": "pndbotics-adam",
@@ -4507,12 +4566,25 @@
     "sources": [
       "https://www.pudurobotics.com/en/products/d9",
       "https://cdn.pudutech.com/PUDU_D9_Product_Flyer_20250103_EN_0021e78f68.pdf",
-      "https://www.pudurobotics.com/about/news/6763cce40767a20044b4a69a"
+      "https://www.pudurobotics.com/about/news/6763cce40767a20044b4a69a",
+      "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
     ],
     "summary": "Pudu Robotics' first full-size bipedal humanoid, built by Pudu X-Lab with 42 DoF, PUDU DH11 dexterous hands and a 20 kg payload for service and manipulation work.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): PUDU D9 - 170 cm, 65 kg, 42 DoF (single leg 6, single arm 7, hands 11), 20 kg payload (10 kg single arm, test environment), 2 m/s, 15 Ah (0.72 kWh), 275 TOPS. [replaced weight_kg: 58 -> 65; battery_wh: None -> 720]",
-    "note": "Corrected against the maker's product page: official weight is 65 kg (HumanoidStore listed 58 kg). 42 total DOF (6 per leg, 7 per arm + 2 neck-related joints), 352 N.m max joint torque, 20 kg payload / 10 kg per arm in a test environment, 2 m/s, battery 15 Ah 0.72 kWh (=720 Wh) published as both, 275 TOPS compute, thigh 325 mm / calf 383 mm, arm 580 mm / hand 220 mm, PUDU DH11 hand with 12 tactile regions, 30 N palm-finger grip, 40 kg lifting load. Runtime (1.5 h in HumanoidStore) is NOT maker-published and was removed. Announced 2024-12-19; maker notes promotional features may not yet be available to customers."
+    "note": "Corrected against the maker's product page: official weight is 65 kg (HumanoidStore listed 58 kg). 42 total DOF (6 per leg, 7 per arm + 2 neck-related joints), 352 N.m max joint torque, 20 kg payload / 10 kg per arm in a test environment, 2 m/s, battery 15 Ah 0.72 kWh (=720 Wh) published as both, 275 TOPS compute, thigh 325 mm / calf 383 mm, arm 580 mm / hand 220 mm, PUDU DH11 hand with 12 tactile regions, 30 N palm-finger grip, 40 kg lifting load. Runtime (1.5 h in HumanoidStore) is NOT maker-published and was removed. Announced 2024-12-19; maker notes promotional features may not yet be available to customers.",
+    "availability": {
+      "sold_in": [
+        "CN",
+        "HK",
+        "JP",
+        "KR",
+        "NL",
+        "SG",
+        "US"
+      ],
+      "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    }
   },
   {
     "id": "rainbow-robotics-drc-hubo-plus",
@@ -4551,7 +4623,8 @@
       "https://doi.org/10.1109/tro.2017.2776287",
       "https://rainbow-robotics.com/%ec%9d%b4%eb%8d%b0%ec%9d%bc%eb%a6%ac-%eb%a0%88%ec%9d%b8%eb%b3%b4%ec%9a%b0%eb%a1%9c%eb%b3%b4%ed%8b%b1%ec%8a%a4-10%ec%96%b5-%ea%b7%9c%eb%aa%a8-%e7%be%8e-%ec%a3%bc%ec%9a%94-%eb%8c%80%ed%95%99/",
       "https://humanoidstore.co/robots/rainbow-robotics-drc-hubo-plus",
-      "https://rainbow-robotics.com/"
+      "https://rainbow-robotics.com/",
+      "https://rainbow-robotics.com/en/company/contact-location/"
     ],
     "summary": "KAIST and Rainbow Robotics' DARPA Robotics Challenge winner: a 1.7 m disaster-response humanoid that walks on two legs and kneels onto knee wheels to roll on flat ground.",
     "verification": "official",
@@ -4564,6 +4637,13 @@
         "url": "https://rainbow-robotics.com/"
       }
     ],
+    "availability": {
+      "sold_in": [
+        "KR",
+        "US"
+      ],
+      "source": "https://rainbow-robotics.com/en/company/contact-location/"
+    },
     "kr_note": "국내 판매·데모·기술 상담은 본사와 전문 파트너사를 통해 진행합니다.",
     "manufacturer_ko": "레인보우로보틱스"
   },
@@ -4603,7 +4683,8 @@
       "https://rainbow-robotics.com/en/products/rb-y1/",
       "https://rainbowrobotics.github.io/rby1-dev/hardware/overview.html",
       "https://humanoidstore.co/robots/rainbow-rby1",
-      "https://rainbow-robotics.com/"
+      "https://rainbow-robotics.com/",
+      "https://rainbow-robotics.com/en/company/contact-location/"
     ],
     "summary": "Rainbow Robotics' wheeled dual-arm humanoid research platform: 24 DOF all-in-one mobile manipulator with 7-DOF arms, 6-DOF leg/torso and a rolling base.",
     "verification": "official",
@@ -4616,6 +4697,13 @@
         "url": "https://rainbow-robotics.com/"
       }
     ],
+    "availability": {
+      "sold_in": [
+        "KR",
+        "US"
+      ],
+      "source": "https://rainbow-robotics.com/en/company/contact-location/"
+    },
     "kr_note": "국내 판매·데모·기술 상담은 본사와 전문 파트너사를 통해 진행합니다.",
     "manufacturer_ko": "레인보우로보틱스"
   },
@@ -8230,7 +8318,8 @@
     "price_note": null,
     "official_url": "https://www.pudurobotics.com/en/products/d7",
     "sources": [
-      "https://www.pudurobotics.com/en/products/d7"
+      "https://www.pudurobotics.com/en/products/d7",
+      "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
     ],
     "summary": "Semi-humanoid service robot on a 360° omni chassis with dual arms for retail, logistics and commercial service tasks.",
     "image_url": "https://cdn.pudutech.com/S1_banner_D7_h5_e4401e6302.webp",
@@ -8247,7 +8336,19 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.pudurobotics.com/en/products/d7",
     "compute_tops": 275,
-    "compute_soc": null
+    "compute_soc": null,
+    "availability": {
+      "sold_in": [
+        "CN",
+        "HK",
+        "JP",
+        "KR",
+        "NL",
+        "SG",
+        "US"
+      ],
+      "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    }
   },
   {
     "id": "jaka-kargo",
@@ -9640,7 +9741,8 @@
       "https://pal-robotics.com/datasheet/tiago-pro/",
       "https://github.com/pal-robotics/tiago_pro_robot",
       "https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro",
-      "https://github.com/pal-robotics/tiago_pro_simulation"
+      "https://github.com/pal-robotics/tiago_pro_simulation",
+      "https://pal-robotics.com/contact/"
     ],
     "summary": "Open-source ROS 2 dual-arm mobile manipulator with an omnidirectional base and expressive head for embodied-AI and HRI research and applied development.",
     "image_url": "https://pal-robotics.com/wp-content/uploads/2025/01/TIAGoPro_Sided1_Mobile-Manipulator_PAL-Robotics-921x1024.webp",
@@ -9681,7 +9783,16 @@
     "compute_memory_gb": 16,
     "compute_source": "https://pal-robotics.com/robot/tiago-pro/",
     "compute_tops": null,
-    "compute_soc": "Intel Core i5"
+    "compute_soc": "Intel Core i5",
+    "availability": {
+      "sold_in": [
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "ordering": "quote-only",
+      "source": "https://pal-robotics.com/contact/"
+    }
   },
   {
     "id": "deep-robotics-dr01",
@@ -11325,7 +11436,8 @@
       "https://pal-robotics.com/robot/ari/",
       "https://pal-robotics.com/wp-content/uploads/2025/02/ARI-Datasheet.pdf",
       "https://docs.pal-robotics.com/25.01/hardware/ari/hardware-overview.html",
-      "https://pal-robotics.com/wp-content/uploads/2024/05/Brochure-ARI.pdf"
+      "https://pal-robotics.com/wp-content/uploads/2024/05/Brochure-ARI.pdf",
+      "https://pal-robotics.com/contact/"
     ],
     "summary": "ROS-based wheeled social humanoid with touchscreen, expressive LCD eyes and arms for human-robot interaction research and front-desk service.",
     "image_url": "https://pal-robotics.com/wp-content/uploads/2024/04/ARI-Robot.webp",
@@ -11350,7 +11462,16 @@
     "compute_memory_gb": 32,
     "compute_source": "https://pal-robotics.com/wp-content/uploads/2025/02/ARI-Datasheet.pdf",
     "compute_tops": null,
-    "compute_soc": "Intel Core i5/i7/i9"
+    "compute_soc": "Intel Core i5/i7/i9",
+    "availability": {
+      "sold_in": [
+        "ES",
+        "FR",
+        "IT"
+      ],
+      "ordering": "quote-only",
+      "source": "https://pal-robotics.com/contact/"
+    }
   },
   {
     "id": "keenon-xman-r1",
@@ -11387,7 +11508,8 @@
     "sources": [
       "https://www.keenon.com/en/product/XMAN-R1",
       "https://www.keenon.com/en/news/k",
-      "https://www.keenon.com/en/news/keenon-robotics-partners-with-shangri-la-group-to-create-the-worlds-first-smart-hotel-powered-by-universal-specialized-robots"
+      "https://www.keenon.com/en/news/keenon-robotics-partners-with-shangri-la-group-to-create-the-worlds-first-smart-hotel-powered-by-universal-specialized-robots",
+      "https://www.keenon.com/about"
     ],
     "summary": "Wheeled humanoid service robot that greets guests and coordinates with KEENON delivery and cleaning robots; deployed at Shangri-La Hotel Shanghai.",
     "image_url": null,
@@ -11404,7 +11526,19 @@
       "https://humanoid.guide/product/keenon-xman-r1/"
     ],
     "verification": "official",
-    "note": "Official press release + product page + official YouTube. KEENON publishes no hardware spec table; height/weight/DoF (172–174 cm, 110 kg, 36 DoF) seen only via distributors/aggregators — left null. Wheeled-base humanoid. status: 'Commercial' based on official Oct 2025 hotel deployment announcement"
+    "note": "Official press release + product page + official YouTube. KEENON publishes no hardware spec table; height/weight/DoF (172–174 cm, 110 kg, 36 DoF) seen only via distributors/aggregators — left null. Wheeled-base humanoid. status: 'Commercial' based on official Oct 2025 hotel deployment announcement",
+    "availability": {
+      "sold_in": [
+        "AE",
+        "CN",
+        "HK",
+        "JP",
+        "KR",
+        "NL",
+        "US"
+      ],
+      "source": "https://www.keenon.com/about"
+    }
   },
   {
     "id": "addverb-elixis-w",
@@ -11443,7 +11577,8 @@
     "official_url": "https://addverb.ai/humanoid-robot-elixis",
     "sources": [
       "https://addverb.ai/humanoid-robot-elixis",
-      "https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb"
+      "https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb",
+      "https://addverb.com/contact-us/"
     ],
     "summary": "Made-in-India wheeled dual-arm humanoid for warehouse and factory tasks, entering supervised proof-of-concept deployments.",
     "image_url": null,
@@ -11455,7 +11590,18 @@
       "https://humanoid.guide/product/elixis-w/"
     ],
     "verification": "official",
-    "note": "Addverb page's W tab is JS-rendered; only the shared text 'Elixis-W: 10 kg payload, 1.5 m/s, ~2 h battery' was readable. Spec table read (1750 mm, 41 DoF, 75 kg) belongs to biped Elixis, not W. Aggregators report W tab as 1800 mm/210 kg/33 DoF — not verified, left null. Launched Feb 2026 (LogiMAT India), limited PoC deployments."
+    "note": "Addverb page's W tab is JS-rendered; only the shared text 'Elixis-W: 10 kg payload, 1.5 m/s, ~2 h battery' was readable. Spec table read (1750 mm, 41 DoF, 75 kg) belongs to biped Elixis, not W. Aggregators report W tab as 1800 mm/210 kg/33 DoF — not verified, left null. Launched Feb 2026 (LogiMAT India), limited PoC deployments.",
+    "availability": {
+      "sold_in": [
+        "AE",
+        "AU",
+        "IN",
+        "NL",
+        "SG",
+        "US"
+      ],
+      "source": "https://addverb.com/contact-us/"
+    }
   },
   {
     "id": "agibot-raise-a1",
@@ -12208,7 +12354,8 @@
     "official_url": "https://web.archive.org/web/20131231152856/http://www.bostondynamics.com/robot_petman.html",
     "sources": [
       "https://web.archive.org/web/20131231152856/http://www.bostondynamics.com/robot_petman.html",
-      "https://bostondynamics.com/blog/ask-a-roboticist-qa-with-josh-a-mechanical-engineer-at-boston-dynamics/"
+      "https://bostondynamics.com/blog/ask-a-roboticist-qa-with-josh-a-mechanical-engineer-at-boston-dynamics/",
+      "https://bostondynamics.com/partners/"
     ],
     "summary": "Anthropomorphic robot that walked, bent and did calisthenics while simulating sweat and body temperature to test chemical protective clothing.",
     "image_url": null,
@@ -12218,7 +12365,22 @@
       "https://humanoidversus.com/robots/boston-dynamics-petman"
     ],
     "verification": "official",
-    "note": "Confirmed via archived official Boston Dynamics PETMAN page and BD history/blog; hydraulic, tethered test mannequin for US Army chemical-suit testing; precursor to Atlas. No official spec table. status: 'Discontinued' inferred: program completed, robot no longer offered"
+    "note": "Confirmed via archived official Boston Dynamics PETMAN page and BD history/blog; hydraulic, tethered test mannequin for US Army chemical-suit testing; precursor to Atlas. No official spec table. status: 'Discontinued' inferred: program completed, robot no longer offered",
+    "availability": {
+      "sold_in": [
+        "JP",
+        "KR"
+      ],
+      "distributors": [
+        {
+          "name": "Clobot",
+          "country": "KR",
+          "url": "https://spot.clobot.co.kr/",
+          "source": "https://bostondynamics.com/partners/"
+        }
+      ],
+      "source": "https://bostondynamics.com/partners/"
+    }
   },
   {
     "id": "cadi-ayyad-shama",
@@ -16181,7 +16343,8 @@
     "sources": [
       "https://addverb.ai/humanoid-robot-elixis",
       "https://addverb.ai/elixis",
-      "https://addverb.ai/blog/how-physical-ai-works-robot-stack"
+      "https://addverb.ai/blog/how-physical-ai-works-robot-stack",
+      "https://addverb.com/contact-us/"
     ],
     "summary": "General-purpose biped humanoid with dexterous five-finger hands for industrial assistance in logistics, warehousing, healthcare and retail.",
     "image_url": null,
@@ -16192,7 +16355,18 @@
       "https://humanoid.guide/product/elixis/"
     ],
     "verification": "official",
-    "note": "Biped variant; wheeled sibling is Elixis-W (10 kg, 1.5 m/s). Payload 5 kg per hand. Runtime 60-90 min (1 h lower bound)."
+    "note": "Biped variant; wheeled sibling is Elixis-W (10 kg, 1.5 m/s). Payload 5 kg per hand. Runtime 60-90 min (1 h lower bound).",
+    "availability": {
+      "sold_in": [
+        "AE",
+        "AU",
+        "IN",
+        "NL",
+        "SG",
+        "US"
+      ],
+      "source": "https://addverb.com/contact-us/"
+    }
   },
   {
     "id": "aeirobot-aimy",
@@ -20170,7 +20344,8 @@
     "price_note": null,
     "official_url": "https://www.keenon.com/en/product/XMAN-L1",
     "sources": [
-      "https://www.keenon.com/en/product/XMAN-L1"
+      "https://www.keenon.com/en/product/XMAN-L1",
+      "https://www.keenon.com/about"
     ],
     "summary": "KEENON's XMAN-L1 humanoid, listed in the maker's humanoid line-up beside XMAN-R1 and XMAN-F1.",
     "image_url": null,
@@ -20180,7 +20355,19 @@
       "https://embodied.guide/robots/keenon-xman-l1/"
     ],
     "verification": "official",
-    "note": "XMAN-L1 is listed in the maker's humanoid line-up (XMAN-R1, XMAN-F1, XMAN-L1), but its product page at keenon.com/en/product/XMAN-L1 serves only the contact form and publishes no specification content (checked 2026-11-17). No maker figures are available, so every spec field stays empty."
+    "note": "XMAN-L1 is listed in the maker's humanoid line-up (XMAN-R1, XMAN-F1, XMAN-L1), but its product page at keenon.com/en/product/XMAN-L1 serves only the contact form and publishes no specification content (checked 2026-11-17). No maker figures are available, so every spec field stays empty.",
+    "availability": {
+      "sold_in": [
+        "AE",
+        "CN",
+        "HK",
+        "JP",
+        "KR",
+        "NL",
+        "US"
+      ],
+      "source": "https://www.keenon.com/about"
+    }
   },
   {
     "id": "kinetix-ai-kaibot",
@@ -21578,7 +21765,8 @@
     "sources": [
       "https://rainbow-robotics.com/en/products/rb-y2",
       "https://rainbow-robotics.com/en/products/lineup",
-      "https://rainbow-robotics.com/"
+      "https://rainbow-robotics.com/",
+      "https://rainbow-robotics.com/en/company/contact-location/"
     ],
     "summary": "Next-generation mobile dual-arm robot platform from Rainbow Robotics, extending the RB-Y series from research to field operation.",
     "image_url": null,
@@ -21597,7 +21785,14 @@
         "kind": "direct",
         "url": "https://rainbow-robotics.com/"
       }
-    ]
+    ],
+    "availability": {
+      "sold_in": [
+        "KR",
+        "US"
+      ],
+      "source": "https://rainbow-robotics.com/en/company/contact-location/"
+    }
   },
   {
     "id": "realman-dual-arm-lift",
@@ -26115,7 +26310,8 @@
     "sources": [
       "https://www.darpa.mil/news/2013/atlas-robot-unveiled",
       "https://www.darpa.mil/about/innovation-timeline/atlas-robot-debut",
-      "https://bostondynamics.com/news/introducing-electric-atlas/"
+      "https://bostondynamics.com/news/introducing-electric-atlas/",
+      "https://bostondynamics.com/partners/"
     ],
     "summary": "The original hydraulic Atlas that Boston Dynamics built for DARPA's Robotics Challenge in 2013, retired in April 2024 when the electric Atlas replaced it.",
     "image_url": null,
@@ -26125,7 +26321,22 @@
       "https://humanoid.guide/product/atlas-2013/"
     ],
     "verification": "official",
-    "note": "Built by Boston Dynamics for DARPA and unveiled 11 Jul 2013; the figures come from the commissioning agency's release (darpa.mil/news/2013/atlas-robot-unveiled): 6 ft 2 in (1.88 m), 330 lb (150 kg), 28 hydraulically actuated joints, a Carnegie Robotics sensor head with LIDAR and stereo sensors, an on-board real-time control computer, a hydraulic pump with thermal management, and two hand sets (iRobot, Sandia). It ran tethered to off-board power and computing in the 2013 DRC Trials; DARPA's own timeline records the mid-2015 rebuild to on-board power. Boston Dynamics has no current product page for this generation. Marked Discontinued because Boston Dynamics announced the retirement of the hydraulic Atlas on 17 Apr 2024 with the 'Introducing Electric Atlas' post. Runtime, speed and payload are not published by the maker and stay empty."
+    "note": "Built by Boston Dynamics for DARPA and unveiled 11 Jul 2013; the figures come from the commissioning agency's release (darpa.mil/news/2013/atlas-robot-unveiled): 6 ft 2 in (1.88 m), 330 lb (150 kg), 28 hydraulically actuated joints, a Carnegie Robotics sensor head with LIDAR and stereo sensors, an on-board real-time control computer, a hydraulic pump with thermal management, and two hand sets (iRobot, Sandia). It ran tethered to off-board power and computing in the 2013 DRC Trials; DARPA's own timeline records the mid-2015 rebuild to on-board power. Boston Dynamics has no current product page for this generation. Marked Discontinued because Boston Dynamics announced the retirement of the hydraulic Atlas on 17 Apr 2024 with the 'Introducing Electric Atlas' post. Runtime, speed and payload are not published by the maker and stay empty.",
+    "availability": {
+      "sold_in": [
+        "JP",
+        "KR"
+      ],
+      "distributors": [
+        {
+          "name": "Clobot",
+          "country": "KR",
+          "url": "https://spot.clobot.co.kr/",
+          "source": "https://bostondynamics.com/partners/"
+        }
+      ],
+      "source": "https://bostondynamics.com/partners/"
+    }
   },
   {
     "id": "moon-dynamics-l1",
@@ -27008,7 +27219,8 @@
     "official_url": "https://bostondynamics.com/blog/atlas-on-a-roll/",
     "sources": [
       "https://bostondynamics.com/blog/atlas-on-a-roll/",
-      "https://www.youtube.com/watch?v=NL65Awuv8gU"
+      "https://www.youtube.com/watch?v=NL65Awuv8gU",
+      "https://bostondynamics.com/partners/"
     ],
     "summary": "A one-off experiment in which Boston Dynamics swapped the electric Atlas' feet for scooter wheels to stress-test its actuators and whole-body RL control.",
     "image_url": null,
@@ -27018,7 +27230,22 @@
       "https://humanoid.guide/product/atlas-on-wheels/"
     ],
     "verification": "official",
-    "note": "Maker blog post 'Atlas On a Roll' by Atlas controls engineer Xiaoyu (Andy) Wu, published with a video on 9 Nov 2026: the feet of an electric Atlas were replaced by off-the-shelf scooter rims on the existing ankle actuators, with a single custom adapter as the only new part, and driven by a whole-body reinforcement-learning policy trained in simulation. Boston Dynamics states plainly that 'a wheeled Atlas isn't a product. It's a research testbed', announces no price or date, and says the insights are being fed back into the standard legged Atlas. Because the wheels sit on the legs in place of feet, locomotion recorded as Wheel-legged (the seed value was Wheeled). Maker publishes no height, weight, speed or payload for this configuration, so all spec fields stay empty."
+    "note": "Maker blog post 'Atlas On a Roll' by Atlas controls engineer Xiaoyu (Andy) Wu, published with a video on 9 Nov 2026: the feet of an electric Atlas were replaced by off-the-shelf scooter rims on the existing ankle actuators, with a single custom adapter as the only new part, and driven by a whole-body reinforcement-learning policy trained in simulation. Boston Dynamics states plainly that 'a wheeled Atlas isn't a product. It's a research testbed', announces no price or date, and says the insights are being fed back into the standard legged Atlas. Because the wheels sit on the legs in place of feet, locomotion recorded as Wheel-legged (the seed value was Wheeled). Maker publishes no height, weight, speed or payload for this configuration, so all spec fields stay empty.",
+    "availability": {
+      "sold_in": [
+        "JP",
+        "KR"
+      ],
+      "distributors": [
+        {
+          "name": "Clobot",
+          "country": "KR",
+          "url": "https://spot.clobot.co.kr/",
+          "source": "https://bostondynamics.com/partners/"
+        }
+      ],
+      "source": "https://bostondynamics.com/partners/"
+    }
   },
   {
     "id": "pollen-microduck",

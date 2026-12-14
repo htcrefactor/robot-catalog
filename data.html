@@ -46,6 +46,7 @@
 <div class="panel">
 <h2 data-i18n="data_fields_h"></h2><p class="small muted" data-i18n="data_fields_sub"></p>
 <div class="tablewrap"><table class="mega fields" id="fields"></table></div>
+<p class="small muted" data-i18n="data_avail_note"></p>
 <p class="small muted" data-i18n="use_notes"></p>
 </div>
 
@@ -146,8 +147,11 @@ fetch("https://api.github.com/repos/htcrefactor/robot-catalog/releases?per_page=
  })
  .catch(()=>{relBody.innerHTML=`<tr><td colspan="5" class="muted">${t("data_snap_fail")} <a href="${RELS}" target="_blank" rel="noopener">${t("data_snap_all")} ↗</a></td></tr>`;});
 
-// Fields and units, with how many robots publish each one.
-const present=f=>robots.filter(r=>{const v=r[f.k];return Array.isArray(v)?v.length>0:!(v===null||v===undefined||v==="")}).length;
+// Fields and units, with how many robots publish each one. The availability columns (issue #178) live
+// inside each record's `availability` object, so they are read from there.
+const AVKEYS={sold_in:1,ordering:1,distributors:1,support_regions:1,availability_source:1};
+const availVal=(r,k)=>{const a=r.availability||{};return k==="sold_in"?a.sold_in:k==="ordering"?a.ordering:k==="distributors"?a.distributors:k==="support_regions"?a.support_regions:(a.source||a.sources)};
+const present=f=>robots.filter(r=>{const v=AVKEYS[f.k]?availVal(r,f.k):r[f.k];return Array.isArray(v)?v.length>0:!(v===null||v===undefined||v==="")}).length;
 const body=Object.entries(DATA_GROUPS).map(([g,gg])=>`<tr class="grp"><th colspan="5">${esc(gg[LANG]||gg.en)}</th></tr>`+
  DATA_FIELDS.filter(f=>f.g===g).map(f=>`<tr><td><code>${f.k}</code></td><td class="small">${t("type_"+f.t)}</td><td class="small">${f.u||"—"}</td><td>${esc(f[LANG]||f.en)}</td><td class="num small">${t("pub_of",{n:present(f),t:robots.length})}</td></tr>`).join("")).join("");
 document.getElementById("fields").innerHTML=`<thead><tr><th>${t("col_field")}</th><th>${t("col_type")}</th><th>${t("col_unit")}</th><th>${t("col_meaning")}</th><th>${t("col_pub")}</th></tr></thead><tbody>${body}</tbody>`;
