@@ -243,7 +243,8 @@ runs it on every PR.
 
 A generated page comes out right by construction: `build_makers.py`, `build_usecases.py` and
 `build_glossary.py` write the head, the alternates and the twin file name themselves. When you add a
-page by hand, copy the head from `pipeline.html` and add the alternates for its `.ko.html` twin.
+page by hand, copy the head from `glossary.html` (a page that has a twin) or `pipeline.html`, and add
+the three alternates for its `.ko.html` twin.
 
 **Naming a control.** No control on the site has a visible `<label>`: each one takes its name from the
 string table and `applyI18n()` in `assets/app.js` writes it into `aria-label`.
