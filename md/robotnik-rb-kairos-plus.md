@@ -3,6 +3,7 @@
 > Indoor omnidirectional mobile manipulator integrating a Universal Robots e-Series arm on a 250 kg-payload mecanum platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotnik-rb-kairos-plus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotnik-rb-kairos-plus.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Robotnik (Spain)

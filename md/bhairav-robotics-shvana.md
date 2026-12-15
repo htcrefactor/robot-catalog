@@ -3,6 +3,7 @@
 > Indian armed quadruped UGV for defence, border patrol and hazardous industrial inspection, carrying 10 kg of payload over LTE and RF links.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bhairav-robotics-shvana
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bhairav-robotics-shvana.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Bhairav Robotics (India)

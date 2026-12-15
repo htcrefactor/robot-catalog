@@ -3,6 +3,7 @@
 > Medium industrial quadruped (38 kg, IP67) with 20 kg payload, 4.95 m/s top speed and LiDAR navigation for security inspection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galileo-e1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galileo-e1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Galileo (Tianjin) (China)

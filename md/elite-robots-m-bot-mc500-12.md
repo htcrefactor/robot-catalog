@@ -3,6 +3,7 @@
 > Omnidirectional Mecanum mobile manipulator pairing a 300 kg-payload platform with a 12 kg cobot arm and 2.5D vision (±0.2 mm).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=elite-robots-m-bot-mc500-12
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/elite-robots-m-bot-mc500-12.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Elite Robots (China)

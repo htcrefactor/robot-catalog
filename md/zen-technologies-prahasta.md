@@ -3,6 +3,7 @@
 > Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zen-technologies-prahasta
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zen-technologies-prahasta.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Zen Technologies (India)

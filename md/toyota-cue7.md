@@ -1,6 +1,7 @@
 # Toyota CUE7
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=toyota-cue7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/toyota-cue7.json
 - Category: Humanoid
 - Manufacturer: Toyota (Japan)
 - Verification: not recorded

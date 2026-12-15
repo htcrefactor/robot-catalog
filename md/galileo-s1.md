@@ -3,6 +3,7 @@
 > Large industrial quadruped (60 kg, IP67) with 40 kg payload, 6 m/s top speed and up to 7.5 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galileo-s1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galileo-s1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Galileo (Tianjin) (China)

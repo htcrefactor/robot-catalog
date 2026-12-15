@@ -3,6 +3,7 @@
 > Telescopic-lift warehouse robot that autonomously picks and stores totes and cartons on racks up to 10-12 m high, carrying up to 9 cases per trip.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hai-robotics-haipick-a42t
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hai-robotics-haipick-a42t.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Hai Robotics (China)

@@ -3,6 +3,7 @@
 > WIRobotics' compliant general-purpose humanoid upper body with force-sensitive 15-DoF hands, currently without legs or a mobile base.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=wirobotics-allex
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/wirobotics-allex.json
 - Category: Misc
 - Manufacturer: WIRobotics (South Korea)
 - Verification: official — checked against a maker source

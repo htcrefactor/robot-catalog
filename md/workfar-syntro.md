@@ -3,6 +3,7 @@
 > US-made wheeled humanoid with dexterous hands for industrial tasks, offered with telepresence and AI packages; ships with SDK.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=workfar-syntro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/workfar-syntro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: WorkFar (United States)

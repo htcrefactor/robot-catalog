@@ -3,6 +3,7 @@
 > University of Tokyo spin-off Highlanders' industrial quadruped, driven by a world-model walking AI and rated for 60 kg payloads.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=highlanders-hlq-edge
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/highlanders-hlq-edge.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Highlanders (Japan)

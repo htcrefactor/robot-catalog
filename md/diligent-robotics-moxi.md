@@ -3,6 +3,7 @@
 > Hospital mobile manipulator that autonomously delivers medications, lab samples and supplies, using elevators and secure doors.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=diligent-robotics-moxi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/diligent-robotics-moxi.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Diligent Robotics (United States)

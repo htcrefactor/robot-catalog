@@ -3,6 +3,7 @@
 > AIST humanoid prototype built for heavy labor such as autonomously installing gypsum boards at construction sites.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aist-hrp-5p
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aist-hrp-5p.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AIST (Japan)

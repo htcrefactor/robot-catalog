@@ -1,6 +1,7 @@
 # Yuejia Lingdong YJ30 W
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yuejia-yj30-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yuejia-yj30-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Yuejia Lingdong (China)

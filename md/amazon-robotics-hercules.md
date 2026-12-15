@@ -3,6 +3,7 @@
 > Amazon's low-profile drive unit that slides under inventory pods, lifts up to 1,250 lb and brings them to pickers in its fulfillment centers.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=amazon-robotics-hercules
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/amazon-robotics-hercules.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Amazon Robotics (United States)

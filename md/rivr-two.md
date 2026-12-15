@@ -3,6 +3,7 @@
 > Second-generation wheeled-legged robot that delivers parcels and food autonomously to the doorstep, climbing curbs and steps.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rivr-two
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rivr-two.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: RIVR Technologies (Switzerland)

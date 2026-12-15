@@ -3,6 +3,7 @@
 > Customisable ROS-based AMR base for logistics and research carrying 70 kg at up to 1 m/s with up to 10 h autonomy.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-tiago-base
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-tiago-base.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: PAL Robotics (Spain)

@@ -3,6 +3,7 @@
 > Hiwonder's 17-DoF ESP32 biped kit for learning embedded programming and first AI vision/voice projects.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hiwonder-tonybot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hiwonder-tonybot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Hiwonder (China)

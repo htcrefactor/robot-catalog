@@ -3,6 +3,7 @@
 > 4-metre hydraulic-electric hybrid 'super humanoid' for heavy lifting in nuclear, deep-sea, rescue and heavy-manufacturing work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neodradynamics-neo1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neodradynamics-neo1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: NeodraDynamics (China)

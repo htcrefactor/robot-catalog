@@ -3,6 +3,7 @@
 > Donut Robotics' Japanese-brand bipedal humanoid running the company's own VLM/VLA AI with patented 'Silent Gesture Control', aimed first at construction sites and factories.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=donut-robotics-cinnamon-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/donut-robotics-cinnamon-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Donut Robotics (Japan)

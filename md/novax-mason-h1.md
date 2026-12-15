@@ -3,6 +3,7 @@
 > Bipedal industrial humanoid powered by Nova X Physica AI for logistics and manufacturing tasks in human-designed workplaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=novax-mason-h1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/novax-mason-h1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: NovaX Robotics (Germany)

@@ -1,6 +1,7 @@
 # JAKA Robotics JAKA S³
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jaka-s3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jaka-s3.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: JAKA Robotics (China)

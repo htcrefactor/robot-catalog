@@ -3,6 +3,7 @@
 > LimX Dynamics' first full-size humanoid, used from late 2023 to demo perceptive stair climbing, running and continuous heavy-load handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=limx-cl-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/limx-cl-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: LimX Dynamics (China)

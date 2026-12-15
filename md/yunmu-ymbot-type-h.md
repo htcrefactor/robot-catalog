@@ -3,6 +3,7 @@
 > Silicone-skin character robot on an AGV base with twin 6-DoF arms, used for guiding and reception in museums, malls and showrooms.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-type-h
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-type-h.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

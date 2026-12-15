@@ -3,6 +3,7 @@
 > IP65 differential hub-motor chassis for indoor/outdoor delivery, patrol and AGV builds; base of NVIDIA's Carter reference robot.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=segway-rmp-lite-220
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/segway-rmp-lite-220.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Segway Robotics (Segway-Ninebot) (China)

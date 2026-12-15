@@ -3,6 +3,7 @@
 > Two-tray sortation AMR carrying 15 kg x2 (or 35 kg single) in an SMC body with spring-floated wheels.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mushiny-f15x2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mushiny-f15x2.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mushiny (China)

@@ -3,6 +3,7 @@
 > Low-cost 12-DOF education quadruped that uses a paired smartphone as its brain, with visual programming and a Python SDK.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-fx-navi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/faraday-future-fx-navi.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Faraday Future (United States)

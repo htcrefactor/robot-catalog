@@ -1,6 +1,7 @@
 # Ipsum Tek ONYRO
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ipsum-tek-onyro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ipsum-tek-onyro.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Ipsum Tek (France)

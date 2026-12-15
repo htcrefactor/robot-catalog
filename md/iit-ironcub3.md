@@ -3,6 +3,7 @@
 > IIT's experimental jet-powered humanoid that combines iCub walking and manipulation with turbine flight for future disaster-response research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-ironcub3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-ironcub3.json
 - Category: Misc
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

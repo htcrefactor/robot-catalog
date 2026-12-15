@@ -3,6 +3,7 @@
 > Wheeled industrial humanoid with a Stewart parallel waist (200 kg waist load) and 7-axis force-controlled arms for heavy handling and precision assembly.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-tianbing-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/atomrobot-tianbing-1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: ATOMROBOT (China)

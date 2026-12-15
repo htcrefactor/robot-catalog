@@ -3,6 +3,7 @@
 > Small industrial quadruped (15 kg, IP67) for patrol and inspection, with LiDAR navigation, autonomous charging and 8 kg payload.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galileo-c1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galileo-c1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Galileo (Tianjin) (China)

@@ -3,6 +3,7 @@
 > Name used for PL-Universe's heavy industrial wheeled humanoid in third-party catalogues; the maker documents the same platform as ProWhite.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pl-universe-zeus-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pl-universe-zeus-1.json
 - Category: Humanoid
 - Manufacturer: PL-Universe Robotics
 - Verification: unconfirmed — no maker source found yet

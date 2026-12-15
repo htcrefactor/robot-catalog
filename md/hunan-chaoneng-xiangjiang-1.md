@@ -3,6 +3,7 @@
 > Hunan Chaoneng's full-size biped healthcare-companion humanoid that checks vitals, gives massage and moxibustion, helps people stand and runs a local DeepSeek model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hunan-chaoneng-xiangjiang-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hunan-chaoneng-xiangjiang-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Hunan Chaoneng (China)

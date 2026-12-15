@@ -3,6 +3,7 @@
 > Restaurant delivery and marketing robot with large display that navigates aisles as narrow as 49 cm using stereo-vision VSLAM.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-dinerbot-t11
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-dinerbot-t11.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

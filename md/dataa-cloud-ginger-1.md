@@ -3,6 +3,7 @@
 > Dataa (CloudMinds) 5G cloud-brained service humanoid with 34 flexible joints on an omni-directional wheeled base, used for reception, guidance, group dance and elder care.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dataa-cloud-ginger-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dataa-cloud-ginger-1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Dataa Robotics (CloudMinds) (China)

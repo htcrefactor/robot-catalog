@@ -3,6 +3,7 @@
 > Noetix's athletic compact humanoid N2: 1.14 m, 30 kg, 18 DoF and 3.2 m/s running, with a 5 kg payload and an educational EDU edition.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=noetix-n2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/noetix-n2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Noetix Robotics (China)

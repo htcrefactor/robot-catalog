@@ -3,6 +3,7 @@
 > IIT's open-source child-sized iCub, the standard platform for embodied-cognition research, with 53 DoF and a full-body capacitive skin.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-icub
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-icub.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

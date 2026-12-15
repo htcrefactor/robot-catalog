@@ -3,6 +3,7 @@
 > Wheeled dual-arm robot (1.56 m, 96 kg) for real-world data collection and embodied-AI research, supported by Galaxea's open VLA models.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galaxea-r1-lite
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galaxea-r1-lite.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Galaxea Dynamics (China)

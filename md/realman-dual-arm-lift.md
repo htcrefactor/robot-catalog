@@ -3,6 +3,7 @@
 > Vertical-lift mobile robot with dual 5 kg arms and 900 mm lift stroke for autonomous navigation and bimanual manipulation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=realman-dual-arm-lift
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/realman-dual-arm-lift.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: RealMan Robotics (China)

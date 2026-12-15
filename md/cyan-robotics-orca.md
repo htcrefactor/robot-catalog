@@ -3,6 +3,7 @@
 > Cyan's 1.5 m straight-knee-walking humanoid with an 'emotional gait' model, expression screen, LLM chat and open full-body teleoperation interfaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cyan-robotics-orca
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cyan-robotics-orca.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Cyan Robotics (China)

@@ -3,6 +3,7 @@
 > General-purpose dual-arm wheeled semi-humanoid for factory, service and home tasks, driven by the MWA latent world model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anyverse-dynamics-k15
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anyverse-dynamics-k15.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Anyverse Dynamics (China)

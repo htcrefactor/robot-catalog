@@ -3,6 +3,7 @@
 > Hitachi's wheeled communication humanoid for building reception, guidance and night patrol, sold in Japan from April 2020 with automated recharging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hitachi-emiew4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hitachi-emiew4.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Hitachi (Japan)

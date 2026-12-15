@@ -3,6 +3,7 @@
 > Heavy-duty wheeled dual-arm mobile manipulator for industrial handling, inspection and hazardous teleoperation; 30 kg rated, 50 kg max dual-arm payload.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lumos-robotics-mos2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lumos-robotics-mos2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Lumos Robotics (China)

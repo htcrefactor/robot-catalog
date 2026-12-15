@@ -3,6 +3,7 @@
 > Wheeled mobile manipulator with a vacuum-gripper arm and perception mast that unloads trucks and containers for multiple shifts.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-stretch
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-stretch.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Boston Dynamics (United States)

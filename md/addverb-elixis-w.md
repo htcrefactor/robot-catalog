@@ -3,6 +3,7 @@
 > Made-in-India wheeled dual-arm humanoid for warehouse and factory tasks, entering supervised proof-of-concept deployments.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=addverb-elixis-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/addverb-elixis-w.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Addverb Technologies (India)

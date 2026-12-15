@@ -3,6 +3,7 @@
 > High-capacity indoor delivery and dish-collection robot with pager calling and voice control for restaurants and hospitals.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-holabot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-holabot.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

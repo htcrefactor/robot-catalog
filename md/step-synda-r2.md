@@ -3,6 +3,7 @@
 > SYNDA R2 is Shanghai STEP's wheeled industrial humanoid for 24/7 line work, with 24 DOF, 6 kg per arm, dual hot-swap batteries and ROS 2 support.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=step-synda-r2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/step-synda-r2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: STEP (China)

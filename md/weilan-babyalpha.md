@@ -3,6 +3,7 @@
 > Developer edition of WEILAN's BabyAlpha robot dog, an open quadruped mobile platform for carrying payloads and custom applications.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=weilan-babyalpha
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/weilan-babyalpha.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: WEILAN (China)

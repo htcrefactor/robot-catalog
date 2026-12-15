@@ -3,6 +3,7 @@
 > Vecna's collaborative autonomous pallet jack for short-distance case-picking and replenishment moves up to 1,500 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vecna-co-bot-pallet-jack
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vecna-co-bot-pallet-jack.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Vecna Robotics (United States)

@@ -3,6 +3,7 @@
 > Lifelike wheeled bionic humanoid with an expressive 32-DoF face for reception, guided tours and hospital triage.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=noetix-w1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/noetix-w1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Noetix Robotics (China)

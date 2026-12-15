@@ -161,6 +161,8 @@ en:{
  gl_updated:"Generated from data/spec_keys.json and data/glossary.json; last data merge {d}.",
  mk_n:"{n} models",mk_models_word:"models",mk_models_h:"Models from this maker",mk_models_sub:"Every model the catalog holds for this maker, alphabetical by name — an order, not a ranking. A value appears only where the record carries it from a maker source, and a price only where the maker publishes one.",mk_official_col:"Official page",mk_kr_h:"Korean distributors",mk_kr_sub:"The Korean sales channels the catalog's records list for this maker's models, with the kind of channel each record states. Sales channels are added from maker and distributor pages only.",mk_also_label:"Also recorded in the catalog as",mk_note:"Only values the records carry are shown: no field is filled in, and no maker is scored or ranked.",mk_kr_none:"No Korean sales channel is recorded for this maker's models yet.",
  mk_index_title:"Makers",mk_index_sub:"One page per manufacturer, built from the catalog's own records: the models it holds, each model's category, status, release year and published price, its Korean sales channels, and the official page each record states. A maker with two or more models has a page of its own; a maker with one model links to that model's page. Alphabetical, no score, no ranking.",mk_index_with:"Makers with a page",mk_index_single:"Makers with one model",mk_index_col:"Models",mk_all:"All makers",
+ jl_dataset_name:"Robot Catalog — mobile robot specifications",
+ jl_dataset_desc:"Open dataset of {n} mobile robots from {m} makers in {c} categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms. Every value comes from the maker's own page, datasheet, manual or press release, and the source is linked on the robot's page; a value the maker does not publish is left out rather than estimated. CC BY 4.0. No score, no rating, no ranking.",
 },
 ko:{
  brand:"로봇 카탈로그",nav_robots:"로봇",nav_korea:"한국 시장",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",nav_fresh:"데이터 신선도",nav_sitefit:"공간 적합성",sf_table_link:"공간에 맞을까요? 출입문·통로·엘리베이터·가반하중으로 걸러 보기 ↗",
@@ -322,6 +324,8 @@ ko:{
  gl_updated:"data/spec_keys.json과 data/glossary.json으로 생성했습니다. 마지막 데이터 병합 {d}.",
  mk_n:"{n}개 모델",mk_models_word:"모델",mk_models_h:"이 제조사의 모델",mk_models_sub:"카탈로그에 등록된 이 제조사의 모든 모델을 이름 알파벳순으로 나열했습니다. 순서일 뿐 순위가 아니며, 값은 제조사 출처에서 기록된 경우에만, 가격은 제조사가 공개한 경우에만 표시합니다.",mk_official_col:"공식 페이지",mk_kr_h:"한국 총판·유통",mk_kr_sub:"카탈로그 레코드에 기록된 이 제조사 모델의 국내 구매·유통 채널과, 레코드가 밝힌 채널 유형입니다. 판매 채널은 제조사·유통사 페이지에서만 추가합니다.",mk_also_label:"카탈로그에는 다음 이름으로도 기록되어 있습니다:",mk_note:"레코드에 담긴 값만 표시합니다. 빈 값을 채우지 않으며, 제조사에 점수를 매기거나 순위를 정하지 않습니다.",mk_kr_none:"이 제조사의 모델에는 아직 등록된 국내 구매·유통 정보가 없습니다.",
  mk_index_title:"제조사",mk_index_sub:"카탈로그 레코드만으로 만든 제조사별 페이지입니다. 보유 모델과 각 모델의 카테고리·상태·출시연도·공개 가격, 국내 구매·유통 채널, 레코드에 적힌 공식 페이지를 보여줍니다. 모델이 두 대 이상인 제조사는 자체 페이지가 있고, 모델이 한 대인 제조사는 그 모델 페이지로 연결됩니다. 알파벳순이며 점수와 순위는 없습니다.",mk_index_with:"제조사 페이지가 있는 제조사",mk_index_single:"모델이 한 대인 제조사",mk_index_col:"모델 수",mk_all:"전체 제조사",
+ jl_dataset_name:"로봇 카탈로그 — 모바일 로봇 사양",
+ jl_dataset_desc:"{m}개 제조사의 모바일 로봇 {n}대를 {c}개 카테고리로 담은 공개 데이터셋입니다. 휴머노이드·사족보행·AMR·AGV·휠레그·배송 로봇과 개발 플랫폼을 포함합니다. 모든 값은 제조사 자체 페이지·데이터시트·매뉴얼·보도자료에서 가져와 로봇 페이지에 출처를 함께 표시하며, 제조사가 공개하지 않은 값은 추정하지 않고 비워 둡니다. CC BY 4.0. 점수·평점·순위는 없습니다.",
 }
 };
 const VALUE_KO={"AMR":"AMR","AGV":"AGV","Humanoid":"휴머노이드","Quadruped":"4족 보행","Wheel-legged":"바퀴-다리형","Indoor delivery":"실내 배송","Outdoor delivery":"실외 배송","Mobile platform":"모바일 플랫폼","Misc":"기타",

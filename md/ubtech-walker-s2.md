@@ -3,6 +3,7 @@
 > UBTECH's second-generation industrial humanoid, the first able to swap its own battery for 24/7 work, aimed at automotive and smart-factory tasks with a 15 kg dual-arm payload across a 0-1.8 m workspace.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-walker-s2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-walker-s2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTECH Robotics (China)

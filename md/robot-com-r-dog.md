@@ -3,6 +3,7 @@
 > Robot.com's (ex-Kiwibot) four-legged delivery and advertising robot concept with dual screens and FieldAI autonomy, due in 2027.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robot-com-r-dog
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robot-com-r-dog.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Robot.com (United States)

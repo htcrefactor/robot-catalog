@@ -3,6 +3,7 @@
 > Consumer-level bionic companion quadruped (12 kg) with super-sensing stereo cameras, AI compute and up to 3.7 m/s (Edu).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-go1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-go1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

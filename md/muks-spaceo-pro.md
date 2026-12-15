@@ -3,6 +3,7 @@
 > Muks Robotics' wheeled enterprise humanoid with adjustable height for pick-and-place, inspection and material transport in factories and warehouses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=muks-spaceo-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/muks-spaceo-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Muks Robotics (India)

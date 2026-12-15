@@ -1,6 +1,7 @@
 # U.S. Army Research Laboratory LLAMA
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=arl-llama
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/arl-llama.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: U.S. Army Research Laboratory (United States)

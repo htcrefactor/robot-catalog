@@ -3,6 +3,7 @@
 > Multi-mode ground mobility platform combining AGV, off-road and legged capabilities; 200 kg rated load with 8 h full-load range.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galileo-x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galileo-x.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Galileo (Tianjin) (China)

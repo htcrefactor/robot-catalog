@@ -3,6 +3,7 @@
 > Autonomous welcome robot that greets visitors and provides information using eye contact, gestures and LLM-powered dialogue.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aeirobot-aimy
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aeirobot-aimy.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: AeiROBOT (South Korea)

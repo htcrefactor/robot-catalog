@@ -3,6 +3,7 @@
 > RealMan's folding wheeled dual-arm humanoid: 20 active DOF, four-wheel-steering/four-wheel-drive chassis, 5 kg per arm and 0-2.1 m vertical working range for data collection and service work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=realman-realbot-s2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/realman-realbot-s2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: RealMan Robotics (China)

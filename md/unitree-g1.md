@@ -3,6 +3,7 @@
 > Unitree's small full-body humanoid for research and development, with 23 joints on the base model, expandable to 43 on the EDU version with dexterous hands.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-g1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-g1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

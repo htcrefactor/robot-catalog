@@ -3,6 +3,7 @@
 > Yobotics' all-terrain outdoor flagship quadruped for inspection, load carrying and work in hazardous environments.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yobotics-y30
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yobotics-y30.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Shandong Youbaote Intelligent Robot (Yobotics) (China)

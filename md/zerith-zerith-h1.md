@@ -3,6 +3,7 @@
 > Wheeled humanoid mobile manipulator with a lifting column, 7-axis arms and a 1 kg-per-arm rating for shelf, retail and lab handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zerith-zerith-h1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zerith-zerith-h1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Zerith (Zerith Robotics) (China)

@@ -3,6 +3,7 @@
 > GAC's fourth-generation variable wheel-leg humanoid, now the commercial mainstay of its Huilun subsidiary, on security patrol and guidance duty in plants, malls and metro stations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gac-gomate-mini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gac-gomate-mini.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: GAC Group (China)

@@ -3,6 +3,7 @@
 > Latent-lifting shelf AMR carrying 1,500 kg, with open protocols and support for arms, rollers and pallet tooling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mushiny-t6-1500
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mushiny-t6-1500.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mushiny (China)

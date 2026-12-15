@@ -1,6 +1,7 @@
 # Future Robot FURo-S
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=future-robot-furo-s
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/future-robot-furo-s.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Future Robot (South Korea)

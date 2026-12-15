@@ -3,6 +3,7 @@
 > Human-symbiotic research robot for elderly care and daily-life support, with dexterous four-finger hands and passive-impedance arms.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=waseda-twendy-one
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/waseda-twendy-one.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Waseda University (Japan)

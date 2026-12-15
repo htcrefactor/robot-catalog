@@ -3,6 +3,7 @@
 > Industrial all-terrain quadruped rated -40 to 55 °C with a flat payload deck for public safety, defense and logistics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=wuba-tianlang-q25
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/wuba-tianlang-q25.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Wuba Intelligent (China)

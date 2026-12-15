@@ -3,6 +3,7 @@
 > Teachable bimanual humanoid with two 6-DoF arms for packaging, machine tending and warehouse work, supervised by remote operators.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robo-robotics-robo-t1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robo-robotics-robo-t1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Robo Robotics (United States)

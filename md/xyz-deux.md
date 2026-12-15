@@ -3,6 +3,7 @@
 > XYZ's semi-humanoid service robot for cafes, retail and offices: three-finger 7-DoF hands on two 7-DoF arms, a 1-DoF lift and a 3-DoF swerve base, trained on data collected in real stores.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xyz-deux
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xyz-deux.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: XYZ (South Korea)

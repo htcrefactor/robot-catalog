@@ -3,6 +3,7 @@
 > EngineAI's low-cost open-source 12-DoF bipedal leg platform for locomotion research and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=engineai-sa01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/engineai-sa01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: EngineAI (China)

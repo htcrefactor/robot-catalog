@@ -3,6 +3,7 @@
 > Industrial AMR platform for 400 kg material transport in manufacturing and logistics, with SLAM navigation and optional lift or conveyor top modules.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rainbow-robotics-rbm-d400
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rainbow-robotics-rbm-d400.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Rainbow Robotics (South Korea)

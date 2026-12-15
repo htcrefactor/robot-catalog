@@ -3,6 +3,7 @@
 > K-Scale Labs' announced mid-size open-source developer humanoid, listed as coming soon before the company shut down.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=k-scale-labs-m-bot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/k-scale-labs-m-bot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: K-Scale Labs (United States)

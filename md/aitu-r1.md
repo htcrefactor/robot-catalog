@@ -3,6 +3,7 @@
 > Wheeled humanoid for garment factories that separates, aligns and feeds fabric pieces to sewing machines using a sewing-specific VLA model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aitu-r1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aitu-r1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Aitu (China)

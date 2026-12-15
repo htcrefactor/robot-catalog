@@ -3,6 +3,7 @@
 > High-dynamic 37 kg humanoid with 24 DoF, 2.5 m/s top speed and 540 Wh battery for research, performances and tourism.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=genisom-yinyi-ne01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/genisom-yinyi-ne01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: GENISOM AI (ZsiBot) (China)

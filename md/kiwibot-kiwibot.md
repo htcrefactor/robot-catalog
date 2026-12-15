@@ -3,6 +3,7 @@
 > Small cooler-sized campus sidewalk robot delivering food and drinks, remotely supervised.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kiwibot-kiwibot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kiwibot-kiwibot.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Robot.com (formerly Kiwibot) (United States)

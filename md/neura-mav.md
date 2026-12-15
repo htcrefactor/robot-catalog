@@ -3,6 +3,7 @@
 > NEURA's autonomous pallet-carrying transport robot (MAV 500/1500/MAV+) with lift units and 360° safety scanners, also used as a mobile-manipulator base.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neura-mav
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neura-mav.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: NEURA Robotics (Germany)

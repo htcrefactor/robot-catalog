@@ -3,6 +3,7 @@
 > Vbot's humanoid terminal for living spaces: 160 cm and 31 body DoF with a face screen, ear lights, fabric-covered body and quiet soles, sold for home, retail, public-service and office use.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vbot-atom
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vbot-atom.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Vbot (Vita Dynamics) (China)

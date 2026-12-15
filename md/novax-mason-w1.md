@@ -3,6 +3,7 @@
 > Heavy-duty wheeled industrial humanoid for material handling, loading, feeding and station-to-station transport, running 16 hours.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=novax-mason-w1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/novax-mason-w1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: NovaX Robotics (Germany)

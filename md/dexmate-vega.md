@@ -3,6 +3,7 @@
 > Dexmate's general-purpose wheeled humanoid sold as a development platform: two 7-DoF arms on a 3-DoF torso and omni-directional base, with a 20 h battery and Python/C++/Rust APIs.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dexmate-vega
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dexmate-vega.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Dexmate (United States)

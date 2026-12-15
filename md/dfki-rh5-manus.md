@@ -3,6 +3,7 @@
 > Humanoid upper-body assistance robot from DFKI's TransFIT project for assembly work in human environments, such as a future lunar station.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dfki-rh5-manus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dfki-rh5-manus.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: DFKI (Germany)

@@ -3,6 +3,7 @@
 > Full-size 42-DoF general-purpose humanoid for embodied AI research, flexible manufacturing, guidance and service deployment.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=magiclab-magicbot-gen1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/magiclab-magicbot-gen1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: MagicLab (China)

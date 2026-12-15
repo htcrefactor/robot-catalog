@@ -3,6 +3,7 @@
 > Mitsubishi Heavy Industries' home communication robot: 1 m tall, wheeled, with voice and face recognition and autonomous roaming; rented rather than sold before the line ended.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mitsubishi-wakamaru
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mitsubishi-wakamaru.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Mitsubishi Heavy Industries

@@ -3,6 +3,7 @@
 > Kid-size 16-DoF open-source biped humanoid platform for locomotion, reinforcement-learning research and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=westwood-robotics-bruce
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/westwood-robotics-bruce.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Westwood Robotics (United States)

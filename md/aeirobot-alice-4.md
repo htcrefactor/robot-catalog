@@ -3,6 +3,7 @@
 > Full-size humanoid from AeiROBOT; research only, sold to businesses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aeirobot-alice-4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aeirobot-alice-4.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AeiROBOT (South Korea)

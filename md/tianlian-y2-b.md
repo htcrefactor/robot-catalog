@@ -3,6 +3,7 @@
 > Wheeled dual-arm robot (Y2-B) from Sichuan TLIBOT with pitching arms and a 2194 mm working range, for picking, handling and data collection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tianlian-y2-b
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tianlian-y2-b.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Sichuan Tianlian Robotics (TliBot) (China)

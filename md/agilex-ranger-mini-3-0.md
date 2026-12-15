@@ -3,6 +3,7 @@
 > Four-wheel-drive, four-wheel-steer omnidirectional base for delivery, logistics and indoor-outdoor AMR development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agilex-ranger-mini-3-0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agilex-ranger-mini-3-0.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: AgileX Robotics (China)

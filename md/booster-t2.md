@@ -3,6 +3,7 @@
 > Booster Robotics' 1.4 m flagship embodied-development humanoid (31 DoF, 3 m/s walking, 375 TOPS) sold with an education configuration.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=booster-t2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/booster-t2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Booster Robotics (China)

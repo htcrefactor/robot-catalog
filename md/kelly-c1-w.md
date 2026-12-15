@@ -3,6 +3,7 @@
 > Wheel-leg hybrid quadruped for industrial inspection, emergency response and security patrol, driving at up to 5 m/s on flat ground and walking over stairs and rubble.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kelly-c1-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kelly-c1-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Foshan Kelly Robot Co., Ltd. (China)

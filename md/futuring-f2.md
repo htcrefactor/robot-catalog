@@ -3,6 +3,7 @@
 > Futuring Robot's second-generation home robot for chores, childcare, pet care and elder companionship, with 21 DOF, 24 sensors and AVLA end-to-end skills, from ¥36,000.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=futuring-f2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/futuring-f2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Futuring Robot (China)

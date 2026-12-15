@@ -3,6 +3,7 @@
 > HFun-Tech's transformable T01, whose two limbs act as wheels, legs, chair handles or a carrier so one body serves as biped, wheeled robot, mobility chair and luggage.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hfun-tech-t01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hfun-tech-t01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: HFun-Tech (China)

@@ -3,6 +3,7 @@
 > KAIST Hubo Lab's lighter 45 kg, 40-DOF humanoid that could walk with stretched legs and run at 3.6 km/h.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kaist-hubo-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kaist-hubo-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: KAIST (South Korea)

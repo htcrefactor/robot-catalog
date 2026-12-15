@@ -3,6 +3,7 @@
 > O-ID's modular humanoid platform: 1.72 m, 70 kg, 30 DoF and 16 kg payload with nine or more swappable modules on a holonomic base; specifications are indicative and the current unit is a stationary prototype.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=o-id-modular
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/o-id-modular.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: O-ID

@@ -3,6 +3,7 @@
 > Lausanne-based Embodied AI's wheeled humanoid that starts under human teleoperation and is claimed to take over factory tasks on its own within a month.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=embodied-ai-air
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/embodied-ai-air.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Embodied AI (Switzerland)

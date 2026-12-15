@@ -3,6 +3,7 @@
 > Lightweight, open-source research/education humanoid (2026 Education Edition specs); speed listed as >2 m/s hardware-supported; 320° waist rotation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=engineai-pm01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/engineai-pm01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: EngineAI (China)

@@ -3,6 +3,7 @@
 > Third-generation Matrix Robotics humanoid with tactile skin and 27-DoF dexterous hands for commercial service tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=matrix-robotics-matrix-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/matrix-robotics-matrix-3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Matrix Robotics (China)

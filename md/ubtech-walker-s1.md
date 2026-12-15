@@ -3,6 +3,7 @@
 > Industrial bipedal humanoid from UBTECH for automotive assembly lines, working with autonomous logistics vehicles and AMRs under smart-manufacturing systems; first trained in BYD's Changsha plant.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-walker-s1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-walker-s1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTech Robotics (China)

@@ -3,6 +3,7 @@
 > Omnidirectional wheeled dual-arm robot for precision manipulation and embodied-AI development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vlai-robotics-k1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vlai-robotics-k1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: VLAI Robotics (China)

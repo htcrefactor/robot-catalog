@@ -3,6 +3,7 @@
 > Bimanual mobile robot with two 7-DoF arms, 600 mm lifting torso and holonomic base; open Python/ROS 2 SDK, from $32,990.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=feather-robotics-feather
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/feather-robotics-feather.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Feather Robotics (United States)

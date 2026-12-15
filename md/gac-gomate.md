@@ -3,6 +3,7 @@
 > GAC's third-generation wheel-legged humanoid robot that switches between four-wheel and two-wheel modes for security, inspection and service tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gac-gomate
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gac-gomate.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: GAC Group (China)

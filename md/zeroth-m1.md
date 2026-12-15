@@ -3,6 +3,7 @@
 > Desk-sized bipedal humanoid for learning reinforcement-learning locomotion before moving to full-size platforms.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zeroth-m1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zeroth-m1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Zeroth (China)

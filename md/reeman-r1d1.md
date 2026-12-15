@@ -3,6 +3,7 @@
 > Enclosed delivery robot with three independent lockable bins that open after QR-code verification, for contactless food delivery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-r1d1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-r1d1.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

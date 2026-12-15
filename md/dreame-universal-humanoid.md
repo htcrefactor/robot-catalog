@@ -3,6 +3,7 @@
 > Dreame Technology's household humanoid: the research-stage ECHO P1, a wheeled humanoid service robot exploring tidying, carrying and home-care tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dreame-universal-humanoid
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dreame-universal-humanoid.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Dreame Technology (China)

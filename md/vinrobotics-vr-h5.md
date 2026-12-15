@@ -3,6 +3,7 @@
 > VinRobotics' flagship bipedal industrial humanoid (Vingroup), launched in June 2026 with an SDK, ROS 2 support and an open-source ecosystem.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vinrobotics-vr-h5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vinrobotics-vr-h5.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: VinRobotics (Vingroup) (Vietnam)

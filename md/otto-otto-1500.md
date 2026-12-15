@@ -3,6 +3,7 @@
 > Heavy-duty AMR for pallet-sized loads up to 1,900 kg (capacity includes attachment) in demanding plants.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=otto-otto-1500
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/otto-otto-1500.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OTTO by Rockwell Automation (formerly OTTO Motors / Clearpath) (United States)

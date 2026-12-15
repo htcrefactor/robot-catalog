@@ -3,6 +3,7 @@
 > Full-size research and education humanoid (Tiangong Xingzhe, 天工行者) co-developed by UBTECH and the Beijing Humanoid Robot Innovation Center: 170 cm, 20 DoF, 10 km/h running and fully open low-level interfaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tien-kung-xingzhe
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tien-kung-xingzhe.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTech Robotics (China)

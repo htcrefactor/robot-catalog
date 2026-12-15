@@ -3,6 +3,7 @@
 > Small, fast, weatherproof 4x4 field-robotics research UGV with onboard PC, GPS and IMU integrated with ROS 2.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=clearpath-jackal
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/clearpath-jackal.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Clearpath Robotics (Rockwell Automation) (Canada)

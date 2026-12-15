@@ -3,6 +3,7 @@
 > STILL's autonomous low-lift pallet truck that loads and unloads lorry trailers at the dock without fixed infrastructure.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=still-axl-igo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/still-axl-igo.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: STILL (Germany)

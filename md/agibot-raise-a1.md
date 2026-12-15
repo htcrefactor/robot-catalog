@@ -3,6 +3,7 @@
 > AgiBot's first-generation general embodied humanoid with 49+ DoF, SkillHand dexterous hands and EI-Brain/WorkGPT AI stack for manufacturing and services.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-raise-a1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-raise-a1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

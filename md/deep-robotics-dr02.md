@@ -3,6 +3,7 @@
 > DEEP Robotics' IP66 all-weather industrial humanoid for power-station inspection, emergency response and security patrols, sold in DR02 and DR02 Pro configurations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-dr02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-dr02.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: DEEP Robotics (China)

@@ -3,6 +3,7 @@
 > Wheeled dual-arm industrial humanoid (mobile manipulator) for light-to-medium material handling and machine tending on Ati's Sherpa AMR base.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ati-robotics-sherpa-mecha
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ati-robotics-sherpa-mecha.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Ati Robotics (India)

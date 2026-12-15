@@ -3,6 +3,7 @@
 > Outdoor autonomous security robot patrolling parking lots and campuses with 360° HD video, thermal imaging and license plate recognition.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=knightscope-k5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/knightscope-k5.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Knightscope (United States)

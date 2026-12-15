@@ -3,6 +3,7 @@
 > ROBOTIS OP2 (DARwIn-OP2) is the dual-core PC refresh of DARwIn-OP with the same 20-DOF body and MX-28T actuators, kept as a research and RoboCup teaching platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-darwin-op2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-darwin-op2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: ROBOTIS (South Korea)

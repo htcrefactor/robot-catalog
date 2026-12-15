@@ -3,6 +3,7 @@
 > Wheeled-legged industrial humanoid from Moon Dynamics announced in June 2026 for heavy material handling; no maker page or confirmed specification exists.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=moon-dynamics-l1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/moon-dynamics-l1.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: Moon Dynamics

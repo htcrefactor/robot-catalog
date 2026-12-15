@@ -3,6 +3,7 @@
 > Aiqiu (AIQ) is Sichuan Embodied AI's emotion-interaction humanoid, with a 3D ultra-short-throw projection face and an Emotion-Language-Action model, on sale from CNY 98,000.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sichuan-embodied-aiqiu
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sichuan-embodied-aiqiu.json
 - Category: Humanoid
 - Manufacturer: Sichuan Embodied AI Robot Innovation Center (China)
 - Verification: unconfirmed — no maker source found yet

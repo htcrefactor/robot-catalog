@@ -3,6 +3,7 @@
 > Bipedal electric humanoid built on the maker's high-thrust linear actuators, aimed at two-legged locomotion research and interaction.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-type-a
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-type-a.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

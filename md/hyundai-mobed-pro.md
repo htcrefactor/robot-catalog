@@ -3,6 +3,7 @@
 > Production autonomous mobility platform using eccentric Drive-and-Lift wheel modules for posture control over curbs (100–200 mm) and slopes; Ethernet API, follow-me; unveiled iREX Dec 2025 with sales scheduled H1 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hyundai-mobed-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hyundai-mobed-pro.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Hyundai Motor Group (Robotics LAB) (South Korea)

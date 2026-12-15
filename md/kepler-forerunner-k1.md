@@ -3,6 +3,7 @@
 > Kepler's first general-purpose humanoid with planetary-roller-screw actuators, 12-DOF hands and a 100 TOPS NEBULA system, shown at CES 2024.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kepler-forerunner-k1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kepler-forerunner-k1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kepler Robotics (China)

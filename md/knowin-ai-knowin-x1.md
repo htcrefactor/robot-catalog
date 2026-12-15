@@ -3,6 +3,7 @@
 > Foldable wheeled dual-arm household robot from Knowin AI: 1.3 m tall when extended, 23 DoF and a 6 kg dual-arm payload, with vision, depth and LiDAR perception.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=knowin-ai-knowin-x1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/knowin-ai-knowin-x1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Knowin AI (China)

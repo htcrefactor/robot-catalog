@@ -3,6 +3,7 @@
 > Rideable 320 kg wheel-legged robot horse that cruises on wheels at over 40 km/h and switches to legs for rough terrain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=daxai-qiji-xs
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/daxai-qiji-xs.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: DaxAI Robotics (China)

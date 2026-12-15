@@ -3,6 +3,7 @@
 > Dobot's straight-knee walking, dexterous-manipulation industrial humanoid for material handling, beverage service and pharmacy dispensing, sold in Max, Standard, Trainer and Data Collection editions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dobot-atom
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dobot-atom.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Dobot (China)

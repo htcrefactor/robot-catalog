@@ -3,6 +3,7 @@
 > Prototype bipedal industrial humanoid from Persona AI being trained, via teleoperation, for shipyard welding and other heavy-industry work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=persona-ai-gen-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/persona-ai-gen-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Persona AI (United States)

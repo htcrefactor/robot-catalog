@@ -3,6 +3,7 @@
 > Sevnce's first-generation explosion-proof quadruped (SREX-SGZT-01), an electro-hydrostatic heavy-load inspection platform for oil, gas and chemical sites.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sevnce-sgzt-01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sevnce-sgzt-01.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Sevnce Robotics (China)

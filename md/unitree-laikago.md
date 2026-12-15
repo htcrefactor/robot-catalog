@@ -3,6 +3,7 @@
 > Unitree's first quadruped, an all-electric research platform from 2017 named after the space dog Laika and later replaced by the Aliengo and Go series.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-laikago
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-laikago.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

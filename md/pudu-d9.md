@@ -3,6 +3,7 @@
 > Pudu Robotics' first full-size bipedal humanoid, built by Pudu X-Lab with 42 DoF, PUDU DH11 dexterous hands and a 20 kg payload for service and manipulation work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-d9
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-d9.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Pudu Robotics (China)

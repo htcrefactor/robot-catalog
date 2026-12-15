@@ -3,6 +3,7 @@
 > 1.87 m, 86 kg heavy-duty humanoid with 27 DoF and 50 kg dual-arm payload for industrial and power-utility work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gelanruo-m1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gelanruo-m1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Gelanruo Robotics (China)

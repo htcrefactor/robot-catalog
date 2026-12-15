@@ -3,6 +3,7 @@
 > Industrial courier robot hauling 100 kg+ with LiDAR SLAM and stereo vision, swappable battery for 24/7 delivery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-s100
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-s100.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

@@ -3,6 +3,7 @@
 > Research quadruped from Tencent Robotics X that walks Kung-Fu plum-blossom piles using its own perception, planning and 1 kHz torque control; the body is an externally supplied platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tencent-robotics-x-jamoca
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tencent-robotics-x-jamoca.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Tencent Robotics X (China)

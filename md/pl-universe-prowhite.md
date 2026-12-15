@@ -3,6 +3,7 @@
 > PL-Universe's industrial wheeled humanoid ProWhite: 7-DoF arms carrying about 7 kg each on a four-wheel omnidirectional base, height adjustable 165-195 cm, 300 kg, 8 h and plus or minus 0.05 mm repeatability.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pl-universe-prowhite
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pl-universe-prowhite.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PL-Universe Robotics

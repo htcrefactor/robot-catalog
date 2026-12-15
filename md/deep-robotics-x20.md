@@ -3,6 +3,7 @@
 > DEEP Robotics' second-generation IP66 industrial quadruped for autonomous power-utility and tunnel inspection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-x20
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-x20.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: DEEP Robotics (China)

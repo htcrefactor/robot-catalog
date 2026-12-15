@@ -3,6 +3,7 @@
 > UBTECH's full-size bionic companion humanoid, sold as the UWORLD U1 series (Lite torso, Pro and Ultra full body) with 88 degrees of freedom, silicone skin and an emotion-aware language model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-uworld-u1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-uworld-u1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTech Robotics (China)

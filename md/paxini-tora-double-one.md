@@ -3,6 +3,7 @@
 > PaXini's foldable wheeled humanoid with tactile dexterous hands on swappable omnidirectional or obstacle-crossing chassis, running its OmniVTLA model on Jetson AGX Orin.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=paxini-tora-double-one
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/paxini-tora-double-one.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PaXini Tech (China)

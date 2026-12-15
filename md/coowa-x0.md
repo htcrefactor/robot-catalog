@@ -3,6 +3,7 @@
 > Heavy-duty city-maintenance quadruped on the Aether-Magnum platform, driven by COOWA's world model with a 7-DoF arm and swappable tools.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=coowa-x0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/coowa-x0.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: COOWA (China)

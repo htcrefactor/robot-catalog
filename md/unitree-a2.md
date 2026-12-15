@@ -3,6 +3,7 @@
 > Mid-size industrial quadruped with hot-swappable dual batteries for inspection, logistics and rescue.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-a2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-a2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

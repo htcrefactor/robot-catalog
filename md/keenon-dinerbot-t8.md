@@ -3,6 +3,7 @@
 > Slim restaurant tray-delivery robot that fits 55 cm aisles, with tray sensors and a 10.1-inch touchscreen.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-dinerbot-t8
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-dinerbot-t8.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

@@ -3,6 +3,7 @@
 > ROBROS' 154 cm bipedal indoor humanoid for research, pilot deployment and education, with 11-DOF hands, whole-body force limiting and a master-arm teleoperation kit.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robros-igris-c
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robros-igris-c.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Robros (South Korea)

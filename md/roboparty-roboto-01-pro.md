@@ -3,6 +3,7 @@
 > Open-source 1.35 m humanoid for researchers and independent developers, with open hardware, ROS 2 middleware and SDK.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=roboparty-roboto-01-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/roboparty-roboto-01-pro.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: RoboParty (China)

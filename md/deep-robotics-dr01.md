@@ -3,6 +3,7 @@
 > DEEP Robotics' first full-size bipedal humanoid, an RL-controlled embodied-intelligence research platform shown in 2024 and since succeeded by DR02.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-dr01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-dr01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: DEEP Robotics (China)

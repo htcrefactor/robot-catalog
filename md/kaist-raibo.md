@@ -3,6 +3,7 @@
 > KAIST RAILAB's middle-sized quadruped, the platform behind its learned locomotion work on deformable terrain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kaist-raibo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kaist-raibo.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: KAIST (South Korea)

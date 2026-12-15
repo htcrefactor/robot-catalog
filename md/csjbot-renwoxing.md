@@ -3,6 +3,7 @@
 > L4 driverless unmanned retail vehicle acting as a mobile convenience store for scenic areas, malls, communities and industrial parks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-renwoxing
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-renwoxing.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

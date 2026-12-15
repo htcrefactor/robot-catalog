@@ -3,6 +3,7 @@
 > DEEP Robotics' first industry-grade quadruped (2019), used in early power-inspection pilots with autonomous charging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-x10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-x10.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: DEEP Robotics (China)

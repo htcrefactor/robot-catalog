@@ -3,6 +3,7 @@
 > Hiwonder's desktop-size ROS humanoid kit with inverse-kinematics gait, 24 servos in the standard kit and OpenCV vision.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hiwonder-ainex
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hiwonder-ainex.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Hiwonder (China)

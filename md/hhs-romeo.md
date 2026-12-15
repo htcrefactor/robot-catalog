@@ -3,6 +3,7 @@
 > Bipedal humanoid from HHS Robotics in research (R1, 2070 TOPS onboard) and commercial (R2) versions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hhs-romeo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hhs-romeo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: HHS Robotics (China)

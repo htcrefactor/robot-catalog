@@ -3,6 +3,7 @@
 > Slim 4-tray restaurant delivery robot (15 kg per layer) passing 55 cm aisles with 3D camera + LiDAR, about 15 h battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-flash
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-flash.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

@@ -3,6 +3,7 @@
 > Autonomous wheeled service robot for business that talks with visitors, recognizes faces and integrates with third-party systems.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=promobot-v4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/promobot-v4.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Promobot (Russia)

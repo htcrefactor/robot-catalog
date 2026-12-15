@@ -1,6 +1,7 @@
 # AgiBot C4
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-c4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-c4.json
 - Category: Humanoid
 - Manufacturer: AgiBot (China)
 - Verification: not recorded

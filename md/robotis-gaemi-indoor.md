@@ -3,6 +3,7 @@
 > Indoor autonomous service robot with a robotic arm that rides elevators and delivers items in hotels, hospitals and offices.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-gaemi-indoor
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-gaemi-indoor.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: ROBOTIS (South Korea)

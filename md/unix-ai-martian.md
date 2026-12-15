@@ -3,6 +3,7 @@
 > 1.48 m bipedal humanoid with in-house joints, 11-DoF dexterous hands and high/low-level APIs for secondary development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unix-ai-martian
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unix-ai-martian.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UniX AI (China)

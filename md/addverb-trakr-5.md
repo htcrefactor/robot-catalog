@@ -3,6 +3,7 @@
 > Compact 18 kg quadruped for remote inspection, data collection and security patrol, climbing steps up to 170 mm.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=addverb-trakr-5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/addverb-trakr-5.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Addverb Technologies (India)

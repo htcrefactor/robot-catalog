@@ -3,6 +3,7 @@
 > 1.25 m, 32 kg entertainment humanoid for stage dance, theme-park interaction and performance, 26 DoF (38 with dexterous hands).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galbot-et1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galbot-et1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Galbot (China)

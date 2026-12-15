@@ -3,6 +3,7 @@
 > The panda-themed J-PANDA (锦宝) humanoid from Chengdu's Humanoid Robot Innovation Center, built for cultural performances, guided tours and event interaction.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=chengdu-humanoid-j-panda
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/chengdu-humanoid-j-panda.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Chengdu Humanoid Robot Innovation Center (China)

@@ -3,6 +3,7 @@
 > Backpack-sized personal/educational humanoid with 22 compliant joints, open SDK/HDK and ROS/ROS2 compatibility, sold as PrimeBOT Q1.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-quester1-q1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-quester1-q1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

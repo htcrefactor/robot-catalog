@@ -3,6 +3,7 @@
 > Energy-efficient field quadruped with in-house actuators and RL control, running up to 6 m/s and walking about 8 hours per charge.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=raion-robotics-raibo2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/raion-robotics-raibo2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Raion Robotics (South Korea)

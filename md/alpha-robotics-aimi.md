@@ -3,6 +3,7 @@
 > High-end large-screen humanoid reception robot for stations, airports, malls, banks and hospitals.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=alpha-robotics-aimi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/alpha-robotics-aimi.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

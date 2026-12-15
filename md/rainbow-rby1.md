@@ -3,6 +3,7 @@
 > Rainbow Robotics' wheeled dual-arm humanoid research platform: 24 DOF all-in-one mobile manipulator with 7-DOF arms, 6-DOF leg/torso and a rolling base.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rainbow-rby1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rainbow-rby1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Rainbow Robotics (South Korea)

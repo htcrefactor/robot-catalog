@@ -3,6 +3,7 @@
 > Vstone's smallest Robovie: a 23 cm, 575 g bipedal kit with 15 servos and the VS-RC003HV controller, programmed with RobovieMaker2.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vstone-robovie-nano
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vstone-robovie-nano.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Vstone (Japan)

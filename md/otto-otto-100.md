@@ -3,6 +3,7 @@
 > Compact all-metal AMR with an integrated lift for moving boxes, bins and carts up to 150 kg in manufacturing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=otto-otto-100
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/otto-otto-100.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OTTO by Rockwell Automation (formerly OTTO Motors / Clearpath) (United States)

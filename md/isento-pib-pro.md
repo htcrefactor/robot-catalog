@@ -1,6 +1,7 @@
 # isento pib.Pro
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=isento-pib-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/isento-pib-pro.json
 - Category: Humanoid
 - Manufacturer: isento (Germany)
 - Verification: not recorded

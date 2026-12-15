@@ -3,6 +3,7 @@
 > igus' humanoid service robot on a ReBeLMove AMR base with two 6-DoF ReBeL arms, sold as Iggy Rob Industrial and Iggy Rob Home.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=igus-iggy
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/igus-iggy.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: igus (Germany)

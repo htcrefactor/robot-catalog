@@ -3,6 +3,7 @@
 > Industrial delivery robot carrying up to 600 kg with VSLAM+LiDAR navigation, elevator/e-gate IoT control and 12 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-t600
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-t600.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

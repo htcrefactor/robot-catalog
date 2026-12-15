@@ -3,6 +3,7 @@
 > Menlo's open-source humanoid sold as a DIY kit: 1.2 m, 35 kg, 25 powered joints, with CAD, simulation models and firmware released and a $20,000 kit.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=menlo-research-asimov-v1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/menlo-research-asimov-v1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Menlo Research (Singapore)

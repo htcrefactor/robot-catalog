@@ -3,6 +3,7 @@
 > A USD 299 programmable 35 cm desk humanoid for STEM teaching, with 17 servo joints, block coding and pose teaching rather than an SDK.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-nova-mini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/faraday-future-nova-mini.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Faraday Future (United States)

@@ -3,6 +3,7 @@
 > Compact 1.24 m, 30-DoF embodied-AI humanoid from DOBOT for home companionship, education/research and commercial service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dobot-lumo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dobot-lumo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Dobot (China)

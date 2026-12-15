@@ -3,6 +3,7 @@
 > Quicktron bin-picking ACR with lifting mast up to 12 m that stores and retrieves totes for the QuickBin goods-to-person system.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=quicktron-c56
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/quicktron-c56.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Quicktron (China)

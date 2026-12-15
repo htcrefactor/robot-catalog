@@ -3,6 +3,7 @@
 > Low-profile lifting AMR family (400–1,500 kg) that docks under carts with 15 cm clearance, 2 m/s, 8 h operation and fast auto-charging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bear-robotics-carti-low-profile
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bear-robotics-carti-low-profile.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Bear Robotics (United States)

@@ -3,6 +3,7 @@
 > Reeman autonomous forklift truck (RBOT30F 3.0 line).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-rhinoceros-autonomous-forklift-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-rhinoceros-autonomous-forklift-3.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

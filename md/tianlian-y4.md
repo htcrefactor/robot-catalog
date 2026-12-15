@@ -3,6 +3,7 @@
 > Fixed-base dual-arm data-collection robot (Y4) from Sichuan TLIBOT with a 653 mm working range and 30 Hz teleoperation for industrial and embodied-AI teaching.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tianlian-y4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tianlian-y4.json
 - Category: Humanoid
 - Manufacturer: Sichuan Tianlian Robotics (TliBot) (China)
 - Verification: official — checked against a maker source

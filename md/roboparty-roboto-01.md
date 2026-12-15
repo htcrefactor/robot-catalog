@@ -3,6 +3,7 @@
 > Fully open-source 1.35 m bipedal humanoid from RoboParty for researchers and independent developers.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=roboparty-roboto-01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/roboparty-roboto-01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: RoboParty (China)

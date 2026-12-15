@@ -3,6 +3,7 @@
 > Bipedal general-purpose humanoid from Zerith (Hefei Zerith Robotics) aimed at education, exhibition and service work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zerith-z1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zerith-z1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Zerith (China)

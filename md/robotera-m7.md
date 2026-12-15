@@ -3,6 +3,7 @@
 > Upper-body general-purpose humanoid with two 7-DoF arms and 12-DoF dexterous hands on an adjustable-height base, for teleoperation, data collection and manipulation tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotera-m7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotera-m7.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: RobotEra (China)

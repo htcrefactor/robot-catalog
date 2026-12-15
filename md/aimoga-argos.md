@@ -3,6 +3,7 @@
 > Consumer quadruped robot for home companionship and security patrol with voice, touch and autonomous-following interaction.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aimoga-argos
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aimoga-argos.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: AiMOGA Robotics (Chery) (China)

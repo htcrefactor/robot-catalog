@@ -1,6 +1,7 @@
 # Reeman Deligo
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-deligo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-deligo.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

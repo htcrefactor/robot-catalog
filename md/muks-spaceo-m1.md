@@ -3,6 +3,7 @@
 > Wheeled social humanoid for greeting, guiding and visitor registration at airports, malls, hotels and offices.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=muks-spaceo-m1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/muks-spaceo-m1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Muks Robotics (India)

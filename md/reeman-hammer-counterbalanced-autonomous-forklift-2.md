@@ -3,6 +3,7 @@
 > Counterbalanced autonomous pallet forklift with 3D pallet recognition, quick-change battery and automatic charging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-hammer-counterbalanced-autonomous-forklift-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-hammer-counterbalanced-autonomous-forklift-2.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

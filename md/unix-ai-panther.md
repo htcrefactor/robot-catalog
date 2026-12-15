@@ -3,6 +3,7 @@
 > Full-size wheeled dual-arm humanoid with 8-DoF arms, 80 cm torso lift and omni chassis for household and commercial service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unix-ai-panther
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unix-ai-panther.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: UniX AI (China)

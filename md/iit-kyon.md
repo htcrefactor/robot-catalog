@@ -3,6 +3,7 @@
 > Research prototype quadruped with two 5-DoF arms: each leg can take a steerable-wheel module or a foot; 30 kg back payload, 15 kg two-arm lift, 5 km/h on legs and 10 km/h on wheels.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-kyon
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-kyon.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

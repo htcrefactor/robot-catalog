@@ -3,6 +3,7 @@
 > K0 is the first open-source humanoid of ROBOTIS' AI Sapiens line: a 1.3 m, 23-DOF platform on in-house DYNAMIXEL-Q quasi-direct-drive actuators for learning-based locomotion and manipulation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-k0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-k0.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: ROBOTIS (South Korea)

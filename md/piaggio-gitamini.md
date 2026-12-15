@@ -3,6 +3,7 @@
 > Compact self-balancing robot from Piaggio Fast Forward that follows its owner on foot while carrying up to 20 lb of cargo.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=piaggio-gitamini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/piaggio-gitamini.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Piaggio Fast Forward (United States)

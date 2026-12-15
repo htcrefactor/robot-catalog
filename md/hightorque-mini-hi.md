@@ -3,6 +3,7 @@
 > HighTorque's compact 81 cm research humanoid with in-house joint modules, open SDK and ZMP/MPC/RL sample algorithms for labs and robot competitions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hightorque-mini-hi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hightorque-mini-hi.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: HighTorque Robotics (China)

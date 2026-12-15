@@ -3,6 +3,7 @@
 > Roketsan's armed quadruped that carries the METE laser-guided mini-missile, unveiled at IDEF 2025.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=roketsan-koz
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/roketsan-koz.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Roketsan (Turkey)

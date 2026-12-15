@@ -3,6 +3,7 @@
 > Bracket Bot's low-cost self-balancing wheeled general-purpose robot built in small batches for offices, labs and homes.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bracket-bot-bracketbot-2-5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bracket-bot-bracketbot-2-5.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Bracket Bot (United States)

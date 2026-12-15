@@ -3,6 +3,7 @@
 > Wheeled dual-arm research robot pre-integrated with the WALL-A embodied foundation model, ROS2 and teleoperation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-square-robot-quanta-x1-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/x-square-robot-quanta-x1-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: X Square Robot (China)

@@ -3,6 +3,7 @@
 > KAIST DRCD Lab's high-speed quadruped, holder of the Guinness record for the fastest 100 m by a legged robot.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kaist-hound
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kaist-hound.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: KAIST (South Korea)

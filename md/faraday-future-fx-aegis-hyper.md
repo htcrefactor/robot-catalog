@@ -3,6 +3,7 @@
 > Faraday Future's flagship IP67 industrial quadruped for all-weather inspection, from $137,900 with a $15,000 skills package.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-fx-aegis-hyper
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/faraday-future-fx-aegis-hyper.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Faraday Future (United States)

@@ -3,6 +3,7 @@
 > IP54 differential-drive lifting platform KUKA markets as an AGV for 600 kg production intralogistics on laser-mapped routes.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmp-600-s-diffdrive
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kuka-kmp-600-s-diffdrive.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: KUKA (Germany)

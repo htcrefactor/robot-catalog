@@ -3,6 +3,7 @@
 > Uniubi AI's (宇泛智能) 15 kg quadruped developer platform with optional NVIDIA Jetson Orin compute, sold for embodied-AI research and developer projects.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yufan-lingmao-cyvet
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yufan-lingmao-cyvet.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Yufan Intelligent (China)

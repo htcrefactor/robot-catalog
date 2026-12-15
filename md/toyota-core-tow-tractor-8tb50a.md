@@ -3,6 +3,7 @@
 > Automated version of Toyota's Core Tow Tractor using LiDAR natural-feature navigation to tow up to 10,000 lb.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=toyota-core-tow-tractor-8tb50a
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/toyota-core-tow-tractor-8tb50a.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: Toyota Material Handling (Japan)

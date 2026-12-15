@@ -3,6 +3,7 @@
 > Rugged dual-arm mobile manipulator for outdoor industrial pick, place, press, twist and connect tasks on solar, mining and construction sites.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=roboforce-titan
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/roboforce-titan.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: RoboForce

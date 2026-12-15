@@ -3,6 +3,7 @@
 > Compact wheeled home collaboration robot with heterogeneous telescopic + dexterous arms and a detachable desktop arm.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zeroth-sean
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zeroth-sean.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Zeroth (China)

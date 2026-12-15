@@ -3,6 +3,7 @@
 > Wheeled dual-arm warehouse picking robot for dense-shelf SKU picking, tote handling and shelf-to-tote transfer.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zhiwang-future-armstrong-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zhiwang-future-armstrong-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Zhiwang Future (China)

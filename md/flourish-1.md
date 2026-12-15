@@ -3,6 +3,7 @@
 > Flourish Robots' USD 3,555 teachable home robot: a 3 ft 7 in wheeled mobile manipulator taught tasks from a phone in about 30 minutes.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=flourish-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/flourish-1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Flourish Robots (United States)

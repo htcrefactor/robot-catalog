@@ -3,6 +3,7 @@
 > Strengthened HyQ with a far larger joint range and higher torque, built for robustness after impacts.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-hyq2max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-hyq2max.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

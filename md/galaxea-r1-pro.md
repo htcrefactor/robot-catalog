@@ -3,6 +3,7 @@
 > Wheeled dual-arm humanoid platform (1.7 m, 126 kg) with 0–200 cm vertical workspace for mobile manipulation and VLA research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galaxea-r1-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galaxea-r1-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Galaxea Dynamics (China)

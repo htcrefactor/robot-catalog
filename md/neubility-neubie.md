@@ -3,6 +3,7 @@
 > LiDAR-free, camera-based 4WD sidewalk delivery robot certified for outdoor operation in Korea, used for app and campus deliveries.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neubility-neubie
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neubility-neubie.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Neubility (South Korea)

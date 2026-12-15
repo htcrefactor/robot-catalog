@@ -3,6 +3,7 @@
 > About 120 cm remote-controlled avatar robot that lets people unable to go out do physical work such as café service and guiding.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=orylab-orihime-d
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/orylab-orihime-d.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: OryLab (Japan)

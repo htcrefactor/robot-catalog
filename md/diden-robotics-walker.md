@@ -3,6 +3,7 @@
 > Biped work platform with electro-permanent-magnet feet for moving through ship hull blocks and access holes while carrying a manipulator.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=diden-robotics-walker
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/diden-robotics-walker.json
 - Category: Mobile platform
 - Locomotion: Legged
 - Manufacturer: Diden Robotics (South Korea)

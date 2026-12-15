@@ -3,6 +3,7 @@
 > Galbot's wheeled bimanual humanoid on a four-wheel omnidirectional base with a lifting torso, used in unmanned retail stores and warehouses across China.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galbot-g1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galbot-g1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Galbot (China)

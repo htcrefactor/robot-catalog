@@ -3,6 +3,7 @@
 > Full-size humanoid supporting teleoperation and autonomous modes for training, simulation and front-of-house service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zeroth-jupiter
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zeroth-jupiter.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Zeroth (China)

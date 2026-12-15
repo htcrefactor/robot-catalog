@@ -3,6 +3,7 @@
 > Catalogue entry for a 'Ti70A' from Ti5 Robot that no maker material corroborates; kept as unverified.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ti5-ti70a
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ti5-ti70a.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Ti5 Robot

@@ -3,6 +3,7 @@
 > Kawasaki's Nyokkey semi-humanoid service robot: a two-armed autonomous mobile base for reception, service, picking and transport.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kawasaki-nyokkey
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kawasaki-nyokkey.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Kawasaki Heavy Industries (Japan)

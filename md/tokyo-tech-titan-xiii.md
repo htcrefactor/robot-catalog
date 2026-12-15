@@ -3,6 +3,7 @@
 > Lightweight sprawling-type quadruped built by the Hirose/Endo laboratory at Tokyo Institute of Technology with wire-driven legs, used to demonstrate fast, energy-efficient dynamic walking.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tokyo-tech-titan-xiii
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tokyo-tech-titan-xiii.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Tokyo Institute of Technology (Japan)

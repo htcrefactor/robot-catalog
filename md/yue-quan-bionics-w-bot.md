@@ -3,6 +3,7 @@
 > Yue Quan Bionics' wheeled humanoid (Bowen W-Bot) with a compact folding hip-knee-ankle torso for narrow spaces and 7-DoF bionic arms.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yue-quan-bionics-w-bot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yue-quan-bionics-w-bot.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Yue Quan Bionics (China)

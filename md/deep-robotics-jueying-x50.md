@@ -3,6 +3,7 @@
 > X-series heavy-payload quadruped rated to carry 50 kg continuously while running, for power inspection, fire response and patrol.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-jueying-x50
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-jueying-x50.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: DEEP Robotics (China)

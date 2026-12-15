@@ -3,6 +3,7 @@
 > Humanoid's wheeled HMND 01 Alpha industrial platform: a 2.2 m, 300 kg dual-arm torso on an omnidirectional base, run by the KinetIQ AI stack.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=humanoid-hmnd-01-alpha
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/humanoid-hmnd-01-alpha.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Humanoid (SKL Robotics) (United Kingdom)

@@ -3,6 +3,7 @@
 > IISc-spinoff industrial inspection quadruped prototype (TRL 6) rated around 20 kg payload and tested with 40 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=strider-robotics-m3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/strider-robotics-m3.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Strider Robotics (India)

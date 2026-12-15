@@ -3,6 +3,7 @@
 > 138 cm bipedal humanoid for industrial collaboration, guided tours, performances, research and education, with open SDK and simulation assets.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zvalley-z01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zvalley-z01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Zvalley Technology (Zoomlion) (China)

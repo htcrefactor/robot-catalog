@@ -3,6 +3,7 @@
 > Small-to-medium industrial wheeled quadruped bringing MOVENEW P-series anti-magnetic/explosion/water/freeze protection to narrow spaces like pipe galleries.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=microrobotech-haoqizhe-s01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/microrobotech-haoqizhe-s01.json
 - Category: Quadruped
 - Locomotion: Wheel-legged
 - Manufacturer: MICBOT (Hangzhou Juwei Technology) (China)

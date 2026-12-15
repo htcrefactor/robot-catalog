@@ -3,6 +3,7 @@
 > Programmable Android-based family humanoid with 20 servos for voice interaction, reminders, photos and entertainment.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-alpha-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-alpha-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTECH Robotics (China)

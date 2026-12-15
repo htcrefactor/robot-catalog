@@ -3,6 +3,7 @@
 > RobotEra's full-size wheeled humanoid for service and research: 44 DOF, XHAND 1 Lite hands with 10 kg single-hand payload, and a slim chassis for corridors and malls.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotera-q5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotera-q5.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: RobotEra (China)

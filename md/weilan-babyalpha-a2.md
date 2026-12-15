@@ -3,6 +3,7 @@
 > Consumer AI companion robot dog with LLM chat, face recognition, home patrol, auto-charging and remote video calls.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=weilan-babyalpha-a2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/weilan-babyalpha-a2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: WEILAN (China)

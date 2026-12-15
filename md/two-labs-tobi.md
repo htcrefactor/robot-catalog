@@ -3,6 +3,7 @@
 > Semi-humanoid caregiving robot from Two Labs (San Francisco) for nursing homes and senior living: feeding, dressing, medication reminders, mobility support, fetching objects and conversation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=two-labs-tobi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/two-labs-tobi.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Two Labs (United States)

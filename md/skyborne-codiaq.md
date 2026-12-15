@@ -3,6 +3,7 @@
 > AI-targeted weapon kit on a Ghost Robotics Vision 60 quadruped that gives small special-operations units remote direct-fire and breaching capability.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=skyborne-codiaq
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/skyborne-codiaq.json
 - Category: Misc
 - Locomotion: Legged
 - Manufacturer: Skyborne Technologies (Australia)

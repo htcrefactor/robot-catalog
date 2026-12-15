@@ -3,6 +3,7 @@
 > Small compliant research quadruped with spring-loaded pantographic legs and 8 servo actuators, built at EPFL BIOROB to study fast trotting.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=epfl-cheetah-cub
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/epfl-cheetah-cub.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: EPFL Biorobotics Laboratory (Switzerland)

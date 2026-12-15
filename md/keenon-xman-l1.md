@@ -3,6 +3,7 @@
 > KEENON's XMAN-L1 humanoid, listed in the maker's humanoid line-up beside XMAN-R1 and XMAN-F1.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-xman-l1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-xman-l1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: KEENON Robotics (China)

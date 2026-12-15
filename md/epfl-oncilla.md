@@ -3,6 +3,7 @@
 > Open-source compliant quadruped with spring-loaded pantograph legs, built in the EU AMARSi project with Ghent University.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=epfl-oncilla
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/epfl-oncilla.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: EPFL Biorobotics Laboratory (Switzerland)

@@ -3,6 +3,7 @@
 > Vingroup-backed VinMotion's second-generation general-purpose bipedal humanoid built for continuous real-world deployment.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vinmotion-motion-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vinmotion-motion-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: VinMotion (Vingroup) (Vietnam)

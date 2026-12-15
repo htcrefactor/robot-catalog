@@ -3,6 +3,7 @@
 > Wheeled modular humanoid (arm, base, waist and head modules on quick-mount interfaces) built for upper-body work, sold from CNY 9,800 for research and light industrial use.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=blue-worm-mantis-standard
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/blue-worm-mantis-standard.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Blue Worm Robotics (China)

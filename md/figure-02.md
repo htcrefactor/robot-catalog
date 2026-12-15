@@ -3,6 +3,7 @@
 > Figure AI's second-generation general-purpose bipedal humanoid, piloted on BMW's Spartanburg line and retired in favour of Figure 03.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=figure-02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/figure-02.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Figure AI (United States)

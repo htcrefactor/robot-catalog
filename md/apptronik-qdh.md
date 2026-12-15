@@ -3,6 +3,7 @@
 > Apptronik's Quick Development Humanoid, an early upper-body humanoid platform that preceded Apollo.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=apptronik-qdh
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/apptronik-qdh.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Apptronik

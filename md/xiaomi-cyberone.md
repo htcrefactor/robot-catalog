@@ -3,6 +3,7 @@
 > Xiaomi's first full-size bipedal humanoid: 177 cm and 52 kg with 21 DoF, an OLED face, depth vision and voice-emotion recognition; a research prototype rather than a product.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xiaomi-cyberone
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xiaomi-cyberone.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Xiaomi (China)

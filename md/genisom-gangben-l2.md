@@ -3,6 +3,7 @@
 > Second-generation IP66 industrial quadruped with 16 kg continuous payload, 756 Wh battery and about 5.5 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=genisom-gangben-l2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/genisom-gangben-l2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: GENISOM AI (ZsiBot) (China)

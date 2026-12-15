@@ -3,6 +3,7 @@
 > Hiwonder's 20-DoF Raspberry Pi 5 humanoid kit with a 2-DoF vision gimbal, opening hands and multimodal AI voice control.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hiwonder-tonypi-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hiwonder-tonypi-pro.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Hiwonder (China)

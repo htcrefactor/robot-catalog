@@ -3,6 +3,7 @@
 > Modular general-purpose humanoid (bipedal or wheeled base) for logistics and manufacturing, with swappable batteries; no numeric specs published on its site.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=apptronik-apollo-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/apptronik-apollo-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Apptronik (United States)

@@ -3,6 +3,7 @@
 > Slim autonomous pallet mover carrying 2,000 kg at up to 1.8 m/s for ground-to-ground pallet moves.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=visionnav-vnst-20
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/visionnav-vnst-20.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: VisionNav Robotics (China)

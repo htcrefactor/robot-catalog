@@ -3,6 +3,7 @@
 > NASA JSC's all-electric 44-DoF bipedal humanoid research robot built for the DARPA Robotics Challenge and later used for space and remote-operations research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nasa-valkyrie
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nasa-valkyrie.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: NASA Johnson Space Center (United States)

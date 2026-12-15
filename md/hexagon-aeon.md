@@ -3,6 +3,7 @@
 > Hexagon's industrial humanoid on legs with foot-wheels: 34 DoF, 60 kg, 2.4 m/s and a one-minute self-swapping battery for continuous work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hexagon-aeon
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hexagon-aeon.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: Hexagon Robotics (Switzerland)

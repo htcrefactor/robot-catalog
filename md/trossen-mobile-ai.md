@@ -3,6 +3,7 @@
 > Mobile bimanual teleoperation and data-collection workstation with four WidowX AI arms for robot learning research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=trossen-mobile-ai
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/trossen-mobile-ai.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Trossen Robotics (United States)

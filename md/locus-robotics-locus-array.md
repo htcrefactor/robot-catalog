@@ -3,6 +3,7 @@
 > Autonomous mobile picking robot with an AI-driven soft gripper that picks, puts away and consolidates orders directly in warehouse aisles.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=locus-robotics-locus-array
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/locus-robotics-locus-array.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Locus Robotics (United States)

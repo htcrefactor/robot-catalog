@@ -3,6 +3,7 @@
 > Stationary lifelike robotic head with 32 active DoF facial expressions and LLM voice interaction for reception and companionship (not a mobile robot).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=noetix-xiaonuo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/noetix-xiaonuo.json
 - Category: Misc
 - Locomotion: Legged
 - Manufacturer: Noetix Robotics (China)

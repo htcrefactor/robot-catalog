@@ -1,6 +1,7 @@
 # CSJBot (Alpha Robotics) Fairy
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-fairy
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-fairy.json
 - Category: Humanoid
 - Manufacturer: CSJBot (Alpha Robotics) (China)
 - Verification: not recorded

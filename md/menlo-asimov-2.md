@@ -3,6 +3,7 @@
 > Announced successor to Menlo's open-source Asimov 1; Menlo has published no specifications or shipping date yet.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=menlo-asimov-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/menlo-asimov-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Menlo Research

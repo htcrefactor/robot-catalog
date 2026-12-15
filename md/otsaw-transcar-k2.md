@@ -3,6 +3,7 @@
 > Heavy-duty hospital AGV that lifts and autonomously transports meal, linen, medication and waste trolleys.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=otsaw-transcar-k2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/otsaw-transcar-k2.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Otsaw (Singapore)

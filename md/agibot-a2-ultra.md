@@ -3,6 +3,7 @@
 > Full-size interactive service humanoid for reception, guiding and performances, deployed at 1,000+ units; runtime 1.5 h+ walking / 3 h standing, 14.4 Ah hot-swap battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-a2-ultra
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-a2-ultra.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

@@ -3,6 +3,7 @@
 > INFIFORCE's small biped YUANZI (小原子), a 95 cm companion and education humanoid with 275 TOPS on board.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=infiforce-yuanzi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/infiforce-yuanzi.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: INFIFORCE (China)

@@ -3,6 +3,7 @@
 > General-purpose humanoid (1.43 m, 60 kg, 23 DoF, 10 kg payload) built for human spaces such as doors, stairs, tools and shelves.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=general-autonomy-atom
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/general-autonomy-atom.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: General Autonomy (India)

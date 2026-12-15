@@ -3,6 +3,7 @@
 > Vesoma's first bipedal humanoid, built as one system with a self-improving reinforcement-learning agent that acquires locomotion and manipulation from its own interaction, for manufacturing, logistics and warehousing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vesoma-gen-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vesoma-gen-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Vesoma (Germany)

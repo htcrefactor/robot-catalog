@@ -3,6 +3,7 @@
 > YOUIBOT's industry-native humanoid (Xifeng, 隙锋, marketed as Edge): a semi-humanoid on an omnidirectional chassis with two RoboSense digital LiDARs, running the FabriX industrial embodied-AI model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=youibot-edge
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/youibot-edge.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: YOUIBOT (China)

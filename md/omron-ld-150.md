@@ -3,6 +3,7 @@
 > Compact 150 kg AMR in a 500 mm-wide footprint for narrow aisles, with wireless charging and OMRON FLOW Core fleet management.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=omron-ld-150
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/omron-ld-150.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OMRON (Japan)

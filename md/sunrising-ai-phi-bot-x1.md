@@ -3,6 +3,7 @@
 > Sunrising AI's Phi-Bot X1 is an industrial self-evolving embodied robot on a four-swerve-wheel chassis, with 27 DOF, 6 kg per arm and a 0-2.5 m working range for loading, inspection and sorting.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sunrising-ai-phi-bot-x1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sunrising-ai-phi-bot-x1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Sunrising AI (China)

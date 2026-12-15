@@ -3,6 +3,7 @@
 > Heavy industrial quadruped for power inspection, emergency rescue and logistics with 40 kg walking load.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-b2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-b2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

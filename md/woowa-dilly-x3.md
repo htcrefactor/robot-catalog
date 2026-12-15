@@ -3,6 +3,7 @@
 > Baemin's in-house indoor-outdoor autonomous delivery robot, certified for sidewalk operation in Korea.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=woowa-dilly-x3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/woowa-dilly-x3.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Woowa Brothers (South Korea)

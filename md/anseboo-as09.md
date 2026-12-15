@@ -3,6 +3,7 @@
 > LiDAR-SLAM delivery robot for hotels, hospitals and offices, 1.2 m/s, about 8 h battery, with open SDK/API.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-as09
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anseboo-as09.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Anseboo (China)

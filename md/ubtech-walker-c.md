@@ -3,6 +3,7 @@
 > Full-size bipedal commercial humanoid for exhibition-hall tour guiding and reception with multilingual LLM interaction.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-walker-c
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-walker-c.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTECH Robotics (China)

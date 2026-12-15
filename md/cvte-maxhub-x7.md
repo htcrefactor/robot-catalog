@@ -3,6 +3,7 @@
 > CVTE's industrial quadruped (MAXHUB X7) for power-plant inspection, patrol and rescue, with 12 in-house joint modules and plug-in payload rails.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cvte-maxhub-x7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cvte-maxhub-x7.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: CVTE (China)

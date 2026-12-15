@@ -3,6 +3,7 @@
 > Full-size wheeled general-purpose humanoid with 8-DoF bionic arms and adaptive grippers for service, retail, reception and research tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unix-ai-wanda-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unix-ai-wanda-2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: UniX AI (China)

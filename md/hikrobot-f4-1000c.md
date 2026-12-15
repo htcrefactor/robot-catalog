@@ -3,6 +3,7 @@
 > Hikrobot's F4 stacking-series forklift AMR rated for 1,000 kg with 1.3-3 m lift heights, for pallet transfer in factories and warehouses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hikrobot-f4-1000c
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hikrobot-f4-1000c.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Hikrobot (China)

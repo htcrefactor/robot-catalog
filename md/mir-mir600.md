@@ -3,6 +3,7 @@
 > IP52-rated 600 kg AMR that picks up and moves pallets and heavy loads as a forklift alternative.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mir-mir600
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mir-mir600.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mobile Industrial Robots (MiR) (Denmark)

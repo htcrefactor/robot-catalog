@@ -3,6 +3,7 @@
 > Fifth-generation AlphaDog C-series quadruped developer robot (standard version) with Linux/ROS, AI voice and vision.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=weilan-alphadog-c500
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/weilan-alphadog-c500.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: WEILAN (China)

@@ -1,6 +1,7 @@
 # Vstone Robovie-R3
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vstone-robovie-r3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vstone-robovie-r3.json
 - Category: Humanoid
 - Manufacturer: Vstone (Japan)
 - Verification: not recorded

@@ -3,6 +3,7 @@
 > Fourier's 1.3 m Nexus-01 general-purpose biped, built for dynamic locomotion with a 3.5 m/s measured run and 20 cm stair climbing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fourier-n1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fourier-n1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Fourier (China)

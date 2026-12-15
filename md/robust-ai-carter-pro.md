@@ -3,6 +3,7 @@
 > Collaborative picking/transport cart robot that runs autonomously or can be pushed and guided by hand via force sensing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robust-ai-carter-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robust-ai-carter-pro.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Robust.AI (United States)

@@ -3,6 +3,7 @@
 > Robosen's 34.9 cm programmable bipedal toy robot with 17 servo joints, voice control and block-based coding for children.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robosen-k1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robosen-k1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Robosen (China)

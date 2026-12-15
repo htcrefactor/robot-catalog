@@ -3,6 +3,7 @@
 > Omnidirectional (Mecanum omniMove) 1.5 t platform that navigates freely to move products through flexible production.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmp-1500
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kuka-kmp-1500.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: KUKA (Germany)

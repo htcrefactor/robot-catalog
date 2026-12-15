@@ -1,6 +1,7 @@
 # RoboParty Roboto Origin
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=roboparty-roboto-origin
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/roboparty-roboto-origin.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: RoboParty (China)

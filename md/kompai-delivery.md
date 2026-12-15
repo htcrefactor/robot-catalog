@@ -3,6 +3,7 @@
 > Range of autonomous mobile robots for hospital logistics carrying medicines, medical supplies and containers through corridors and lifts.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kompai-delivery
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kompai-delivery.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Kompai Robotics (France)

@@ -1,6 +1,7 @@
 # JAKA Robotics Lumi
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jaka-lumi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jaka-lumi.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: JAKA Robotics (China)

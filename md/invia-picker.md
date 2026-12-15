@@ -3,6 +3,7 @@
 > Goods-to-person AMR with an extendable lift and suction gripper that retrieves totes from existing shelving up to 8 ft high.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=invia-picker
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/invia-picker.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: inVia Robotics (United States)

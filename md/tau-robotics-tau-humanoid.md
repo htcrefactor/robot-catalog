@@ -3,6 +3,7 @@
 > Humanoid that cleans homes and offices as an invite-only service in San Francisco, working with a human supervisor rather than being sold as a product.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tau-robotics-tau-humanoid
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tau-robotics-tau-humanoid.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Tau Robotics (United States)

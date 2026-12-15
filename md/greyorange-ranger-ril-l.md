@@ -3,6 +3,7 @@
 > GreyOrange low-lift pallet-moving AMR orchestrated by GreyMatter, carrying pallets, racks and trolleys up to 1,000 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=greyorange-ranger-ril-l
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/greyorange-ranger-ril-l.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: GreyOrange (United States)

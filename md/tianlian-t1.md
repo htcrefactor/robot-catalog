@@ -3,6 +3,7 @@
 > Bipedal humanoid from Sichuan TLIBOT with 41 body DoF and a 1110 Wh battery, rated to carry 10 kg in its arms and over 100 kg in a deep squat.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tianlian-t1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tianlian-t1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Sichuan Tianlian Robotics (TliBot) (China)

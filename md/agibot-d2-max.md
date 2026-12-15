@@ -3,6 +3,7 @@
 > Flagship all-terrain quadruped billed as Level 3 autonomous for patrol, inspection, rescue, logistics and agriculture.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-d2-max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-d2-max.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

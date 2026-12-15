@@ -3,6 +3,7 @@
 > Kawasaki's slim, collaborative-safe bipedal humanoid prototype aimed at assembly work in tight factory spaces and at care and companionship roles.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kawasaki-rhp-friends
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kawasaki-rhp-friends.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kawasaki Heavy Industries (Japan)

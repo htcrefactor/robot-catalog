@@ -3,6 +3,7 @@
 > Compact indoor-outdoor autonomous delivery robot for light, secured point-to-point deliveries on sidewalks, campuses and industrial sites.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cartken-courier
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cartken-courier.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Cartken (United States)

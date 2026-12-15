@@ -3,6 +3,7 @@
 > Rideable 300 kg point-foot robot horse that carries up to 300 kg at 7-10 km/h over rough ground, on JD.com pre-sale in China.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=daxai-qiji-x1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/daxai-qiji-x1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: DaxAI Robotics (China)

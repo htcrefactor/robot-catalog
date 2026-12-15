@@ -3,6 +3,7 @@
 > Xiaoxin (小芯), a cultural-tourism guide humanoid from Chengdu-based Sinovai Robotics, built on the company's Lingshu robot-skills platform and already guiding visitors at the Chengdu Natural History Museum.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sinovai-xiaoxin
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sinovai-xiaoxin.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Sinovai Robotics (China)

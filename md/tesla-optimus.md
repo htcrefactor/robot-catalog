@@ -3,6 +3,7 @@
 > Tesla's general-purpose bipedal humanoid, presented by Tesla as a robot for unsafe, repetitive or boring work, shown at the company's own events and used in its factories.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tesla-optimus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tesla-optimus.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Tesla (United States)

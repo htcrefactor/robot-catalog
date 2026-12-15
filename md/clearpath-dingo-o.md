@@ -3,6 +3,7 @@
 > Lightweight, low-profile indoor omnidirectional (mecanum) base for robotics research and education; a differential Dingo-D variant also exists.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=clearpath-dingo-o
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/clearpath-dingo-o.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Clearpath Robotics (Rockwell Automation) (Canada)

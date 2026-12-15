@@ -3,6 +3,7 @@
 > Two-armed mobile picking robot on a vertical lift that does e-commerce each-picking and other hand-work in existing warehouses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tutor-intelligence-sonny
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tutor-intelligence-sonny.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Tutor Intelligence (United States)

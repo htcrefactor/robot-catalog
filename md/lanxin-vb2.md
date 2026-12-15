@@ -3,6 +3,7 @@
 > Larger wheeled dual-arm humanoid from Lanxin Robotics: 1.7 m tall, 5 kg single-arm load, 760 mm reach and 4-6 h of battery life.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lanxin-vb2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lanxin-vb2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Lanxin Robotics (China)

@@ -3,6 +3,7 @@
 > Bipedal education and research humanoid with modular joints, 27 DoF and ROS 2/URDF support for teaching motion control.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-e3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-e3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

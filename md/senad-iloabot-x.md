@@ -3,6 +3,7 @@
 > Senad's heavy-duty wheeled dual-arm humanoid for the last 20 m of industrial logistics: 46 kg dual-arm load, a 0-2 m lifting column and a VLA logistics model for loading, palletizing and sorting.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=senad-iloabot-x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/senad-iloabot-x.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Senad (China)

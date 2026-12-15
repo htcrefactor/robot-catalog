@@ -3,6 +3,7 @@
 > Honda's pioneering bipedal humanoid, introduced in 2000, able to walk, run at up to 9 km/h and interact autonomously with people.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honda-asimo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honda-asimo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Honda (Japan)

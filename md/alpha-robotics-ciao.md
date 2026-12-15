@@ -3,6 +3,7 @@
 > Reception service robot for schools, nursing homes, education and retail venues.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=alpha-robotics-ciao
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/alpha-robotics-ciao.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

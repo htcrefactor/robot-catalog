@@ -1,6 +1,7 @@
 # Anseboo FD08
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-fd08
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anseboo-fd08.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Anseboo (China)

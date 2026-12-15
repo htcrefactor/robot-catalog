@@ -3,6 +3,7 @@
 > Yunmu Intelligent Manufacturing's YMBot C2: a bionic-skin bipedal humanoid with two 6-DoF arms, dexterous hands and expression actuation for cultural-tourism and exhibition guidance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-c2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-c2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

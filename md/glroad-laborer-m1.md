@@ -3,6 +3,7 @@
 > Glroad's heavy-load biped industrial humanoid (1.87 m, 86 kg) with a 50 kg dual-arm rating, billed as the industry's first 50 kg-class humanoid.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=glroad-laborer-m1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/glroad-laborer-m1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: GLRoad

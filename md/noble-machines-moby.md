@@ -3,6 +3,7 @@
 > Noble Machines' industrial humanoid Moby: 23 kg payload, 5 h of battery and 0.8 m/s walking, built for hazardous and physically demanding work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=noble-machines-moby
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/noble-machines-moby.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Noble Machines (United States)

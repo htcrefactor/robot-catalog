@@ -3,6 +3,7 @@
 > PrimeBOT's transformable personal robot: walks as a wheel-legged humanoid indoors and switches to quadruped form outdoors for grass, slopes and stairs.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=primebot-t1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/primebot-t1.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: PrimeBOT (Qiyuan Robotics) (China)

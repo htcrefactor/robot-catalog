@@ -3,6 +3,7 @@
 > Explosion-proof (ATEX/IECEx Zone 1, UL) autonomous inspection robot for oil, gas, hydrogen and chemical sites.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=exrobotics-exr-2-5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/exrobotics-exr-2-5.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: ExRobotics (Netherlands)

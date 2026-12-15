@@ -3,6 +3,7 @@
 > Industrial AMR platform for ultra-heavy material transport up to 1,000 kg in large manufacturing sites, with SLAM navigation and web-based FMS.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rainbow-robotics-rbm-d1000
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rainbow-robotics-rbm-d1000.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Rainbow Robotics (South Korea)

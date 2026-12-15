@@ -3,6 +3,7 @@
 > Compact IP66 industrial quadruped carrying sensors and tools through tunnels, narrow passages and waterlogged terrain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mab-robotics-honey-badger-5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mab-robotics-honey-badger-5.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MAB Robotics (Poland)

@@ -3,6 +3,7 @@
 > Restaurant delivery robot with food delivery, dish introduction, guest reception and advertising functions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-panda-ultra
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-panda-ultra.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

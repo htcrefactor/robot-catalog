@@ -3,6 +3,7 @@
 > UBTECH's bipedal service humanoid with 41 servo joints, hand-eye coordination and U-SLAM navigation for commercial and home service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-walker-x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-walker-x.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTECH Robotics (China)

@@ -3,6 +3,7 @@
 > Aldebaran's 58 cm programmable biped for education and research: 25 DoF, 5.48 kg and an Intel Atom computer with cameras, microphones and sonar.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nao-6
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nao-6.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Aldebaran (France)

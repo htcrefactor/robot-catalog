@@ -1,6 +1,7 @@
 # Simbe Robotics Tally 4.0
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=simbe-tally-4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/simbe-tally-4.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Simbe Robotics (United States)

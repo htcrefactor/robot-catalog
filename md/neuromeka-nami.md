@@ -3,6 +3,7 @@
 > Service humanoid platform from Neuromeka for repetitive indoor tasks and safe human collaboration, using VLA-based AI.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neuromeka-nami
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neuromeka-nami.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Neuromeka (South Korea)

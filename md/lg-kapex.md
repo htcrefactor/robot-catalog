@@ -3,6 +3,7 @@
 > Korean AI humanoid developed by KIST with LG Electronics and LG AI Research: a biped that carries more than 20 kg while walking, with in-house actuators up to 300 N.m and a tactile multi-finger hand. Field trials are planned.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lg-kapex
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lg-kapex.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: LG Electronics / KIST

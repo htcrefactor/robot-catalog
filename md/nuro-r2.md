@@ -3,6 +3,7 @@
 > Nuro's second-generation zero-occupant autonomous road vehicle for curbside delivery of groceries, food and packages.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nuro-r2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nuro-r2.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Nuro (United States)

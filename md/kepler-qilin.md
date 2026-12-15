@@ -3,6 +3,7 @@
 > Kepler's long-endurance heavy-duty quadruped series for material transport and rideable use, with 8-hour runtime per charge.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kepler-qilin
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kepler-qilin.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Kepler Robotics (China)

@@ -3,6 +3,7 @@
 > Multi-modal biped research robot with swappable point-foot, sole and wheeled feet for RL and embodied-AI research; ≤3 m/s in wheeled mode, open SDK with Isaac/MuJoCo/Gazebo support.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=limx-dynamics-tron-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/limx-dynamics-tron-1.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: LimX Dynamics (China)

@@ -3,6 +3,7 @@
 > Indoor wheeled dual-arm robot platform reaching floor to 2 m with 6 kg per arm, swappable batteries and joint-torque safety.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robbyant-r2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robbyant-r2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Robbyant (Ant Group) (China)

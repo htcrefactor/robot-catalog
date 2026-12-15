@@ -3,6 +3,7 @@
 > Fourier's first mass-produced full-size bipedal humanoid, a 1.65 m, 55 kg research and service platform with FSA actuators.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fourier-gr-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fourier-gr-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Fourier (China)

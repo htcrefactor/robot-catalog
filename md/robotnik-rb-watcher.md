@@ -1,6 +1,7 @@
 # Robotnik RB-WATCHER
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotnik-rb-watcher
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotnik-rb-watcher.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Robotnik (Spain)

@@ -1,6 +1,7 @@
 # Anigon FA-L
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anigon-fa-l
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anigon-fa-l.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Anigon (Switzerland)

@@ -3,6 +3,7 @@
 > ROBROS' next-generation bipedal industrial humanoid, announced 2026-11-04, built around stronger shoulder joints to carry loads of up to 30 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robros-igris-max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robros-igris-max.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: ROBROS (South Korea)

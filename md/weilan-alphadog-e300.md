@@ -1,6 +1,7 @@
 # WEILAN AlphaDog E300
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=weilan-alphadog-e300
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/weilan-alphadog-e300.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: WEILAN (China)

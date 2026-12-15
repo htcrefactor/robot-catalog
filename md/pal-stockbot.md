@@ -1,6 +1,7 @@
 # PAL Robotics StockBot
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-stockbot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-stockbot.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: PAL Robotics (Spain)

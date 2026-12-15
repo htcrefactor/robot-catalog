@@ -1,6 +1,7 @@
 # OrionStar LuckiBot Pro
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=orionstar-luckibot-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/orionstar-luckibot-pro.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: OrionStar (China)

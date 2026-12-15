@@ -3,6 +3,7 @@
 > Shanghai DroidUp's fully biomimetic android with a heated silicone skin, 40 facial muscle units and tendon-driven limbs, aimed at elder care, education and high-end reception.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=droidup-moya
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/droidup-moya.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: DroidUp (China)

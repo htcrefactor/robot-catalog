@@ -3,6 +3,7 @@
 > PAL's torque-controlled industrial research humanoid: 1.75 m, 95 kg, 32 DoF, 6 kg per arm and 1.5 h of walking, with EtherCAT control at 2 kHz.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-talos
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-talos.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: PAL Robotics (Spain)

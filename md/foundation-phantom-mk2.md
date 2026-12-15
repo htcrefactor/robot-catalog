@@ -3,6 +3,7 @@
 > Foundation's production Phantom humanoid: a 1.8 m, 29-DoF electric biped with proprietary cycloid actuators, built for factories and dual-use defence work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=foundation-phantom-mk2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/foundation-phantom-mk2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Foundation (United States)

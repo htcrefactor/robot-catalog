@@ -3,6 +3,7 @@
 > Magnetic-foot quadruped that climbs steel walls and ceilings inside ship blocks to carry welding and inspection tools.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=diden-robotics-diden-spider
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/diden-robotics-diden-spider.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Diden Robotics (South Korea)

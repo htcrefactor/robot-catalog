@@ -3,6 +3,7 @@
 > SwitchBot's wheeled household humanoid with two 7-DoF arms and an on-device VLA model for chores like laundry and dishes.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=switchbot-onero-h1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/switchbot-onero-h1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: SwitchBot (China)

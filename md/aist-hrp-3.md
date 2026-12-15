@@ -3,6 +3,7 @@
 > Dust- and splash-proof research humanoid built to work in real environments such as construction sites, with multi-finger hands.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aist-hrp-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aist-hrp-3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AIST (Japan)

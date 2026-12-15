@@ -3,6 +3,7 @@
 > Nova is StarBot's first-generation wheeled service humanoid — a 5 ft, differential-drive platform with two arms, on-device LLM conversation and a touchscreen, used for hospitality and retail pilots.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=starbot-nova
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/starbot-nova.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: StarBot Robotics (United States)

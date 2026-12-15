@@ -3,6 +3,7 @@
 > Wheeled humanoid reception and guided-tour service robot with U-SLAM navigation, multilingual LLM consultation and IoT control.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-cruzr-1s
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-cruzr-1s.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: UBTECH Robotics (China)

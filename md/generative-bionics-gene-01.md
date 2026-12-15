@@ -3,6 +3,7 @@
 > GENE.01 is the first seed of a new lineage of humanoid robots, made by the Italian company Generative Bionics and aimed at industrial use cases.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=generative-bionics-gene-01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/generative-bionics-gene-01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Generative Bionics (Italy)

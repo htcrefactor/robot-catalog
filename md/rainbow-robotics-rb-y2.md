@@ -3,6 +3,7 @@
 > Next-generation mobile dual-arm robot platform from Rainbow Robotics, extending the RB-Y series from research to field operation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rainbow-robotics-rb-y2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rainbow-robotics-rb-y2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Rainbow Robotics (South Korea)

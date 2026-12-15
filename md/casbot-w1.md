@@ -3,6 +3,7 @@
 > Wheeled dual-arm embodied-AI robot on a lifting column (112-210 cm) for shelf picking, sorting and line-side work, with 5 h runtime and auto-recharge.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=casbot-w1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/casbot-w1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: CASBOT (China)

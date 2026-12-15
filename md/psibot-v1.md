@@ -3,6 +3,7 @@
 > Wheeled dual-arm embodied robot running PsiBot's PSI foundation models for long-horizon dexterous tasks in logistics, retail and industry.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=psibot-v1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/psibot-v1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PsiBot (China)

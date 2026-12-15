@@ -3,6 +3,7 @@
 > Multi-tray version of Rainbow's compact SLAM AMR, 100 kg payload at 1.2 m/s with 2D LiDAR and dual depth cameras.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rainbow-robotics-rbm-s100b
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rainbow-robotics-rbm-s100b.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Rainbow Robotics (South Korea)

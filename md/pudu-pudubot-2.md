@@ -3,6 +3,7 @@
 > Versatile restaurant/service delivery robot with dual LiDAR, up to 7 trays and 40 kg load, 0.5–1.2 m/s cruise.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-pudubot-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-pudubot-2.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

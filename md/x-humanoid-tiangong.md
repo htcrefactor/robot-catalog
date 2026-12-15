@@ -3,6 +3,7 @@
 > First-generation full-size all-electric bipedal humanoid from X-Humanoid, demonstrated human-like running on varied terrain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-humanoid-tiangong
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/x-humanoid-tiangong.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Beijing Humanoid Robot Innovation Center (X-Humanoid) (China)

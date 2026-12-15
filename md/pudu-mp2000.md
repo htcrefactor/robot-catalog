@@ -3,6 +3,7 @@
 > Pudu's AI-native autonomous pallet mover carrying 2,000 kg with 3D LiDAR + VSLAM navigation and 20-second fork insertion.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-mp2000
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-mp2000.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

@@ -3,6 +3,7 @@
 > 1.37 m, 38 kg humanoid with 21 DoF and Orin NX compute, aimed at retail greeting and shopping-guide service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gelanruo-c1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gelanruo-c1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Gelanruo Robotics (China)

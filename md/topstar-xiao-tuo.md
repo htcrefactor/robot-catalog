@@ -3,6 +3,7 @@
 > Industrial wheeled humanoid for injection-molding work such as picking, sorting, inspection and tray loading, with ±0.05 mm repeatability.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=topstar-xiao-tuo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/topstar-xiao-tuo.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Topstar (China)

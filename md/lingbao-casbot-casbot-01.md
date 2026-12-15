@@ -3,6 +3,7 @@
 > CASBOT's first full-size biped: 1.79 m, 60 kg, 52 DoF and 550 TOPS of onboard compute, with 5 kg-rated bionic hands and more than 4 h of running time.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lingbao-casbot-casbot-01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lingbao-casbot-casbot-01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Lingbao CASBOT (China)

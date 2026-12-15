@@ -3,6 +3,7 @@
 > Kawasaki's four-legged physical-AI social robot prototype for supporting older people living at home, aimed at a fiscal-2028 launch.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kawasaki-home-leo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kawasaki-home-leo.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Kawasaki Heavy Industries (Japan)

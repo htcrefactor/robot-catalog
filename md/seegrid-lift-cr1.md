@@ -3,6 +3,7 @@
 > Autonomous lift truck that moves and stacks pallets up to 4,000 lb to 15 ft without floor infrastructure.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=seegrid-lift-cr1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/seegrid-lift-cr1.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Seegrid (United States)

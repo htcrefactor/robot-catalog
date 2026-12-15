@@ -3,6 +3,7 @@
 > Wheeled mobile humanoid with 7-DoF arms and adjustable waist for precise manufacturing tasks in confined spaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aeirobot-alice-m1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aeirobot-alice-m1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: AeiROBOT (South Korea)

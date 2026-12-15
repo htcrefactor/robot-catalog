@@ -3,6 +3,7 @@
 > ETH Zurich's first series-elastic-actuated quadruped (2011-2015), 3 DoF per leg, used to study locomotion control in the lab.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=eth-starleth
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/eth-starleth.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: ETH Zurich (Switzerland)

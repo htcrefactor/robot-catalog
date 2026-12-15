@@ -3,6 +3,7 @@
 > Mid-size 600 kg-capacity AMR from OTTO by Rockwell Automation for moving carts and pallets in tight manufacturing spaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=otto-otto-600
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/otto-otto-600.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OTTO by Rockwell Automation (Canada)

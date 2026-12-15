@@ -3,6 +3,7 @@
 > Guohua's first general-purpose bipedal humanoid body with 43 DoF, LiDAR and depth camera, configurable for research and applications.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=guohua-yunyi-no-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/guohua-yunyi-no-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Guohua Intelligent (China)

@@ -3,6 +3,7 @@
 > Wheeled mobile manipulator with a vertical spine and optional dual arms for hospital, warehouse and line-side cart and tote handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=collaborative-robotics-proxie-gen-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/collaborative-robotics-proxie-gen-2.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Collaborative Robotics (United States)

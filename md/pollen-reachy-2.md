@@ -3,6 +3,7 @@
 > Pollen's open-source bimanual humanoid for embodied AI: 7-DoF arms and a 3-DoF neck on an omnidirectional base, 3 kg per arm, ROS 2 and a Python SDK, height adjustable 136-166 cm.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pollen-reachy-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pollen-reachy-2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Pollen Robotics (France)

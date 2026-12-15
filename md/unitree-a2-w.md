@@ -3,6 +3,7 @@
 > Industrial wheel-legged quadruped for inspection, park logistics and rescue with hot-swappable dual batteries; 0–3 m/s normal, up to ~6 m/s; Pro variant adds a second LiDAR and IP56–IP67.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-a2-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-a2-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Unitree Robotics (China)

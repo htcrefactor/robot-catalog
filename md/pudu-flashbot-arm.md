@@ -3,6 +3,7 @@
 > Semi-humanoid delivery robot with two 7-DOF arms and PUDU DH11 hands that presses lift buttons, swipes cards and opens doors.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-flashbot-arm
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-flashbot-arm.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

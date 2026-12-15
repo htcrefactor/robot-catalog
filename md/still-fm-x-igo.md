@@ -3,6 +3,7 @@
 > STILL's automated reach truck for wide-aisle storage and retrieval up to ~10 m and conveyor/VNA transfer stations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=still-fm-x-igo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/still-fm-x-igo.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: STILL (Germany)

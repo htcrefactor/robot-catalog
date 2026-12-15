@@ -1,6 +1,7 @@
 # Anseboo CA01
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-ca01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anseboo-ca01.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Anseboo (China)

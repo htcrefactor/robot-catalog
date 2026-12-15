@@ -3,6 +3,7 @@
 > CasiVision's mobile dual-arm 'embodied' quality-inspection robot pairing a three-camera multispectral head with switchable grippers and its Huinao AI for factory defect checks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=casivision-casivibot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/casivision-casivibot.json
 - Category: Humanoid
 - Manufacturer: CasiVision (China)
 - Verification: official — checked against a maker source

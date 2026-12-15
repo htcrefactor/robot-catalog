@@ -3,6 +3,7 @@
 > SYNDA R1 is Shanghai STEP Electric's first industrial-grade embodied humanoid, launched in December 2025 as a full-size bipedal-style platform for factory work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=step-synda-r1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/step-synda-r1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: STEP (China)

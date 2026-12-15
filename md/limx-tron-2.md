@@ -3,6 +3,7 @@
 > Modular embodied-AI research robot switching between dual-arm, bipedal and wheel-legged forms, with 7-DoF arms and VLA toolchain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=limx-tron-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/limx-tron-2.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: LimX Dynamics (China)

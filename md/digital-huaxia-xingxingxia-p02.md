@@ -3,6 +3,7 @@
 > Digital Huaxia's dual-form service humanoid that switches between walking and a wheeled mode, launched with a HarmonyOS-based all-domestic build for halls, banks and libraries.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=digital-huaxia-xingxingxia-p02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/digital-huaxia-xingxingxia-p02.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Digital Huaxia (China)

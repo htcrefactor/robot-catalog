@@ -3,6 +3,7 @@
 > Slim, lightweight research humanoid platform with 7-DoF arms, built on OpenRTM-aist and RT-Linux for working-humanoid research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aist-hrp-4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aist-hrp-4.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AIST (Japan)

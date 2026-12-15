@@ -3,6 +3,7 @@
 > AIREC (AI-driven Robot for Embrace and Care), a Waseda-led Moonshot Goal 3 research humanoid for cooking, laundry, transfer, bathing and meal assistance, aimed at care work by 2030-2050.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=waseda-airec
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/waseda-airec.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Waseda University (JST Moonshot Program) (Japan)

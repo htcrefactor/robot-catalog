@@ -3,6 +3,7 @@
 > Linglong L2.0, the firefighting configuration of the Shanghai humanoid innovation center's biped platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=humanoid-shanghai-linglong-l2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/humanoid-shanghai-linglong-l2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Humanoid Robot (Shanghai) (China)

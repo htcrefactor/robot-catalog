@@ -3,6 +3,7 @@
 > One-metre biped humanoid platform from Robobuilder for research, education, shows and robot soccer.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robobuilder-uxa-90
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robobuilder-uxa-90.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Robobuilder (South Korea)

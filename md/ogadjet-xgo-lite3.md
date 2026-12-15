@@ -1,6 +1,7 @@
 # Ogadjet (XGO) XGO-Lite3
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ogadjet-xgo-lite3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ogadjet-xgo-lite3.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Ogadjet (XGO) (China)

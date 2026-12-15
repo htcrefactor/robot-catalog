@@ -3,6 +3,7 @@
 > Miniature fully torque-controlled hydraulic quadruped with reconfigurable legs and an on-board power pack.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-minihyq
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-minihyq.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

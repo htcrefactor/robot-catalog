@@ -3,6 +3,7 @@
 > Research quadruped for dynamic locomotion that runs up to 6.4 m/s and autonomously jumps over obstacles.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mit-cheetah-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mit-cheetah-2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MIT Biomimetic Robotics Laboratory (United States)

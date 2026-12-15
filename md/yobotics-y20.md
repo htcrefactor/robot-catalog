@@ -3,6 +3,7 @@
 > Yobotics all-terrain inspection quadruped positioned between the Y10 research platform and the Y30 outdoor flagship.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yobotics-y20
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yobotics-y20.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Shandong Youbaote Intelligent Robot (Yobotics) (China)

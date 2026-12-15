@@ -3,6 +3,7 @@
 > Kawasaki's goat-like wheel-legged quadruped prototype that walks on rough ground or rolls on knee wheels, targeting 100 kg cargo, inspection and farm transport.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kawasaki-rhp-bex
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kawasaki-rhp-bex.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Kawasaki Heavy Industries (Japan)

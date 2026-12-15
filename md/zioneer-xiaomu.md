@@ -3,6 +3,7 @@
 > Commercial-service and pharmacy robot that maps a store and runs night-time sales, guidance and consultation tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zioneer-xiaomu
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zioneer-xiaomu.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Zioneer (China)

@@ -3,6 +3,7 @@
 > iHub Robotics' KARNA, listed as its full-body heavy industrial humanoid for high-payload factory work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ihub-robotics-karna
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ihub-robotics-karna.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: iHub Robotics (India)

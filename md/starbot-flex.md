@@ -3,6 +3,7 @@
 > StarBot Flex is a 5 ft 9 in foldable wheeled humanoid from StarBot USA, aimed at restaurants, hospitality and retail service workflows.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=starbot-flex
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/starbot-flex.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: StarBot Robotics (United States)

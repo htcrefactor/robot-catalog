@@ -3,6 +3,7 @@
 > Low-profile two-wheel-differential indoor base (54–56 kg) for AGV/AMR material transport and line-side delivery development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agilex-tracer-2-0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agilex-tracer-2-0.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: AgileX Robotics (China)

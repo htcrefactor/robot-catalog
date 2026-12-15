@@ -3,6 +3,7 @@
 > KIT's collaborative humanoid assistant on a wheeled base, built to help workers with maintenance tasks in industrial environments.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kit-armar-6
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kit-armar-6.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Karlsruhe Institute of Technology (KIT) (Germany)

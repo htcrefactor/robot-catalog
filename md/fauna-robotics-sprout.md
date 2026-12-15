@@ -3,6 +3,7 @@
 > Fauna Robotics' 1.07 m soft-bodied developer humanoid built to work safely beside people, with 29 DoF, VR teleoperation and a swappable battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fauna-robotics-sprout
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fauna-robotics-sprout.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Fauna Robotics (United States)

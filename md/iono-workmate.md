@@ -3,6 +3,7 @@
 > IONO Robotics' Austrian humanoid work robot WORKMATE, which carries a drone inside its head for aerial inspection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iono-workmate
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iono-workmate.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: IONO Robotics (Austria)

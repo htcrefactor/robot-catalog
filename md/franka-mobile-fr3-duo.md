@@ -3,6 +3,7 @@
 > Omnidirectional dual-arm mobile manipulator prototype for physical-AI research: teleoperation, data collection and policy execution.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=franka-mobile-fr3-duo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/franka-mobile-fr3-duo.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Franka Robotics (Germany)

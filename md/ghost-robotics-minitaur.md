@@ -3,6 +3,7 @@
 > Ghost Robotics' first direct-drive quadruped: a gearless, high-bandwidth research platform for tactile terrain interaction.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ghost-robotics-minitaur
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ghost-robotics-minitaur.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Ghost Robotics (United States)

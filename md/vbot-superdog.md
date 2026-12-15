@@ -3,6 +3,7 @@
 > Consumer AI quadruped that follows its owner without a remote, carrying cargo, towing and filming in home and outdoor spaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vbot-superdog
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vbot-superdog.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Vbot (Vita Dynamics) (China)

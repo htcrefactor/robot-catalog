@@ -3,6 +3,7 @@
 > 130 cm biped character/display robot platform from Vstone, customizable for corporate mascots and events; now discontinued.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vstone-tichno
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vstone-tichno.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Vstone (Japan)

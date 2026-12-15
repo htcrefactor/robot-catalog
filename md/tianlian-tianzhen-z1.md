@@ -3,6 +3,7 @@
 > Full-size bipedal humanoid (Tianzhen Z1, 天真 Z1) from Sichuan TLIBOT: 167 cm and 45 kg with up to 40 body DoF, shown for the first time at WAIC 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tianlian-tianzhen-z1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tianlian-tianzhen-z1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Sichuan Tianlian Robotics (TliBot) (China)

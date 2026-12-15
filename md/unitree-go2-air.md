@@ -3,6 +3,7 @@
 > Entry consumer quadruped robot dog with 4D LiDAR for hobby and companionship use.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-go2-air
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-go2-air.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

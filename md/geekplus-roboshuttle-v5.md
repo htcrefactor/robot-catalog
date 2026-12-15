@@ -3,6 +3,7 @@
 > Geek+ tote-to-person warehouse system pairing rail and mobile case-handling robots with an AI robot-arm picking station for unmanned fulfillment.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=geekplus-roboshuttle-v5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/geekplus-roboshuttle-v5.json
 - Category: Misc
 - Locomotion: Wheeled
 - Manufacturer: Geek+ (China)

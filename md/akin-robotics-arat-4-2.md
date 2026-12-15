@@ -3,6 +3,7 @@
 > Turkish quadruped robot for search and rescue, patrol and inspection with LiDAR mapping and autonomous object tracking.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=akin-robotics-arat-4-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/akin-robotics-arat-4-2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: AKIN Robotics (Turkey)

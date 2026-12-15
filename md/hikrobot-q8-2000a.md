@@ -3,6 +3,7 @@
 > Hikrobot's heavy-duty latent mobile robot that lifts and carries loads up to 2 t, e.g. pallets and fixtures in automotive plants.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hikrobot-q8-2000a
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hikrobot-q8-2000a.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: Hikrobot (China)

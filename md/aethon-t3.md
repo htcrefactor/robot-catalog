@@ -3,6 +3,7 @@
 > Omnidirectional autonomous mobile robot that picks up and transports carts in hospitals and hotels without navigation infrastructure.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aethon-t3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aethon-t3.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Aethon (ST Engineering) (United States)

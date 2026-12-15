@@ -3,6 +3,7 @@
 > Fraunhofer IPA omnidirectional mobile manipulator platform for developing industrial service robot applications in production.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fraunhofer-ipa-rob-at-work-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fraunhofer-ipa-rob-at-work-3.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Fraunhofer IPA (Germany)

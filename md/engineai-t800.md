@@ -3,6 +3,7 @@
 > EngineAI's heavy-duty industrial humanoid with 450 N.m leg joints and an active-cooled leg for sustained work, sold in Basic, Open Source, Pro and Max editions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=engineai-t800
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/engineai-t800.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: EngineAI (China)

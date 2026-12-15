@@ -3,6 +3,7 @@
 > Vietnam-built full-size industrial humanoid from Vingroup's VinRobotics for material handling and assembly assistance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vinrobotics-vr-h3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vinrobotics-vr-h3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: VinRobotics (Vingroup) (Vietnam)

@@ -3,6 +3,7 @@
 > Shenzhen Haoling's wheeled industrial humanoid for unstructured assembly work, launched with Haosen in August 2026 and certified by China's National Robot Test and Assessment Center (Guangzhou).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=haoling-robot-sf10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/haoling-robot-sf10.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Haoling Robot (China)

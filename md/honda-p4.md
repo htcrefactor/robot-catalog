@@ -3,6 +3,7 @@
 > Honda P-series bipedal prototype from the pre-ASIMO research line.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honda-p4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honda-p4.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Honda (Japan)

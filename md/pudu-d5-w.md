@@ -3,6 +3,7 @@
 > Wheeled-leg variant of PUDU D5 for fast all-terrain delivery and inspection, IP67, up to 5 m/s.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-d5-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-d5-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Pudu Robotics (China)

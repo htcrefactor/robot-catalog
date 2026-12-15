@@ -3,6 +3,7 @@
 > 1.35 m, 39.5 kg compact full-size research humanoid with 31 DoF and open joint/system/motion APIs for research and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-humanoid-tiangong-omni
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/x-humanoid-tiangong-omni.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Beijing Humanoid Robot Innovation Center (X-Humanoid) (China)

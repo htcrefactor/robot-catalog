@@ -3,6 +3,7 @@
 > Heavy-duty IP67 tracked chassis for industrial inspection, emergency response and material transport over rugged terrain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agilex-bunker-pro-2-0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agilex-bunker-pro-2-0.json
 - Category: Mobile platform
 - Locomotion: Tracked
 - Manufacturer: AgileX Robotics (China)

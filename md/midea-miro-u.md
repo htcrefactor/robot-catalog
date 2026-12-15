@@ -3,6 +3,7 @@
 > Midea's third-generation industrial humanoid with six bionic arms on a wheeled lifting base, deployed at its Wuxi washing-machine plant.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=midea-miro-u
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/midea-miro-u.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Midea Group (China)

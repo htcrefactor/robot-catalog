@@ -3,6 +3,7 @@
 > Hydraulically actuated bionic quadruped from Shandong University's robotics centre, built for heavy loads on rough terrain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sdu-scalf
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sdu-scalf.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Shandong University (China)

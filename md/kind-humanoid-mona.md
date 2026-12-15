@@ -3,6 +3,7 @@
 > Kind Humanoid's low-cost bipedal home-care humanoid prototype with LLM-based reasoning and a Yves Béhar-designed shell.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kind-humanoid-mona
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kind-humanoid-mona.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kind Humanoid (United States)

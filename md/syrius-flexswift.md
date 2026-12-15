@@ -3,6 +3,7 @@
 > Syrius pick-assist AMR that travels to pickers in warehouses, using vision-based navigation and FlexGalaxy.AI orchestration.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=syrius-flexswift
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/syrius-flexswift.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Syrius Robotics (China)

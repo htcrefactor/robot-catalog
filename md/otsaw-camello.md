@@ -3,6 +3,7 @@
 > OTSAW's sidewalk last-mile delivery robot with lockable compartments, trialled for grocery and parcel delivery in Singapore housing estates.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=otsaw-camello
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/otsaw-camello.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Otsaw (Singapore)

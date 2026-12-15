@@ -3,6 +3,7 @@
 > Wheeled humanoid service robot that greets guests and coordinates with KEENON delivery and cleaning robots; deployed at Shangri-La Hotel Shanghai.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-xman-r1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-xman-r1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

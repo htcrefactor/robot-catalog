@@ -3,6 +3,7 @@
 > JAKA's K1 seven-axis dual-arm platform for dual-arm assembly and embodied-AI data collection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jaka-k1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jaka-k1.json
 - Category: Humanoid
 - Manufacturer: JAKA Robotics
 - Verification: official — checked against a maker source

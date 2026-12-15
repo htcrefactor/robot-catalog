@@ -3,6 +3,7 @@
 > Taiwan's ITRI-led domestic quadruped platform, built with Teco, Solomon, Compal and Inventec, in large and small prototypes.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=itri-quadruped
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/itri-quadruped.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Industrial Technology Research Institute (ITRI) (Taiwan)

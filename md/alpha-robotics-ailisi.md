@@ -3,6 +3,7 @@
 > Humanoid reception robot for banks, hotels and public venues offering greeting, guidance, voice Q&A and face recognition.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=alpha-robotics-ailisi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/alpha-robotics-ailisi.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

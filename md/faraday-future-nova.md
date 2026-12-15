@@ -3,6 +3,7 @@
 > Faraday Future's sub-USD-2,500 entry-level EAI humanoid for developers and classrooms: a 50 cm biped with 20 DoF that can also ride a detachable wheeled base.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-nova
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/faraday-future-nova.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Faraday Future (United States)

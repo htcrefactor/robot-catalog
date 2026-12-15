@@ -3,6 +3,7 @@
 > Gento Robotics' wheeled folding humanoid: a 26-DoF force-controlled body on an omnidirectional four-wheel chassis that folds from 1720 mm to 790 mm for transport.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gento-robotics-gento-luna
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gento-robotics-gento-luna.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Gento Robotics (Tianji) (China)

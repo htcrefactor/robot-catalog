@@ -3,6 +3,7 @@
 > 135 cm 3D-printed open-source AdultSize humanoid soccer robot that won RoboCup 2017 AdultSize.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bonn-nimbro-op2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bonn-nimbro-op2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: University of Bonn (NimbRo) (Germany)

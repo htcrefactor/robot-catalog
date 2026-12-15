@@ -1,6 +1,7 @@
 # Robotnik RB-THERON
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotnik-rb-theron
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotnik-rb-theron.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Robotnik (Spain)

@@ -3,6 +3,7 @@
 > Oversonic's industrial cognitive humanoid RoBee R: a wheeled bimanual body 1.65-1.99 m tall, 15 kg bimanual payload, 1.2 m/s and up to 8 h, with IPX4 and SIL 3 obstacle detection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=oversonic-robee
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/oversonic-robee.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Oversonic Robotics (Italy)

@@ -3,6 +3,7 @@
 > Taiwan-developed inspection quadruped from China Motor's GreenTrans subsidiary, with a 30 kg payload and local supply chain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=greentrans-gt3x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/greentrans-gt3x.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: GreenTrans (Taiwan)

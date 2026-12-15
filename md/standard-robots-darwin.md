@@ -3,6 +3,7 @@
 > Standard Robots' DARWIN-01 industrial embodied robot: an omnidirectional wheeled base with a folding dual-arm upper body, built for shelf picking, machine tending and bin handling in warehouses and factories.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=standard-robots-darwin
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/standard-robots-darwin.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Standard Robots (China)

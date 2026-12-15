@@ -1,6 +1,7 @@
 # iRobot Create 3
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=irobot-create-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/irobot-create-3.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: iRobot (United States)

@@ -3,6 +3,7 @@
 > Wheeled industrial humanoid with twin 7-DoF arms and dexterous hands on a mapping/navigation base, used for data collection, patrol and light industrial tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-type-d
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-type-d.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

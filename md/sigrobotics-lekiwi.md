@@ -3,6 +3,7 @@
 > Open-source low-cost 3D-printed mobile manipulator combining an omniwheel base with an SO-100 arm for LeRobot teleoperation and learning.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sigrobotics-lekiwi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sigrobotics-lekiwi.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: SIGRobotics (University of Illinois Urbana-Champaign) (United States)

@@ -3,6 +3,7 @@
 > Mid-size lightweight high-dynamics quadruped from Yobotics for research, with 144 N.m peak actuators and a CAN-bus, Linux-based controller.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yobotics-y10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yobotics-y10.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Shandong Youbaote Intelligent Robot (Yobotics) (China)

@@ -3,6 +3,7 @@
 > Unitree's lightweight companion humanoid: 123 cm and about 29 kg with 26 DoF, a 2-DoF waist and head, and a multimodal voice and image model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-r1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-r1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

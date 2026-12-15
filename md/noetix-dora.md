@@ -3,6 +3,7 @@
 > Noetix's compact service humanoid from 2024, later folded into the E1 line; the maker no longer documents it.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=noetix-dora
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/noetix-dora.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Noetix Robotics

@@ -3,6 +3,7 @@
 > Autonomous counterbalance stacking vehicle for high-density container yards, rated 6,180 lb with 3D-LiDAR SLAM.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=visionnav-vne40-66
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/visionnav-vne40-66.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: VisionNav Robotics (China)

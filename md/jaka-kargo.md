@@ -3,6 +3,7 @@
 > Wheeled dual-arm humanoid with 7-axis arms and lifting/pitching waist for sorting, handling and loading in factories.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jaka-kargo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jaka-kargo.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: JAKA Robotics (China)

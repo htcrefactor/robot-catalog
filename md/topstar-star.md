@@ -3,6 +3,7 @@
 > Full-size industrial bipedal humanoid from Topstar with 7-axis arms and cross-axis wrists, aimed at material handling and sorting on existing production lines.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=topstar-star
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/topstar-star.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Topstar (China)

@@ -3,6 +3,7 @@
 > Honda's teleoperated avatar humanoid with two 16-DoF multi-fingered hands that handle tools made for people from a remote location.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honda-avatar-robot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honda-avatar-robot.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Honda (Japan)

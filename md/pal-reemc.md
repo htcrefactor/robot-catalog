@@ -3,6 +3,7 @@
 > PAL's research biped REEM-C: 1.65 m, 80 kg, 68 DoF, walking up to 2.5 km/h and 3 h of autonomy, fully ROS based with 19-DoF underactuated hands.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-reemc
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-reemc.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: PAL Robotics (Spain)

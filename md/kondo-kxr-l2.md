@@ -3,6 +3,7 @@
 > Entry-level 16-servo biped kit from Kondo's KXR series, 29.5 cm tall and about 1.1 kg, assembled and driven from HeartToHeart4.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kondo-kxr-l2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kondo-kxr-l2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kondo Kagaku (Japan)

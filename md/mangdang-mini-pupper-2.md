@@ -3,6 +3,7 @@
 > Open-source palm-sized ROS 2 robot dog kit on Raspberry Pi CM4 for learning kinematics, SLAM, navigation and generative-AI robotics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mangdang-mini-pupper-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mangdang-mini-pupper-2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MangDang (Hong Kong (China))

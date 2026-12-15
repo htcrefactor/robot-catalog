@@ -3,6 +3,7 @@
 > GigaAI's wheeled industrial and service humanoid (about 1.6 m, twenty-plus DoF, dual 7-DoF arms) built as the body for its GigaBrain VLA model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gigaai-maker-h01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gigaai-maker-h01.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: GigaAI (China)

@@ -3,6 +3,7 @@
 > Light-payload (150 kg) industrial delivery AMR for factory and warehouse material runs, deployable in about an hour without site changes.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-t150
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-t150.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

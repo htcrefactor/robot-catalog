@@ -3,6 +3,7 @@
 > The AIR01 listing on Embodied AI's site: the same Swiss wheeled humanoid introduced as AIR in November 2026 for safe, teleoperated-then-autonomous factory work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=embodied-ai-air01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/embodied-ai-air01.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Embodied AI (Switzerland)

@@ -3,6 +3,7 @@
 > Small 1.22 m humanoid for university education, new retail, entertainment and elderly-care companionship.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jaka-pi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jaka-pi.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: JAKA Robotics (China)

@@ -3,6 +3,7 @@
 > Fujitsu's open-architecture small research humanoid series (2001-2005) controlled from an RT-Linux PC over USB, sold to universities for walking and HRI research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fujitsu-hoap
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fujitsu-hoap.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Fujitsu (Japan)

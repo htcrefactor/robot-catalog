@@ -3,6 +3,7 @@
 > Leju's 35 cm, 17-DOF educational mini humanoid for coding and AI classes, with block and Python programming and a Raspberry Pi development board.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=leju-aelos
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/leju-aelos.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Leju Robotics (China)

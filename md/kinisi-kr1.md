@@ -3,6 +3,7 @@
 > Kinisi KR1, Bear Robotics' wheeled humanoid mobile manipulator for warehouse and factory pick, place, sort and move work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kinisi-kr1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kinisi-kr1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Bear Robotics (United States)

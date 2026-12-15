@@ -3,6 +3,7 @@
 > Xiaomi's first open-source bio-inspired quadruped for developers, with in-house servos, Jetson Xavier NX and SLAM navigation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xiaomi-cyberdog
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xiaomi-cyberdog.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Xiaomi (China)

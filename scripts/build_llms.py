@@ -240,6 +240,7 @@ def robot_md(r, meta, spec, archive=None):
         a("> " + plain(r["summary"]))
         a("")
     a("- Catalog page: %srobot.html?id=%s" % (BASE, r["id"]))
+    a("- Structured data (schema.org Product, JSON-LD): %sjsonld/%s.json" % (BASE, r["id"]))
     a("- Category: %s" % r["category"])
     if r.get("locomotion"):
         a("- Locomotion: %s" % r["locomotion"])
@@ -410,6 +411,9 @@ def build_llms(data, specs):
     a("- One page per robot: %srobot.html?id=<id>" % BASE)
     a("- One Markdown file per robot, with the full spec sheet and a source on every value: "
       "%smd/<id>.md" % BASE)
+    a("- Structured data (schema.org JSON-LD): one Product per robot at %sjsonld/<id>.json — the same "
+      "block the robot page injects, linked from the robot's Markdown file; a Dataset block on "
+      "index.html and data.html; Organization and ItemList on each maker page." % BASE)
     a("- Data last merged: %s." % (meta.get("updated") or "unknown"))
     a("- Availability and where to buy: %d records state the countries the maker sells the robot in "
       "(ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each "

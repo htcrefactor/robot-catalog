@@ -3,6 +3,7 @@
 > Full-size 31-DoF humanoid for research and education, natively supporting NVIDIA SONIC whole-body control, with 1152 Wh dual battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-futurist
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/faraday-future-futurist.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Faraday Future (United States)

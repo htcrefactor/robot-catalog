@@ -3,6 +3,7 @@
 > Booster Robotics' 1.18 m developer humanoid that won the RoboCup AdultSize 2025 title and is now superseded by T2 and K1.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=booster-t1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/booster-t1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Booster Robotics (China)

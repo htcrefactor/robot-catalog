@@ -3,6 +3,7 @@
 > Small in-house quadruped research platform of DFKI Bremen's Underactuated Lab, built from 12 mjbots quasi-direct drives.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dfki-quad-b12
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dfki-quad-b12.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: DFKI (Germany)

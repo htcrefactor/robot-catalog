@@ -3,6 +3,7 @@
 > Toyota's third-generation humanoid with torque-controlled joints, remotely operated through a whole-body Master Maneuvering System.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=toyota-t-hr3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/toyota-t-hr3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Toyota (Japan)

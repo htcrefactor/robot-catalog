@@ -3,6 +3,7 @@
 > Wheeled dual-arm humanoid with two 7-DoF arms (5 kg each), omnidirectional base and Primo embodied model for industrial and lab tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=elite-robots-centaur-g1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/elite-robots-centaur-g1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Elite Robots (China)

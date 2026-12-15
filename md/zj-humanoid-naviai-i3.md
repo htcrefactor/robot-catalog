@@ -3,6 +3,7 @@
 > All-terrain bipedal humanoid built for outdoor security patrol and inspection on rough ground.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zj-humanoid-naviai-i3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zj-humanoid-naviai-i3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Zhejiang Humanoid Robot Innovation Center (China)

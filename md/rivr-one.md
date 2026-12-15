@@ -3,6 +3,7 @@
 > Wheeled-legged doorstep-delivery robot (formerly Swiss-Mile) that rides sidewalks at up to 14 km/h and climbs stairs; carries >30 kg, >30 km range, can deploy from delivery vans.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rivr-one
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rivr-one.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: RIVR Technologies (Switzerland)

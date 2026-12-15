@@ -3,6 +3,7 @@
 > Wheeled (bimanual torso on a wheeled base) humanoid from AKINROBOTICS; shipping now, anyone can order.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=akinrobotics-mini-ada
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/akinrobotics-mini-ada.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: AKINROBOTICS (Turkey)

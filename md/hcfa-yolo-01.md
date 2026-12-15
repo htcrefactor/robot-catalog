@@ -3,6 +3,7 @@
 > 176 cm, 75 kg general-purpose humanoid with 52 DoF and 275 TOPS compute, built on HCFA's in-house actuators and drives.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hcfa-yolo-01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hcfa-yolo-01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: HCFA (China)

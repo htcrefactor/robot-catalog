@@ -3,6 +3,7 @@
 > Off-road autonomous security robot for large outdoor perimeters such as logistics hubs and industrial sites.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=knightscope-k7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/knightscope-k7.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Knightscope (United States)

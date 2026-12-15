@@ -3,6 +3,7 @@
 > Rugged IP54 quadruped with 3.7 m/s top speed, 5 kg payload and open SDK plus Ethernet/USB/UART expansion for LiDAR, depth camera or RTK.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-d1-ultra
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-d1-ultra.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

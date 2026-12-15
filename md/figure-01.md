@@ -3,6 +3,7 @@
 > Figure AI's first-generation electric bipedal humanoid, built to prove general-purpose labour in manufacturing and logistics and since replaced by Figure 02/03.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=figure-01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/figure-01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Figure AI (United States)

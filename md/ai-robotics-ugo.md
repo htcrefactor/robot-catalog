@@ -1,6 +1,7 @@
 # AI Robotics UGO Runner
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ai-robotics-ugo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ai-robotics-ugo.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: AI Robotics (France)

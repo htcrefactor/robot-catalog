@@ -3,6 +3,7 @@
 > MIT Media Lab's MDS research robot: an expressive mobile manipulator with arms, hands, cameras, microphones, a 3-D infrared camera and a laser rangefinder, built as a research prototype.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mit-nexi-mds
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mit-nexi-mds.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: MIT Media Lab

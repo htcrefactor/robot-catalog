@@ -3,6 +3,7 @@
 > Nori Robotics' low-cost two-armed wheeled home robot driven by teleoperation, VR or code, with skills shared through a marketplace.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nori-robotics-nori-l2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nori-robotics-nori-l2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Nori Robotics (United States)

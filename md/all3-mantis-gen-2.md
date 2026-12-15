@@ -3,6 +3,7 @@
 > Heavy-duty all-electric quadruped construction robot with a working arm that climbs stairs and autonomously drives structural screws.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=all3-mantis-gen-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/all3-mantis-gen-2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: All3 (Switzerland)

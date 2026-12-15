@@ -3,6 +3,7 @@
 > Mobile semi-humanoid with dual 7-DoF arms on a holonomic base and gantry for dexterous, repetitive factory tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=perceptyne-pr-omni
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/perceptyne-pr-omni.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Perceptyne (India)

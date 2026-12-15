@@ -3,6 +3,7 @@
 > NEURA's industrial humanoid 4NE1 Gen 4: 1.8 m, 80 kg, 55 DoF, 20 kg arm payload and 5 km/h, built and trained in Germany for series production.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neura-4ne1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neura-4ne1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: NEURA Robotics (Germany)

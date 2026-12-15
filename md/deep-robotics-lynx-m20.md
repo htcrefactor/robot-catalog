@@ -3,6 +3,7 @@
 > Industrial wheel-legged quadruped for power inspection, emergency response and field work; 5 m/s lab-tested max (2 m/s operating), 80 cm single step, hot-swap batteries; M20 Pro manual lists 35 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-lynx-m20
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-lynx-m20.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: DEEP Robotics (China)

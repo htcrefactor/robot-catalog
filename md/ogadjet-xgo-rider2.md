@@ -1,6 +1,7 @@
 # Ogadjet (XGO) XGO-Rider2
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ogadjet-xgo-rider2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ogadjet-xgo-rider2.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Ogadjet (XGO) (China)

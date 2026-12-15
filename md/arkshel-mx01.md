@@ -3,6 +3,7 @@
 > Flying transformable humanoid prototype that switches between humanoid, quadruped and aerial configurations (a wheeled mode is in development); the maker publishes no numeric specs.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=arkshel-mx01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/arkshel-mx01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Arkshel Robotics (China)

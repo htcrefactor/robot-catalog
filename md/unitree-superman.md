@@ -3,6 +3,7 @@
 > Unitree's high-speed bipedal humanoid prototype unveiled in August 2026 to demonstrate record sprint and jump performance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-superman
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-superman.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

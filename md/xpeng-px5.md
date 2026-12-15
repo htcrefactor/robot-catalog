@@ -3,6 +3,7 @@
 > XPENG's first in-house bipedal humanoid prototype with straight-leg gait and 11-DoF dexterous hands, intended for factory and retail use.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xpeng-px5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xpeng-px5.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Xpeng (China)

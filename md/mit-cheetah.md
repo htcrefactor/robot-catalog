@@ -3,6 +3,7 @@
 > MIT Biomimetic Robotics Lab's first electric cheetah-sized quadruped, demonstrating energy-efficient running with high-torque-density motors.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mit-cheetah
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mit-cheetah.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MIT Biomimetic Robotics Laboratory (United States)

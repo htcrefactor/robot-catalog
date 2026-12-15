@@ -3,6 +3,7 @@
 > Self-balancing two-wheel-legged open development platform with six direct-drive joints; 4 kg payload standing, 80 kg in crouched mode, near-silent operation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=direct-drive-tech-diablo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/direct-drive-tech-diablo.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Direct Drive Tech (China)

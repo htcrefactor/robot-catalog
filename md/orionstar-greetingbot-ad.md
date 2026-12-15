@@ -1,6 +1,7 @@
 # OrionStar GreetingBot AD
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=orionstar-greetingbot-ad
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/orionstar-greetingbot-ad.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: OrionStar (China)

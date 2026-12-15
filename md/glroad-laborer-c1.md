@@ -3,6 +3,7 @@
 > Glroad's compact biped service humanoid (1.37 m, 21 DoF, 38 kg) for store guidance, reception and exhibition hosting.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=glroad-laborer-c1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/glroad-laborer-c1.json
 - Category: Humanoid
 - Manufacturer: GLRoad
 - Verification: official — checked against a maker source

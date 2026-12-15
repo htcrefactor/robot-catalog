@@ -3,6 +3,7 @@
 > 250 kg natural-feature-navigation AMR for transport between workstations, lines and storage.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=omron-ld-250
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/omron-ld-250.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OMRON (Japan)

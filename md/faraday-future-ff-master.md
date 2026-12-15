@@ -3,6 +3,7 @@
 > Compact 1.31 m bipedal humanoid for education, research and home companionship, sold in Edu and Ultra versions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-ff-master
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/faraday-future-ff-master.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Faraday Future (United States)

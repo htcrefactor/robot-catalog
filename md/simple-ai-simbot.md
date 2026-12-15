@@ -3,6 +3,7 @@
 > Simple AI's (深朴智能) home-and-hospitality service humanoid on a wheeled base, with 23 DOF, 7-DOF arms carrying 5 kg, and a memory-augmented agentic OS on top of its Omni-Simple-World model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=simple-ai-simbot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/simple-ai-simbot.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Beijing Simple AI Tech (China)

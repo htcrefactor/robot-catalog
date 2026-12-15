@@ -3,6 +3,7 @@
 > Shelf-lifting AMR carrying 600 kg at up to 1.8 m/s for goods-to-person picking.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mushiny-m6-600
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mushiny-m6-600.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mushiny (China)

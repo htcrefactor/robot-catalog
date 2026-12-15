@@ -1,6 +1,7 @@
 # BYD Xiao Di
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=byd-xiao-di
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/byd-xiao-di.json
 - Category: Humanoid
 - Manufacturer: BYD (China)
 - Verification: unconfirmed — no maker source found yet

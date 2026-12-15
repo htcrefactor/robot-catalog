@@ -3,6 +3,7 @@
 > Compact dual-arm wheeled humanoid assembled in Japan for guidance, light transport and reception in hospitals, care homes and factories.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=omakase-robotics-d1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/omakase-robotics-d1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Omakase Robotics (Japan)

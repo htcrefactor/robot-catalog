@@ -3,6 +3,7 @@
 > Low-profile (245 mm) lifting AMR that carries pallets and racks up to 1,500 kg for case picking and heavy material movement in warehouses and factories.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=forwardx-max-1500-l-slim
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/forwardx-max-1500-l-slim.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: ForwardX Robotics (China)

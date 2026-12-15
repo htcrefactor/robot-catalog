@@ -3,6 +3,7 @@
 > Smallest MANOÏD quadruped for autonomous facility surveillance, with LiDAR, depth camera and ROS on Jetson Xavier NX.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=manoid-mq01-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/manoid-mq01-pro.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Manoïd (France)

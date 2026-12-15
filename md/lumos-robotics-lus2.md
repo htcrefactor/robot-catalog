@@ -3,6 +3,7 @@
 > Lumos Robotics' 160 cm full-size biped with 360 N·m joints, straight-leg gait and a claimed world-first 1-second stand-up after a fall, on Jetson AGX Orin.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lumos-robotics-lus2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lumos-robotics-lus2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Lumos Robotics (China)

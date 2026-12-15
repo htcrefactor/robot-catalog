@@ -1,6 +1,7 @@
 # Zora Robotics James
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zorabots-james
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zorabots-james.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Zora Robotics (Belgium)

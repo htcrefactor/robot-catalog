@@ -3,6 +3,7 @@
 > Quad-door autonomous delivery robot for restaurants, offices and retail, with electric doors and cross-floor delivery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=temi-go-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/temi-go-pro.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: temi (United States)

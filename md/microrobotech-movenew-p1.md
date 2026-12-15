@@ -3,6 +3,7 @@
 > Industrial wheel-legged quadruped for special operations in high-risk environments; 400 kg static and 200 kg walking load, 8–12 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=microrobotech-movenew-p1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/microrobotech-movenew-p1.json
 - Category: Quadruped
 - Locomotion: Wheel-legged
 - Manufacturer: MICBOT (Hangzhou Juwei Technology) (China)

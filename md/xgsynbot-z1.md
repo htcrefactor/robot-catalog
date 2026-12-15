@@ -3,6 +3,7 @@
 > XGSynBot's wheeled humanoid for industrial work, with a modular end-effector quick-change system (under 6 seconds), 7-DoF arms, a folding torso and a dual fast/slow control architecture.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xgsynbot-z1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xgsynbot-z1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: XGSynBot (China)

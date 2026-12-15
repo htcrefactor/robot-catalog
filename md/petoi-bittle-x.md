@@ -3,6 +3,7 @@
 > Palm-sized open-source, voice-controlled ESP32 robot dog kit for STEM education and hobby robotics, programmable in blocks, C++ and Python.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=petoi-bittle-x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/petoi-bittle-x.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Petoi (United States)

@@ -3,6 +3,7 @@
 > Hydraulic quadruped with parallel-serial legs built at Shanghai Jiao Tong University as a heavy-load carrier for nuclear-plant maintenance and disaster relief.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sjtu-baby-elephant
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sjtu-baby-elephant.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Shanghai Jiao Tong University (China)

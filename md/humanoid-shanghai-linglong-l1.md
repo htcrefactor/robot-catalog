@@ -3,6 +3,7 @@
 > Linglong L1, the low-cost biped research platform of the National and Local Co-built Humanoid Robot Innovation Center (Shanghai).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=humanoid-shanghai-linglong-l1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/humanoid-shanghai-linglong-l1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Humanoid Robot (Shanghai) (China)

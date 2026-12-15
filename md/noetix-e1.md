@@ -3,6 +3,7 @@
 > 1.4 m bipedal humanoid for guidance, enterprise service, companionship and education, with swappable battery and an open EDU edition.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=noetix-e1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/noetix-e1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Noetix Robotics (China)

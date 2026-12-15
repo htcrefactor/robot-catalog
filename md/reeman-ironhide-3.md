@@ -3,6 +3,7 @@
 > Autonomous forklift with 550 mm forks, 3D visual pallet recognition, 1.37 m turning radius and automatic charging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-ironhide-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-ironhide-3.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

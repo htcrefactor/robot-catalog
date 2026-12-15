@@ -3,6 +3,7 @@
 > Surena IV is the University of Tehran CAST lab's full-size research humanoid: 1.7 m, 68 kg, 43 DOF and continuous walking at 0.7 km/h, unveiled in December 2019.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=surena-iv
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/surena-iv.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: University of Tehran (Iran)

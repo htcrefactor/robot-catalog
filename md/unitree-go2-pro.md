@@ -3,6 +3,7 @@
 > Consumer quadruped with 4G, voice and side-follow features for enthusiasts.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-go2-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-go2-pro.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

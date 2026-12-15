@@ -3,6 +3,7 @@
 > Honda's 1997 fully independent bipedal humanoid, smaller and lighter than P2 with distributed control.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honda-p3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honda-p3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Honda (Japan)

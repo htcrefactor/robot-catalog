@@ -3,6 +3,7 @@
 > Amazon's in-house autonomous mobile robot that lifts and moves heavy GoCarts around people in fulfillment centers; the 2026 next-gen version takes natural-language instructions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=amazon-robotics-proteus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/amazon-robotics-proteus.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Amazon Robotics (United States)

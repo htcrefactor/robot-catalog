@@ -3,6 +3,7 @@
 > OpenLoong's open-source full-size humanoid Qinglong: 1.85 m, 80 kg, 43 active DoF, at least 20 kg payload and 3 h, published with hardware drawings for research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=openloong-qinglong
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/openloong-qinglong.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: OpenLoong (Shanghai Humanoid Robot Innovation Center) (China)

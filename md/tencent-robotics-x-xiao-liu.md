@@ -3,6 +3,7 @@
 > Wheeled demonstration humanoid from Tencent Robotics X Lab and the successor to Xiao Wu, built for eldercare and home assistance with cable-tendon arms and three-fingered hands; it gave a therapeutic-massage demonstration at WAIC 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tencent-robotics-x-xiao-liu
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tencent-robotics-x-xiao-liu.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Tencent Robotics X (China)

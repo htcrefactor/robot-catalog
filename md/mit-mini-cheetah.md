@@ -3,6 +3,7 @@
 > Lightweight modular research quadruped with 12 low-cost actuators; first four-legged robot to perform a backflip.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mit-mini-cheetah
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mit-mini-cheetah.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MIT Biomimetic Robotics Laboratory (United States)

@@ -3,6 +3,7 @@
 > Industrial AMR that autonomously hauls up to 300 kg of materials in factories and commercial venues with elevator and gate integration.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-t300
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-t300.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

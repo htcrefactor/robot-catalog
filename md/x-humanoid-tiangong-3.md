@@ -3,6 +3,7 @@
 > Full-size bipedal general-purpose humanoid platform from Beijing's X-Humanoid with open interfaces for secondary development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-humanoid-tiangong-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/x-humanoid-tiangong-3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Beijing Humanoid Robot Innovation Center (X-Humanoid) (China)

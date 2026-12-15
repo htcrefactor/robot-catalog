@@ -3,6 +3,7 @@
 > Open-source, 3D-printed Poppy Humanoid from the Poppy Project (Inria Flowers Lab), built from 25 Robotis Dynamixel actuators for research and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=generation-robots-poppy-humanoid
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/generation-robots-poppy-humanoid.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Generation Robots (Inria Flowers) (France)

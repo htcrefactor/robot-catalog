@@ -3,6 +3,7 @@
 > Quicktron latent lifting AMR that drives under racks and carries loads up to 1,000 kg using QR-code navigation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=quicktron-m100
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/quicktron-m100.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Quicktron (China)

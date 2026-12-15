@@ -3,6 +3,7 @@
 > IP68 industrial heavy-load quadruped (~50 kg) carrying 20 kg while walking, with five depth cameras and 932 Wh battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-b1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-b1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

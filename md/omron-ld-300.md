@@ -3,6 +3,7 @@
 > Compact 300 kg AMR in a 580 mm-wide footprint with dual safety scanners, wireless charging and OMRON FLOW Core fleet management.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=omron-ld-300
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/omron-ld-300.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OMRON (Japan)

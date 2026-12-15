@@ -3,6 +3,7 @@
 > Low-cost ROS 2 education and research robot built on the iRobot Create 3 base with lidar, stereo-depth camera and Raspberry Pi.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=clearpath-turtlebot-4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/clearpath-turtlebot-4.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Clearpath Robotics (Rockwell Automation) (Canada)

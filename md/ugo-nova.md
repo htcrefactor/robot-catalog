@@ -3,6 +3,7 @@
 > ugo's domestically designed and built semi-humanoid (wheeled dual-arm) for factory work and physical-AI data collection, with ugo's autonomous navigation stack and teleoperation-based data capture; mass production planned for 2027.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ugo-nova
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ugo-nova.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: ugo (Japan)

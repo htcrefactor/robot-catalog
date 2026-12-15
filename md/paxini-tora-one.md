@@ -3,6 +3,7 @@
 > PaXini's wheeled dual-arm humanoid with tactile-sensing dexterous hands for logistics, healthcare, manufacturing and service tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=paxini-tora-one
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/paxini-tora-one.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PaXini Tech (China)

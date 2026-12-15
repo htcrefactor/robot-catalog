@@ -3,6 +3,7 @@
 > Autonomous secure-compartment delivery robot that rides elevators to carry medications, lab specimens and supplies in hospitals.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=relay-robotics-relay
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/relay-robotics-relay.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Relay Robotics (United States)

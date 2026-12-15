@@ -3,6 +3,7 @@
 > Compact autonomous forklift with 2-ton capacity, laser SLAM navigation and elevator capability for confined spaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-x-ant-autonomous-forklift
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-x-ant-autonomous-forklift.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

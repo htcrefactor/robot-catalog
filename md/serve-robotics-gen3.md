@@ -3,6 +3,7 @@
 > Third-generation Level 4 sidewalk food-delivery robot built with Magna, running on Uber Eats and other platforms in US cities.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=serve-robotics-gen3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/serve-robotics-gen3.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Serve Robotics (United States)

@@ -1,6 +1,7 @@
 # Zeroth Zeroth Bot
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zeroth-bot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zeroth-bot.json
 - Category: Humanoid
 - Manufacturer: Zeroth (China)
 - Verification: not recorded

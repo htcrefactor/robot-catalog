@@ -3,6 +3,7 @@
 > Jingchu's small wheeled humanoid Xiaochu (85 cm, 28 kg) for education, tourism guidance and home companionship.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jingchu-xiaochu
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jingchu-xiaochu.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Hubei Jingchu Humanoid Robot (JCBOT) (China)

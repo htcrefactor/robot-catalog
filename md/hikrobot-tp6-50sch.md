@@ -3,6 +3,7 @@
 > Hikrobot TP6-series high-bay tote (CTU) robot for dense storage.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hikrobot-tp6-50sch
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hikrobot-tp6-50sch.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Hikrobot (China)

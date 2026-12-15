@@ -3,6 +3,7 @@
 > Clone Robotics' musculoskeletal android built on a synthetic human skeleton and water-powered Myofiber artificial muscles, offered as a 279-unit Alpha Edition reservation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=clone-robotics-clone-alpha-protoclone
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/clone-robotics-clone-alpha-protoclone.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Clone Robotics (Poland)

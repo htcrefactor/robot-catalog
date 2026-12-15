@@ -3,6 +3,7 @@
 > 27 kg wheel-legged variant of the Gangben L2 quadruped: IP66, 16 kg payload, up to 5.5 h runtime, LiDAR+GNSS navigation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=genisom-gangben-l2-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/genisom-gangben-l2-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: GENISOM AI (ZsiBot) (China)

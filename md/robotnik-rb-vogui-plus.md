@@ -3,6 +3,7 @@
 > Outdoor omnidirectional mobile manipulator combining Robotnik's RB-VOGUI base with a Universal Robots arm for agriculture and construction R&D.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotnik-rb-vogui-plus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotnik-rb-vogui-plus.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Robotnik (Spain)

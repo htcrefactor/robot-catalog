@@ -3,6 +3,7 @@
 > EngineAI's heavy-duty 'Leopard' quadruped with up to 80 kg load, 3 m/s and LiDAR-based SLAM navigation for inspection, rescue and logistics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=engineai-js01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/engineai-js01.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: EngineAI (China)

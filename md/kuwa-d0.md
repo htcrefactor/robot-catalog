@@ -3,6 +3,7 @@
 > Heavy-load all-terrain quadruped on Kuwa's Aether platform with swappable top modules for sanitation, delivery and patrol.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuwa-d0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kuwa-d0.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Kuwa (China)

@@ -3,6 +3,7 @@
 > TR-WORKS is T-Robotics' process-logistics humanoid for semiconductor and display lines: an AMR base with a 20-DOF body, 3 kg payload and vacuum-robot precision motion.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=t-robotics-tr-works
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/t-robotics-tr-works.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: T-Robotics (South Korea)

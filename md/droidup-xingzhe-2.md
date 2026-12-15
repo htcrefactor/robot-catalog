@@ -3,6 +3,7 @@
 > DroidUp's tendon-driven Walker II-series biped from 2024-25, no longer listed on the maker's current site; treated as unconfirmed until a maker page can be cited.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=droidup-xingzhe-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/droidup-xingzhe-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: DroidUp (China)

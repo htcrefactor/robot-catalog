@@ -3,6 +3,7 @@
 > Kinetix AI's KaiBot, a hyper-anthropomorphic humanoid platform paired with the company's KAI Hand and KAI Halo data pipeline.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kinetix-ai-kaibot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kinetix-ai-kaibot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kinetix AI (China)

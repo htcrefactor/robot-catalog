@@ -3,6 +3,7 @@
 > Larger of the two GreenTrans quadrupeds, rated for 50 kg payloads on stairs and ramps with 3D lidar and arm options.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=greentrans-gt5x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/greentrans-gt5x.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: GreenTrans (Taiwan)

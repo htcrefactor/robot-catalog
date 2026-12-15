@@ -3,6 +3,7 @@
 > PHYBOT's full-size humanoid M1: 1.76 m, 67 kg, 32+ DoF, 2 m/s walking and two hot-swappable 9 Ah packs, with in-house cycloidal joint modules.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=phybot-m1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/phybot-m1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: PHYBOT (China)

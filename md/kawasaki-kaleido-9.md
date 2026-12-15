@@ -3,6 +3,7 @@
 > Kawasaki's ninth-generation full-size humanoid, built to survive falls and aimed at factory, home and disaster-response work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kawasaki-kaleido-9
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kawasaki-kaleido-9.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kawasaki Heavy Industries (Japan)

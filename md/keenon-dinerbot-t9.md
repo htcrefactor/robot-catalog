@@ -3,6 +3,7 @@
 > High-load restaurant delivery robot carrying 40 kg on adjustable trays, with up to 18 h per charge.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-dinerbot-t9
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-dinerbot-t9.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

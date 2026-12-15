@@ -3,6 +3,7 @@
 > Wheeled dual-arm general-purpose robot driven by AI² Robotics' GOVLA vision-language-action model for automotive, semiconductor, biotech and public-service tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ai2-robotics-alphabot-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ai2-robotics-alphabot-2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: AI² Robotics (China)

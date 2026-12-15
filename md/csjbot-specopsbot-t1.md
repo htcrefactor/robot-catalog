@@ -1,6 +1,7 @@
 # CSJBot (Alpha Robotics) SpecOpsBot T1
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-specopsbot-t1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-specopsbot-t1.json
 - Category: Humanoid
 - Manufacturer: CSJBot (Alpha Robotics) (China)
 - Verification: not recorded

@@ -3,6 +3,7 @@
 > Quadruped technology demonstrator built by Svaya Robotics with DRDO's R&DE (Pune) for reconnaissance and inspection in unstructured terrain for defence and security forces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=svaya-robotics-quadruped
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/svaya-robotics-quadruped.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Svaya Robotics (India)

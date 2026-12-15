@@ -3,6 +3,7 @@
 > PsiBot's full-stack humanoid platform for logistics, retail and industrial work, built on the PSI foundation models and used to collect manipulation data while it works.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=psibot-synrobot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/psibot-synrobot.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PsiBot (Shanghai Lingchu Intelligent Technology) (China)

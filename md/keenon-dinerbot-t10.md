@@ -3,6 +3,7 @@
 > Restaurant delivery and marketing robot with a 23.8-inch screen, movable head and open trays carrying 40 kg total.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-dinerbot-t10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-dinerbot-t10.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

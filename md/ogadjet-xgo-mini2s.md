@@ -1,6 +1,7 @@
 # Ogadjet (XGO) XGO-Mini2S
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ogadjet-xgo-mini2s
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ogadjet-xgo-mini2s.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Ogadjet (XGO) (China)

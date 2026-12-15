@@ -3,6 +3,7 @@
 > Research and education version of Go2 with secondary-development access, foot force sensors and a long-endurance battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-go2-edu
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-go2-edu.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

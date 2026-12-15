@@ -3,6 +3,7 @@
 > Noetix's consumer companion humanoid Bumi: 98 cm, about 17 kg, 21 DoF and 2-3 h of use, sold with graphical programming and dance routines.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=noetix-bumi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/noetix-bumi.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Noetix Robotics (China)

@@ -3,6 +3,7 @@
 > Dual-column wheeled humanoid with four-wheel-drive, four-wheel-steer chassis and 20 kg payload for household, industrial and commercial tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-alphabot-king-g1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-alphabot-king-g1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

@@ -3,6 +3,7 @@
 > Narrow mini autonomous forklift for 1.1 m aisles with 1-tonne capacity, 3D vision and 24/7 operation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-mini-autonomous-forklift-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-mini-autonomous-forklift-2.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

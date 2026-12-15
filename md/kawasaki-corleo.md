@@ -3,6 +3,7 @@
 > Hydrogen-powered four-legged rideable off-road personal mobility vehicle concept steered by the rider's weight shifts.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kawasaki-corleo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kawasaki-corleo.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Kawasaki Heavy Industries (Japan)
