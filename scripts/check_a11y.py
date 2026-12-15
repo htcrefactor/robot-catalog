@@ -437,14 +437,15 @@ def scan(root=ROOT, rules=None):
     return out
 
 
-def report(findings, pages, verbose=False):
-    counts = {r: {"error": 0, "warning": 0} for r in RULES}
+def report(findings, pages, verbose=False, rules=None):
+    shown = {r: v for r, v in RULES.items() if rules is None or r in rules}
+    counts = {r: {"error": 0, "warning": 0} for r in shown}
     for f in findings:
         counts[f["rule"]][f["level"]] += 1
-    wide = max(len(title) for _, title in RULES.values())
+    wide = max(len(title) for _, title in shown.values())
     print(f"Accessibility and i18n QA — {pages} pages, assets/style.css (light and dark)\n")
     print(f"{'rule':<5}{'check':<{wide + 2}}{'level':<9}{'findings':<10}result")
-    for rule, (level, title) in RULES.items():
+    for rule, (level, title) in shown.items():
         n = counts[rule]["error"] + counts[rule]["warning"]
         result = "pass" if not n else ("BLOCK" if level == "error" else "review")
         print(f"{rule:<5}{title:<{wide + 2}}{level:<9}{n:<10}{result}")
@@ -457,8 +458,9 @@ def report(findings, pages, verbose=False):
             where = f" [{f['where']}]" if f["where"] else ""
             print(f"{f['level'].upper():<8}{f['page']}: {f['message']}{where}")
     if verbose:
-        clean = sorted({f["page"] for f in findings})
-        print(f"\n{len(clean)} page(s) carry a finding; every other page is clean.")
+        touched = sorted({f["page"] for f in findings})
+        print("\n" + (f"{len(touched)} page(s) or stylesheet(s) carry a finding: " + ", ".join(touched)
+                      if touched else "No page carries a finding."))
     return errors
 
 
@@ -469,12 +471,13 @@ def main(argv):
     ap.add_argument("--json", action="store_true", help="print the findings as JSON")
     ap.add_argument("--verbose", action="store_true", help="also summarise which pages carry a finding")
     args = ap.parse_args(argv)
-    findings = scan(rules=set(args.rule) if args.rule else None)
+    rules = set(args.rule) if args.rule else None
+    findings = scan(rules=rules)
     pages = html_pages(ROOT)
     if args.json:
         print(json.dumps({"pages": len(pages), "findings": findings}, ensure_ascii=False, indent=2))
         return 1 if any(f["level"] == "error" for f in findings) else 0
-    return 1 if report(findings, len(pages), args.verbose) else 0
+    return 1 if report(findings, len(pages), args.verbose, rules) else 0
 
 
 if __name__ == "__main__":
