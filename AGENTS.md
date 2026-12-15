@@ -189,7 +189,7 @@ The CSV holds `sold_in`, `ordering`, `distributors`, `support_regions` and `avai
 `md/<id>.md`, `llms-full.txt` and `llms.txt` carry it too. Every UI string is in `assets/i18n.js` in both
 languages (the `avail_*`, `ord_*` and `col_avail_*` keys).
 
-## 8. Spec glossary and methodology (`glossary.html`, issue #179)
+## 9. Spec glossary and methodology (`glossary.html`, issue #179)
 
 `glossary.html` (English) and `glossary.ko.html` (Korean) say what every spec field means: the
 definition, the unit the catalog displays it in, the usual measurement ambiguity, and the
@@ -224,3 +224,52 @@ python3 scripts/test_glossary.py     # anchors, GLF/FIELDS agreement, i18n parit
 
 A new spec key appears in `data/spec_keys.json` after `python3 scripts/build_specs.py`; the same PR
 must add its glossary entry, or `validate.py` fails.
+
+## 10. Accessibility and i18n QA (`scripts/check_a11y.py`, issue #182)
+
+Every page is checked before it ships. A page that declares the wrong language, a Korean twin that
+does not point back at its English page, an image without alt text, or a head that lost the GTM
+snippet or the meta description fails `scripts/validate.py`, and so fails the CI job that already
+runs it on every PR.
+
+| rule | check | level |
+| --- | --- | --- |
+| 1a | `<html lang="ko">` on a `.ko.html` page, `lang="en"` on every other page | error |
+| 1b | a page with a twin declares reciprocal `hreflang` alternates for `en`, `ko` and `x-default` (x-default is the English page), and no alternate points at a file that does not exist | error |
+| 1c | the head keeps the GTM-N5QZLXVX snippet and a `meta name="description"` | error |
+| 2 | every `<img>` carries `alt`: the robot's name for a photo, `alt=""` for decoration | error |
+| 3 | a clickable element is a real `<button>`/`<a>`, or has `role` + `tabindex`, and every control has a name | warning |
+| 4 | every text/background pair the stylesheet puts together stays at WCAG AA 4.5:1 in both themes | warning |
+
+A generated page comes out right by construction: `build_makers.py`, `build_usecases.py` and
+`build_glossary.py` write the head, the alternates and the twin file name themselves. When you add a
+page by hand, copy the head from `pipeline.html` and add the alternates for its `.ko.html` twin.
+
+**Naming a control.** No control on the site has a visible `<label>`: each one takes its name from the
+string table and `applyI18n()` in `assets/app.js` writes it into `aria-label`.
+
+- `data-i18n-ph="key"` — a search box, whose placeholder string is also its name.
+- `data-i18n-aria="key"` — a select or another control a script fills, for example
+  `<select id="cat" data-i18n-aria="category">`.
+
+A real `aria-label`, `aria-labelledby`, `title` or `<label>` also names a control. A new key goes into
+`assets/i18n.js` in **both** languages: the checker reports a key that one language does not carry, so
+a control can never name itself from a string only half the site has. `assets/app.js` also writes the
+language the page renders in into `<html lang>`, so a Korean reader with the Korean setting is
+announced as Korean.
+
+**Colour.** Text and background come from the tokens in the two blocks at the top of
+`assets/style.css` — `:root` for the light theme, `[data-theme=dark]` for the dark one. Do not
+hard-code a text/background pair inside a rule; move the tokens instead, so both themes stay readable.
+The checker reports each pair under 4.5:1 with its two tokens and the ratio.
+
+**To check:**
+
+```
+python3 scripts/check_a11y.py            # the summary table and every finding
+python3 scripts/check_a11y.py --rule 4   # one rule
+python3 scripts/test_a11y.py             # the checker's own test: each rule fires, main is clean
+```
+
+`scripts/check_a11y.py` prints a table of the rules and exits non-zero only on a rule-1 or rule-2
+finding; rules 3-4 stay warnings until a later issue promotes them.

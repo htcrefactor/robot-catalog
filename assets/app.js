@@ -11,7 +11,15 @@ document.documentElement.lang=LANG;
 function t(k,v){let s=(I18N[LANG]&&I18N[LANG][k])??I18N.en[k]??k;if(v)for(const x in v)s=s.replace("{"+x+"}",v[x]);return s;}
 function tv(s){return LANG==="ko"&&VALUE_KO[s]?VALUE_KO[s]:s;} // translate a data value (category, status…)
 function setLang(l){localStorage.setItem("lang",l);location.reload();}
-function applyI18n(){document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll("[data-i18n-ph]").forEach(e=>e.placeholder=t(e.dataset.i18nPh));}
+// ---- accessibility (issue #182) ----
+// A control with no visible <label> names itself through the string table: data-i18n-ph reuses the
+// placeholder string (a search box), data-i18n-aria="key" names any other control (a select a script
+// fills). scripts/check_a11y.py looks for ariaFromKey() to know that both attributes become a name.
+function ariaFromKey(e){e.setAttribute("aria-label",t(e.dataset.i18nAria));}
+function ariaFromPlaceholder(e){const s=t(e.dataset.i18nPh);e.placeholder=s;e.setAttribute("aria-label",s);}
+function applyI18n(){document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));
+ document.querySelectorAll("[data-i18n-ph]").forEach(ariaFromPlaceholder);
+ document.querySelectorAll("[data-i18n-aria]").forEach(ariaFromKey);}
 document.addEventListener("DOMContentLoaded",applyI18n);
 // ---- helpers ----
 const FEATURES=[["api_support","api"],["sdk_available","sdk"],["ros_support","ros"],["ros2_support","ros2"],["onboard_compute","onboard"]];

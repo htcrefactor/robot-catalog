@@ -752,6 +752,13 @@ if gl_ok:
                    "links and the entries the glossary defines must be the same list")
     if 'href="${glHref(' not in robot_page:
         err.append("robot.html: spec labels are not linked through glHref()")
+# Accessibility and i18n QA (issue #182): scripts/check_a11y.py reads every page. Its rules 1-2 (a page
+# that declares the wrong language, a broken hreflang pair, an image without alt text, a head that lost
+# the GTM snippet or the meta description) are errors and fail this run, so the validate job that
+# already runs on every PR enforces them; rules 3-4 (keyboard, contrast) are warnings the script prints
+# itself and never block.
+import check_a11y  # noqa: E402
+err += [f'{f["page"]}: {f["message"]}' for f in check_a11y.scan(root) if f["level"] == "error"]
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
