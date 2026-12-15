@@ -20,7 +20,23 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Full spec sheet
 
-5 values from 1 document, checked against maker sources on 2026-11-22.
+37 values from 2 documents, checked against maker sources on 2026-12-15.
+
+### Identity
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Model | CBOT12F |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+
+### Dimensions & Mass
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Overall length | 2,381 mm | body | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Overall width | 910 mm | body | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Overall height | 1,899 mm | body | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Weight | 1,500 kg | including battery; reemanbot.com HAMMER (Gen 1) page lists 1400 kg for the original; third-party sheets cite 1400–1500 kg | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Ground clearance | 80 mm |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
 
 ### Mobility & Performance
 
@@ -28,28 +44,75 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | Max payload | 1.2 t | Load capacity | [reemanrobot.com](https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html) |
 | Minimum turning radius | 1.13 m | Compact turning radius | [reemanrobot.com](https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html) |
+| Top speed | 1.5 km/h | maker page lists km/h; launch news says 1.5 m/s - conflict | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Positioning accuracy | 5 mm | ±; Reeman launch news of Oct 2025 said ±10 mm | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Tires | Polyurethane wheels |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Wheels | 2 / 2 / 1 |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Max payload | 1,200 kg | load centre 500 mm per reseller sheets | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Minimum turning radius | 1,128 mm |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+
+### Terrain & Navigation Limits
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Navigation | Laser SLAM | reflector-free | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Gradient / slope forward | 5 % | full/empty load | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
 
 ### Power & Battery
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Swappable battery | yes | Quick-change battery; automatic charging | [reemanrobot.com](https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html) |
+| Battery type | LiFePO4 |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Battery voltage | 48 V |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Battery capacity | 100 Ah | charging line says "4 hours/120ah" | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Runtime per charge | 8 h |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Run time (full payload) | 6 h |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+
+### Charging & Docking
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Charging time | 4 h |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Charging | Manual battery change / automatic charging |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
 
 ### Sensors & Perception
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Pallet detection | 3D pallet recognition |  | [reemanrobot.com](https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html) |
+| LiDAR minimum detection distance | 60 m | single-line | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
 
 ### Payload & Mounting
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Maximum lift height | 2.5 m | Lifting height | [reemanrobot.com](https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html) |
+| Fork dimensions | 1070 / 100 / 35 mm |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Lifting speed | 55 / 70 mm/s |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Maximum lift height | 2,500 mm |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+
+### Safety & Compliance
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Standards (AMR) | ISO 3691-4 | stated on maker page | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+
+### Other
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Travel speed (full load) | 1.2 km/h |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Mapping capacity | 40,000 m² |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Minimum aisle width | 1.6 m |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Drive motor power | 1 kW |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Lifting motor power | 2.2 kW |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
+| Driver ear noise | <70 dB(A) |  | [reemanbot.com](https://reemanbot.com/products/hammer-2-autonomous-forklift) |
 
 ## Documents
 
 - [Reeman Hammer Counterbalanced Autonomous Forklift 2.0 page](https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html)
+- [Reeman HAMMER 2.0 product page (reemanbot.com)](https://reemanbot.com/products/hammer-2-autonomous-forklift)
 
 ## Notes
 

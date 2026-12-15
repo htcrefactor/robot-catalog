@@ -1,10 +1,14 @@
 {
  "id": "reeman-hammer-counterbalanced-autonomous-forklift-2",
- "checked": "2026-11-22",
+ "checked": "2026-12-15",
  "documents": [
   {
    "title": "Reeman Hammer Counterbalanced Autonomous Forklift 2.0 page",
    "url": "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html"
+  },
+  {
+   "title": "Reeman HAMMER 2.0 product page (reemanbot.com)",
+   "url": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
   }
  ],
  "specs": [
@@ -52,6 +56,294 @@
    "unit": "",
    "note": "Quick-change battery; automatic charging",
    "source": "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html"
+  },
+  {
+   "group": "Identity",
+   "key": "model_number",
+   "label": "Model",
+   "value": "CBOT12F",
+   "unit": "",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "length",
+   "label": "Overall length",
+   "value": 2381,
+   "unit": "mm",
+   "note": "body",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "width",
+   "label": "Overall width",
+   "value": 910,
+   "unit": "mm",
+   "note": "body",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "height",
+   "label": "Overall height",
+   "value": 1899,
+   "unit": "mm",
+   "note": "body",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "weight",
+   "label": "Weight",
+   "value": 1500,
+   "unit": "kg",
+   "note": "including battery; reemanbot.com HAMMER (Gen 1) page lists 1400 kg for the original; third-party sheets cite 1400–1500 kg",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "max_speed",
+   "label": "Top speed",
+   "value": 1.5,
+   "unit": "km/h",
+   "note": "maker page lists km/h; launch news says 1.5 m/s - conflict",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Other",
+   "key": "max_speed_loaded",
+   "label": "Travel speed (full load)",
+   "value": 1.2,
+   "unit": "km/h",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "positioning_accuracy",
+   "label": "Positioning accuracy",
+   "value": 5,
+   "unit": "mm",
+   "note": "±; Reeman launch news of Oct 2025 said ±10 mm",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_chemistry",
+   "label": "Battery type",
+   "value": "LiFePO4",
+   "unit": "",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_voltage",
+   "label": "Battery voltage",
+   "value": 48,
+   "unit": "V",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_capacity_ah",
+   "label": "Battery capacity",
+   "value": 100,
+   "unit": "Ah",
+   "note": "charging line says \"4 hours/120ah\"",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Charging & Docking",
+   "key": "charging_time",
+   "label": "Charging time",
+   "value": 4,
+   "unit": "h",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "runtime",
+   "label": "Runtime per charge",
+   "value": 8,
+   "unit": "h",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "runtime_with_payload",
+   "label": "Run time (full payload)",
+   "value": 6,
+   "unit": "h",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "lidar_range",
+   "label": "LiDAR minimum detection distance",
+   "value": 60,
+   "unit": "m",
+   "note": "single-line",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Terrain & Navigation Limits",
+   "key": "navigation_method",
+   "label": "Navigation",
+   "value": "Laser SLAM",
+   "unit": "",
+   "note": "reflector-free",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Other",
+   "key": "mapping_area",
+   "label": "Mapping capacity",
+   "value": 40000,
+   "unit": "m²",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Other",
+   "key": "min_aisle_width",
+   "label": "Minimum aisle width",
+   "value": 1.6,
+   "unit": "m",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Safety & Compliance",
+   "key": "safety_standards",
+   "label": "Standards (AMR)",
+   "value": "ISO 3691-4",
+   "unit": "",
+   "note": "stated on maker page",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Payload & Mounting",
+   "key": "fork_dimensions",
+   "label": "Fork dimensions",
+   "value": "1070 / 100 / 35",
+   "unit": "mm",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "ground_clearance",
+   "label": "Ground clearance",
+   "value": 80,
+   "unit": "mm",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Terrain & Navigation Limits",
+   "key": "max_gradient",
+   "label": "Gradient / slope forward",
+   "value": 5,
+   "unit": "%",
+   "note": "full/empty load",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Other",
+   "key": "drive_motor_power",
+   "label": "Drive motor power",
+   "value": 1.0,
+   "unit": "kW",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Other",
+   "key": "lift_motor_power",
+   "label": "Lifting motor power",
+   "value": 2.2,
+   "unit": "kW",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Other",
+   "key": "noise_level",
+   "label": "Driver ear noise",
+   "value": "<70",
+   "unit": "dB(A)",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Charging & Docking",
+   "key": "charging_method",
+   "label": "Charging",
+   "value": "Manual battery change / automatic charging",
+   "unit": "",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "tire_type",
+   "label": "Tires",
+   "value": "Polyurethane wheels",
+   "unit": "",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "wheel_count",
+   "label": "Wheels",
+   "value": "2 / 2 / 1",
+   "unit": "",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Payload & Mounting",
+   "key": "lift_speed",
+   "label": "Lifting speed",
+   "value": "55 / 70",
+   "unit": "mm/s",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Payload & Mounting",
+   "key": "max_lift_height",
+   "label": "Maximum lift height",
+   "value": 2500,
+   "unit": "mm",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "max_payload",
+   "label": "Max payload",
+   "value": 1200,
+   "unit": "kg",
+   "note": "load centre 500 mm per reseller sheets",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "turning_radius",
+   "label": "Minimum turning radius",
+   "value": 1128,
+   "unit": "mm",
+   "note": "",
+   "source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
   }
  ]
 }

@@ -2,17 +2,17 @@
  "meta": {
   "generated": "2026-12-15",
   "reference_date": "2026-12-15",
-  "total": 1006,
+  "total": 1008,
   "buckets": {
-   "lt30": 1,
+   "lt30": 3,
    "d30_90": 0,
    "gt90": 0,
    "never": 1005
   },
   "never_checked": 1005,
-  "dated": 1,
+  "dated": 3,
   "oldest_verified": "2026-12-14",
-  "newest_verified": "2026-12-14",
+  "newest_verified": "2026-12-15",
   "by_category": {
    "AGV": {
     "lt30": 0,
@@ -29,11 +29,11 @@
     "total": 97
    },
    "Humanoid": {
-    "lt30": 1,
+    "lt30": 2,
     "d30_90": 0,
     "gt90": 0,
     "never": 564,
-    "total": 565
+    "total": 566
    },
    "Indoor delivery": {
     "lt30": 0,
@@ -71,14 +71,14 @@
     "total": 161
    },
    "Wheel-legged": {
-    "lt30": 0,
+    "lt30": 1,
     "d30_90": 0,
     "gt90": 0,
     "never": 32,
-    "total": 32
+    "total": 33
    }
   },
-  "queue_length": 1006,
+  "queue_length": 1008,
   "dead_source": 0,
   "dead_after": 2,
   "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
@@ -9129,6 +9129,24 @@
    "last_verified": null,
    "age_days": null,
    "source": "https://www.zoomlion.com/content/details20_34088.html"
+  },
+  {
+   "id": "iit-kyon",
+   "name": "KYON",
+   "manufacturer": "Istituto Italiano di Tecnologia (IIT)",
+   "category": "Wheel-legged",
+   "last_verified": "2026-12-15",
+   "age_days": 0,
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "id": "multiway-h01",
+   "name": "H01",
+   "manufacturer": "Multiway Robotics",
+   "category": "Humanoid",
+   "last_verified": "2026-12-15",
+   "age_days": 0,
+   "source": "https://www.mw-r.com/wheeledhumanoidrobot/45"
   },
   {
    "id": "wirobotics-allex-02",

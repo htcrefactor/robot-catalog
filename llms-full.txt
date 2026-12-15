@@ -1,6 +1,6 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1006) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1008) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
@@ -1132,7 +1132,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (565)
+## Humanoid (566)
 
 ### 1X Technologies EVE
 
@@ -4281,6 +4281,16 @@
 - Summary: Muks Robotics' wheeled enterprise humanoid with adjustable height for pick-and-place, inspection and material transport in factories and warehouses.
 - Specs: Length 450 mm; Width 450 mm; Height 1,625 mm; Weight 60 kg; Payload 5 kg; Max speed 1.5 m/s (5.4 km/h); Degrees of freedom 20; Runtime 4 h; Battery 1,152 Wh; Status Pilot; On-board compute yes; Compute NVIDIA Jetson AGX Orin (~275 TOPS) + Ryzen 7, 16GB RAM; Sensors Intel RealSense depth camera, 3x 5MP RGB camera, 4-mic array
 - Sources: https://muksrobotics.com/spaceo-pro
+
+### Multiway Robotics H01
+
+- id: `multiway-h01`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=multiway-h01
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/multiway-h01.md
+- Humanoid · Wheeled · China · released 2026
+- Summary: Wheeled humanoid (mobile manipulator): laser/3D-SLAM mobile base with a 1,000 mm lift and two 7-DoF arms with biomimetic dexterous hands, 30 kg combined (15 kg per arm) payload, 900 mm arm reach.
+- Specs: Length 720 mm; Width 720 mm; Height 1,708 mm; Weight 440 kg; Max speed 2.7 m/s (9.7 km/h); Released 2026; Sensors Laser navigation (3D SLAM)
+- Sources: https://www.mw-r.com/wheeledhumanoidrobot/45, https://www.mw-r.com/uploads/files/20261125/f6ba66fd5042a96065bf3e8b7668061c.pdf, https://www.mw-r.com/company-news/58, https://www.multiway.co.jp/rxjqr/43
 
 ### Namaste Humanoid-X
 
@@ -8329,7 +8339,7 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (32)
+## Wheel-legged (33)
 
 ### Ascento Ascento Guard
 
@@ -8490,6 +8500,16 @@
 - Summary: Production autonomous mobility platform using eccentric Drive-and-Lift wheel modules for posture control over curbs (100–200 mm) and slopes; Ethernet API, follow-me; unveiled iREX Dec 2025 with sales scheduled H1 2026.
 - Specs: Length 1,150 mm; Width 750 mm; Height 650 mm; Weight 88 kg; Payload 47 kg; Max speed 2.8 m/s (10.1 km/h); Wheels 4; Max slope 8 °; Max step height 100 mm; Runtime 4 h; Battery 1,470 Wh; IP rating IP54; Released 2025; Status Pre-order; API yes; Sensors LiDAR, Camera, Radar
 - Sources: https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082, https://www.hyundaimotorgroup.com/en/story/mobed-next-gen-mobility-robot-platform, https://robotics.hyundai.com/story/log/view.do?seq=181, https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do
+
+### Istituto Italiano di Tecnologia (IIT) KYON
+
+- id: `iit-kyon`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-kyon
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/iit-kyon.md
+- Wheel-legged · Wheel-legged · Research · Italy · released 2026
+- Summary: Research prototype quadruped with two 5-DoF arms: each leg can take a steerable-wheel module or a foot; 30 kg back payload, 15 kg two-arm lift, 5 km/h on legs and 10 km/h on wheels.
+- Specs: Height 800 mm; Weight 95 kg; Payload 30 kg; Max speed 2.78 m/s (10.0 km/h); Wheel diameter 200 mm; Wheels 4; Released 2026; Status Research; Sensors LiDAR
+- Sources: https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/, https://www.eurekalert.org/news-releases/1155760, https://arxiv.org/abs/2606.30243
 
 ### Kawasaki Heavy Industries RHP Bex
 

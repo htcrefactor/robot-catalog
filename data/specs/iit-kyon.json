@@ -1,0 +1,191 @@
+{
+ "id": "iit-kyon",
+ "checked": "2026-12-15",
+ "documents": [
+  {
+   "title": "IIT press release: Kyon (14 Dec 2026)",
+   "url": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "title": "EurekAlert copy of the press release",
+   "url": "https://www.eurekalert.org/news-releases/1155760"
+  },
+  {
+   "title": "KYON: Semi-Modular Wheel-Legged Quadruped With Agile Bimanual Capability (arXiv 2606.30243)",
+   "url": "https://arxiv.org/abs/2606.30243"
+  }
+ ],
+ "specs": [
+  {
+   "group": "Identity",
+   "key": "manufacturer",
+   "label": "Manufacturer",
+   "value": "Istituto Italiano di Tecnologia (IIT), Humanoids & Human Centered Mechatronics unit",
+   "unit": "",
+   "note": "",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "weight",
+   "label": "Weight",
+   "value": 95,
+   "unit": "kg",
+   "note": "full wheeled configuration, press release",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "weight",
+   "label": "Weight",
+   "value": 90,
+   "unit": "kg",
+   "note": "wheeled configuration, design paper",
+   "source": "https://arxiv.org/abs/2606.30243"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "height",
+   "label": "Overall height",
+   "value": 800,
+   "unit": "mm",
+   "note": "standing, full wheeled configuration",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "arm_length",
+   "label": "Single-arm length",
+   "value": 900,
+   "unit": "mm",
+   "note": "each arm including gripper",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "wheel_diameter",
+   "label": "Wheel diameter",
+   "value": 200,
+   "unit": "mm",
+   "note": "",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "max_speed",
+   "label": "Top speed",
+   "value": 1.39,
+   "unit": "m/s",
+   "note": "5 km/h on foot, converted",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "max_speed_wheels",
+   "label": "Top speed (wheels)",
+   "value": 2.78,
+   "unit": "m/s",
+   "note": "10 km/h, converted",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "leg_count",
+   "label": "Number of legs",
+   "value": 4,
+   "unit": "",
+   "note": "",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "dof_per_leg",
+   "label": "DoF per leg",
+   "value": 5,
+   "unit": "",
+   "note": "3 leg joints + wheel rotation and steering when the wheel module is fitted",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 5,
+   "unit": "",
+   "note": "",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Manipulation",
+   "key": "gripper_type",
+   "label": "Dexterous hand",
+   "value": "Single-DoF torque-controlled gripper",
+   "unit": "",
+   "note": "wrist accepts a gripper or other tool",
+   "source": "https://arxiv.org/abs/2606.30243"
+  },
+  {
+   "group": "Manipulation",
+   "key": "arm_payload",
+   "label": "Arm payload",
+   "value": 15,
+   "unit": "kg",
+   "note": "lifted a 15 kg barbell from the floor to 1.2 m in the lab",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Manipulation",
+   "key": "pick_height_max",
+   "label": "Placing height",
+   "value": 1.6,
+   "unit": "m",
+   "note": "objects picked from the floor and placed at 1.6 m",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Payload & Mounting",
+   "key": "rated_payload",
+   "label": "Payload on back",
+   "value": 30,
+   "unit": "kg",
+   "note": "lab maximum; 10 kg carried in outdoor field test",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "runtime",
+   "label": "Runtime per charge",
+   "value": "2–4",
+   "unit": "h",
+   "note": "depends on use; battery module on the back",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "lidar_type",
+   "label": "LiDAR",
+   "value": "LiDAR for mapping, localisation and navigation",
+   "unit": "",
+   "note": "",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Controls & Operation",
+   "key": "teleoperation",
+   "label": "Teleoperation",
+   "value": "Remote operation via handheld/phone HMI; semi-autonomous and autonomous modes in development",
+   "unit": "",
+   "note": "",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "reconfigurable_legs",
+   "label": "Leg configuration",
+   "value": "Lower leg swaps between foot and steerable-wheel module; knees bend inward or outward",
+   "unit": "",
+   "note": "",
+   "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
+  }
+ ]
+}
