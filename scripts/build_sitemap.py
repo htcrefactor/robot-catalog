@@ -25,7 +25,8 @@ def maker_pages(robots):
     return [e["slug"] for e in build_makers.maker_entries(robots) if e["slug"]]
 
 urls = [(BASE, "1.0"), (BASE + "chips.html", "0.8"), (BASE + "korea.html", "0.8"), (BASE + "table.html", "0.8"),
-        (BASE + "specs.html", "0.8"), (BASE + "sitefit.html", "0.8"), (BASE + "pipeline.html", "0.8"), (BASE + "data.html", "0.8"), (BASE + "freshness.html", "0.6"),
+        (BASE + "specs.html", "0.8"), (BASE + "glossary.html", "0.8"), (BASE + "glossary.ko.html", "0.6"),
+        (BASE + "sitefit.html", "0.8"), (BASE + "pipeline.html", "0.8"), (BASE + "data.html", "0.8"), (BASE + "freshness.html", "0.6"),
         (BASE + "dashboard.html", "0.6"), (BASE + "changelog.html", "0.6")]
 # Use-case landing pages (issue #171): built from data/usecases.json by scripts/build_usecases.py.
 use_cases = load_usecases()

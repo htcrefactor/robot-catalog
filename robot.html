@@ -14,7 +14,15 @@ ga("maker_link_click",{...ev,link_type:a.dataset.lt,link_url:a.href,link_domain:
 // and spec-sheet document, keyed by robot id. The maker link stays the source; the copy is evidence beside it.
 const ARE=(()=>{const o={};const e=ar[r.id]||{};(e.sources||[]).concat(e.documents||[]).forEach(x=>{if(x&&x.url&&x.archive_url)o[x.url]=x;});return o;})();
 const aLink=u=>ARE[u]?` · <a class="small muted" data-lt="archive" href="${esc(ARE[u].archive_url)}" target="_blank" rel="noopener" title="${esc(t("archived_copy_tip",{d:ARE[u].archived_at||""}))}">${t("archived_copy")} ↗</a>`:"";
-const row=(k,v,f)=>`<tr><td>${t(k)}</td><td>${v}${pvBadge(r,f)}</td></tr>`;
+// Spec glossary (issue #179): every spec label and every core record-field label links to its entry
+// on glossary.html / glossary.ko.html. GLF is the same field list as scripts/build_glossary.py FIELDS
+// (scripts/test_glossary.py fails when they drift), and a spec key links by its key.
+const GLBASE=LANG==="ko"?"glossary.ko.html":"glossary.html";
+const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","sdk_available","ros_support","ros2_support","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb"]);
+const glHref=id=>`${GLBASE}#${id}`;
+const glLink=(text,id)=>`<a class="glref" href="${glHref(id)}" title="${esc(t("gl_title"))}">${esc(text)}</a>`;
+const fieldLabel=(k,f)=>typeof f==="string"&&GLF.has(f)?glLink(t(k),"f-"+f):t(k);
+const row=(k,v,f)=>`<tr><td>${fieldLabel(k,f)}</td><td>${v}${pvBadge(r,f)}</td></tr>`;
 const KINDS={direct:"kr_channel_direct",distributor:"kr_channel_distributor",reseller:"kr_channel_reseller"};
 const titleName=LANG==="ko"&&r.name_ko?r.name_ko:r.name;
 const titleSub=LANG==="ko"?(r.name_ko?r.name:""):(r.name_ko||"");
@@ -155,7 +163,7 @@ const draw=(all)=>{const by={};sp.specs.forEach(x=>{(by[x.group]=by[x.group]||[]
  const have=new Set(sp.specs.map(x=>x.key));
  if(all&&keys)keys.keys.forEach(k=>{if(!have.has(k.key))(by[k.group]=by[k.group]||[]).push({key:k.key,label:k.label,missing:1})});
  const order=[...GROUPS,...Object.keys(by).filter(g=>!GROUPS.includes(g))].filter(g=>by[g]);
- return order.map(g=>`<div class="panel"><h2>${esc(tg(g))} <span class="muted small">${by[g].filter(x=>!x.missing).length}</span></h2><table class="fs">${by[g].map(x=>x.missing?`<tr class="miss"><td>${esc(x.label)}</td><td class="muted">${t("not_published")}</td></tr>`:`<tr><td>${esc(x.label)}</td><td>${sv(x.value,x.unit)}${x.note?`<div class="small muted">${esc(x.note)}</div>`:""}${x.source?`<div class="small"><a data-lt="spec_source" href="${esc(x.source)}" target="_blank" rel="noopener">${esc(host(x.source))}${x.ref?" · "+esc(x.ref):""}</a></div>`:""}</td></tr>`).join("")}</table></div>`).join("");};
+ return order.map(g=>`<div class="panel"><h2>${esc(tg(g))} <span class="muted small">${by[g].filter(x=>!x.missing).length}</span></h2><table class="fs">${by[g].map(x=>x.missing?`<tr class="miss"><td>${glLink(x.label,"k-"+x.key)}</td><td class="muted">${t("not_published")}</td></tr>`:`<tr><td>${glLink(x.label,"k-"+x.key)}</td><td>${sv(x.value,x.unit)}${x.note?`<div class="small muted">${esc(x.note)}</div>`:""}${x.source?`<div class="small"><a data-lt="spec_source" href="${esc(x.source)}" target="_blank" rel="noopener">${esc(host(x.source))}${x.ref?" · "+esc(x.ref):""}</a></div>`:""}</td></tr>`).join("")}</table></div>`).join("");};
 full.innerHTML=`<h2 style="margin-top:28px">${t("full_specs")}</h2><p class="muted small">${t("full_specs_sub",{n:sp.specs.length,d:docs.length})}</p>
 <label class="small"><input type="checkbox" id="allf"> ${t("show_all_fields")}</label>
 <div class="spec" id="fsg" style="margin-top:12px">${draw(false)}</div>
