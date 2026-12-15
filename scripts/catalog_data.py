@@ -14,6 +14,7 @@ CSV_COLUMNS = [
     "dof", "runtime_h", "battery_wh", "ip_rating",
     "max_slope_deg", "max_step_height_mm", "stairs", "stairs_max_riser_mm",
     "min_turning_radius_mm", "ground_clearance_mm", "min_door_width_mm", "terrain_source",
+    "sold_in", "ordering", "distributors", "support_regions", "availability_source",
     "api_support", "sdk_available", "sdk_name", "onboard_compute",
     "compute_detail", "ros_support", "sensors",
     "price_usd", "price_note", "official_url", "summary",
@@ -47,9 +48,29 @@ def archive_url_count(entry):
     return n
 
 
+def availability_cells(record):
+    """The `availability` block (issue #178) flattened into CSV columns. Only values the record
+    carries are printed; a record without the block leaves every one of these cells empty."""
+    av = record.get("availability") or {}
+    dists = "; ".join(
+        "%s (%s)" % (d.get("name", ""), d.get("country", ""))
+        for d in av.get("distributors") or []
+        if isinstance(d, dict)
+    )
+    src = av.get("source") or "; ".join(av.get("sources") or [])
+    return {
+        "sold_in": csv_cell(av.get("sold_in")),
+        "ordering": csv_cell(av.get("ordering")),
+        "distributors": csv_cell(dists or None),
+        "support_regions": csv_cell(av.get("support_regions")),
+        "availability_source": csv_cell(src or None),
+    }
+
+
 def csv_row(record, archive_count=None):
     """One record as a CSV row, in CSV_COLUMNS order. `archive_count` fills the last column, the
     number of archived copies the record has in data/archive.json (0 when none or unknown)."""
-    row = [csv_cell(record.get(k)) for k in CSV_COLUMNS if k != "archive_url_count"]
+    avail = availability_cells(record)
+    row = [avail[k] if k in avail else csv_cell(record.get(k)) for k in CSV_COLUMNS if k != "archive_url_count"]
     row.append(csv_cell(archive_count or 0))
     return row

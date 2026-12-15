@@ -24,6 +24,17 @@ const makerSub=LANG==="ko"?(r.manufacturer_ko?r.manufacturer:""):(r.manufacturer
 const makerHref=makerPage(d.robots,r.manufacturer);
 const krDist=Array.isArray(r.kr_distributors)?r.kr_distributors:[];
 const krPanel=(krDist.length||r.kr_note)?`<div class="panel"><h2>${t("kr_channels")}</h2>${r.kr_note?`<p class="small"><b>${t("kr_note_label")}:</b> ${esc(r.kr_note)}</p>`:""}${krDist.length?`<ul class="small">${krDist.map(d=>`<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.name)}</a>${d.kind?` <span class="muted">· ${esc(t(KINDS[d.kind]||d.kind))}</span>`:""}</li>`).join("")}</ul>`:`<p class="muted small">${t("kr_no_channels")}</p>`}</div>`:"";
+// Availability and where to buy (issue #178): the countries the maker states it sells or supports the
+// robot in, how a buyer can order it, and the distributors the maker lists. A record with no block
+// shows no panel, and no value is inferred or filled in here.
+const av=availBlock(r);
+const avPanel=(()=>{if(!av)return "";
+ const sold=soldIn(r),sup=av.support_regions||[],ds=av.distributors||[];
+ const chip=c=>`<a class="tag plain" href="table.html?avail=${encodeURIComponent(c)}" title="${esc(t("avail_filter_see",{c:countryName(c)}))}">${countryFlag(c)} ${esc(countryName(c))}</a>`;
+ const avRow=(k,v)=>`<tr><td>${t(k)}</td><td>${v}</td></tr>`;
+ const avRows=(sold.length?avRow("avail_sold_in",sold.map(chip).join(" ")):"")+(av.ordering?avRow("avail_ordering",esc(t(orderKey(av.ordering)))):"")+(sup.length?avRow("avail_support",sup.map(chip).join(" ")):"");
+ const distHtml=ds.length?`<p class="small" style="margin:12px 0 4px"><b>${t("avail_distributors")}</b></p><ul class="small" style="margin:0;padding-left:18px">${ds.map(d=>`<li><a href="${esc(d.url)}" target="_blank" rel="noopener" data-lt="distributor">${esc(d.name)}</a> <span class="muted">· ${countryFlag(d.country)} ${esc(countryName(d.country))}</span></li>`).join("")}</ul>`:"";
+ return `<div class="panel"><h2>${t("avail_title")}</h2>${avRows?`<table>${avRows}</table>`:""}${distHtml}<p class="small muted" style="margin:10px 0 0">${t("avail_note")}</p>${availSource(r)?`<p class="small" style="margin:0"><a href="${esc(availSource(r))}" target="_blank" rel="noopener">${t("avail_source")} ↗</a></p>`:""}</div>`;})();
 const dims=[r.length_mm,r.width_mm,r.height_mm].some(v=>v!=null)?[r.length_mm,r.width_mm,r.height_mm].map(v=>v??"?").join(" × ")+" mm":"—";
 const peers=d.robots.filter(x=>x.category===r.category&&x.id!==r.id);
 // "Suggest a correction" opens the correction issue form with this record's id filled in.
@@ -101,6 +112,7 @@ ${buildPanel}
 </div>
 ${pricePanel(r,fx)}
 ${krPanel}
+${avPanel}
 ${r.misc_reason?`<div class="panel small"><b>${t("misc_why")}</b> ${esc(r.misc_reason)}</div>`:""}${(r.variants||[]).length?`<div class="panel"><h2>${t("variants")}</h2><ul class="small">${r.variants.map(v=>`<li><b>${esc(v.name)}</b> — ${esc(LANG==="ko"&&v.note_ko?v.note_ko:v.note)}${v.url?` <a data-lt="variant" href="${esc(v.url)}" target="_blank" rel="noopener">↗</a>`:""}</li>`).join("")}</ul></div>`:""}
 <div id="full"></div>
 <div class="panel"><h2>${t("sources")}</h2>${Object.keys(ARE).length?`<p class="small muted">${t("archived_note")}</p>`:""}${r.official_url?`<p><a data-lt="official" href="${esc(r.official_url)}" target="_blank" rel="noopener">${t("official")}</a></p>`:""}<ul class="small">${(r.sources||[]).map(s=>`<li><a data-lt="source" href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>${aLink(s)}</li>`).join("")}</ul></div>

@@ -43,6 +43,37 @@ VERIFICATION = {
     None: "not recorded",
 }
 
+# Availability and where to buy (issue #178). The values as the robot page words them.
+ORDER_MODES = {
+    "direct": "direct — the maker's own store",
+    "distributor-only": "distributors only",
+    "quote-only": "quote only",
+    "pre-order": "pre-order",
+    "research-program": "research programme",
+}
+
+
+def availability_rows(r, archive=None):
+    """The record's `availability` block as Markdown lines. Only stored values are printed; nothing
+    is inferred, and a record without the block prints nothing."""
+    av = r.get("availability")
+    if not av:
+        return []
+    rows = []
+    if av.get("sold_in"):
+        rows.append("Sold in (ISO 3166-1 alpha-2): " + ", ".join(av["sold_in"]))
+    if av.get("ordering"):
+        rows.append("Ordering: " + ORDER_MODES.get(av["ordering"], av["ordering"]))
+    if av.get("support_regions"):
+        rows.append("Support in: " + ", ".join(av["support_regions"]))
+    for d in av.get("distributors") or []:
+        rows.append("Distributor: %s (%s) %s" % (plain(d.get("name") or ""), d.get("country") or "",
+                                                d.get("url") or ""))
+    srcs = [av["source"]] if av.get("source") else list(av.get("sources") or [])
+    for u in srcs:
+        rows.append("Maker source: %s%s" % (link(u), archived(u, archive)))
+    return rows
+
 
 def load():
     data = json.load(open(os.path.join(ROOT, "data", "robots.json"), encoding="utf-8"))
@@ -239,6 +270,18 @@ def robot_md(r, meta, spec, archive=None):
       "Prices are list or starting prices where the maker states one.")
     a("")
 
+    av_rows = availability_rows(r, archive)
+    if av_rows:
+        a("## Availability and where to buy")
+        a("")
+        for line in av_rows:
+            a("- " + line)
+        a("")
+        a("Only what the maker's own site states: the countries it names a sales or support channel in, "
+          "how it takes orders, and the distributors it lists. A country the maker does not name is "
+          "never filled in.")
+        a("")
+
     if spec and spec.get("specs"):
         docs = spec.get("documents") or []
         a("## Full spec sheet")
@@ -346,6 +389,7 @@ def build_llms(data, specs):
     makers = len({r["manufacturer"] for r in robots})
     official = sum(1 for r in robots if r.get("verification") == "official")
     with_specs = sum(1 for r in robots if specs.get(r["id"], {}).get("specs"))
+    with_availability = sum(1 for r in robots if r.get("availability"))
 
     out = []
     a = out.append
@@ -367,6 +411,10 @@ def build_llms(data, specs):
     a("- One Markdown file per robot, with the full spec sheet and a source on every value: "
       "%smd/<id>.md" % BASE)
     a("- Data last merged: %s." % (meta.get("updated") or "unknown"))
+    a("- Availability and where to buy: %d records state the countries the maker sells the robot in "
+      "(ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each "
+      "taken from a maker page; the mega table filters on it with ?avail=<country code>. The other "
+      "records leave it empty because the maker states nothing." % with_availability)
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -501,6 +549,21 @@ def build_llms_full(data, specs):
             rows = core_rows(r)
             if rows:
                 a("- Specs: " + "; ".join("%s %s" % (label, value) for label, value in rows))
+            av = r.get("availability") or {}
+            av_bits = []
+            if av.get("sold_in"):
+                av_bits.append("sold in " + ", ".join(av["sold_in"]))
+            if av.get("ordering"):
+                av_bits.append("ordering " + ORDER_MODES.get(av["ordering"], av["ordering"]))
+            if av.get("support_regions"):
+                av_bits.append("support in " + ", ".join(av["support_regions"]))
+            if av.get("distributors"):
+                av_bits.append("distributors " + ", ".join(
+                    "%s (%s)" % (plain(d.get("name") or ""), d.get("country") or "")
+                    for d in av["distributors"]))
+            if av_bits:
+                srcs = [av["source"]] if av.get("source") else list(av.get("sources") or [])
+                a("- Availability: " + "; ".join(av_bits) + (" — " + ", ".join(srcs) if srcs else ""))
             sources = []
             if r.get("official_url"):
                 sources.append(r["official_url"])

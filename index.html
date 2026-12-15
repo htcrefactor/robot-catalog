@@ -4,7 +4,7 @@
 <h1 data-i18n="home_title"></h1>
 <p class="muted" data-i18n="home_sub"></p>
 <div class="stats" id="stats"></div>
-<div class="controls"><input type="search" id="q" data-i18n-ph="search"><select id="sf"></select><select id="pc"></select><select id="chip"></select><label class="small chk" id="verL"><input type="checkbox" id="ver"> <span id="verT"></span></label><span class="small muted" id="verN"></span><div id="chips"></div><div class="chiprow" id="devchips" style="flex-basis:100%"></div></div>
+<div class="controls"><input type="search" id="q" data-i18n-ph="search"><select id="avail"></select><select id="sf"></select><select id="pc"></select><select id="chip"></select><label class="small chk" id="verL"><input type="checkbox" id="ver"> <span id="verT"></span></label><span class="small muted" id="verN"></span><div id="chips"></div><div class="chiprow" id="devchips" style="flex-basis:100%"></div></div>
 <div class="controls reqbar" id="reqf"></div>
 <div class="grid" id="grid"></div>
 </main><div id="foot"></div>
@@ -22,12 +22,13 @@ const devPass=r=>DEV_FILTERS.every(([k,f])=>!dev.has(k)||f(r));
 // write this page's filter state back to the query, leaving other keys (requirement minimums) as they are
 function writeURL(){const p=new URLSearchParams(location.search);const set=(k,v)=>{if(v)p.set(k,v);else p.delete(k);};
 set("q",document.getElementById("q").value.trim());set("cat",cat==="All"?"":cat);set("sf",document.getElementById("sf").value);
+set("avail",document.getElementById("avail").value);
 set("pc",document.getElementById("pc").value);set("chip",chip);set("kr",krOnly?"1":"");set("ver",verOnly?"1":"");set("dev",[...dev].join(","));
 history.replaceState(null,"",location.pathname+(p.toString()?"?"+p:"")+location.hash);}
 function renderDev(){const el=document.getElementById("devchips");if(!el)return;
 el.innerHTML=`<span class="small muted">${t("flt_dev")}</span>`+DEV_FILTERS.map(([k,f])=>`<button class="chip ${dev.has(k)?"on":""}" data-d="${k}" aria-pressed="${dev.has(k)}">${t("dev_"+k)} <span class="muted">${robots.filter(f).length}</span></button>`).join(" ");}
-function render(){const q=document.getElementById("q").value.toLowerCase();const sf=document.getElementById("sf").value,pc=document.getElementById("pc").value;
-const list=robots.filter(r=>(cat==="All"||r.category===cat)&&devPass(r)&&req.match(r)&&safetyMatch(r,sf)&&(!pc||payloadClassOf(r.payload_kg)===pc)&&(!krOnly||krInfo(r))&&(!chip||chipIds(r).includes(chip))&&(!verOnly||r.verification==="official")&&(!q||[r.name,r.manufacturer,r.name_ko,r.manufacturer_ko,...(r.kr_distributors||[]).map(d=>d.name)].filter(Boolean).join(" ").toLowerCase().includes(q))).sort((a,b)=>a.manufacturer.localeCompare(b.manufacturer)||a.name.localeCompare(b.name));
+function render(){const q=document.getElementById("q").value.toLowerCase();const sf=document.getElementById("sf").value,pc=document.getElementById("pc").value,av=document.getElementById("avail").value;
+const list=robots.filter(r=>(cat==="All"||r.category===cat)&&devPass(r)&&req.match(r)&&safetyMatch(r,sf)&&(!pc||payloadClassOf(r.payload_kg)===pc)&&(!av||soldIn(r).includes(av))&&(!krOnly||krInfo(r))&&(!chip||chipIds(r).includes(chip))&&(!verOnly||r.verification==="official")&&(!q||[r.name,r.manufacturer,r.name_ko,r.manufacturer_ko,...(r.kr_distributors||[]).map(d=>d.name)].filter(Boolean).join(" ").toLowerCase().includes(q))).sort((a,b)=>a.manufacturer.localeCompare(b.manufacturer)||a.name.localeCompare(b.name));
 req.note(list.length,robots.length);
 document.getElementById("verN").textContent=verOnly?t("verified_n",{n:list.length,m:robots.length}):"";
 document.getElementById("grid").innerHTML=list.map(r=>`<a class="card" href="robot.html?id=${encodeURIComponent(r.id)}">
@@ -55,6 +56,14 @@ if([...chSel.options].some(o=>o.value===P0.get("chip"))){chip=P0.get("chip");chS
 chSel.onchange=()=>{chip=chSel.value;writeURL();render();};
 document.getElementById("krbtn").onclick=e=>{krOnly=!krOnly;e.target.classList.toggle("on",krOnly);writeURL();render();};
 const sf=document.getElementById("sf"),pc=document.getElementById("pc");safetyOptions(sf,"sf_any");payloadOptions(pc);
+// "Available in" (issue #178): only the countries a record's maker states it sells in, with the count
+// of robots per country. The choice is kept in the address (?avail=KR), so a filtered view can be shared.
+const avSel=document.getElementById("avail");avSel.setAttribute("aria-label",t("avail_filter"));
+avSel.add(new Option(t("avail_all"),""));
+const avCount=new Map();robots.forEach(r=>soldIn(r).forEach(c=>avCount.set(c,(avCount.get(c)||0)+1)));
+[...avCount.entries()].sort((a,b)=>countryName(a[0]).localeCompare(countryName(b[0]))).forEach(([c,n])=>avSel.add(new Option(`${countryFlag(c)} ${countryName(c)} (${n})`,c)));
+if([...avSel.options].some(o=>o.value===P0.get("avail")))avSel.value=P0.get("avail");
+avSel.onchange=()=>{writeURL();render();};
 const pick=(sel,v)=>{if(v&&[...sel.options].some(o=>o.value===v))sel.value=v;};pick(sf,P0.get("sf"));pick(pc,P0.get("pc"));
 sf.onchange=()=>{writeURL();render();};pc.onchange=()=>{writeURL();render();};
 document.getElementById("q").oninput=()=>{writeURL();render();};

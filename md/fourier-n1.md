@@ -102,4 +102,4 @@ Media (2026-11-17): product render images/n1/robot.png and the hero film videos/
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

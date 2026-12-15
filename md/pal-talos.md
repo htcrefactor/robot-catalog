@@ -26,6 +26,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): ES, FR, IT
+- Ordering: quote only
+- Maker source: [pal-robotics.com](https://pal-robotics.com/contact/)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 18 values from 1 document, checked against maker sources on 2026-11-13.
@@ -96,7 +104,8 @@ PAL's TALOS page and datasheet (checked 2026-11-17): 175 cm, 95 kg, 32 DoF (6 pe
 - Official page: [pal-robotics.com](https://pal-robotics.com/robot/talos/)
 - [pal-robotics.com](https://pal-robotics.com/wp-content/uploads/2025/09/TALOS-DataSheet-1.pdf)
 - [pal-robotics.com](https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf)
+- [pal-robotics.com](https://pal-robotics.com/contact/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

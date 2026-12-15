@@ -24,6 +24,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): AE, CN, HK, JP, KR, NL, US
+- Maker source: [keenon.com](https://www.keenon.com/about)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 66 values from 4 documents, checked against maker sources on 2026-11-04.
@@ -175,7 +182,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 - Official page: [keenon.com](https://www.keenon.com/en/product/W3)
 - [store.todsystem.com](https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf)
+- [keenon.com](https://www.keenon.com/about)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

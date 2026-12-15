@@ -30,6 +30,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): ES, FR, IT
+- Ordering: quote only
+- Maker source: [pal-robotics.com](https://pal-robotics.com/contact/)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -46,6 +54,7 @@ PAL product page, 2024 datasheet and PAL OS docs. Height = top of torso-lift ran
 - [github.com](https://github.com/pal-robotics/tiago_robot)
 - [github.com](https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro)
 - [github.com](https://github.com/pal-robotics/tiago_simulation)
+- [pal-robotics.com](https://pal-robotics.com/contact/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -55,4 +64,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

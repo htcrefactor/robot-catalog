@@ -25,6 +25,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): AE, CN, HK, JP, KR, NL, US
+- Maker source: [keenon.com](https://www.keenon.com/about)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -38,6 +45,7 @@ KEENON About page: DINERBOT T2 launched 2018. KEENON product brochure: 590x470x1
 - Official page: [keenon.com](https://www.keenon.com/)
 - [keenon.com](http://keenon.com/en/about)
 - [s3-ap-southeast-2.amazonaws.com](https://s3-ap-southeast-2.amazonaws.com/foodservice-australia-production/keenon-robotics/KEENON_Product-Brochure_EN_mini.pdf)
+- [keenon.com](https://www.keenon.com/about)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +53,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

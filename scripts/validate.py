@@ -11,6 +11,18 @@ KINDS = {"list","from","rental","edu"}
 PRECISIONS = {"INT8","INT4","FP8","FP4","FP16","BF16","FP32"}
 err, ids, records, warn = [], {}, {}, []
 KR_KINDS = {"direct", "distributor", "reseller"}
+# Availability and where to buy (issue #178): countries as ISO 3166-1 alpha-2, the ordering modes the
+# schema allows, and the keys one availability block may carry.
+ORDER_MODES = {"direct", "distributor-only", "quote-only", "pre-order", "research-program"}
+AVAIL_KEYS = {"sold_in", "ordering", "distributors", "support_regions", "source", "sources"}
+DIST_KEYS = {"name", "country", "url", "source"}
+ISO_COUNTRY = set("""AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS
+BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET
+FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO
+IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH
+MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM
+PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG
+TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW""".split())
 # Terrain and mobility (issue #166): numeric fields whose key carries the unit, and their sane range.
 TERRAIN_NUM = {"max_slope_deg": (0, 60), "max_step_height_mm": (0, 1200), "stairs_max_riser_mm": (0, 600),
                "min_turning_radius_mm": (0, 10000), "ground_clearance_mm": (0, 600), "min_door_width_mm": (300, 5000)}
@@ -54,6 +66,92 @@ def check_dev(r, rid):
                 if not isinstance(o, dict) or not o.get("name") or not is_url(o.get("url")):
                     err.append(f"{rid}: every open_source_repos entry needs a name and an http(s) url")
                 elif set(o) - {"name", "url", "license"}: err.append(f"{rid}: open_source_repos entry has unknown keys {sorted(set(o) - {'name', 'url', 'license'})}")
+
+
+def check_availability(r, rid):
+    """One record's `availability` block (issue #178): ISO country codes, an ordering mode from the
+    schema, distributor entries that each carry their own https source, and a source URL for the rest
+    of the values that is also in the record's `sources` — no value without a maker page behind it."""
+    av = r.get("availability")
+    if av is None:
+        return
+    if not isinstance(av, dict):
+        err.append(f"{rid}: availability must be an object")
+        return
+    for k in sorted(set(av) - AVAIL_KEYS):
+        err.append(f"{rid}: unknown availability key {k}")
+    if not any(av.get(k) for k in ("sold_in", "ordering", "distributors", "support_regions")):
+        err.append(f"{rid}: availability carries no value — omit the field instead")
+    for k in ("sold_in", "support_regions"):
+        v = av.get(k)
+        if v is None:
+            continue
+        if not isinstance(v, list) or not v:
+            err.append(f"{rid}: availability.{k} must be a non-empty list of ISO country codes")
+            continue
+        if len(set(v)) != len(v):
+            err.append(f"{rid}: availability.{k} lists the same country more than once")
+        for c in v:
+            if not (isinstance(c, str) and re.fullmatch(r"[A-Z]{2}", c)):
+                err.append(f"{rid}: availability.{k} country {c!r} must be an ISO 3166-1 alpha-2 code in capitals")
+            elif c not in ISO_COUNTRY:
+                err.append(f"{rid}: availability.{k} country {c} is not an ISO 3166-1 alpha-2 code")
+    om = av.get("ordering")
+    if om is not None and om not in ORDER_MODES:
+        err.append(f"{rid}: availability.ordering must be one of {sorted(ORDER_MODES)}, got {om!r}")
+    sold = av.get("sold_in") or []
+    dists = av.get("distributors")
+    if dists is not None:
+        if not isinstance(dists, list) or not dists:
+            err.append(f"{rid}: availability.distributors must be a non-empty list of entries")
+            dists = []
+        seen = set()
+        for d in dists:
+            if not isinstance(d, dict):
+                err.append(f"{rid}: availability.distributors entry must be an object")
+                continue
+            if set(d) - DIST_KEYS != set():
+                err.append(f"{rid}: availability.distributors entry has unknown keys {sorted(set(d) - DIST_KEYS)}")
+            missing = DIST_KEYS - set(d)
+            if missing:
+                err.append(f"{rid}: availability.distributors entry is missing {sorted(missing)}")
+            name = d.get("name")
+            if not (isinstance(name, str) and name.strip()):
+                err.append(f"{rid}: availability.distributors entry without a name")
+            elif name in seen:
+                err.append(f"{rid}: duplicate availability.distributors name {name}")
+            else:
+                seen.add(name)
+            c = d.get("country")
+            if not (isinstance(c, str) and c in ISO_COUNTRY):
+                err.append(f"{rid}: availability.distributors country {c!r} must be an ISO 3166-1 alpha-2 code")
+            elif sold and c not in sold:
+                err.append(f"{rid}: distributor {name!r} is in {c}, which the record's sold_in does not list")
+            u = d.get("url")
+            if not (isinstance(u, str) and u.startswith("https://")):
+                err.append(f"{rid}: availability.distributors url must be an https URL ({name})")
+            s = d.get("source")
+            if not (isinstance(s, str) and s.startswith("https://")):
+                err.append(f"{rid}: availability.distributors source must be an https URL ({name})")
+            elif s not in (r.get("sources") or []):
+                err.append(f"{rid}: availability.distributors source {s} is not listed in sources")
+    src = av.get("source")
+    srcs = av.get("sources")
+    if src is not None and srcs is not None:
+        err.append(f"{rid}: availability has both source and sources — keep one")
+    if srcs is not None and (not isinstance(srcs, list) or not srcs):
+        err.append(f"{rid}: availability.sources must be a non-empty list of URLs")
+        srcs = []
+    listed = [src] if src is not None else (srcs or [])
+    for u in listed:
+        if not (isinstance(u, str) and u.startswith("https://")):
+            err.append(f"{rid}: availability source must be an https URL, got {u!r}")
+        elif u not in (r.get("sources") or []):
+            err.append(f"{rid}: availability source {u} is not listed in the record's sources")
+    if len(set(listed)) != len(listed):
+        err.append(f"{rid}: availability source lists the same URL more than once")
+    if not listed and any(av.get(k) for k in ("sold_in", "ordering", "support_regions")):
+        err.append(f"{rid}: availability states sold_in/ordering/support_regions without a source URL")
 
 
 def load_fx():
@@ -119,6 +217,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         ou = r.get("official_url")
         if ou is not None and not is_url(ou): err.append(f"{i}: official_url must be an http(s) URL or null")
         check_dev(r, i)
+        check_availability(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
             v = r.get(k)

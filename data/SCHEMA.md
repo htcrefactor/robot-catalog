@@ -192,6 +192,39 @@ stays the maker's full sentence; the structured fields hold only what that sente
   findable through `compute_detail`.
 Records with no structured compute value do not carry the value fields; readers treat a missing key as null.
 
+## Availability and where to buy (`availability`, issue #178)
+
+Where a robot can be bought and supported differs by country, and the Korean market depends on local
+distributors. One optional object per record; every field is optional, and a record with none of the
+values omits the object rather than carrying empty lists.
+
+```json
+"availability": {
+  "sold_in": ["JP", "KR"],          // ISO 3166-1 alpha-2, capitals, sorted; a country the maker names
+  "ordering": "distributor-only",    // direct | distributor-only | quote-only | pre-order | research-program
+  "distributors": [{"name": "Clobot", "country": "KR",          // the maker's own distributor listing
+                    "url": "https://spot.clobot.co.kr/",
+                    "source": "https://bostondynamics.com/partners/"}],
+  "support_regions": ["KR"],         // only when the maker states support separately from sales
+  "source": "https://bostondynamics.com/partners/"   // or "sources": ["https://…", "https://…"]
+}
+```
+
+- A country is listed only when the maker's own page or document names it as a place a buyer can order
+  from: a maker headquarters, office or subsidiary there, an official store that sells into it, or an
+  authorized distributor or approved system integrator the maker lists. A country dropdown in a contact
+  form, a bare "global shipping" line, or a country inferred from a prefix or a competitor page is not a
+  source.
+- `ordering` is filled only where the maker's own page states how orders are taken; otherwise it is
+  omitted. `distributors` holds entries from the maker's own distributor or partner list, each with its
+  own `source`.
+- `source` (one URL) or `sources` (a list, when the values come from more than one maker page) is the
+  maker page behind `sold_in`, `ordering` and `support_regions`, and every URL in it is also in the
+  record's `sources`.
+- No score, ranking or recommendation: the fields say where a robot can be bought, not whether it is
+  worth buying. `scripts/validate.py` enforces the code set, the five ordering values, https URLs, the
+  source-in-`sources` rule and that a distributor's country appears in `sold_in`.
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what

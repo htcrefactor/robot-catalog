@@ -22,6 +22,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): AE, CN, HK, JP, KR, NL, US
+- Maker source: [keenon.com](https://www.keenon.com/about)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 11 values from 1 document, checked against maker sources on 2026-11-13.
@@ -75,7 +82,8 @@ Maker product page: 175 cm, 68 kg, 43 DoF across the body (dual 7-DoF arms, dual
 - Official page: [keenon.com](https://www.keenon.com/en/product/XMAN-F1)
 - [ivixrobotics.com](https://www.ivixrobotics.com/en/products/xman-f1/)
 - [keenon.com](https://www.keenon.com/en/news/keenon-debuts-first-bipedal-humanoid-service-robot-at-waic-showcasing-role-specific-embodied-ai-solutions)
+- [keenon.com](https://www.keenon.com/about)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

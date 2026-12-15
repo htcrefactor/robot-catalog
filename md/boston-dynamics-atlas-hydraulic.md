@@ -21,6 +21,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): JP, KR
+- Distributor: Clobot (KR) https://spot.clobot.co.kr/
+- Maker source: [bostondynamics.com](https://bostondynamics.com/partners/)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -34,6 +42,7 @@ Built by Boston Dynamics for DARPA and unveiled 11 Jul 2013; the figures come fr
 - Official page: [darpa.mil](https://www.darpa.mil/news/2013/atlas-robot-unveiled) · [archived copy](https://web.archive.org/web/20261204205043/https://www.darpa.mil/news/2013/atlas-robot-unveiled)
 - [darpa.mil](https://www.darpa.mil/about/innovation-timeline/atlas-robot-debut) · [archived copy](https://web.archive.org/web/20260730045123/https://www.darpa.mil/about/innovation-timeline/atlas-robot-debut)
 - [bostondynamics.com](https://bostondynamics.com/news/introducing-electric-atlas/) · [archived copy](https://web.archive.org/web/20261107095356/https://bostondynamics.com/news/introducing-electric-atlas/)
+- [bostondynamics.com](https://bostondynamics.com/partners/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -41,4 +50,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*

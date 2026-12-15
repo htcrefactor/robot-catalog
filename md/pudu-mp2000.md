@@ -26,6 +26,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Availability and where to buy
+
+- Sold in (ISO 3166-1 alpha-2): CN, HK, JP, KR, NL, SG, US
+- Maker source: [cdn.pudutech.com](https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf)
+
+Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -39,6 +46,7 @@ Scope review (#16, 2026-11-17): kept as an in-scope AMR - the maker page describ
 - Official page: [pudurobotics.com](https://www.pudurobotics.com/en/products/mp2000)
 - [pudurobotics.com](https://www.pudurobotics.com/kr/products/mp2000)
 - [pudurobotics.com](https://www.pudurobotics.com/en/news/pudu-mp2000-autonomous-pallet-handling)
+- [cdn.pudutech.com](https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -46,4 +54,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-14). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*
