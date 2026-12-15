@@ -1,0 +1,35 @@
+# This file belongs at .github/workflows/validate.yml — GitHub only runs workflows from that path.
+# It lives here because the GitHub App that maintains this repository has no `workflows`
+# permission, so a push that updates .github/workflows/validate.yml is refused ("refusing to allow
+# a GitHub App to create or update workflow `.github/workflows/validate.yml` without `workflows`
+# permission"). To turn the accessibility step on, copy this file over .github/workflows/validate.yml
+# — either after granting the app the Workflows permission, or in the web editor. Nothing below
+# needs to change; the extra step only prints the rules 3-4 warnings, because rules 1-2 already fail
+# inside scripts/validate.py (issue #182).
+name: Validate catalog data
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Robot count on base branch
+        if: github.event_name == 'pull_request'
+        run: |
+          git show origin/${{ github.base_ref }}:data/robots.json > /tmp/base.json
+          echo "BASE_COUNT=$(python3 -c "import json;print(len(json.load(open('/tmp/base.json'))['robots']))")" >> $GITHUB_ENV
+          echo "ALLOW_DROP=${{ contains(github.event.pull_request.labels.*.name, 'count-drop-ok') && '1' || '0' }}" >> $GITHUB_ENV
+      - name: Validate
+        run: python3 scripts/validate.py
+      # rules 1-2 already fail inside validate.py; this step prints the rules 3-4 warnings
+      # (keyboard, contrast) and the summary table (issue #182)
+      - name: Accessibility and i18n QA
+        run: python3 scripts/check_a11y.py
