@@ -1,4 +1,7 @@
-:root{--bg:#f7f7f5;--card:#fff;--ink:#16181d;--muted:#667085;--line:#e4e4e0;--accent:#2f5bea;--yes:#14804a;--no:#b42318;--unk:#98a2b3;--r:12px;
+/* Colour tokens. The light and dark themes keep WCAG AA 4.5:1 on every text/background pair the
+   stylesheet puts together; scripts/check_a11y.py measures them (issue #182), so a token change
+   is checked before it ships. */
+:root{--bg:#f7f7f5;--card:#fff;--ink:#16181d;--muted:#5f6878;--line:#e4e4e0;--accent:#2f5bea;--yes:#0f6b3d;--no:#b42318;--unk:#626b7b;--r:12px;
 --head:#16181d;--headink:#fff;--input:#fff;--th:#f2f2ef;--zebra:#fafaf8;--tagbg:#f2f4f7;--tagink:#475467;--yesbg:#e7f6ec;--nobg:#fdecea;--unkbg:#f2f4f7;--grid:#e4e4e0;--chartink:#475467;color-scheme:light}
 [data-theme=dark]{--bg:#0f1115;--card:#171a21;--ink:#e6e8ec;--muted:#98a2b3;--line:#2a2f3a;--accent:#7c9cff;--yes:#4ade80;--no:#f87171;--unk:#8a94a6;
 --head:#0a0c10;--headink:#fff;--input:#1d212a;--th:#1f2430;--zebra:#1a1e26;--tagbg:#252a35;--tagink:#c4cad6;--yesbg:#12301f;--nobg:#3a1717;--unkbg:#252a35;--grid:#2a2f3a;--chartink:#c4cad6;color-scheme:dark}
