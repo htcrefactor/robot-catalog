@@ -476,4 +476,4 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*

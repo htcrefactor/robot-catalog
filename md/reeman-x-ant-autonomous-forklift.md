@@ -21,13 +21,26 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Full spec sheet
 
-6 values from 1 document, checked against maker sources on 2026-11-22.
+39 values from 2 documents, checked against maker sources on 2026-12-16.
 
 ### Identity
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Model | X-ant Autonomous Forklift (300KG) | Title as printed on the page | [reemanrobot.com](https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html) |
+| Model | JBOT20F |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+
+### Dimensions & Mass
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Weight (with battery) | 300 kg |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Overall length | 1,630 mm |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Overall width | 695 mm |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Overall height | 1,790 mm |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Wheel size | 230 x 75 mm | Front wheels | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Wheel size | 80 x 70 mm | Rear wheels | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Wheel size | 100 x 50 mm | Auxiliary wheel | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
 
 ### Mobility & Performance
 
@@ -35,6 +48,37 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | Max payload | 2 t | 2-ton load capacity | [reemanrobot.com](https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html) |
 | Minimum turning radius | 1,448 mm | In-place rotation | [reemanrobot.com](https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html) |
+| Drive | Electric steering and AC servo motor |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Max payload | 2,000 kg | Maximum load capacity | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Tires | Polyurethane (bearing/drive/auxiliary wheels) |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Wheels | 1 front / 2 rear / 4 drive |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Travel speed, loaded | 1 m/s | Full load | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Top speed | 1.5 m/s | Empty | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+
+### Terrain & Navigation Limits
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Max gradient | 5 % | Climbing, full/empty load | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Mapping capacity | 40,000 m² | Up to 40,000 m² navigation mapping | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+
+### Power & Battery
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Battery type | Lithium iron phosphate (LiFePO4) |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Battery voltage | 48 V |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Battery capacity | 30 Ah | Product page table; Reeman news items of Apr-Aug 2026 quote 60 Ah / 100 Ah for the same model | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Runtime per charge | 480 min | No load (rated) | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Runtime per charge | 360 min | Full load (rated) | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Drive motor power | 1.2 kW |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Lifting motor power | 0.8 kW |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+
+### Charging & Docking
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Charging | Manual battery swap and automatic charging |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
 
 ### Sensors & Perception
 
@@ -43,10 +87,35 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | LiDAR | 50 m single-line LiDAR | Real-time laser SLAM navigation | [reemanrobot.com](https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html) |
 | 3D depth sensor | 3D obstacle-avoidance camera; 360° stereo vision |  | [reemanrobot.com](https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html) |
 | Pallet detection | Industrial-grade pallet detection; automatic pallet pickup with no coding |  | [reemanrobot.com](https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html) |
+| LiDAR range | 50 m | Single-line LiDAR; the page's own text also says 60 m | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+
+### Payload & Mounting
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Fork dimensions | 1085 x 163 x 75 mm | Pallet fork size (length/width/height) | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Lift stroke | 550 mm | Fork lift height | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Minimum fork height | 195 mm |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Lifting speed | 60 mm/s | Full load | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Lifting speed | 80 mm/s | Empty | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+
+### Safety & Compliance
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Anti-collision | Front bumper safety collision edge contact |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+| Brake mode | Electronic deceleration |  | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
+
+### Other
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Driver ear noise | <70 dB(A) | Per DIN 12053 | [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift) |
 
 ## Documents
 
 - [Reeman X-ant Autonomous Forklift page](https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html)
+- [Reeman X-ant JBOT20F product page (spec table)](https://reemanbot.com/products/x-ant-autonomous-forklift)
 
 ## Notes
 
@@ -62,4 +131,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*

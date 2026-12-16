@@ -110,4 +110,4 @@ Press release 14 Dec 2026 (field tests Nov 2026); design paper on arXiv 2606.302
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-15). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1008) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1009) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-15. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-16. No scoring, no ranking.
 
 ## AMR (97)
 
@@ -1132,7 +1132,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (566)
+## Humanoid (567)
 
 ### 1X Technologies EVE
 
@@ -5989,6 +5989,16 @@
 - Summary: Dual-arm humanoid on a lifting column and mobile chassis for industrial mobile manipulation and embodied-AI training.
 - Specs: Length 633 mm; Width 576 mm; Height 1,700 mm; Weight 120 kg; Payload 7 kg; Max speed 1.5 m/s (5.4 km/h); Degrees of freedom 20; Status Commercial; API yes; SDK yes; On-board compute yes; Compute PC1 Intel Core i5 (platform) + PC2 Intel Core i7 (custom development); Sensors Wide-FOV binocular head camera, Wrist HD camera x2, LiDAR, Depth camera, Collision sensors x2, Ultrasonic x2, Microphone array
 - Sources: https://www.unitree.com/H2-D/, https://www.younginmobility.com/
+
+### Unitree Robotics H2-X
+
+- id: `unitree-h2-x`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-h2-x
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/unitree-h2-x.md
+- Humanoid · Legged · Commercial · China · released 2026
+- Summary: Unitree's next-generation full-size security humanoid (about 170 cm, 65+ kg, 31 DoF) with dual hot-swappable batteries and a head LED display.
+- Specs: Length 245 mm; Width 455 mm; Height 1,725 mm; Weight 65 kg; Payload 7 kg; Degrees of freedom 31; Runtime 4 h; Battery 1,152 Wh; Released 2026; Status Commercial; SDK yes; On-board compute yes; Compute PC1 8-core CPU (platform functions); EDU: PC2 Intel Core i7 or Orin NX for user development; optional PC3 Thor T5000 or Orin AGX; Sensors Binocular depth camera (head), Wide-angle monocular camera (chest), Array microphone
+- Sources: https://www.unitree.com/H2-X/, https://www.unitree.com/cn/H2-X, https://www.stdaily.com/web/English/2026-12/15/content_629613.html
 
 ### Unitree Robotics R1
 

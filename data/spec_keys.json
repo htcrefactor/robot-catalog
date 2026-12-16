@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15",
- "robots_with_specs": 213,
+ "updated": "2026-12-16",
+ "robots_with_specs": 214,
  "keys": [
   {
    "key": "max_joint_torque",
@@ -10,8 +10,8 @@
    "dim": "",
    "base": "N·m",
    "f2b": 1,
-   "robots": 24,
-   "numeric": 45
+   "robots": 25,
+   "numeric": 47
   },
   {
    "key": "dof_per_arm",
@@ -21,8 +21,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 20,
-   "numeric": 19
+   "robots": 21,
+   "numeric": 20
   },
   {
    "key": "dof_per_leg",
@@ -32,8 +32,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 20,
-   "numeric": 19
+   "robots": 21,
+   "numeric": 20
   },
   {
    "key": "actuator_type",
@@ -65,8 +65,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 12,
-   "numeric": 12
+   "robots": 13,
+   "numeric": 13
   },
   {
    "key": "dof_head",
@@ -76,8 +76,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 11,
-   "numeric": 11
+   "robots": 12,
+   "numeric": 12
   },
   {
    "key": "joint_count",
@@ -98,7 +98,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 9,
+   "robots": 10,
    "numeric": 0
   },
   {
@@ -267,6 +267,17 @@
    "numeric": 0
   },
   {
+   "key": "joint_bearing",
+   "group": "Actuation & Joints",
+   "label": "Joint output bearing",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
    "key": "stall_current",
    "group": "Actuation & Joints",
    "label": "Joint stall current",
@@ -276,6 +287,17 @@
    "f2b": 1,
    "robots": 2,
    "numeric": 1
+  },
+  {
+   "key": "motor_type",
+   "group": "Actuation & Joints",
+   "label": "Motor",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
   },
   {
    "key": "motors_per_leg",
@@ -399,17 +421,6 @@
    "numeric": 0
   },
   {
-   "key": "joint_bearing",
-   "group": "Actuation & Joints",
-   "label": "Joint output bearing",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
    "key": "joint_type",
    "group": "Actuation & Joints",
    "label": "Joint type",
@@ -507,17 +518,6 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 1
-  },
-  {
-   "key": "motor_type",
-   "group": "Actuation & Joints",
-   "label": "Motor",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
   },
   {
    "key": "motor_payload_rating",
@@ -626,7 +626,7 @@
    "dim": "power",
    "base": "W",
    "f2b": 1,
-   "robots": 37,
+   "robots": 38,
    "numeric": 2
   },
   {
@@ -637,7 +637,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 30,
+   "robots": 31,
    "numeric": 0
   },
   {
@@ -890,7 +890,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 44,
+   "robots": 46,
    "numeric": 0
   },
   {
@@ -934,8 +934,8 @@
    "dim": "",
    "base": "A",
    "f2b": 1,
-   "robots": 10,
-   "numeric": 11
+   "robots": 11,
+   "numeric": 12
   },
   {
    "key": "opportunity_charging",
@@ -1517,8 +1517,8 @@
    "dim": "",
    "base": "USD",
    "f2b": 1,
-   "robots": 92,
-   "numeric": 69
+   "robots": 93,
+   "numeric": 70
   },
   {
    "key": "documented_uses",
@@ -1543,6 +1543,17 @@
    "numeric": 47
   },
   {
+   "key": "included_accessories",
+   "group": "Commercial",
+   "label": "Product list",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 30,
+   "numeric": 0
+  },
+  {
    "key": "de_delivered_price",
    "group": "Commercial",
    "label": "Delivered price to Germany",
@@ -1552,17 +1563,6 @@
    "f2b": 1,
    "robots": 29,
    "numeric": 33
-  },
-  {
-   "key": "included_accessories",
-   "group": "Commercial",
-   "label": "Product list",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 29,
-   "numeric": 0
   },
   {
    "key": "availability",
@@ -1583,8 +1583,8 @@
    "dim": "months",
    "base": "months",
    "f2b": 1,
-   "robots": 20,
-   "numeric": 19
+   "robots": 21,
+   "numeric": 20
   },
   {
    "key": "optional_accessories",
@@ -1759,7 +1759,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 36,
+   "robots": 37,
    "numeric": 0
   },
   {
@@ -1770,7 +1770,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 26,
+   "robots": 27,
    "numeric": 0
   },
   {
@@ -1792,7 +1792,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 20,
+   "robots": 21,
    "numeric": 0
   },
   {
@@ -1840,6 +1840,17 @@
    "numeric": 0
   },
   {
+   "key": "optional_compute",
+   "group": "Compute & Software",
+   "label": "Optional compute",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 13,
+   "numeric": 0
+  },
+  {
    "key": "ram",
    "group": "Compute & Software",
    "label": "RAM",
@@ -1860,17 +1871,6 @@
    "f2b": 1,
    "robots": 13,
    "numeric": 8
-  },
-  {
-   "key": "optional_compute",
-   "group": "Compute & Software",
-   "label": "Optional compute",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 12,
-   "numeric": 0
   },
   {
    "key": "ai_performance_tops",
@@ -1994,6 +1994,17 @@
    "numeric": 0
   },
   {
+   "key": "computer",
+   "group": "Compute & Software",
+   "label": "Computer",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 3,
+   "numeric": 0
+  },
+  {
    "key": "autonomy_software",
    "group": "Compute & Software",
    "label": "Robot software",
@@ -2019,17 +2030,6 @@
    "key": "ai_partner",
    "group": "Compute & Software",
    "label": "AI models",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 0
-  },
-  {
-   "key": "computer",
-   "group": "Compute & Software",
-   "label": "Computer",
    "unit": "",
    "dim": "",
    "base": "",
@@ -2408,7 +2408,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 43,
+   "robots": 44,
    "numeric": 0
   },
   {
@@ -2452,7 +2452,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 19,
+   "robots": 20,
    "numeric": 7
   },
   {
@@ -2958,7 +2958,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 40,
+   "robots": 41,
    "numeric": 0
   },
   {
@@ -3695,8 +3695,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 10,
-   "robots": 132,
-   "numeric": 144
+   "robots": 133,
+   "numeric": 145
   },
   {
    "key": "width",
@@ -3706,8 +3706,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 73,
-   "numeric": 83
+   "robots": 75,
+   "numeric": 85
   },
   {
    "key": "length",
@@ -3717,8 +3717,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 72,
-   "numeric": 83
+   "robots": 73,
+   "numeric": 84
   },
   {
    "key": "height",
@@ -3728,8 +3728,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 64,
-   "numeric": 70
+   "robots": 65,
+   "numeric": 71
   },
   {
    "key": "weight_with_battery",
@@ -3739,8 +3739,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 24,
-   "numeric": 27
+   "robots": 26,
+   "numeric": 29
   },
   {
    "key": "ground_clearance",
@@ -3794,8 +3794,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 7,
-   "numeric": 7
+   "robots": 8,
+   "numeric": 8
   },
   {
    "key": "wheelbase",
@@ -3820,6 +3820,17 @@
    "numeric": 6
   },
   {
+   "key": "arm_length",
+   "group": "Dimensions & Mass",
+   "label": "Single-arm length",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 6,
+   "numeric": 6
+  },
+  {
    "key": "track_width",
    "group": "Dimensions & Mass",
    "label": "Axle track",
@@ -3829,17 +3840,6 @@
    "f2b": 1,
    "robots": 5,
    "numeric": 7
-  },
-  {
-   "key": "arm_length",
-   "group": "Dimensions & Mass",
-   "label": "Single-arm length",
-   "unit": "mm",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 1,
-   "robots": 5,
-   "numeric": 5
   },
   {
    "key": "weight_without_battery",
@@ -3882,7 +3882,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 3,
+   "robots": 4,
    "numeric": 0
   },
   {
@@ -3900,6 +3900,17 @@
    "key": "caster_wheel_diameter",
    "group": "Dimensions & Mass",
    "label": "Caster wheel diameter",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 2
+  },
+  {
+   "key": "thickness",
+   "group": "Dimensions & Mass",
+   "label": "Depth",
    "unit": "mm",
    "dim": "length",
    "base": "mm",
@@ -4010,17 +4021,6 @@
    "key": "chassis_height",
    "group": "Dimensions & Mass",
    "label": "Chassis height",
-   "unit": "mm",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 1
-  },
-  {
-   "key": "thickness",
-   "group": "Dimensions & Mass",
-   "label": "Depth",
    "unit": "mm",
    "dim": "length",
    "base": "mm",
@@ -4164,6 +4164,17 @@
    "key": "weight_distribution",
    "group": "Dimensions & Mass",
    "label": "Weight distribution (no payload)",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
+   "key": "wheel_size",
+   "group": "Dimensions & Mass",
+   "label": "Wheel size",
    "unit": "",
    "dim": "",
    "base": "",
@@ -4498,7 +4509,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 40,
+   "robots": 41,
    "numeric": 0
   },
   {
@@ -4795,8 +4806,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 18,
-   "numeric": 19
+   "robots": 19,
+   "numeric": 20
   },
   {
    "key": "hand_dof",
@@ -4839,8 +4850,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 2,
-   "numeric": 2
+   "robots": 3,
+   "numeric": 3
   },
   {
    "key": "hand_force_sensing_range",
@@ -4852,6 +4863,17 @@
    "f2b": 0.001,
    "robots": 2,
    "numeric": 1
+  },
+  {
+   "key": "hand_model",
+   "group": "Manipulation",
+   "label": "Dexterous hand",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
   },
   {
    "key": "hand_joint_range",
@@ -4885,17 +4907,6 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 1
-  },
-  {
-   "key": "hand_model",
-   "group": "Manipulation",
-   "label": "Dexterous hand",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
   },
   {
    "key": "arm_payload_dual",
@@ -5125,8 +5136,8 @@
    "dim": "speed",
    "base": "m/s",
    "f2b": 1,
-   "robots": 151,
-   "numeric": 177
+   "robots": 152,
+   "numeric": 178
   },
   {
    "key": "degrees_of_freedom",
@@ -5136,8 +5147,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 133,
-   "numeric": 147
+   "robots": 134,
+   "numeric": 148
   },
   {
    "key": "rated_payload",
@@ -5159,7 +5170,7 @@
    "base": "kg",
    "f2b": 1,
    "robots": 69,
-   "numeric": 73
+   "numeric": 74
   },
   {
    "key": "turning_radius",
@@ -5235,8 +5246,19 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 8,
+   "robots": 9,
    "numeric": 0
+  },
+  {
+   "key": "wheel_count",
+   "group": "Mobility & Performance",
+   "label": "Wheels",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 9,
+   "numeric": 7
   },
   {
    "key": "max_acceleration",
@@ -5250,15 +5272,15 @@
    "numeric": 8
   },
   {
-   "key": "wheel_count",
+   "key": "tire_type",
    "group": "Mobility & Performance",
-   "label": "Wheels",
+   "label": "Tires",
    "unit": "",
    "dim": "",
    "base": "",
    "f2b": 1,
    "robots": 8,
-   "numeric": 7
+   "numeric": 0
   },
   {
    "key": "drive_motor",
@@ -5297,17 +5319,6 @@
    "key": "steering_method",
    "group": "Mobility & Performance",
    "label": "Steering",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 7,
-   "numeric": 0
-  },
-  {
-   "key": "tire_type",
-   "group": "Mobility & Performance",
-   "label": "Tires",
    "unit": "",
    "dim": "",
    "base": "",
@@ -5481,6 +5492,17 @@
    "numeric": 3
   },
   {
+   "key": "max_speed_loaded",
+   "group": "Mobility & Performance",
+   "label": "Travel speed, loaded",
+   "unit": "m/s",
+   "dim": "speed",
+   "base": "m/s",
+   "f2b": 1,
+   "robots": 3,
+   "numeric": 3
+  },
+  {
    "key": "all_terrain_payload",
    "group": "Mobility & Performance",
    "label": "All-terrain payload",
@@ -5578,17 +5600,6 @@
    "f2b": 1,
    "robots": 2,
    "numeric": 0
-  },
-  {
-   "key": "max_speed_loaded",
-   "group": "Mobility & Performance",
-   "label": "Travel speed, loaded",
-   "unit": "m/s",
-   "dim": "speed",
-   "base": "m/s",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 2
   },
   {
    "key": "acrobatics",
@@ -5840,8 +5851,8 @@
    "dim": "power",
    "base": "W",
    "f2b": 1000,
-   "robots": 1,
-   "numeric": 1
+   "robots": 2,
+   "numeric": 2
   },
   {
    "key": "noise_level",
@@ -5851,7 +5862,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 1,
+   "robots": 2,
    "numeric": 0
   },
   {
@@ -5862,8 +5873,8 @@
    "dim": "power",
    "base": "W",
    "f2b": 1000,
-   "robots": 1,
-   "numeric": 1
+   "robots": 2,
+   "numeric": 2
   },
   {
    "key": "mapping_area",
@@ -5873,8 +5884,8 @@
    "dim": "",
    "base": "m²",
    "f2b": 1,
-   "robots": 1,
-   "numeric": 1
+   "robots": 2,
+   "numeric": 2
   },
   {
    "key": "min_aisle_width",
@@ -5987,6 +5998,17 @@
    "numeric": 0
   },
   {
+   "key": "lift_stroke",
+   "group": "Payload & Mounting",
+   "label": "Lift stroke",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 5,
+   "numeric": 5
+  },
+  {
    "key": "mounting_bolt_size",
    "group": "Payload & Mounting",
    "label": "Mechanical interface",
@@ -5998,13 +6020,24 @@
    "numeric": 0
   },
   {
-   "key": "lift_stroke",
+   "key": "fork_dimensions",
    "group": "Payload & Mounting",
-   "label": "Lift stroke",
-   "unit": "mm",
-   "dim": "length",
-   "base": "mm",
+   "label": "Fork dimensions",
+   "unit": "",
+   "dim": "",
+   "base": "",
    "f2b": 1,
+   "robots": 4,
+   "numeric": 0
+  },
+  {
+   "key": "lift_speed",
+   "group": "Payload & Mounting",
+   "label": "Lifting speed",
+   "unit": "mm/s",
+   "dim": "speed",
+   "base": "m/s",
+   "f2b": 0.001,
    "robots": 4,
    "numeric": 4
   },
@@ -6064,17 +6097,6 @@
    "numeric": 0
   },
   {
-   "key": "fork_dimensions",
-   "group": "Payload & Mounting",
-   "label": "Fork dimensions",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 3,
-   "numeric": 0
-  },
-  {
    "key": "tray_spacing",
    "group": "Payload & Mounting",
    "label": "Height between trays",
@@ -6106,17 +6128,6 @@
    "f2b": 1,
    "robots": 3,
    "numeric": 3
-  },
-  {
-   "key": "lift_speed",
-   "group": "Payload & Mounting",
-   "label": "Lifting speed",
-   "unit": "mm/s",
-   "dim": "speed",
-   "base": "m/s",
-   "f2b": 0.001,
-   "robots": 3,
-   "numeric": 2
   },
   {
    "key": "mounting_points",
@@ -6493,6 +6504,17 @@
    "numeric": 1
   },
   {
+   "key": "min_fork_height",
+   "group": "Payload & Mounting",
+   "label": "Minimum fork height",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 1
+  },
+  {
    "key": "shelf_min_inside_diameter",
    "group": "Payload & Mounting",
    "label": "Minimum shelf inside diameter",
@@ -6797,8 +6819,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 0.0166666667,
-   "robots": 156,
-   "numeric": 168
+   "robots": 158,
+   "numeric": 172
   },
   {
    "key": "battery_voltage",
@@ -6808,8 +6830,8 @@
    "dim": "volt",
    "base": "V",
    "f2b": 1,
-   "robots": 55,
-   "numeric": 53
+   "robots": 56,
+   "numeric": 54
   },
   {
    "key": "battery_capacity",
@@ -6819,8 +6841,8 @@
    "dim": "energy",
    "base": "Wh",
    "f2b": 1,
-   "robots": 43,
-   "numeric": 34
+   "robots": 44,
+   "numeric": 35
   },
   {
    "key": "battery_chemistry",
@@ -6830,8 +6852,19 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 40,
+   "robots": 42,
    "numeric": 0
+  },
+  {
+   "key": "battery_capacity_ah",
+   "group": "Power & Battery",
+   "label": "Battery capacity",
+   "unit": "Ah",
+   "dim": "charge",
+   "base": "Ah",
+   "f2b": 1,
+   "robots": 41,
+   "numeric": 43
   },
   {
    "key": "battery_swappable",
@@ -6843,17 +6876,6 @@
    "f2b": 1,
    "robots": 40,
    "numeric": 0
-  },
-  {
-   "key": "battery_capacity_ah",
-   "group": "Power & Battery",
-   "label": "Battery capacity",
-   "unit": "Ah",
-   "dim": "charge",
-   "base": "Ah",
-   "f2b": 1,
-   "robots": 39,
-   "numeric": 41
   },
   {
    "key": "range_per_charge",
@@ -6889,6 +6911,17 @@
    "numeric": 10
   },
   {
+   "key": "battery_voltage_max",
+   "group": "Power & Battery",
+   "label": "Full-charge voltage",
+   "unit": "V",
+   "dim": "volt",
+   "base": "V",
+   "f2b": 1,
+   "robots": 10,
+   "numeric": 10
+  },
+  {
    "key": "battery_mass",
    "group": "Power & Battery",
    "label": "Battery weight",
@@ -6900,17 +6933,6 @@
    "numeric": 8
   },
   {
-   "key": "battery_voltage_max",
-   "group": "Power & Battery",
-   "label": "Full-charge voltage",
-   "unit": "V",
-   "dim": "volt",
-   "base": "V",
-   "f2b": 1,
-   "robots": 9,
-   "numeric": 9
-  },
-  {
    "key": "battery_count",
    "group": "Power & Battery",
    "label": "Number of batteries",
@@ -6918,8 +6940,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 8,
-   "numeric": 5
+   "robots": 9,
+   "numeric": 6
   },
   {
    "key": "standby_time",
@@ -7019,6 +7041,17 @@
    "f2b": 1,
    "robots": 3,
    "numeric": 3
+  },
+  {
+   "key": "battery_hot_swap",
+   "group": "Power & Battery",
+   "label": "Hot-swap battery",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
   },
   {
    "key": "battery_idle_damage_time",
@@ -7219,17 +7252,6 @@
    "numeric": 0
   },
   {
-   "key": "battery_hot_swap",
-   "group": "Power & Battery",
-   "label": "Hot-swap battery",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
    "key": "battery_max_internal_temperature",
    "group": "Power & Battery",
    "label": "Max battery internal operating temperature",
@@ -7402,7 +7424,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 9,
+   "robots": 10,
    "numeric": 0
   },
   {
@@ -7750,6 +7772,17 @@
    "key": "power_loss_behaviour",
    "group": "Safety & Compliance",
    "label": "Behaviour on power loss",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
+   "key": "brake_mode",
+   "group": "Safety & Compliance",
+   "label": "Brake mode",
    "unit": "",
    "dim": "",
    "base": "",
@@ -8359,7 +8392,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 38,
+   "robots": 39,
    "numeric": 1
   },
   {
@@ -8381,7 +8414,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 24,
+   "robots": 25,
    "numeric": 0
   },
   {
@@ -8447,8 +8480,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1000,
-   "robots": 13,
-   "numeric": 13
+   "robots": 14,
+   "numeric": 14
   },
   {
    "key": "safety_scanner",
@@ -8471,6 +8504,17 @@
    "f2b": 1,
    "robots": 9,
    "numeric": 0
+  },
+  {
+   "key": "camera_fov",
+   "group": "Sensors & Perception",
+   "label": "Camera FOV",
+   "unit": "°",
+   "dim": "angle",
+   "base": "°",
+   "f2b": 1,
+   "robots": 8,
+   "numeric": 4
   },
   {
    "key": "depth_camera_model",
@@ -8528,15 +8572,15 @@
    "numeric": 3
   },
   {
-   "key": "camera_fov",
+   "key": "camera_resolution",
    "group": "Sensors & Perception",
-   "label": "Tele-operation camera FOV",
-   "unit": "°",
-   "dim": "angle",
-   "base": "°",
+   "label": "Camera resolution",
+   "unit": "",
+   "dim": "",
+   "base": "",
    "f2b": 1,
-   "robots": 7,
-   "numeric": 4
+   "robots": 6,
+   "numeric": 0
   },
   {
    "key": "wheel_encoders",
@@ -8570,17 +8614,6 @@
    "f2b": 1000,
    "robots": 5,
    "numeric": 4
-  },
-  {
-   "key": "camera_resolution",
-   "group": "Sensors & Perception",
-   "label": "Tele-operation camera resolution",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 5,
-   "numeric": 0
   },
   {
    "key": "tof_sensor",
@@ -9404,7 +9437,7 @@
    "dim": "angle",
    "base": "°",
    "f2b": 1,
-   "robots": 52,
+   "robots": 53,
    "numeric": 39
   },
   {
