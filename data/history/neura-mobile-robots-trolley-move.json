@@ -2,13 +2,31 @@
  "id": "neura-mobile-robots-trolley-move",
  "name": "TROLLEY MOVE",
  "manufacturer": "NEURA Mobile Robots",
- "updated": "2026-12-13",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-13",
    "type": "added",
    "source": "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/",
    "changes": []
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/",
+   "changes": [
+    {
+     "field": "interop",
+     "from": null,
+     "to": {
+      "fleet_protocols": [
+       "VDA 5050"
+      ],
+      "source": "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/",
+      "note": "Maker product page and datasheet: fleet interface VDA 5050, stated for mixed-vendor fleets."
+     }
+    }
+   ]
   }
  ]
 }

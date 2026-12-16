@@ -18,6 +18,16 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050 v2
+- Integration interfaces: MQTT, WMS connector
+- Maker source: [media.rms.hikrobotics.com](https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf)
+- Maker source: [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/software/)
+- Maker wording: Hikrobot's own 'Mobile robot device access specification' (document dated 2026-11-06) states that its protocol is based on VDA 5050 version 2.0.0 over MQTT 3.1.1 (topic VDA/V2.0.0/HikRobot/<serial>/…). The software page states that RCS-2000 docks with WMS, MES and ERP systems.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -31,6 +41,8 @@ Heavy latent lifting AMR. Model is listed on Hikrobot's LMR page (JS tabs; confi
 - Official page: [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/LMR)
 - [hikrobotics.com](http://www.hikrobotics.com/en/mobilerobot/LMR)
 - [wiki-lmr.rms.hikrobotics.com](https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q8/Q8-2000-content)
+- [media.rms.hikrobotics.com](https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf)
+- [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/software/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -38,4 +50,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

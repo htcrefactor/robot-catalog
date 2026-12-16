@@ -30,9 +30,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Maker source: [ottomotors.com](https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/)
+- Maker wording: Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-61 values from 3 documents, checked against maker sources on 2026-11-22.
+62 values from 3 documents, checked against maker sources on 2026-11-22.
 
 ### Identity
 
@@ -135,6 +143,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Signal interface | 1× Ethernet, 1× USB 3.1, 1× HDMI, 1 CAN bus, 5 GPIO (2 safety rated), 1 interface control line |  | [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=) |
 | Safety interface | Dual-channel E-stop breakout, 2 safety-rated GPIO, 1 attachment interface fault line |  | [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=) |
 | Wi-Fi | 2.4 / 5 GHz (802.11 a/b/g/n/ac) | 2× long-range omnidirectional antennae | [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=) |
+| Fleet protocols | VDA 5050 |  | [ottomotors.com](https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/) |
 
 ### Payload & Mounting
 
@@ -181,7 +190,8 @@ Checked 2026-11-22 against ottomotors.com/1500 and its data sheet: 1,900 kg payl
 - [rockwellautomation.com](https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-1500-data-sheet.pdf)
 - [s3.amazonaws.com](https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf)
 - [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=)
+- [ottomotors.com](https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

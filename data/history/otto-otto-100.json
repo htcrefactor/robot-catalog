@@ -2,7 +2,7 @@
  "id": "otto-otto-100",
  "name": "OTTO 100",
  "manufacturer": "OTTO by Rockwell Automation (formerly OTTO Motors / Clearpath)",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-11-22",
@@ -57,6 +57,38 @@
      "field": "terrain_source",
      "from": null,
      "to": "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl="
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://ottomotors.com/100/",
+   "changes": [
+    {
+     "field": "interop",
+     "from": null,
+     "to": {
+      "fleet_protocols": [
+       "VDA 5050"
+      ],
+      "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/",
+      "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023."
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf",
+      "https://ottomotors.com/100/",
+      "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl="
+     ],
+     "to": [
+      "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf",
+      "https://ottomotors.com/100/",
+      "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=",
+      "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
+     ]
     }
    ]
   }

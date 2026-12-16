@@ -277,6 +277,13 @@ def robot_node(r):
         if unit:
             prop["unitText"] = unit
         props.append(prop)
+    # Fleet interoperability (issue #187): the standards and interfaces the maker states, as two
+    # properties. A value the record does not carry is left out, and nothing is inferred.
+    interop = r.get("interop") or {}
+    for name, key in (("fleet protocols", "fleet_protocols"), ("integration interfaces", "integration_interfaces")):
+        values = interop.get(key) or []
+        if values:
+            props.append({"@type": "PropertyValue", "name": name, "value": "; ".join(values)})
     if props:
         node["additionalProperty"] = props
     return node

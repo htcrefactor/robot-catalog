@@ -25,6 +25,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Integration interfaces: WMS connector
+- Maker source: [still.de](https://www.still.de/en-DE/company/news-press/news/detail/exv-cb-igo-still-expands-automation-portfolio-with-new-automated-counterbalance-high-lift-pallet-truck.html)
+- Maker wording: Maker press release (2026-02-12): 'thanks to the standard, integrated VDA 5050 interface, integration into existing systems and connection to other solutions is straightforward'; the truck runs 'in either stand-alone mode or in conjunction with a warehouse management system'.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -37,6 +46,7 @@ Family of two: EXV-CB 12 iGo (1.0 t, 2,768 mm long, 2,391 kg) and EXV-CB 16 iGo 
 
 - Official page: [still.de](https://www.still.de/en-DE/trucks/new-trucks/automated-industrial-trucks/exv-cb-igo.html)
 - [data.still.de](https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf)
+- [still.de](https://www.still.de/en-DE/company/news-press/news/detail/exv-cb-igo-still-expands-automation-portfolio-with-new-automated-counterbalance-high-lift-pallet-truck.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -44,4 +54,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

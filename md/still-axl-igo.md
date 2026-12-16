@@ -21,6 +21,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Maker source: [still.de](https://www.still.de/en-DE/blog/vda5050-schnittstelle.html)
+- Maker wording: Maker: 'All new trucks that customers buy from STILL are prepared for VDA 5050' (STILL interview, 2024-02); the automation brochure states that STILL adapts its control and vehicle software to the VDA 5050 interface. A company-wide statement, not a per-model certificate.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -33,6 +41,7 @@ Model designation AXL 15 iGo; autonomous low-lift pallet truck for lorry loading
 
 - Official page: [still.de](https://www.still.de/en-DE/trucks/new-trucks/automated-industrial-trucks/axl-igo.html)
 - [still.de](https://www.still.de/en-DE/company/news-press/news/detail/still-presents-a-world-first-the-axl-15-igo-automates-the-loading-and-unloading-of-lorries.html)
+- [still.de](https://www.still.de/en-DE/blog/vda5050-schnittstelle.html)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -40,4 +49,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

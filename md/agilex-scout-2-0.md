@@ -36,9 +36,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [global.agilex.ai](https://global.agilex.ai/products/scout-2-0) · [archived copy](https://web.archive.org/web/20260308064725/https://global.agilex.ai/products/scout-2-0)
+- Maker wording: Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-66 values from 2 documents, checked against maker sources on 2026-11-04.
+67 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -136,6 +144,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | External connectors | Top: three 4-pin aviation connectors + one DB9 (RS232); rear: CAN + 24 V aviation interface, DB9 | RS232 support instructions removed in V2.0.3 | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361) · 2.2 |
 | Command timeout | 500 ms | stops if no control frame received | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361) · 4 Q&A |
 | Status feedback cycle | 20 ms | system status frame 0x211 | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361) · 3.3.3 |
+| Integration interfaces | ROS 2 |  | [global.agilex.ai](https://global.agilex.ai/products/scout-2-0) |
 
 ### Payload & Mounting
 
@@ -192,4 +201,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

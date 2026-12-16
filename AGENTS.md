@@ -315,3 +315,51 @@ python3 scripts/build_llms.py        # md/<id>.md links its jsonld file
 python3 scripts/validate.py
 python3 scripts/test_jsonld.py       # block structure, page code run in quickjs, idempotency
 ```
+
+## 11. Fleet interoperability (`interop`, issue #187)
+
+A buyer mixing AMRs and AGVs needs to know whether a vehicle speaks a standard fleet interface or only
+its own cloud. Each AMR, AGV, Indoor delivery, Outdoor delivery and Mobile platform record may carry one
+`interop` object; a record whose maker states nothing omits it. The full rule set is in
+`data/SCHEMA.md` ("Fleet interoperability").
+
+```json
+"interop": {
+  "fleet_protocols": ["VDA 5050 v2"],
+  "integration_interfaces": ["MQTT", "WMS connector"],
+  "source": "https://www.hikrobotics.com/en/mobilerobot/software/",
+  "note": "Hikrobot's device access specification is based on VDA 5050 2.0.0 over MQTT 3.1.1."
+}
+```
+
+- `fleet_protocols` takes only `VDA 5050 v1`, `VDA 5050 v2`, `VDA 5050 v3`, `VDA 5050`, `MassRobotics`,
+  `OPC UA`, `Open-RMF` or `vendor-only`; `integration_interfaces` only `REST API`, `MQTT`, `ROS 2`,
+  `PLC I/O` or `WMS connector`. Both lists are written in that order.
+- **Only the maker's own documentation or the standards body's conformance list counts, and only where
+  it names the standard or the interface.** Wording such as "open" or "interoperable" is not VDA 5050
+  support, no version is guessed, and a company-wide statement goes on each model it covers with the
+  `note` saying so. `safety_standards` stays in the safety fields and is never repeated here.
+- Every `interop` source is also in the record's `sources`. No score and no ranking.
+
+**Where it shows.** `robot.html` (a "Fleet interoperability" panel), `table.html` (a `protocol` filter,
+the `Fleet protocols` and `Integration interfaces` columns, `?interop=<value>` in the address),
+`interop.html` (the records grouped by protocol, with the methodology note), `data/robots.csv`
+(`fleet_protocols`, `integration_interfaces`, `interop_source`), `jsonld/<id>.json` (an
+`additionalProperty` per list), `md/<id>.md` and `llms.txt`. Every label is in `assets/i18n.js` in both
+languages (`fp_*`, `if_*`, `io_*`, `nav_interop`).
+
+**To change a value:** edit the record in `data/parts/`, add the same value as a `fleet_protocols` or
+`integration_interfaces` row in `data/specs/<id>.json` when the record has a spec sheet (so
+`data/spec_keys.json` and the glossary cover the key), then run
+
+```
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_specs.py
+python3 scripts/build_glossary.py
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/build_jsonld.py
+python3 scripts/build_makers.py
+python3 scripts/validate.py
+```
+

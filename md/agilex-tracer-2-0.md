@@ -34,9 +34,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [global.agilex.ai](https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot) · [archived copy](https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot)
+- Maker wording: Maker product page FAQ: 'TRACER 2.0 provides C++ SDK resources and ROS 1 / ROS 2 packages.'
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-54 values from 2 documents, checked against maker sources on 2026-11-04.
+55 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -124,6 +132,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | System interface | CAN (USB-to-CAN module included) |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/TRACER_2.0_User_Manual_AgileX.pdf?v=1792611905) · 1.2 |
 | Rear interface | Charging port; CAN + 24 V aviation expansion interface; E-stop |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/TRACER_2.0_User_Manual_AgileX.pdf?v=1792611905) · 2.2 |
+| Integration interfaces | ROS 2 |  | [global.agilex.ai](https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot) |
 
 ### Payload & Mounting
 
@@ -177,4 +186,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

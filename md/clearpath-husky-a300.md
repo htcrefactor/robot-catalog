@@ -39,9 +39,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [clearpathrobotics.com](https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/) · [archived copy](https://web.archive.org/web/20261121120551/https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/)
+- Maker wording: Maker product page: 'It ships with ROS 2'; the spec table lists ROS 2 Jazzy under ROS compatibility.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-139 values from 4 documents, checked against maker sources on 2026-11-04.
+140 values from 4 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -196,6 +204,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | USB | USB 3.0 Type-A debug port; optional USB hub |  | [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky) · Debug Ports |
 | Video output | HDMI debug port |  | [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky) · Debug Ports |
 | Default robot IP | 192.168.131.1 |  | [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky) · Robot Network Connection |
+| Integration interfaces | ROS 2 |  | [clearpathrobotics.com](https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/) |
 
 ### Payload & Mounting
 
@@ -279,4 +288,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

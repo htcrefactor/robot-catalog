@@ -2,7 +2,7 @@
  "id": "seegrid-lift-cr1",
  "name": "Lift CR1",
  "manufacturer": "Seegrid",
- "updated": "2026-11-22",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-11-22",
@@ -18,6 +18,34 @@
      "field": "verification",
      "from": null,
      "to": "official"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr",
+   "changes": [
+    {
+     "field": "interop",
+     "from": null,
+     "to": {
+      "fleet_protocols": [
+       "VDA 5050"
+      ],
+      "source": "https://seegrid.com/vda-5050/",
+      "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide."
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr"
+     ],
+     "to": [
+      "https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr",
+      "https://seegrid.com/vda-5050/"
+     ]
     }
    ]
   }

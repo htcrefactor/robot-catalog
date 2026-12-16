@@ -36,9 +36,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [global.agilex.ai](https://global.agilex.ai/products/scout-mini) · [archived copy](https://web.archive.org/web/20261001184152/https://global.agilex.ai/products/scout-mini)
+- Maker wording: Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-56 values from 2 documents, checked against maker sources on 2026-11-04.
+57 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -129,6 +137,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | Communication interface | CAN (USB-to-CAN adapter included) |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_MINI_USER_MANUAL_AgileX.pdf?v=1792636734) · 1.2 |
 | Rear panel | Aviation extension interface (power + CAN), voltage display module, power switch, charging interface |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_MINI_USER_MANUAL_AgileX.pdf?v=1792636734) · 2.2 |
+| Integration interfaces | ROS 2 |  | [global.agilex.ai](https://global.agilex.ai/products/scout-mini) |
 
 ### Payload & Mounting
 
@@ -181,4 +190,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
