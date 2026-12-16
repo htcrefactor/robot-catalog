@@ -3,6 +3,7 @@
 > Dual-arm humanoid on a lifting column and mobile chassis for industrial mobile manipulation and embodied-AI training.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-h2-d
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-h2-d.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Unitree Robotics (China)

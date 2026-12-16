@@ -3,6 +3,7 @@
 > Mid-size 1.24 m humanoid teaching and research platform with LiDAR localization and open interfaces for secondary development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=leju-roban-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/leju-roban-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Leju Robotics (China)

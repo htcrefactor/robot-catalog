@@ -3,6 +3,7 @@
 > Mentee Robotics' third-generation humanoid (V3.0): 1.75 m, 70 kg, 40 DoF, up to 25 kg carried, 1.5 m/s walking and 3+ h on a hot-swappable battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mentee-menteebot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mentee-menteebot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Mentee Robotics (Israel)

@@ -3,6 +3,7 @@
 > 1.8 m, 70 kg full-size humanoid with 31 DoF, hot-swappable dual batteries and Jetson compute for patrol, security and service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=magiclab-magicbot-x1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/magiclab-magicbot-x1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: MagicLab (China)

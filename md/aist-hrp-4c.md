@@ -3,6 +3,7 @@
 > Humanoid with the realistic head and average figure of a young Japanese woman, built for entertainment and as a human simulator.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aist-hrp-4c
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aist-hrp-4c.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AIST (Japan)

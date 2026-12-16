@@ -3,6 +3,7 @@
 > Wheeled industrial mobile manipulator for ultra-precision assembly, fabric cutting and laboratory dispensing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zj-humanoid-naviai-wa1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zj-humanoid-naviai-wa1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Zhejiang Humanoid Robot Innovation Center (China)

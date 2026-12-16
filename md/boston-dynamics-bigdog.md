@@ -3,6 +3,7 @@
 > Boston Dynamics' first legged robot to leave the lab: a hydraulic rough-terrain carrier funded by DARPA.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-bigdog
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-bigdog.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

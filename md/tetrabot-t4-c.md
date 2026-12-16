@@ -3,6 +3,7 @@
 > Low-cost wheeled humanoid developer platform from TetraBOT (Nanjing): dual arms with 5- or 7-DoF options on a fixed or two-wheel differential base, sold from CNY 23,900 for research, education and factory handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tetrabot-t4-c
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tetrabot-t4-c.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: TetraBOT (China)

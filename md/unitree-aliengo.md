@@ -3,6 +3,7 @@
 > Industrial-level research quadruped with 12 servo motors, 13 kg load, C/C++ and ROS high/low-level control interfaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-aliengo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-aliengo.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

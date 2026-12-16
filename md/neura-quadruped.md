@@ -3,6 +3,7 @@
 > Four-legged explorer robot for inspection, surveillance and payload transport over rough terrain and stairs, integrated with the Neuraverse.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neura-quadruped
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neura-quadruped.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: NEURA Robotics (Germany)

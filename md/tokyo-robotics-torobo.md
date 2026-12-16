@@ -3,6 +3,7 @@
 > Torque-controlled dual-arm humanoid on an omnidirectional base for AI and contact-rich manipulation research; ROS/MoveIt compatible.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tokyo-robotics-torobo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tokyo-robotics-torobo.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Tokyo Robotics (Japan)

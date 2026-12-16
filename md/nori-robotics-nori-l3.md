@@ -3,6 +3,7 @@
 > Pre-release name of Nori's sub-$2,000 home robot, announced in July 2026 and now sold as the A3.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nori-robotics-nori-l3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nori-robotics-nori-l3.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Nori Robotics

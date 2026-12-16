@@ -3,6 +3,7 @@
 > Full-size 41-DoF bipedal humanoid with precise manipulation for industrial assembly, retail and research applications.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zj-humanoid-navigator-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zj-humanoid-navigator-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Zhejiang Humanoid Robot Innovation Center (China)

@@ -3,6 +3,7 @@
 > Autonomous forklift that moves pallets up to 1,200 kg between stands, machines and floor locations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=otto-otto-lifter
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/otto-otto-lifter.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OTTO by Rockwell Automation (Canada)

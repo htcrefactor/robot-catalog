@@ -3,6 +3,7 @@
 > IHMC's full-size research humanoid with hybrid hydraulic-electric actuation and one of the widest ranges of motion of its generation, built with Boardwalk Robotics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ihmc-nadia
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ihmc-nadia.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: IHMC Robotics (with Boardwalk Robotics)

@@ -3,6 +3,7 @@
 > Restaurant service robot line for food delivery and table bussing using SLAM and LiDAR navigation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=richtech-robotics-matradee
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/richtech-robotics-matradee.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Richtech Robotics (United States)

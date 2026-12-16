@@ -3,6 +3,7 @@
 > Wheeled semi-humanoid from Dyna Robotics that runs hour-long end-to-end workflows such as a hotel laundry shift autonomously.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dyna-robotics-taku
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dyna-robotics-taku.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: DYNA Robotics (United States)

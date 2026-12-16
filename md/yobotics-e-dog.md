@@ -3,6 +3,7 @@
 > Small servo-driven robot dog from Yobotics for education, voice interaction and secondary development, sold with an open Android and STM32 control stack.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yobotics-e-dog
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yobotics-e-dog.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Shandong Youbaote Intelligent Robot (Yobotics) (China)

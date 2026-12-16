@@ -3,6 +3,7 @@
 > MAB Robotics' compact IP67 quadruped for inspecting sewers, tunnels and flooded sites, able to walk underwater; succeeded by Honey Badger 5.0.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mab-robotics-honey-badger-4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mab-robotics-honey-badger-4.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MAB Robotics (Poland)

@@ -3,6 +3,7 @@
 > Jingchu's wheeled service humanoid for reception, guidance, retail data collection and light household assistance, with 7-DoF arms on a two-wheel chassis.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jingchu-jingling
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jingchu-jingling.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Hubei Jingchu Humanoid Robot (JCBOT) (China)

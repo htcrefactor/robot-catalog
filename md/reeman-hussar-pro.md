@@ -3,6 +3,7 @@
 > Factory and warehouse delivery and material-handling robot with LiDAR and 3D vision, LFP battery and automatic recharging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-hussar-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-hussar-pro.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

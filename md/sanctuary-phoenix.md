@@ -3,6 +3,7 @@
 > Sanctuary AI's sixth-generation general-purpose humanoid, run by its Carbon AI control system, later moved to a wheeled base for industrial data capture before the company pivoted to hardware-agnostic AI.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sanctuary-phoenix
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sanctuary-phoenix.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Sanctuary AI (Canada)

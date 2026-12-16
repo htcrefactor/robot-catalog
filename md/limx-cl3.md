@@ -3,6 +3,7 @@
 > LimX's full-size general-purpose humanoid Oli: 1.65 m, 31 DoF, 3 kg per arm and 1.5 h per battery, positioned for industrial and research work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=limx-cl3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/limx-cl3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: LimX Dynamics (China)

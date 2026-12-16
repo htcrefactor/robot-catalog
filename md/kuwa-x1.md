@@ -3,6 +3,7 @@
 > Compact three-wheel autonomous street sweeper for sidewalks, kerbs and narrow service roads.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuwa-x1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kuwa-x1.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Kuwa (China)

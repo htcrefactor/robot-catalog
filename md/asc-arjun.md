@@ -3,6 +3,7 @@
 > Indigenous humanoid robot deployed at Visakhapatnam station to assist railway police with face-recognition intrusion detection, crowd monitoring and announcements.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=asc-arjun
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/asc-arjun.json
 - Category: Humanoid
 - Manufacturer: ASC (India)
 - Verification: official — checked against a maker source

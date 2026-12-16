@@ -3,6 +3,7 @@
 > Developer-oriented quadruped platform with LiDAR, stereo cameras, ROS 2 and SDK, launched 10 Nov 2026 at about CNY 20,988.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vbot-dev
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vbot-dev.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Vbot (Vita Dynamics) (China)

@@ -3,6 +3,7 @@
 > All-weather military quadruped UGV for surveillance, CBRNE, bomb disposal and logistics in rugged terrain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aeroarc-mule
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aeroarc-mule.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: AeroArc (India)

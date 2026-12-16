@@ -3,6 +3,7 @@
 > Geekplus humanoid robot built for warehousing, shown by video demo at LogiMAT 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=geekplus-gino-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/geekplus-gino-1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Geek+ (China)

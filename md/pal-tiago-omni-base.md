@@ -3,6 +3,7 @@
 > Omnidirectional mecanum-wheel ROS base with two LiDARs, 100 kg payload, 1.5 m/s and 8–10 h autonomy for research and logistics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-tiago-omni-base
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-tiago-omni-base.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: PAL Robotics (Spain)

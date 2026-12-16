@@ -3,6 +3,7 @@
 > Industrial IP67 quadruped for autonomous inspection with 50 kg walking payload, swappable battery and modular expansion.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mirrorme-apollo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mirrorme-apollo.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MirrorMe Technology (China)

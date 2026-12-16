@@ -3,6 +3,7 @@
 > K-Scale Labs' small open-source tabletop humanoid for students and developers, built on the company's K-OS and K-Sim stack.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=k-scale-labs-z-bot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/k-scale-labs-z-bot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: K-Scale Labs (United States)

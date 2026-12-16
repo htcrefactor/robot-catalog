@@ -3,6 +3,7 @@
 > China's first humanoid robot, a bipedal research demonstrator built by the National University of Defense Technology in 2000.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nudt-xianxingzhe
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nudt-xianxingzhe.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: National University of Defense Technology (NUDT) (China)

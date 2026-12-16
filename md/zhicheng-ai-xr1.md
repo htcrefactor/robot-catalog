@@ -3,6 +3,7 @@
 > Wheeled dual-arm mobile manipulator with a lifting torso and 50 kg combined payload for assembly, inspection and handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zhicheng-ai-xr1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zhicheng-ai-xr1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Zhicheng AI (China)

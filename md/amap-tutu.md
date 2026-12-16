@@ -3,6 +3,7 @@
 > Fully autonomous open-environment quadruped guide robot for visually impaired users, also targeting tours, shopping, inspection and delivery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=amap-tutu
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/amap-tutu.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Amap (China)

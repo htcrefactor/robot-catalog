@@ -3,6 +3,7 @@
 > Small 15 kg industrial quadruped with 12 self-developed joints, RL locomotion, IP54, 3.7 m/s and open SDK.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=genisom-gangben-l1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/genisom-gangben-l1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: GENISOM AI (ZsiBot) (China)

@@ -3,6 +3,7 @@
 > Galaxea's first bipedal humanoid, a ~40 kg 1.4 m platform for industrial, commercial and home embodied-AI applications.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galaxea-kengo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galaxea-kengo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Galaxea Dynamics (China)

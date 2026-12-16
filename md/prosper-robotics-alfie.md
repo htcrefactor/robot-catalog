@@ -3,6 +3,7 @@
 > Household robot under development by London-based Prosper, intended to do domestic chores, initially with remote human assistance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=prosper-robotics-alfie
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/prosper-robotics-alfie.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Prosper Robotics (United Kingdom)

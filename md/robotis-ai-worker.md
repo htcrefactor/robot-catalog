@@ -3,6 +3,7 @@
 > ROBOTIS' semi-humanoid industrial platform: a swerve-drive mobile base with dual 7-DOF DYNAMIXEL arms, a lift column and a leader-follower teleoperation rig for imitation learning.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-ai-worker
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-ai-worker.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: ROBOTIS (South Korea)

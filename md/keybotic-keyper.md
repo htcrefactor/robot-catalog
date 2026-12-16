@@ -3,6 +3,7 @@
 > Spanish industrial inspection quadruped that runs teach-and-repeat rounds and reports gas, thermal and acoustic anomalies.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keybotic-keyper
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keybotic-keyper.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Keybotic (Spain)

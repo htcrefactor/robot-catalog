@@ -3,6 +3,7 @@
 > Heavy-duty Jueying edition for firefighting, rescue and anti-terror work, with a 30 kg payload and an on-board perception computer.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-jueying-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-jueying-pro.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: DEEP Robotics (China)

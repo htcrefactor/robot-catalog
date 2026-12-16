@@ -3,6 +3,7 @@
 > 22-DoF wheeled humanoid running the Visics VLOA model on-device for logistics, factory, retail and home tasks in narrow aisles.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=roboscience-rex-g1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/roboscience-rex-g1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: RoboScience (China)

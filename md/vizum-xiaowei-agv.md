@@ -3,6 +3,7 @@
 > Wheeled-base humanoid with lifting torso, stereo vision and dexterous hands for reception, service and light industrial tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vizum-xiaowei-agv
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vizum-xiaowei-agv.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Vizum (China)

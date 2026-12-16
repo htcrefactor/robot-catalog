@@ -3,6 +3,7 @@
 > Topstar's (拓斯达) first quadruped, launched 16 January 2026 at Songshan Lake for industrial inspection, forest firefighting and security patrols.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=topstar-xingzai
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/topstar-xingzai.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Topstar (China)

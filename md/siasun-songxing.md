@@ -3,6 +3,7 @@
 > SIASUN's (新松) wheeled industrial humanoid line, shown at WRC 2026 as 松羿 (Songyi) Agile, which works from 0.3 m to 1.5 m on an omni wheel base, and Power, which carries 15 kg with both arms.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=siasun-songxing
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/siasun-songxing.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: SIASUN Robot & Automation (China)

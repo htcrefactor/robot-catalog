@@ -3,6 +3,7 @@
 > Reflex Robotics' wheeled dual-arm humanoid with a height-adjustable torso for supervised warehouse and factory tasks like tote handling and picking.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reflex-robotics-reflex
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reflex-robotics-reflex.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Reflex Robotics (United States)

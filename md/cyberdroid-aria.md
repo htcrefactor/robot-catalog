@@ -1,6 +1,7 @@
 # Cyberdroid Aria
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cyberdroid-aria
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cyberdroid-aria.json
 - Category: Humanoid
 - Manufacturer: Cyberdroid (France)
 - Verification: not recorded

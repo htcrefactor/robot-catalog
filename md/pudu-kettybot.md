@@ -3,6 +3,7 @@
 > Compact restaurant delivery and reception robot with two 10 kg trays, a dish-return box and an 18.5-inch advertising screen.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-kettybot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-kettybot.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

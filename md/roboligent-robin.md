@@ -3,6 +3,7 @@
 > Compliant dual-arm mobile manipulator that works beside people without fencing for carton, tote and line-side handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=roboligent-robin
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/roboligent-robin.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Roboligent

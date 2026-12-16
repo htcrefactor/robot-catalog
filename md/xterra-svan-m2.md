@@ -3,6 +3,7 @@
 > xTerra Robotics' small Indian quadruped for industrial inspection, research and security patrols, driven by quasi-direct-drive actuators and controlled over ROS.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xterra-svan-m2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xterra-svan-m2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: xTerra Robotics (India)

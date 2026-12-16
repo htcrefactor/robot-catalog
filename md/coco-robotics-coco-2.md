@@ -3,6 +3,7 @@
 > Urban delivery robot for sidewalks, bike lanes and permitted roads, with swappable battery and room for four 18-inch pizzas.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=coco-robotics-coco-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/coco-robotics-coco-2.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Coco Robotics (United States)

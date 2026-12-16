@@ -3,6 +3,7 @@
 > EIR's 165 cm, 55 kg full-size humanoid with a 3-DOF bionic waist and flexible face display, for manufacturing, research and elder-care settings.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=eir-technology-skywalker-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/eir-technology-skywalker-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: EIR Technology (China)

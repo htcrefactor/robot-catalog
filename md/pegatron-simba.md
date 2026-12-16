@@ -3,6 +3,7 @@
 > Modular quadruped platform with sensor fusion and edge-AI computing for inspection, exploration and AI application development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pegatron-simba
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pegatron-simba.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Pegatron (Taiwan)

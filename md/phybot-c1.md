@@ -3,6 +3,7 @@
 > Compact 128 cm embodied-AI companion humanoid with projection module and LLM interaction for homes, schools and malls.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=phybot-c1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/phybot-c1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: PHYBOT (China)

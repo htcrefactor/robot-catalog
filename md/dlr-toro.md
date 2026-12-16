@@ -3,6 +3,7 @@
 > DLR's torque-controlled research humanoid (1.74 m, 76 kg, 39 DoF) for balancing, multi-contact and walking research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dlr-toro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dlr-toro.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: German Aerospace Center (DLR) (Germany)

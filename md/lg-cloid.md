@@ -3,6 +3,7 @@
 > LG's wheeled home robot: two 7-DoF arms with five-fingered hands on a self-driving base, torso height adjustable from 1.05 to 1.43 m, with a head unit that doubles as an AI home hub. Shown at CES 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lg-cloid
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lg-cloid.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: LG Electronics (South Korea)

@@ -3,6 +3,7 @@
 > IP67 industrial quadruped for inspection, emergency response and rescue, with 45 kg dynamic payload and hot-swap 2400 Wh battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=magiclab-magicdog-y1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/magiclab-magicdog-y1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MagicLab (China)

@@ -3,6 +3,7 @@
 > Hydraulic bionic quadruped ground vehicle for load carrying and following over rough mountain terrain; won the 2016 'Crossing the Obstacles' challenge.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nvri-bengpao-big-dog
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nvri-bengpao-big-dog.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: China North Vehicle Research Institute (China)

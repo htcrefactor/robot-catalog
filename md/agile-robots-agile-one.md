@@ -3,6 +3,7 @@
 > Full-size humanoid from Agile Robots; b2b only, sold to businesses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agile-robots-agile-one
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agile-robots-agile-one.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Agile Robots (Germany)

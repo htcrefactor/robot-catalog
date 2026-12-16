@@ -3,6 +3,7 @@
 > PrimeBOT's 88 cm bipedal personal robot for AI-education and companion use, with 22 DoF and an open SDK/HDK for building agents on a real body.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=qiyuan-primebot-q1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/qiyuan-primebot-q1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: PrimeBOT (Qiyuan Robotics) (China)

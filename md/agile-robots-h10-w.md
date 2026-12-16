@@ -3,6 +3,7 @@
 > Voice-controlled wheeled dual-arm assistant robot that grasps, carries and places objects for research, education and commercial use.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agile-robots-h10-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agile-robots-h10-w.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Agile Robots (Germany)

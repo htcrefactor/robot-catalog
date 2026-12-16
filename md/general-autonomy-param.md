@@ -3,6 +3,7 @@
 > Rugged quadruped (0.6 m, 50 kg, 12 DoF, 25 kg payload) for inspection and payload delivery over rough ground.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=general-autonomy-param
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/general-autonomy-param.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: General Autonomy (India)

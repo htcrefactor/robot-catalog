@@ -3,6 +3,7 @@
 > Galaxea's flagship wheeled dual-arm humanoid with 30 force-controlled DOF, 20 kg dual-arm payload and 8 h runtime for factories, logistics and retail.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galaxea-nexo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galaxea-nexo.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Galaxea Dynamics (China)

@@ -3,6 +3,7 @@
 > Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands IP68, body IP44; imperial specs converted (5'6", 66 lb, 55 lb carry).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=1x-neo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/1x-neo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: 1X Technologies (Norway)

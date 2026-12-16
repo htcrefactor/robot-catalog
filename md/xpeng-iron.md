@@ -3,6 +3,7 @@
 > XPENG's humanoid, which reuses the company's Turing AI chips, Eagle Eye vision and AI models; the November 2025 generation adds a bionic spine, flexible skin and an all-solid-state battery, with volume production targeted for the end of 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xpeng-iron
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xpeng-iron.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Xpeng (China)

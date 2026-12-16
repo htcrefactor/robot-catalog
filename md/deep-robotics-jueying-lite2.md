@@ -3,6 +3,7 @@
 > Second-generation Jueying education/research quadruped, sold in Explorer, Professional and LiDAR editions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-jueying-lite2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-jueying-lite2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: DEEP Robotics (China)

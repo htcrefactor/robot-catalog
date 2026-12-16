@@ -3,6 +3,7 @@
 > Holiday Robotics' wheeled industrial humanoid built around two 20-DOF tactile hands, with hot-swap batteries for full shifts; research units ship from H1 2027.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=holiday-robotics-friday
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/holiday-robotics-friday.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Holiday Robotics (South Korea)

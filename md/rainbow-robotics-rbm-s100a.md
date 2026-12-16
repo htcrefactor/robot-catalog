@@ -3,6 +3,7 @@
 > Compact Korean SLAM AMR for narrow spaces carrying 120 kg at 1.2 m/s with 2D LiDAR and two depth cameras, 10 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rainbow-robotics-rbm-s100a
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rainbow-robotics-rbm-s100a.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Rainbow Robotics (South Korea)

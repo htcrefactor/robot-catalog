@@ -3,6 +3,7 @@
 > ToddlerBot is Stanford's open-source, 3D-printed 56 cm humanoid for loco-manipulation research, with 30 active DOF, a Jetson Orin NX and a build cost under USD 6,000.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=stanford-robotis-toddlerbot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/stanford-robotis-toddlerbot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Stanford University (United States)

@@ -3,6 +3,7 @@
 > Two-wheeled, legged self-balancing autonomous outdoor security patrol robot sold as RaaS, with autonomous charging and 8 h+ battery (2023 launch spec: <30 kg, 4.5 h).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ascento-guard
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ascento-guard.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Ascento (Switzerland)

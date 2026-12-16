@@ -3,6 +3,7 @@
 > Figure's third-generation electric humanoid for household work, with tactile hands, palm cameras, inductive foot charging and a 5 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=figure-03
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/figure-03.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Figure AI (United States)

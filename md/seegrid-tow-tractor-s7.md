@@ -3,6 +3,7 @@
 > Seegrid's infrastructure-free autonomous tugger that tows cart trains up to 10,000 lb on long-haul routes.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=seegrid-tow-tractor-s7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/seegrid-tow-tractor-s7.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Seegrid (United States)

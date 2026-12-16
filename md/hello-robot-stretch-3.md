@@ -3,6 +3,7 @@
 > Lightweight differential-drive mobile manipulator with lift and telescoping arm for in-home and assistive manipulation research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hello-robot-stretch-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hello-robot-stretch-3.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Hello Robot (United States)

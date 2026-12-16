@@ -3,6 +3,7 @@
 > Low-cost, open-source torque-controlled 8-DoF quadruped built from 3D-printed and off-the-shelf parts for legged-locomotion research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=odri-solo-8
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/odri-solo-8.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Open Dynamic Robot Initiative (ODRI) (Germany)

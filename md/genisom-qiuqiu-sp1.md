@@ -3,6 +3,7 @@
 > Explosion-proof industrial quadruped for Zone 1/2 hazardous areas, 50 kg payload, IP66, for 24/7 autonomous inspection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=genisom-qiuqiu-sp1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/genisom-qiuqiu-sp1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: GENISOM AI (ZsiBot) (China)

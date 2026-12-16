@@ -3,6 +3,7 @@
 > Two-wheeled 'Robo Courier' that drives on roads (up to 40 km/h), sidewalks and indoors, with a folding compact mode; unveiled 9 Dec 2026 in San Francisco and already making paid deliveries at SHACK15.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hyprlabs-roobot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hyprlabs-roobot.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: HYPRLABS (United States)

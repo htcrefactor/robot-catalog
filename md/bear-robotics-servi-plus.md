@@ -3,6 +3,7 @@
 > High-capacity restaurant serving robot with 2-4 trays (10 kg each) and active suspension for soups and drinks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bear-robotics-servi-plus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bear-robotics-servi-plus.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Bear Robotics (United States)

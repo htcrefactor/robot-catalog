@@ -1,6 +1,7 @@
 # Pudu Robotics BellaBot Pro
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-bellabot-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-bellabot-pro.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

@@ -3,6 +3,7 @@
 > UBTECH's full-size wheeled humanoid with a lifting, bending torso and dexterous hands for industrial handling and sorting.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-cruzr-s2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-cruzr-s2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: UBTECH Robotics (China)

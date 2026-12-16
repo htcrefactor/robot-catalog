@@ -3,6 +3,7 @@
 > FEDOR (callsign Skybot F-850) is NPO Android Technics' Russian rescue humanoid, flown to the ISS on Soyuz MS-14 in August 2019 to test telepresence work in orbit.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=skybot-fedor
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/skybot-fedor.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Android Technics (Russia)

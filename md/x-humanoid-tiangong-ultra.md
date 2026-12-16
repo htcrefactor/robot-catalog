@@ -3,6 +3,7 @@
 > X-Humanoid's full-size running humanoid that won the 2025 Beijing humanoid half-marathon and the 2026 World Humanoid Robot Games 100 m.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-humanoid-tiangong-ultra
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/x-humanoid-tiangong-ultra.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Beijing Humanoid Robot Innovation Center (X-Humanoid) (China)

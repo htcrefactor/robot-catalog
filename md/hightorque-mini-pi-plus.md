@@ -3,6 +3,7 @@
 > HighTorque's 680 mm, 22-DoF research humanoid kit with self-designed servo joint modules, sold as Base (RK3588) and Pro (Jetson Orin NX) configurations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hightorque-mini-pi-plus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hightorque-mini-pi-plus.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: HighTorque Robotics (China)

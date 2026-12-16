@@ -274,3 +274,44 @@ python3 scripts/test_a11y.py             # the checker's own test: each rule fir
 
 `scripts/check_a11y.py` prints a table of the rules and exits non-zero only on a rule-1 or rule-2
 finding; rules 3-4 stay warnings until a later issue promotes them.
+
+## 9. Structured data (schema.org JSON-LD, issue #183)
+
+Search engines and AI answer engines read the site through its schema.org blocks. `scripts/build_jsonld.py`
+writes them from `data/robots.json` and `CITATION.cff`, and **nothing else may write or hand-edit them**.
+
+- `jsonld/<id>.json` — one `Product` per robot: `name`, `alternateName` (the Korean name), `brand`,
+  `manufacturer`, `category`, `image`, `url`, `description`, `sameAs` (the record's `official_url`) and one
+  `additionalProperty` per spec value the record actually carries (`scripts/build_jsonld.py`
+  `PRODUCT_FIELDS`, in the order the robot page shows them). The robot page does not compose a block of
+  its own: `assets/structured-data.js` (`loadJsonLd`) fetches the built file and injects it unchanged, so
+  the page and the snapshot cannot disagree. `md/<id>.md` links the same file for a crawler that runs no
+  JavaScript. `data/jsonld` is generated — never edit a file in it by hand.
+- `index.html` and `data.html` carry one `Dataset` block between the markers
+  `<!-- jsonld:begin … -->` and `<!-- jsonld:end -->` in the head: name and Korean `alternateName`,
+  description, `license` and `citation` from `CITATION.cff`, `distribution` (`robots.json`, `robots.csv`),
+  `temporalCoverage` (the span of the release years the records state), creator and date. The marked
+  region belongs to the script; a rerun replaces it in place.
+- `maker/<slug>.html` and `maker/<slug>.ko.html` carry an `Organization` and an `ItemList` of the maker's
+  models (written by `scripts/build_makers.py` with helpers imported from `build_jsonld`), each with the
+  page's own `inLanguage` and the names in that language. The ItemList order is alphabetical by model
+  name — a list order, never a ranking.
+- **Rules.** Only fields the record already holds; a value it does not carry is left out, never guessed.
+  No `offers`, `price`, `priceCurrency`, `aggregateRating`, `review`, `score`, `rank` or `ranking` in any
+  block: prices live in `price_observations` and the catalog scores nothing, so a rich result must not
+  promise one. Every page keeps its `GTM-N5QZLXVX` snippet, meta description and canonical link beside
+  the block. The block text in both languages lives in `assets/i18n.js` (`jl_*`).
+- `scripts/validate.py` fails on a block that does not parse, a JSON-LD node without an `@type`, a URL
+  that is not absolute, a `ListItem` out of position, a banned property, a stale Dataset block or
+  `jsonld/` file, a robot without a `jsonld/<id>.json`, and a maker page missing its `Organization` or
+  `ItemList`.
+
+**After any data change:**
+
+```
+python3 scripts/build_jsonld.py      # jsonld/<id>.json + the Dataset block in index.html, data.html
+python3 scripts/build_makers.py      # maker pages, Organization + ItemList (an add-on to this one)
+python3 scripts/build_llms.py        # md/<id>.md links its jsonld file
+python3 scripts/validate.py
+python3 scripts/test_jsonld.py       # block structure, page code run in quickjs, idempotency
+```

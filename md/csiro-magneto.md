@@ -3,6 +3,7 @@
 > Quadruped inspection robot with permanent-electromagnet feet that climbs and inspects ferrous structures at any inclination.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csiro-magneto
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csiro-magneto.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: CSIRO Data61 (Australia)

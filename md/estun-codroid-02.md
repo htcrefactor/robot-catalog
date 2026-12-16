@@ -3,6 +3,7 @@
 > Full-size 170 cm bipedal humanoid with 29/31 body DoF, 7-DoF arms (5 kg each) and 6-DoF dexterous hands for flexible manufacturing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=estun-codroid-02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/estun-codroid-02.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Estun Codroid (China)

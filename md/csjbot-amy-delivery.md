@@ -3,6 +3,7 @@
 > Humanoid-styled restaurant delivery robot with double-layer trays, 13-inch ad screen, voice dish introduction and LiDAR navigation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-amy-delivery
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-amy-delivery.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

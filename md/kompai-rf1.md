@@ -1,6 +1,7 @@
 # Kompai Robotics KOMPAÏ RF1
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kompai-rf1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kompai-rf1.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Kompai Robotics (France)

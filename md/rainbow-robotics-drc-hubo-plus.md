@@ -3,6 +3,7 @@
 > KAIST and Rainbow Robotics' DARPA Robotics Challenge winner: a 1.7 m disaster-response humanoid that walks on two legs and kneels onto knee wheels to roll on flat ground.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rainbow-robotics-drc-hubo-plus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rainbow-robotics-drc-hubo-plus.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: Rainbow Robotics (South Korea)

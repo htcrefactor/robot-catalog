@@ -3,6 +3,7 @@
 > Compact NEURA humanoid for research and education: 1.32 m, 36 kg, 25 DoF, 3 kg payload and 2.5 h of motion; Standard and Pro editions, the Pro adding 12-DoF hands.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neura-4ne1-mini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neura-4ne1-mini.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: NEURA Robotics (Germany)

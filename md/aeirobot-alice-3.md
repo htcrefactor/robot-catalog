@@ -3,6 +3,7 @@
 > Korean research humanoid with human-like proportions: 144 cm, 27.5 kg, 27 DoF.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aeirobot-alice-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aeirobot-alice-3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AeiROBOT (South Korea)

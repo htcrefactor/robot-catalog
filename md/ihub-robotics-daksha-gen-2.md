@@ -3,6 +3,7 @@
 > iHub Robotics' Daksha Gen-2 mobile humanoid for welding, electronics assembly and logistics, built on NVIDIA's Isaac GR00T reference stack.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ihub-robotics-daksha-gen-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ihub-robotics-daksha-gen-2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: iHub Robotics (India)

@@ -3,6 +3,7 @@
 > Hai Robotics' rack-climbing tote robot that drives under and climbs storage racks to deliver totes to picking stations in the HaiPick Climb goods-to-person system.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hai-robotics-haiclimber
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hai-robotics-haiclimber.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Hai Robotics (China)

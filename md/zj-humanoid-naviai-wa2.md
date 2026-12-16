@@ -3,6 +3,7 @@
 > Wheeled general-purpose mobile manipulator for logistics handling, laboratory work and commercial service tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zj-humanoid-naviai-wa2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zj-humanoid-naviai-wa2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Zhejiang Humanoid Robot Innovation Center (China)

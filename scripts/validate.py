@@ -759,6 +759,88 @@ if gl_ok:
 # itself and never block.
 import check_a11y  # noqa: E402
 err += [f'{f["page"]}: {f["message"]}' for f in check_a11y.scan(root) if f["level"] == "error"]
+
+# Structured data (issue #183): every JSON-LD block on every page must parse and name an @type, and
+# must pass the structural checks in scripts/build_jsonld.py (absolute URLs, ListItem positions in
+# order, an additionalProperty only with a value, no offers/price/rating/score/ranking). The Product
+# file in jsonld/ for every robot and the Dataset block in index.html and data.html must equal a
+# fresh build, index.html and data.html must keep the GTM snippet and their meta description beside
+# the block, every maker page must carry an Organization and an ItemList, and robot.html must load
+# the built file rather than composing a block of its own.
+import build_jsonld  # noqa: E402
+sd_strings = mk_strings
+if sd_strings is None:
+    try:
+        sd_strings = build_usecases.load_strings()[0]
+    except Exception as e:
+        sd_strings = None
+        err.append(f"assets/i18n.js: could not read the JSON-LD strings ({e})")
+if sd_strings is not None:
+    err += build_jsonld.check(built, robots_json["meta"], sd_strings)
+    for page in build_jsonld.DATASET_PAGES:
+        path = os.path.join(root, page)
+        if not os.path.exists(path):
+            err.append(f"{page} is missing")
+            continue
+        text = open(path, encoding="utf-8").read()
+        for needle, why in (("GTM-N5QZLXVX", "the GTM snippet"), ('<meta name="description"', "a meta description"),
+                            ('rel="canonical"', "a canonical link")):
+            if needle not in text:
+                err.append(f"{page} has no {why}")
+        if build_jsonld.BEGIN not in text:
+            err.append(f"{page} has no Dataset block: run python3 scripts/build_jsonld.py")
+            continue
+        block = build_jsonld.dataset_block(
+            build_jsonld.dataset_node(built, robots_json["meta"], sd_strings, page))
+        if build_jsonld.with_dataset(text, block) != text:
+            err.append(f"{page}: the Dataset block is out of date: run python3 scripts/build_jsonld.py")
+# Every block on every page, read from the file as committed.
+sd_files = [os.path.join(root, f) for f in sorted(os.listdir(root)) if f.endswith(".html")]
+for sub in ("maker", "use"):
+    sd_files += sorted(glob.glob(os.path.join(root, sub, "*.html")))
+sd_types = {}
+for path in sd_files:
+    rel = os.path.relpath(path, root).replace(os.sep, "/")
+    text = open(path, encoding="utf-8").read()
+    kinds = []
+    for n, raw in enumerate(re.findall(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', text, re.S)):
+        try:
+            node = json.loads(raw)
+        except Exception as e:
+            err.append(f"{rel}: JSON-LD block {n + 1} is not valid JSON ({e})")
+            continue
+        err += build_jsonld.validate_node(node, f"{rel} block {n + 1}")
+        kinds.append(node.get("@type"))
+    if kinds:
+        sd_types[rel] = kinds
+for page in build_jsonld.DATASET_PAGES:
+    if page in sd_types and "Dataset" not in sd_types[page]:
+        err.append(f"{page}: the JSON-LD block is not a Dataset")
+for rel, kinds in sd_types.items():
+    if rel.startswith("maker/") and os.path.basename(rel) not in ("index.html", "index.ko.html"):
+        for need in ("Organization", "ItemList"):
+            if need not in kinds:
+                err.append(f"{rel} has no {need} block: run python3 scripts/build_makers.py")
+sd_robot_page = open(os.path.join(root, "robot.html"), encoding="utf-8").read()
+if "loadJsonLd(" not in sd_robot_page:
+    err.append("robot.html does not load the built JSON-LD (jsonld/<id>.json through assets/structured-data.js)")
+sd_dir = os.path.join(root, "jsonld")
+if not os.path.isdir(sd_dir):
+    err.append("jsonld/ is missing: run python3 scripts/build_jsonld.py")
+else:
+    report_set_gap("jsonld/", {f[:-5] for f in os.listdir(sd_dir) if f.endswith(".json")}, "build_jsonld.py")
+    for rid in sorted(ids):
+        path = os.path.join(sd_dir, rid + ".json")
+        if not os.path.exists(path):
+            continue
+        raw = open(path, encoding="utf-8").read()
+        try:
+            err += build_jsonld.validate_node(json.loads(raw), f"jsonld/{rid}.json")
+        except Exception as e:
+            err.append(f"jsonld/{rid}.json is not valid JSON ({e})")
+            continue
+        if raw != build_jsonld.dumps(build_jsonld.robot_node(records[rid])) + "\n":
+            err.append(f"jsonld/{rid}.json does not match data/robots.json: run python3 scripts/build_jsonld.py")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

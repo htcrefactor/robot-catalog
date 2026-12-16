@@ -3,6 +3,7 @@
 > Full-size general-purpose biped humanoid with a brain-inspired 'Wujie OS' dual-brain system for commercial service, inspection and housework.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=namaste-humanoid-x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/namaste-humanoid-x.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Namaste (China)

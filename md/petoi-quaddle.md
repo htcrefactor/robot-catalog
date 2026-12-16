@@ -1,6 +1,7 @@
 # Petoi Quaddle
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=petoi-quaddle
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/petoi-quaddle.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Petoi (United States)

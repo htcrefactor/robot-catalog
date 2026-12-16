@@ -3,6 +3,7 @@
 > Large industrial wheel-legged robot (85 kg, IP67) with 40 kg payload, >60 km range and 110 cm step capability.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galileo-s1-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galileo-s1-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Galileo (Tianjin) (China)

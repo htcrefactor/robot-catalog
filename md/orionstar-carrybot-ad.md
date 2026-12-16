@@ -3,6 +3,7 @@
 > Industrial line-side delivery AMR with four anti-static ESD trays, 150 kg payload, 1.2 m/s and 10 h runtime for electronics plants.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=orionstar-carrybot-ad
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/orionstar-carrybot-ad.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OrionStar (China)

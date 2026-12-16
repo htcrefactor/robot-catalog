@@ -3,6 +3,7 @@
 > Autonomous IP67 legged robot for routine visual, thermal and acoustic inspection in industrial plants.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anybotics-anymal-d
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anybotics-anymal-d.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: ANYbotics (Switzerland)

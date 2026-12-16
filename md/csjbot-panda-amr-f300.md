@@ -3,6 +3,7 @@
 > Mid-payload (300 kg) industrial delivery AMR for factories and warehouses, with LiDAR SLAM, elevator riding and following mode.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-panda-amr-f300
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-panda-amr-f300.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

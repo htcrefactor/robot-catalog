@@ -3,6 +3,7 @@
 > Heavy-duty wheel-legged quadruped carrying up to 80 kg of mission kit (e.g. fire-fighting water cannon, inspection sensors) through hazardous industrial sites.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=astrall-dynamics-hypertron-t01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/astrall-dynamics-hypertron-t01.json
 - Category: Quadruped
 - Locomotion: Wheel-legged
 - Manufacturer: Astrall Dynamics (China)

@@ -1,6 +1,7 @@
 # Kompai Robotics KOMPAÏ AutoNAV 10
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kompai-autonav-10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kompai-autonav-10.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Kompai Robotics (France)

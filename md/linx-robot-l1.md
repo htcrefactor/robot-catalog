@@ -3,6 +3,7 @@
 > Wheeled dual-arm industrial humanoid from LINX Robot (Lingxi), announced in May 2026 for warehouse picking; no maker specification has been published.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=linx-robot-l1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/linx-robot-l1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: LINX Robot (China)

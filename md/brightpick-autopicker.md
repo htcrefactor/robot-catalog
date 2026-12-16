@@ -3,6 +3,7 @@
 > Multi-purpose warehouse mobile manipulator that robotically picks items in the aisles and also handles goods-to-person, replenishment, buffering and sortation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=brightpick-autopicker
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/brightpick-autopicker.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Brightpick (United States)

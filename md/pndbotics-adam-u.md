@@ -3,6 +3,7 @@
 > Upper-body version of PNDbotics' Adam: a head, torso and two 13-DoF arms on a height-adjustable column from 1.35 to 1.77 m, 31 DoF and no legs.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pndbotics-adam-u
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pndbotics-adam-u.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PNDbotics (China)

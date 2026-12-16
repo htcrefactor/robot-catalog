@@ -3,6 +3,7 @@
 > Wheeled lifting humanoid development platform with whole-body force control and open control authority for embodied AI and reinforcement learning research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gento-robotics-gento-skye
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gento-robotics-gento-skye.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Gento Robotics (Tianji) (China)

@@ -3,6 +3,7 @@
 > Yue Quan Bionics' full-size bipedal humanoid (Boxing X-Bot) for research and industrial work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yue-quan-bionics-x-bot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yue-quan-bionics-x-bot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Yue Quan Bionics (China)

@@ -3,6 +3,7 @@
 > Wheeled humanoid (mobile manipulator): laser/3D-SLAM mobile base with a 1,000 mm lift and two 7-DoF arms with biomimetic dexterous hands, 30 kg combined (15 kg per arm) payload, 900 mm arm reach.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=multiway-h01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/multiway-h01.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Multiway Robotics (China)

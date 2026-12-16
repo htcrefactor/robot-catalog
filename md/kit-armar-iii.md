@@ -3,6 +3,7 @@
 > KIT's 2006 43-DOF household humanoid on a holonomic wheeled base, known for its robot-kitchen demos such as loading a dishwasher.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kit-armar-iii
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kit-armar-iii.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Karlsruhe Institute of Technology (KIT) (Germany)

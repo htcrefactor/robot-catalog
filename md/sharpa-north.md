@@ -3,6 +3,7 @@
 > Sharpa's first full-body humanoid, a 67-DOF robot shown at CES 2026 running autonomous ping-pong, card dealing and a 30+ step assembly for four days straight.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sharpa-north
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sharpa-north.json
 - Category: Humanoid
 - Manufacturer: Sharpa (Singapore)
 - Verification: official — checked against a maker source

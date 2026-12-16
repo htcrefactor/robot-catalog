@@ -3,6 +3,7 @@
 > Foundation's first Phantom humanoid, a 1.8 m electric biped trialled in factories and, in 2026, in Ukraine; the maker now publishes only one combined Phantom specification.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=foundation-phantom-mk1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/foundation-phantom-mk1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Foundation (United States)

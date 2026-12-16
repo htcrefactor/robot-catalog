@@ -3,6 +3,7 @@
 > Battery-powered hydraulic quadruped built with Moog, with integrated servo actuators and a Kevlar and aluminium roll cage.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-hyqreal
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-hyqreal.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

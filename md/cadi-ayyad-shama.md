@@ -1,6 +1,7 @@
 # Cadi Ayyad University Shama
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cadi-ayyad-shama
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cadi-ayyad-shama.json
 - Category: Humanoid
 - Manufacturer: Cadi Ayyad University (Morocco)
 - Verification: unconfirmed — no maker source found yet

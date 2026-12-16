@@ -3,6 +3,7 @@
 > Aviation-focused special-purpose humanoid from AVIC's flight-control institute with an electro-hydraulic hybrid drive, shown at WRC 2026 for aircraft manufacturing, ground support and loading work; prototype.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=avic-fengxing-001
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/avic-fengxing-001.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AVIC (China)

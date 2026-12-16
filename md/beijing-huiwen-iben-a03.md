@@ -3,6 +3,7 @@
 > Wheeled humanoid-style service robot (智灵动) for greeting, guidance and business consultation in banks, malls and hospitals, with 5-DoF arms and a 15-inch screen.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=beijing-huiwen-iben-a03
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/beijing-huiwen-iben-a03.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Beijing Huiwen Technology (China)

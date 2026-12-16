@@ -3,6 +3,7 @@
 > Hikrobot latent mobile robot that drives under racks or carts, lifts 600 kg by 60 mm and transports them in factories and warehouses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hikrobot-q3-600d
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hikrobot-q3-600d.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: Hikrobot (China)

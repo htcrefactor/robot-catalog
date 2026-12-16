@@ -3,6 +3,7 @@
 > ~1 kg programmable consumer AI robot dog with 14 DoF Neurocore actuators for play, companionship and coding.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hengbot-sirius
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hengbot-sirius.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Hengbot (China)

@@ -3,6 +3,7 @@
 > Desktop-size 15-DOF Raspberry Pi CM5 robot dog with a 3-DOF arm and LLM voice/vision interaction, for STEM education and AI experiments.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yahboom-dogzilla-lite
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yahboom-dogzilla-lite.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Yahboom (China)

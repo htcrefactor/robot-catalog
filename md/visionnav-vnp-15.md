@@ -3,6 +3,7 @@
 > Counterbalance stacker AGV/AMR rated for 1,500 kg with a 3 m standard lift for pallets and cages.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=visionnav-vnp-15
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/visionnav-vnp-15.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: VisionNav Robotics (China)

@@ -3,6 +3,7 @@
 > iSoftStone Tianqing's A2 wheeled service and industrial humanoid, offered in an interaction version and a work version.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=isoftstone-tianqing-a2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/isoftstone-tianqing-a2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: iSoftStone Tianqing (China)

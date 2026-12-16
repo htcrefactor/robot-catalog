@@ -3,6 +3,7 @@
 > Pudu indoor delivery robot with enclosed compartments, laser path projection and pedestrian make-way behaviour for restaurants and hotels.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-swiftbot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-swiftbot.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

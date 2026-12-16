@@ -3,6 +3,7 @@
 > Heavy-duty wheeled dual-arm robot from Galbot for industrial handling, with 50 kg dual-arm payload and hot-swap batteries.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galbot-s1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galbot-s1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Galbot (China)

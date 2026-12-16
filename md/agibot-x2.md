@@ -3,6 +3,7 @@
 > Mid-size humanoid from AgiBot; shipping now, anyone can order.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-x2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-x2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

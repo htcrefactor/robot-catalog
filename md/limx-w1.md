@@ -3,6 +3,7 @@
 > Wheel-legged quadruped from LimX Dynamics that rolls, steps and climbs stairs and can stand up to move on two wheeled legs, aimed at inspection, logistics and research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=limx-w1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/limx-w1.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: LimX Dynamics (China)

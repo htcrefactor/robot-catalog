@@ -3,6 +3,7 @@
 > Open-source mobile dual-arm teleoperation platform based on Mobile ALOHA for bimanual manipulation data collection and embodied AI research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agilex-cobot-magic
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agilex-cobot-magic.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: AgileX Robotics (China)

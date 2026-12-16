@@ -3,6 +3,7 @@
 > 12-DoF research quadruped with RL locomotion, 3.7 m/s top speed, IP54, SDK and ROS 2 interfaces; runtime about 1–2 h.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=foxtech-steel-grit-sg1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/foxtech-steel-grit-sg1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Foxtech (China)

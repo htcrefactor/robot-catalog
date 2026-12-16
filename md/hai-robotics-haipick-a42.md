@@ -3,6 +3,7 @@
 > Autonomous case-handling robot (ACR) that climbs its mast to pick totes and cartons from racks up to 6 m and carries several cases at once for goods-to-person picking.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hai-robotics-haipick-a42
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hai-robotics-haipick-a42.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Hai Robotics (China)

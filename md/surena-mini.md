@@ -3,6 +3,7 @@
 > Surena mini is the University of Tehran's knee-high 3D-printed humanoid for education and research, unveiled in 2017 with a graphical programming environment.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=surena-mini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/surena-mini.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: University of Tehran (Iran)

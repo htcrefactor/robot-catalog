@@ -3,6 +3,7 @@
 > Minimalist wheeled dual-arm general-purpose robot with human-form dexterous hands, driven by Genesis AI's GENE foundation model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=genesis-ai-eno
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/genesis-ai-eno.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Genesis AI (France)

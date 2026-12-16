@@ -3,6 +3,7 @@
 > Small electric quadruped (Q-UGV) from Ghost Robotics for swarm, ISR, subterranean and general R&D use.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ghost-robotics-spirit-40
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ghost-robotics-spirit-40.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Ghost Robotics (United States)

@@ -1,6 +1,7 @@
 # Petoi Nybble Q
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=petoi-nybble-q
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/petoi-nybble-q.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Petoi (United States)

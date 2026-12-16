@@ -3,6 +3,7 @@
 > BXI Robotics' 1.45 m research humanoid with 31 DoF, a ROS2 SDK and MuJoCo simulation, built around the company's own hollow-shaft joint motors.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bxi-robotics-elf-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bxi-robotics-elf-3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: BXI Robotics (China)

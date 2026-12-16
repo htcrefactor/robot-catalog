@@ -3,6 +3,7 @@
 > Weave Robotics' home robot: a wheeled, collapsible-torso dual-arm robot that folds and puts away laundry, resets rooms and picks up clutter, controlled through a companion app.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=weave-isaac-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/weave-isaac-1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Weave Robotics (United States)

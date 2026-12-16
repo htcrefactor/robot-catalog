@@ -3,6 +3,7 @@
 > iHub Robotics' TARA Gen 1, an Indian semi-humanoid service robot for reception, education and public-space guidance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ihub-robotics-tara-gen-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ihub-robotics-tara-gen-1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: iHub Robotics (India)

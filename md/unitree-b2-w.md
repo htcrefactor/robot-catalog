@@ -3,6 +3,7 @@
 > Industrial wheel-legged quadruped (B2 with wheeled feet) for long-range inspection and patrol; >40 kg walking load (120 kg standing), 15 km/h max in special configuration, ~25 km range with 40 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-b2-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-b2-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Unitree Robotics (China)

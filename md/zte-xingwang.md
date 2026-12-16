@@ -3,6 +3,7 @@
 > Wheeled heavy-duty industrial humanoid for material handling and power-facility inspection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zte-xingwang
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zte-xingwang.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: ZTE (China)

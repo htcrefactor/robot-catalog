@@ -3,6 +3,7 @@
 > Toyota's wheeled dual-arm partner robot (Embodied Learning robot for Enhanced Yield), developed from the HSR service robot and a quasi-direct-drive 'gentle touch' arm for production-site work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=toyota-eley
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/toyota-eley.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Toyota (Japan)

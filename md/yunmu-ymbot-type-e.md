@@ -3,6 +3,7 @@
 > Silicone-skin education and culture humanoid with 52 DoF and expressive head, walkable on two legs for guiding and research demos.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-type-e
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-type-e.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

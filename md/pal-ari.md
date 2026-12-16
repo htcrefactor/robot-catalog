@@ -3,6 +3,7 @@
 > ROS-based wheeled social humanoid with touchscreen, expressive LCD eyes and arms for human-robot interaction research and front-desk service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-ari
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-ari.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PAL Robotics (Spain)

@@ -3,6 +3,7 @@
 > Compact 250 kg indoor AMR for moving small and medium loads, carts and shelves around factories and warehouses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mir-mir250
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mir-mir250.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mobile Industrial Robots (MiR) (Denmark)

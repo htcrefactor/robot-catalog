@@ -3,6 +3,7 @@
 > Small servo-driven educational and entertainment humanoid robot controlled by app and PC software.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-alpha-1s
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-alpha-1s.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTECH Robotics (China)

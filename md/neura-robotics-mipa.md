@@ -3,6 +3,7 @@
 > NEURA's mobile service robot MiPA: a wheeled platform with two arms and modular attachments, 3 kg per arm, 2-8 h of operation and a EUR 9,999 introductory price.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neura-robotics-mipa
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neura-robotics-mipa.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: NEURA Robotics (Germany)

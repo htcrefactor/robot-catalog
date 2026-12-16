@@ -3,6 +3,7 @@
 > Mobile humanoid platform: redesigned ALLEX upper body on a four-wheel-drive, four-wheel-steer omnidirectional base with adjustable lower-body height (floor to 2 m+); 52 DoF, gravity-compensated so it holds posture without power.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=wirobotics-allex-02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/wirobotics-allex-02.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: WIRobotics (South Korea)

@@ -3,6 +3,7 @@
 > Dongfeng Motor's first humanoid, shown at WRC 2026 and being trained for sorting, handling and inspection work in Dongfeng's own assembly shops.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dongfeng-xiaodong
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dongfeng-xiaodong.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Dongfeng Motor (China)

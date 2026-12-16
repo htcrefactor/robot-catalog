@@ -3,6 +3,7 @@
 > Third-generation Canadian humanoid on a mobile base combining AI autonomy and teleoperation for demanding manufacturing tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mirsee-robotics-mh3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mirsee-robotics-mh3.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Mirsee Robotics (Canada)

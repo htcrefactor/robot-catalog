@@ -1,6 +1,7 @@
 # A-SET Training & Research Institutes Manav
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aset-manav
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aset-manav.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: A-SET Training & Research Institutes (India)

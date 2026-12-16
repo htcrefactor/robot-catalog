@@ -3,6 +3,7 @@
 > Kinova's ROS-based dual-arm research mobile manipulator with omnidirectional base and telescoping torso; support now ended.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kinova-movo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kinova-movo.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Kinova (Canada)

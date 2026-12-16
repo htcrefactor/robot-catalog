@@ -3,6 +3,7 @@
 > Muks Robotics' bipedal 'Mars mission' humanoid in development, run by its FusionMax AI model and tied to an ISRO project for a humanoid space worker.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=muks-spaceo-prime
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/muks-spaceo-prime.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Muks Robotics (India)

@@ -3,6 +3,7 @@
 > Complete AMR development platform with Jetson AGX Orin and 360° camera/LiDAR sensing for Isaac ROS and Nav2 development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=segway-nova-carter
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/segway-nova-carter.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Segway Robotics (China)

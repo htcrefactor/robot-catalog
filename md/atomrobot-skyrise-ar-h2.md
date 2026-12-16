@@ -3,6 +3,7 @@
 > Wheeled lifting dual-arm humanoid with an 800 mm lift mast that covers low-table assembly to high-rack handling in manufacturing, logistics and service work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-skyrise-ar-h2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/atomrobot-skyrise-ar-h2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: ATOMROBOT (China)

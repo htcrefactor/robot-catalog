@@ -3,6 +3,7 @@
 > Huashu's wheeled industrial humanoid with 23 DoF and a 10 kg dual-arm payload for assembly, sorting and machine tending, released at XAIR Expo 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=huashu-hsr-er-hr705
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/huashu-hsr-er-hr705.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Huashu Robotics (China)

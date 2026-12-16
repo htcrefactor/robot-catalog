@@ -1,6 +1,7 @@
 # Yahboom ROSMASTER M3 Pro
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yahboom-rosmaster-m3-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yahboom-rosmaster-m3-pro.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Yahboom (China)

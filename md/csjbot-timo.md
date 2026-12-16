@@ -1,6 +1,7 @@
 # CSJBot (Alpha Robotics) Timo
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-timo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-timo.json
 - Category: Humanoid
 - Manufacturer: CSJBot (Alpha Robotics) (China)
 - Verification: not recorded

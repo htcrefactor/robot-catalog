@@ -1,6 +1,7 @@
 # DOGU IROI
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dogu-iroi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dogu-iroi.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: DOGU

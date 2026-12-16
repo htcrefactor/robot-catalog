@@ -3,6 +3,7 @@
 > MirrorMe's full-size sprinting humanoid: 1.75 m, 75 kg, a claimed peak above 11 m/s and 50 kg load capacity, shown as a prototype for locomotion research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mirrorme-bolt
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mirrorme-bolt.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: MirrorMe Technology (China)

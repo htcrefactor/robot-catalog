@@ -3,6 +3,7 @@
 > EngineAI's low-cost companion humanoid for young buyers, previewed at the 2025 World Robot Conference at CNY 38,500 and not yet on sale.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=engineai-sa02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/engineai-sa02.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: EngineAI (China)

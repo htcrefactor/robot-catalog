@@ -3,6 +3,7 @@
 > IIT's hydraulically actuated quadruped research platform, the base of the HyQ line.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-hyq
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-hyq.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

@@ -3,6 +3,7 @@
 > Turkey's first mass-production-oriented bipedal humanoid for factory patrol/inspection, warehouse support, retail guidance and events.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=akinrobotics-akinci-5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/akinrobotics-akinci-5.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AKINROBOTICS (Turkey)

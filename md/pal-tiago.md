@@ -3,6 +3,7 @@
 > Modular ROS-based mobile manipulator with lifting torso and 7-DoF arm, widely used for research and service robotics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-tiago
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-tiago.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: PAL Robotics (Spain)

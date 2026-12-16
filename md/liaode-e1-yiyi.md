@@ -3,6 +3,7 @@
 > LD Tech's full-scale bionic companion humanoid: 1:1 human proportions, 39 DoF, 30 kg, walking on two legs with a lifelike head and a 2-4 h battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=liaode-e1-yiyi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/liaode-e1-yiyi.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Liaode (China)

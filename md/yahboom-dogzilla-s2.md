@@ -1,6 +1,7 @@
 # Yahboom DOGZILLA S2
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yahboom-dogzilla-s2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yahboom-dogzilla-s2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Yahboom (China)

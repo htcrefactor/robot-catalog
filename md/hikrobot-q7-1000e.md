@@ -3,6 +3,7 @@
 > Latent (under-ride) lifting robot that carries racks up to 1,000 kg on a 2D-code floor grid (1.8 m/s at rated load).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hikrobot-q7-1000e
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hikrobot-q7-1000e.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: Hikrobot (China)

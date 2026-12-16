@@ -3,6 +3,7 @@
 > Unitree's 1.82 m humanoid with a bionic head and 31 DoF, built for heavier industrial and research work with 360 Nm leg joints.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-h2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-h2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

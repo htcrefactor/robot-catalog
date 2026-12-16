@@ -3,6 +3,7 @@
 > Reported internal Meta humanoid research prototype built with Fourier; not announced or sold by Meta.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=meta-max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/meta-max.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Meta (United States)

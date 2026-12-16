@@ -3,6 +3,7 @@
 > Cartwheel Robotics' toddler-proportioned companion humanoid for hospitality, healthcare and home, never shipped before the company closed in 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cartwheel-robotics-yogi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cartwheel-robotics-yogi.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Cartwheel Robotics (United States)

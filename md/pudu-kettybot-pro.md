@@ -3,6 +3,7 @@
 > Restaurant and retail delivery and reception robot with an 18.5-inch advertising display and tray-load detection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-kettybot-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-kettybot-pro.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

@@ -3,6 +3,7 @@
 > ETH Zurich quadruped built to research hopping locomotion for low-gravity surfaces, tested in ESA's Mars Yard.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=esa-spacebok
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/esa-spacebok.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: ESA / ETH Zurich Robotic Systems Lab (Switzerland)

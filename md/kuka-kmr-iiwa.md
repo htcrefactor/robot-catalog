@@ -3,6 +3,7 @@
 > Autonomous HRC-capable mobile robot combining KUKA's LBR iiwa 7-axis cobot with an omnidirectional Mecanum-wheel platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmr-iiwa
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kuka-kmr-iiwa.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: KUKA (Germany)

@@ -3,6 +3,7 @@
 > Lightweight companion quadruped from Hangzhou's Latent-Action, positioned for education, consumer use and light inspection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=latent-action-p05
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/latent-action-p05.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Latent-Action (China)

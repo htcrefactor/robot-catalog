@@ -3,6 +3,7 @@
 > Compact 21 kg all-terrain wheel-legged robot for inspection, patrol, search-and-rescue and research, IP66-rated with autonomous charging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-lynx-s10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-lynx-s10.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: DEEP Robotics (China)

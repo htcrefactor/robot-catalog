@@ -3,6 +3,7 @@
 > Wheel-legged version of the Yobotics Y20 announced on 18 September 2025 for all-terrain inspection work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yobotics-y20-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yobotics-y20-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Shandong Youbaote Intelligent Robot (Yobotics) (China)

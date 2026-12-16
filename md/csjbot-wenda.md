@@ -1,6 +1,7 @@
 # CSJBot (Alpha Robotics) Wenda
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-wenda
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-wenda.json
 - Category: Humanoid
 - Manufacturer: CSJBot (Alpha Robotics) (China)
 - Verification: not recorded

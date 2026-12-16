@@ -3,6 +3,7 @@
 > Highlanders' 19-DoF AI humanoid prototype for factory, logistics, infrastructure-inspection and disaster work, built by a University of Tokyo spin-off.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=highlanders-hl-human
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/highlanders-hl-human.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Highlanders (Japan)

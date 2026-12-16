@@ -3,6 +3,7 @@
 > Desk-scale open developer humanoid with 21 joints, teleoperation and simulation tooling for reinforcement-learning research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zeroth-bridge
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zeroth-bridge.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Zeroth (China)

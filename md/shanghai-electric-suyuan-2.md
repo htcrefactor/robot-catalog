@@ -3,6 +3,7 @@
 > Shanghai Electric's second-generation bipedal factory humanoid, shown at the Shanghai technology fair and WAIC 2026 with multimodal vision, hot-swappable dual batteries and 10 units already on internal lines.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=shanghai-electric-suyuan-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/shanghai-electric-suyuan-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Shanghai Electric (China)

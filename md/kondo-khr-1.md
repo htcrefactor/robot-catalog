@@ -3,6 +3,7 @@
 > Kondo's 2004 hobby humanoid kit with 17 robot-specific servos and pose-teaching, which made bipedal robot kits affordable at ¥126,000.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kondo-khr-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kondo-khr-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kondo Kagaku (Japan)

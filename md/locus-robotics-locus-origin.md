@@ -3,6 +3,7 @@
 > Collaborative picking AMR with tote shelving that carries orders for warehouse associates in fulfillment centers.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=locus-robotics-locus-origin
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/locus-robotics-locus-origin.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Locus Robotics (United States)

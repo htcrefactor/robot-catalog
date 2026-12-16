@@ -3,6 +3,7 @@
 > GigaAI's wheeled household humanoid SeeLight S1 ('Xiaoguang'), launched in Wuhan in May 2026 and placed in a 100-unit home pilot.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gigaai-seelight-s1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gigaai-seelight-s1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: GigaAI (China)

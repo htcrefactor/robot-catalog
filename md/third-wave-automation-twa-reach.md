@@ -3,6 +3,7 @@
 > Third Wave Automation's autonomous reach-truck forklift that moves pallets between staging lanes and racks, with remote operators assisting when needed.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=third-wave-automation-twa-reach
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/third-wave-automation-twa-reach.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: Third Wave Automation (United States)

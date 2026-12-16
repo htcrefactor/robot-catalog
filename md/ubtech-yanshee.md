@@ -3,6 +3,7 @@
 > Small bipedal education humanoid from UBTECH with 17 servos on a Raspberry Pi 3B and STM32 controller, programmable in Python, C/C++, Java and Blockly.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-yanshee
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-yanshee.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTech Robotics (China)

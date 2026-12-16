@@ -3,6 +3,7 @@
 > Small industrial wheel-legged robot (19 kg, IP67) for inspection, climbing 70 cm steps, with 8 kg payload and up to 5 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galileo-c1-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galileo-c1-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Galileo (Tianjin) (China)

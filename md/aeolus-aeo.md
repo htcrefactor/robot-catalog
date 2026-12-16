@@ -3,6 +3,7 @@
 > Wheeled (bimanual torso on a wheeled base) humanoid from Aeolus Robotics; b2b only, sold to businesses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aeolus-aeo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aeolus-aeo.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Aeolus Robotics (United States)

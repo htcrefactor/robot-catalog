@@ -3,6 +3,7 @@
 > First-generation full-body silicone-skin bipedal character robot for museum, science-centre and showroom guiding.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-type-c
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-type-c.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

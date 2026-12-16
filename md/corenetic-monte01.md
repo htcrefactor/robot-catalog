@@ -3,6 +3,7 @@
 > Corenetic's wheeled two-arm humanoid on a two-wheel differential base, aimed at laboratory automation, logistics and caregiving work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=corenetic-monte01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/corenetic-monte01.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Corenetic (China)

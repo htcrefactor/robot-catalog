@@ -3,6 +3,7 @@
 > Wandercraft's first industrial humanoid: a headless biped built on the self-balancing platform of its medical exoskeletons, for heavy handling and flow logistics in factories and warehouses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=wandercraft-calvin-40
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/wandercraft-calvin-40.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Wandercraft (France)

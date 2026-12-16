@@ -3,6 +3,7 @@
 > Wheeled dual 7-DoF-arm embodied-AI robot with lifting waist, 2 kWh hot-swap battery and 5 h runtime for industrial tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-g1-max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-g1-max.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: AgiBot (China)

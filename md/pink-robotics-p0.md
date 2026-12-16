@@ -3,6 +3,7 @@
 > Pink Robotics' German-built prototype P0: 1.75 m, 82 kg, 32 DoF and 8 kg payload, aimed at parcel sorting in distribution centres.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pink-robotics-p0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pink-robotics-p0.json
 - Category: Humanoid
 - Manufacturer: Pink Robotics
 - Verification: official — checked against a maker source

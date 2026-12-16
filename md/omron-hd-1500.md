@@ -3,6 +3,7 @@
 > Heavy-duty AMR for pallets and large assemblies up to 1,500 kg with 360° safety coverage.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=omron-hd-1500
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/omron-hd-1500.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OMRON (Japan)

@@ -3,6 +3,7 @@
 > Consumer/education wheel-legged version of Go2 with 7-inch pneumatic in-wheel-motor tyres; runtime stated 1.5–3 h (lower bound recorded), payload ≈8 kg (max ~12 kg).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-go2-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-go2-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Unitree Robotics (China)

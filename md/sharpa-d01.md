@@ -3,6 +3,7 @@
 > Sharpa's D01 dexterous upper-body humanoid: 66 DOF with Wave hands, 7-DOF arms and whole-body tactile E-skin, built for manipulation research and teleoperation data collection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sharpa-d01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sharpa-d01.json
 - Category: Humanoid
 - Manufacturer: Sharpa (Singapore)
 - Verification: official — checked against a maker source

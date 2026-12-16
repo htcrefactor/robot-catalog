@@ -1,6 +1,7 @@
 # Ogadjet (XGO) XGO-Duck
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ogadjet-xgo-duck
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ogadjet-xgo-duck.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Ogadjet (XGO) (China)

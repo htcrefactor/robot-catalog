@@ -3,6 +3,7 @@
 > Consumer collectible robot dog developed by Unitree with Star Plus Legend, launched at CIIE in November 2026 with an OLED face, 4G app control and ISS 2.0 follow system.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-unidoggy
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-unidoggy.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics / StarPlus Legend (China)

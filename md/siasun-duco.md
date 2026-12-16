@@ -3,6 +3,7 @@
 > DUCO (多可), SIASUN's embodied-AI brand, sells its humanoid line as the BR-MR73A wheeled humanoid and the BR-DR73 half-body robot, both built on the same dual 7-axis force-controlled arm platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=siasun-duco
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/siasun-duco.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: SIASUN Robot & Automation (China)

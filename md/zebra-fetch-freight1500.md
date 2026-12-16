@@ -3,6 +3,7 @@
 > Pallet-transport AMR base for loads up to 1,500 kg; Zebra exited the line and sold its robotics business to Skild AI in March 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zebra-fetch-freight1500
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zebra-fetch-freight1500.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Zebra Technologies (Fetch Robotics) (United States)

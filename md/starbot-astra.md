@@ -3,6 +3,7 @@
 > StarBot Astra is a 5 ft, 23-DOF humanoid research platform from StarBot USA for motion control, reinforcement learning and sim-to-real work, sold by reservation from USD 9,999.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=starbot-astra
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/starbot-astra.json
 - Category: Humanoid
 - Manufacturer: StarBot Robotics (United States)
 - Verification: official — checked against a maker source

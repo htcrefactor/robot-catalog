@@ -1,6 +1,7 @@
 # OrionStar GreetingBot Nova
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=orionstar-greetingbot-nova
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/orionstar-greetingbot-nova.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: OrionStar (China)

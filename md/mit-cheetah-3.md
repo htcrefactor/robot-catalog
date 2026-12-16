@@ -3,6 +3,7 @@
 > Labrador-sized research quadruped that climbs debris-strewn stairs and recovers balance using blind, proprioceptive locomotion.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mit-cheetah-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mit-cheetah-3.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MIT Biomimetic Robotics Laboratory (United States)

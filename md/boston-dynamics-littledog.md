@@ -3,6 +3,7 @@
 > Small research quadruped built by Boston Dynamics for the DARPA Learning Locomotion programme, controlled over a wireless host link.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-littledog
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-littledog.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

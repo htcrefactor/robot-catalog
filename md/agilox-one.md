@@ -3,6 +3,7 @@
 > Compact omnidirectional floor-to-floor autonomous pallet AMR using AGILOX X-SWARM fleet intelligence, lifting up to 1,000 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agilox-one
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agilox-one.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: AGILOX (Austria)

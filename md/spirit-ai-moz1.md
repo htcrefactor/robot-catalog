@@ -3,6 +3,7 @@
 > Wheeled, whole-body force-controlled humanoid with dual 7-DoF arms on an omnidirectional base for service, office and home tasks driven by Spirit AI's VLA model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=spirit-ai-moz1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/spirit-ai-moz1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Spirit AI (China)

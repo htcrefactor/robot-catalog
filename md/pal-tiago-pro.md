@@ -3,6 +3,7 @@
 > Open-source ROS 2 dual-arm mobile manipulator with an omnidirectional base and expressive head for embodied-AI and HRI research and applied development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-tiago-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-tiago-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PAL Robotics (Spain)

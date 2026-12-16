@@ -3,6 +3,7 @@
 > Mid-size IP67 wheel-legged industrial robot dog with dual 96-line LiDAR, from $74,990 (Mega A / Mega D).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-fx-aegis-mega
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/faraday-future-fx-aegis-mega.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Faraday Future (United States)

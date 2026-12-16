@@ -3,6 +3,7 @@
 > Heavy-payload industrial wheeled humanoid with a 60 kg dual-arm rating, an 800 mm lifting column and a four-wheel-steer omnidirectional base for palletizing and material transfer.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-d4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-d4.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

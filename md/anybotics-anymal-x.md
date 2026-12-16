@@ -3,6 +3,7 @@
 > ATEX Zone 1/2 explosion-protected version of ANYmal for autonomous inspection in oil, gas and chemical plants.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anybotics-anymal-x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anybotics-anymal-x.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: ANYbotics (Switzerland)

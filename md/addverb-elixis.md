@@ -3,6 +3,7 @@
 > General-purpose biped humanoid with dexterous five-finger hands for industrial assistance in logistics, warehousing, healthcare and retail.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=addverb-elixis
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/addverb-elixis.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Addverb Technologies (India)

@@ -3,6 +3,7 @@
 > Sheet-metal industrial quadruped from SVT Robot (时空变量) for teleoperation, imitation learning and data collection, military reconnaissance and search and rescue.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=svt-four-wheeled-robot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/svt-four-wheeled-robot.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: SVT Robot (China)

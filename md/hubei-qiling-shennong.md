@@ -3,6 +3,7 @@
 > Hubei Qiling's Shennong industrial biped (1.75 m, 43 DoF) built on an RL+MPC whole-body controller for logistics, inspection and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hubei-qiling-shennong
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hubei-qiling-shennong.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Hubei Qiling Robotics (China)

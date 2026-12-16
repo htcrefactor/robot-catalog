@@ -3,6 +3,7 @@
 > Industrial humanoid for factory assembly-line tasks such as inspection, sorting and handling, with 41 force-feedback joints and RGBD semantic navigation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-walker-s
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-walker-s.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTECH Robotics (China)

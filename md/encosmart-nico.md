@@ -3,6 +3,7 @@
 > A food-service humanoid announced by Ninebot Commercial with EncoSmart for restaurant and hotel work; only press-release material exists, with no maker product page.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=encosmart-nico
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/encosmart-nico.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: EncoSmart (China)

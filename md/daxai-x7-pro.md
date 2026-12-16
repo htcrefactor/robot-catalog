@@ -3,6 +3,7 @@
 > DAX Robotics' X7 Pro wheeled industrial humanoid: two 7-DoF arms with 10 kg dual-arm load on a 6-DoF omni-directional base, sold for logistics and retail work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=daxai-x7-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/daxai-x7-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: DaxAI Robotics (China)

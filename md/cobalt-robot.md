@@ -3,6 +3,7 @@
 > Autonomous indoor security robot with 60+ sensors that patrols facilities and escalates anomalies to remote human specialists.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cobalt-robot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cobalt-robot.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Cobalt AI (United States)

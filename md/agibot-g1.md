@@ -3,6 +3,7 @@
 > Wheeled dual-arm general-purpose robot with lifting waist, designed for embodied-AI data collection and model inference.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-g1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-g1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: AgiBot (China)

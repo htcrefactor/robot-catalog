@@ -3,6 +3,7 @@
 > Backpack-style factory handling robot carrying 300 kg with Reeman SLAM 2.0 navigation and an open SDK/API.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-fly-boat-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-fly-boat-pro.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

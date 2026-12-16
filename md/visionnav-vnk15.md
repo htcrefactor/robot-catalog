@@ -3,6 +3,7 @@
 > Low-profile top-lift platform AMR carrying 1,500 kg for cluster-scheduled ground transport, including cold storage.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=visionnav-vnk15
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/visionnav-vnk15.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: VisionNav Robotics (China)

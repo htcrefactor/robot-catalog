@@ -1,6 +1,7 @@
 # Robotnik RB-SUMMIT
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotnik-rb-summit
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotnik-rb-summit.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Robotnik (Spain)

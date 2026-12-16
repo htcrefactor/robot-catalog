@@ -3,6 +3,7 @@
 > Portable 245 mm educational humanoid with 14 servos, LCD eyes, voice interaction, 4G and graphical coding.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-alpha-mini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-alpha-mini.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTECH Robotics (China)

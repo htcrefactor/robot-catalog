@@ -3,6 +3,7 @@
 > Enclosed-cabin delivery robot with 180 L capacity, automatic doors and interior disinfection light for hygienic service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-dinerbot-t3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-dinerbot-t3.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

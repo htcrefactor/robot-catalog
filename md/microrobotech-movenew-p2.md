@@ -3,6 +3,7 @@
 > Industrial special-purpose wheel-legged quadruped for high-risk complex conditions, with explosion-proof certification and ≥200 kg walking load.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=microrobotech-movenew-p2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/microrobotech-movenew-p2.json
 - Category: Quadruped
 - Locomotion: Wheel-legged
 - Manufacturer: MICBOT (Hangzhou Juwei Technology) (China)

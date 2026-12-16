@@ -3,6 +3,7 @@
 > Digital Huaxia's customizable dual-mode service humanoid (Nezha / 星行侠 P01) that can switch between walking legs and a wheeled base, managed through the company's JuHao app.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=digit-robotics-nezha-p01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/digit-robotics-nezha-p01.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: Digit Robotics

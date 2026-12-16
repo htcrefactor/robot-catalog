@@ -3,6 +3,7 @@
 > Boston Dynamics' Legged Squad Support System: a rough-terrain hydraulic quadruped built to carry a squad's equipment for a day's march.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-ls3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-ls3.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

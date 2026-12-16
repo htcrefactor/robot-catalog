@@ -3,6 +3,7 @@
 > DARPA-funded laboratory sprinting quadruped that set the 2012 legged-robot speed record on a treadmill.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-cheetah
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-cheetah.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

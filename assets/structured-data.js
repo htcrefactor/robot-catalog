@@ -1,50 +1,17 @@
-// schema.org structured data (JSON-LD) for a robot page.
-// A robot page is rendered from data/robots.json by script, so this runs once the record is
-// known and writes one <script type="application/ld+json"> into the document head: search
-// engines, feed readers and agents then get the same specs the page shows, with the same
-// null-is-unknown rule (a value the record does not carry is left out, never guessed).
-function robotJsonLd(r, siteBase) {
-  if (!r || !r.id || !r.name) return null;
+// schema.org structured data (JSON-LD) for a robot page — issue #183.
+//
+// scripts/build_jsonld.py writes one Product block per robot to jsonld/<id>.json, built from the
+// record in data/robots.json: name, brand, manufacturer, category, image, url, and one
+// additionalProperty per spec value the record actually carries. A value the record does not carry
+// is not in the file — the build never guesses one — and no price, offer, rating or ranking is in
+// it either.
+//
+// This injects that file as it is. The page therefore publishes exactly what the snapshot holds, so
+// the two cannot drift apart, and md/<id>.md links the same file for a crawler that runs no
+// JavaScript.
+function jsonLdUrl(id, siteBase) {
   const base = siteBase || (location.origin + location.pathname.replace(/[^/]*$/, ""));
-  const url = base + "robot.html?id=" + encodeURIComponent(r.id);
-  const props = [];
-  const pv = (name, value, unit) => {
-    if (value === null || value === undefined || value === "") return;
-    const o = { "@type": "PropertyValue", name: name, value: value };
-    if (unit) o.unitText = unit;
-    props.push(o);
-  };
-  pv("country", r.country);
-  pv("category", r.category);
-  pv("locomotion", r.locomotion);
-  pv("release year", r.release_year);
-  pv("length", r.length_mm, "mm");
-  pv("width", r.width_mm, "mm");
-  pv("height", r.height_mm, "mm");
-  pv("weight", r.weight_kg, "kg");
-  pv("payload", r.payload_kg, "kg");
-  pv("maximum speed", r.max_speed_mps, "m/s");
-  pv("degrees of freedom", r.dof);
-  pv("runtime", r.runtime_h, "h");
-  pv("battery capacity", r.battery_wh, "Wh");
-  pv("IP rating", r.ip_rating);
-  pv("status", r.status);
-  pv("verification", r.verification);
-  const o = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: r.name,
-    identifier: r.id,
-    brand: { "@type": "Brand", name: r.manufacturer },
-    manufacturer: { "@type": "Organization", name: r.manufacturer },
-    category: r.category,
-    url: url,
-    additionalProperty: props,
-    isPartOf: { "@type": "WebSite", name: "Robot Catalog", url: base }
-  };
-  if (r.name_ko) o.alternateName = r.name_ko;
-  if (r.summary) o.description = r.summary;
-  return o;
+  return base + "jsonld/" + encodeURIComponent(id) + ".json";
 }
 
 function injectJsonLd(o, doc) {
@@ -59,4 +26,24 @@ function injectJsonLd(o, doc) {
   }
   s.textContent = JSON.stringify(o);
   return true;
+}
+
+function loadJsonLd(id, doc) {
+  const d = doc || (typeof document !== "undefined" ? document : null);
+  if (!d || !d.head || !id) return Promise.resolve(false);
+  const url = jsonLdUrl(id);
+  // Say where the block came from, so a reader (or a crawler that does not run scripts) can fetch
+  // the snapshot itself instead of parsing the rendered page.
+  if (!d.head.querySelector('link[data-jsonld]')) {
+    const l = d.createElement("link");
+    l.rel = "alternate";
+    l.type = "application/ld+json";
+    l.href = url;
+    l.setAttribute("data-jsonld", "");
+    d.head.appendChild(l);
+  }
+  return fetch(url, { cache: "no-cache" })
+    .then(x => (x.ok ? x.json() : null))
+    .then(o => (o ? injectJsonLd(o, d) : false))
+    .catch(() => false);
 }

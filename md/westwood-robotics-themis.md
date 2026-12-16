@@ -3,6 +3,7 @@
 > Full-size general-purpose humanoid on in-house BEAR actuators with force-controlled motion, aimed at research, service and industrial work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=westwood-robotics-themis
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/westwood-robotics-themis.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Westwood Robotics (United States)

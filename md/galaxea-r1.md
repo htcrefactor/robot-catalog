@@ -3,6 +3,7 @@
 > Galaxea's wheeled dual-arm research platform: the R1 Pro pairs a 6-DoF omni chassis with two 7-DoF arms and a 4-DoF torso for real-world data collection and embodied AI.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=galaxea-r1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/galaxea-r1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Galaxea Dynamics (China)

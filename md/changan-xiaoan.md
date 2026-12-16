@@ -3,6 +3,7 @@
 > Changan Automobile's humanoid prototype 'Xiaoan' (169 cm, 40 DOF) that walks autonomously, chats via Changan's Tianshu model and demos martial arts; mass production targeted for 2028.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=changan-xiaoan
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/changan-xiaoan.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Changan Automobile (China)

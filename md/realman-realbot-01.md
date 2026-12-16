@@ -3,6 +3,7 @@
 > Modular wheeled humanoid with 21 DoF and dual 5 kg arms for AI training, data collection, retail and production lines.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=realman-realbot-01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/realman-realbot-01.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: RealMan Robotics (China)

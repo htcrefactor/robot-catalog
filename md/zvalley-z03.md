@@ -3,6 +3,7 @@
 > Wheeled humanoid for factory sorting, picking, handling and precision sub-assembly work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zvalley-z03
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zvalley-z03.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Zvalley Technology (Zoomlion) (China)

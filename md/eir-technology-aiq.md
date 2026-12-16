@@ -3,6 +3,7 @@
 > EIR's emotion-focused bipedal humanoid with a 3D projected face, sold in interaction and motion-control editions for banking halls, tourism and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=eir-technology-aiq
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/eir-technology-aiq.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: EIR Technology (China)

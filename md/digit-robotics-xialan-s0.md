@@ -3,6 +3,7 @@
 > An aggregator-listed full-size humanoid attributed to Digital Huaxia (数字华夏); the maker's own catalogue has no such model, so the record stays unconfirmed.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=digit-robotics-xialan-s0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/digit-robotics-xialan-s0.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Digit Robotics

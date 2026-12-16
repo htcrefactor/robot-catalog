@@ -3,6 +3,7 @@
 > Wheeled humanoid with dexterous hands driven by X Square's WALL-A/WALL-B embodied foundation models.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-square-robot-quanta-x2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/x-square-robot-quanta-x2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: X Square Robot (China)

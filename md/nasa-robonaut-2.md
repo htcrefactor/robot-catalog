@@ -3,6 +3,7 @@
 > NASA's dexterous humanoid for space work, first flown to the ISS in 2011: 42 DoF, 350+ sensors and hands that use human tools, later fitted with legs for in-station mobility.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nasa-robonaut-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nasa-robonaut-2.json
 - Category: Humanoid
 - Manufacturer: NASA
 - Verification: official — checked against a maker source

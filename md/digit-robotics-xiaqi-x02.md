@@ -3,6 +3,7 @@
 > Digital Huaxia's general-purpose service humanoid for reception, exhibition guidance and business consulting, with multimodal dialogue and autonomous indoor walking over up to 100,000 m2.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=digit-robotics-xiaqi-x02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/digit-robotics-xiaqi-x02.json
 - Category: Humanoid
 - Manufacturer: Digit Robotics
 - Verification: official — checked against a maker source

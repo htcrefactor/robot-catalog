@@ -3,6 +3,7 @@
 > Hitachi's 90 cm, 15 kg customer-service humanoid that keeps pace with people at up to 6 km/h and gets back up after falling, run via a remote cloud platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hitachi-emiew3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hitachi-emiew3.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Hitachi (Japan)

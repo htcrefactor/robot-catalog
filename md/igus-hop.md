@@ -3,6 +3,7 @@
 > Open-source, 3D-printed 92 cm child-sized research humanoid with 20 Dynamixel actuators and ROS software, built by Uni Bonn's AIS group with igus.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=igus-hop
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/igus-hop.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: igus (Germany)

@@ -1,6 +1,7 @@
 # Bear Robotics Servi
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bear-robotics-servi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bear-robotics-servi.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Bear Robotics (United States)

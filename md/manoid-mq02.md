@@ -3,6 +3,7 @@
 > IP66 all-terrain industrial quadruped for surveillance, inspection and mapping in hazardous or hard-to-reach environments.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=manoid-mq02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/manoid-mq02.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Manoïd (France)

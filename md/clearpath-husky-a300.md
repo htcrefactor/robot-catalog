@@ -3,6 +3,7 @@
 > Rugged all-terrain 4-wheel skid-steer UGV for outdoor robotics research and field prototyping, shipped with ROS 2.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=clearpath-husky-a300
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/clearpath-husky-a300.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Clearpath Robotics (Rockwell Automation) (Canada)

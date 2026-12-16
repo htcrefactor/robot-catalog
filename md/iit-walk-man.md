@@ -3,6 +3,7 @@
 > Full-size electrically actuated IIT humanoid for disaster response; competed in the 2015 DARPA Robotics Challenge.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-walk-man
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-walk-man.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

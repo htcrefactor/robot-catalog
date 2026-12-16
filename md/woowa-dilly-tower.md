@@ -3,6 +3,7 @@
 > Baemin's indoor last-leg delivery robot that opens lobby doors and rides elevators to bring orders to apartment and office doors.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=woowa-dilly-tower
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/woowa-dilly-tower.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Woowa Brothers (South Korea)

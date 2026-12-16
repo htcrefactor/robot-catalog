@@ -3,6 +3,7 @@
 > Small open-source bionic robot dog for developers and enthusiasts, sold in mainland China.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xiaomi-cyberdog-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xiaomi-cyberdog-2.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Xiaomi (China)

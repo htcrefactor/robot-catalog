@@ -3,6 +3,7 @@
 > Matrix Robotics' 180 cm full-size bipedal humanoid with 22-DOF tactile hands, 10 kg per-arm payload and about 5 h runtime with 45-minute fast charge.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=matrix-robotics-matrix-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/matrix-robotics-matrix-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Matrix Robotics (China)

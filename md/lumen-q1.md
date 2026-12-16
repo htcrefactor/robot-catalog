@@ -3,6 +3,7 @@
 > All-terrain quadruped with 4D LiDAR for industrial inspection, logistics, security patrol and stage performance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lumen-q1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lumen-q1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Lumen Embodied Intelligence (HECbot) (China)

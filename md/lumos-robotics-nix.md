@@ -3,6 +3,7 @@
 > Lumos Robotics NIX S3, an 89 cm entertainment humanoid: 21 DoF, 25.4 kg, 3 kg payload and about 2 h on a 282 Wh pack, offered to labs through Project EDGE.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lumos-robotics-nix
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lumos-robotics-nix.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Lumos Robotics (China)

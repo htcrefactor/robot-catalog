@@ -3,6 +3,7 @@
 > Shelf-to-person lifting robot that drives under racks on a floor QR-code grid and brings them to pickers (2.0 m/s loaded).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=geekplus-p800r
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/geekplus-p800r.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: Geek+ (Beijing Geekplus Technology) (China)

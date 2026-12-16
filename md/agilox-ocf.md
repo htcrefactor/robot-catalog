@@ -3,6 +3,7 @@
 > Omnidirectional counterbalanced autonomous forklift that lifts pallets and closed load carriers up to 1,500 kg from floor to 1.6 m in narrow aisles, coordinated by AGILOX X-SWARM.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agilox-ocf
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agilox-ocf.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: AGILOX (Austria)

@@ -3,6 +3,7 @@
 > Zebra/Fetch AMR with built-in lift that autonomously picks up and moves FetchCarts carrying up to 600 lb.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zebra-fetch-cartconnect500
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zebra-fetch-cartconnect500.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Zebra Technologies (Fetch Robotics) (United States)

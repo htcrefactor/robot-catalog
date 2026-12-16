@@ -3,6 +3,7 @@
 > Design/prototype of UMA's first humanoid robot, aimed at factories and logistics and trained via 'Real-Time Learning' from demonstrations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=uma-northstar
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/uma-northstar.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UMA (France)

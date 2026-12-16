@@ -3,6 +3,7 @@
 > Enchanted Tools' French social robot on a ball base: a 1.2 m character robot that greets, guides and carries small objects in care homes, hospitals, hotels and airports, now in first commercial deployments.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=enchanted-tools-mirokai
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/enchanted-tools-mirokai.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Enchanted Tools (France)

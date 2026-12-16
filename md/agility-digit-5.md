@@ -3,6 +3,7 @@
 > Fifth-gen logistics humanoid for tote handling, palletizing and machine tending; specs (23 kg payload, 2.2 m reach, 10:1 run-to-charge) are preliminary and the product is in development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agility-digit-5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agility-digit-5.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Agility Robotics (United States)

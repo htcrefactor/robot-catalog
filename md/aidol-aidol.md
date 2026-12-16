@@ -3,6 +3,7 @@
 > Moscow startup AIDOL's 186 cm walking humanoid with an expressive face (12 basic emotions), GPU-based onboard AI that works offline, and up to 6 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aidol-aidol
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aidol-aidol.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AIDOL (Russia)

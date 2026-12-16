@@ -1,6 +1,7 @@
 # Otsaw O-R3
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=otsaw-o-r3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/otsaw-o-r3.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Otsaw (Singapore)

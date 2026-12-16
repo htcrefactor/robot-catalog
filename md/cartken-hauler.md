@@ -3,6 +3,7 @@
 > Rugged all-terrain AMR for building-to-building indoor/outdoor material transport, carrying 300 kg or towing 1,000 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cartken-hauler
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cartken-hauler.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Cartken (United States)

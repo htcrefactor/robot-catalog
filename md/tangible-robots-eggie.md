@@ -3,6 +3,7 @@
 > Eggie is Tangible's wheeled home robot with anthropomorphic five-fingered hands, pitched on dexterity, compliance and whole-body control for contact-rich household chores.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tangible-robots-eggie
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tangible-robots-eggie.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Tangible Robots (United States)

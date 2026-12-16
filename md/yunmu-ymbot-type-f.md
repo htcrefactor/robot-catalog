@@ -3,6 +3,7 @@
 > Full-force-controlled industrial bipedal humanoid with a five-finger end effector for precise grasping on production lines.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-type-f
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-type-f.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

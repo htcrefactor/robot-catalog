@@ -3,6 +3,7 @@
 > ROS-based research mobile manipulator with telescoping torso, 7-DoF arm and pan-tilt head for indoor manipulation research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zebra-fetch-mobile-manipulator
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zebra-fetch-mobile-manipulator.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Zebra Technologies (Fetch Robotics) (United States)

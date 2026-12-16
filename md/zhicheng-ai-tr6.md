@@ -3,6 +3,7 @@
 > Full-size bipedal industrial humanoid running the maker's Chengling world model on Jetson Thor for force-controlled assembly and handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zhicheng-ai-tr6
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zhicheng-ai-tr6.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Zhicheng AI (China)

@@ -3,6 +3,7 @@
 > 'Care-bot' companion humanoid for public service and care settings; DoF is up to 55 with optional 12-DoF hands; 702+234 Wh hot-swap batteries; 6.1 km/h walk converted.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fourier-gr-3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fourier-gr-3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Fourier (China)

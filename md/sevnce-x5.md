@@ -1,6 +1,7 @@
 # Sevnce Robotics Explosion-Proof Four-Legged Robot X5
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sevnce-x5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sevnce-x5.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Sevnce Robotics (China)

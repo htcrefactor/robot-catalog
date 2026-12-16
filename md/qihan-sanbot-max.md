@@ -3,6 +3,7 @@
 > Large commercial humanoid service robot with dexterous arms, mecanum-wheel base, vSLAM navigation and open SDK for reception and guidance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=qihan-sanbot-max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/qihan-sanbot-max.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Qihan Technology (China)

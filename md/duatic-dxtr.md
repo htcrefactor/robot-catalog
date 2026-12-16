@@ -3,6 +3,7 @@
 > Swiss wheeled half-humanoid with two DynaArms for dynamic manipulation and autonomous navigation; 12 kg continuous, 30 kg peak payload, ROS 2.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=duatic-dxtr
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/duatic-dxtr.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Duatic (Switzerland)

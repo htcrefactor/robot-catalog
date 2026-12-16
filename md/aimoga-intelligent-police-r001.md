@@ -3,6 +3,7 @@
 > Humanoid traffic-policing robot integrated with signal systems that performs command gestures and warns non-motorized vehicle violators.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aimoga-intelligent-police-r001
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aimoga-intelligent-police-r001.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: AiMOGA Robotics (Chery) (China)

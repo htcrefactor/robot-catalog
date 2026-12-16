@@ -1,6 +1,7 @@
 # Pudu Robotics FlashBot Max
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-flashbot-max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-flashbot-max.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

@@ -1,6 +1,7 @@
 # PHYMI Sagi
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=phymi-sagi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/phymi-sagi.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: PHYMI (China)

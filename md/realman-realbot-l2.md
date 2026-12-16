@@ -3,6 +3,7 @@
 > RealMan's full-size wheeled dual-arm lift humanoid: 17 active DOF, a 300 mm lift that reaches 0-2.1 m, 5 kg per arm and about 6 h of running time for home service, retail and data collection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=realman-realbot-l2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/realman-realbot-l2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: RealMan Robotics (China)

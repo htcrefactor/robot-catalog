@@ -3,6 +3,7 @@
 > A one-off experiment in which Boston Dynamics swapped the electric Atlas' feet for scooter wheels to stress-test its actuators and whole-body RL control.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-atlas-on-wheels
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-atlas-on-wheels.json
 - Category: Humanoid
 - Locomotion: Wheel-legged
 - Manufacturer: Boston Dynamics (United States)

@@ -3,6 +3,7 @@
 > Wheeled dual-arm composite robot (Tianyi Y1) from Sichuan TLIBOT with a folding lift column on an OSH100 Ranger Pro base, for mobile manipulation in narrow aisles.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tianlian-y1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tianlian-y1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Sichuan Tianlian Robotics (TliBot) (China)

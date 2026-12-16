@@ -3,6 +3,7 @@
 > Tencent Robotics X research quadruped with wheels on its knees, switching between walking and rolling at up to 25 km/h.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tencent-robotics-x-max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tencent-robotics-x-max.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Tencent Robotics X (China)

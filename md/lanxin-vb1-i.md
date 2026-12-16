@@ -3,6 +3,7 @@
 > Wheeled dual-arm service humanoid from Lanxin Robotics on a two-wheel differential base, 1.65 m tall, 2 kg single-arm load and a 0.2-2 m operating height.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lanxin-vb1-i
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lanxin-vb1-i.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Lanxin Robotics (China)

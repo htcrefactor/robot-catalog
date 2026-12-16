@@ -3,6 +3,7 @@
 > Unitree's first full-size humanoid, the H1, able to walk and run at up to 3.3 m/s on a 360-degree LiDAR and depth-camera perception stack.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-h1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-h1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

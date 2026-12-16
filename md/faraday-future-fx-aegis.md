@@ -3,6 +3,7 @@
 > Compact quadruped (optional wheel-legged trim) for inspection, education and development, with swappable battery and open SDK/API on higher trims.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-fx-aegis
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/faraday-future-fx-aegis.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Faraday Future (United States)

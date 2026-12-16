@@ -3,6 +3,7 @@
 > 1.3 m humanoid with emotion-computing engine for research, education, companionship, elderly care and marketing shows.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lumen-s1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lumen-s1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Lumen Embodied Intelligence (HECbot) (China)

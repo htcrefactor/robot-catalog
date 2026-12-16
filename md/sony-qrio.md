@@ -3,6 +3,7 @@
 > QRIO (SDR-4XII) was Sony's 58 cm bipedal entertainment humanoid, which in December 2003 became the world's first running humanoid robot and was never sold commercially.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sony-qrio
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sony-qrio.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Sony (Japan)

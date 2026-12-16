@@ -3,6 +3,7 @@
 > Mid-size research quadruped with 3.3 m/s continuous running speed, 5 kg payload and high/low-level real-time API for secondary development.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-a1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-a1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

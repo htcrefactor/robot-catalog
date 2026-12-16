@@ -3,6 +3,7 @@
 > UBTECH wheeled industrial humanoid aimed at palletizing, mixed-material sorting and machine tending with an embodied-AI agent.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-cruzr-y1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-cruzr-y1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: UBTECH Robotics (China)

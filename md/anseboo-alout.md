@@ -3,6 +3,7 @@
 > Outdoor autonomous delivery robot for campuses and industrial parks, up to 20 km/h with 80 km range and open SDK/API.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-alout
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anseboo-alout.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Anseboo (China)

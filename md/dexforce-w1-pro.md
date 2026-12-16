@@ -3,6 +3,7 @@
 > DexForce's second-generation wheeled dual-arm embodied-AI robot with 7-DOF force-controlled arms and binocular vision, deployed in retail and food service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dexforce-w1-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dexforce-w1-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: DexForce (China)

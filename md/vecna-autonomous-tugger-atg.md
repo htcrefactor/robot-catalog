@@ -3,6 +3,7 @@
 > Self-driving tow tractor for lineside replenishment and long-haul transport, towing cart trains up to 9,920 lb.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vecna-autonomous-tugger-atg
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vecna-autonomous-tugger-atg.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Vecna Robotics (United States)

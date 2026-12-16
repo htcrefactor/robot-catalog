@@ -3,6 +3,7 @@
 > Industrial wheeled dual-arm embodied robot taking MES tasks for handling, assembly, inspection and packaging with ±0.05 mm repeatability.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pl-universe-prowhite-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pl-universe-prowhite-2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: PL-Universe Robotics (China)

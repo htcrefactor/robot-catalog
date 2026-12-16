@@ -3,6 +3,7 @@
 > Wheeled (bimanual torso on a wheeled base) humanoid from Astribot; b2b only, sold to businesses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=astribot-s1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/astribot-s1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Astribot (China)

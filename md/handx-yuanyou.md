@@ -3,6 +3,7 @@
 > Wuhan HandX's wheeled service humanoid Yuanyou, working as a hospital guide and moxibustion therapist in Xianning since 2025.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=handx-yuanyou
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/handx-yuanyou.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Wuhan HandX Innovation Technology (China)

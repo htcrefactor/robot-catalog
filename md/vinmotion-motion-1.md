@@ -3,6 +3,7 @@
 > VinMotion's first bipedal humanoid prototype, shown in 2025 for light factory tasks at VinFast and since superseded by Motion 2.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vinmotion-motion-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vinmotion-motion-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: VinMotion (Vingroup) (Vietnam)

@@ -3,6 +3,7 @@
 > Nori's low-cost bimanual home robot: a 20.4 kg mobile manipulator with two 7+1 DoF arms, a 69-145 cm lift and 6-8 h of battery, sold for $1,688.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nori-robotics-nori-a3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nori-robotics-nori-a3.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Nori Robotics (United States)

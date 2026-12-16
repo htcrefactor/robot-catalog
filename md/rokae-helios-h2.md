@@ -3,6 +3,7 @@
 > Rokae's Helios H2 wheeled dual-arm humanoid: a lifting column, two 7-DOF force-controlled arms and a 4-wheel omnidirectional base for bin handling, sorting and assembly.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rokae-helios-h2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rokae-helios-h2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Rokae (China)

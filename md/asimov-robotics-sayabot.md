@@ -3,6 +3,7 @@
 > Wheeled Indian multi-purpose humanoid-style service robot for reception, guidance, banking, healthcare and security; the maker lists features but no mechanical specs.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=asimov-robotics-sayabot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/asimov-robotics-sayabot.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Asimov Robotics (India)

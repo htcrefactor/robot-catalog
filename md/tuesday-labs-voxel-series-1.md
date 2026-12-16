@@ -3,6 +3,7 @@
 > Counter-height bipedal home robot designed to tidy rooms, find and fetch items and water plants.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tuesday-labs-voxel-series-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tuesday-labs-voxel-series-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Tuesday Labs (United States)

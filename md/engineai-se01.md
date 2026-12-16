@@ -3,6 +3,7 @@
 > Full-size humanoid from EngineAI; shipping now, anyone can order.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=engineai-se01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/engineai-se01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: EngineAI (China)

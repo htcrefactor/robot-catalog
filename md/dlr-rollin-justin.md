@@ -3,6 +3,7 @@
 > DLR's wheeled humanoid research robot with torque-controlled arms and hands, used for household and space-assistance research since 2008.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dlr-rollin-justin
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dlr-rollin-justin.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: German Aerospace Center (DLR) (Germany)

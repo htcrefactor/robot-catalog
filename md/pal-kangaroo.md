@@ -3,6 +3,7 @@
 > PAL's configurable biped for locomotion research: 1.6 m, 50-65 kg, 14-40 DoF depending on arm and leg configuration, with a 976 Wh pack and ROS 2 tooling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pal-kangaroo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pal-kangaroo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: PAL Robotics (Spain)

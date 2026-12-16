@@ -3,6 +3,7 @@
 > Open-source TeenSize humanoid soccer robot prototype with ROS-based software from the University of Bonn NimbRo team.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bonn-nimbro-op
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bonn-nimbro-op.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: University of Bonn (NimbRo) (Germany)

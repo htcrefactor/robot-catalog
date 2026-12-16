@@ -3,6 +3,7 @@
 > Fourier's compact 127 cm 'cat-head' biped for showroom guidance, retail and elder companionship, with touch-sensing head and developer interfaces.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fourier-gr-mini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fourier-gr-mini.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Fourier (China)

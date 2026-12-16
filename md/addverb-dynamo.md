@@ -3,6 +3,7 @@
 > Addverb's natural-navigation AMR family for warehouse material movement, picking and tugging, from 100 kg to 2,500 kg payloads.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=addverb-dynamo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/addverb-dynamo.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Addverb Technologies (India)

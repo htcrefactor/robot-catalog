@@ -3,6 +3,7 @@
 > KAIST's KHR-3 'HUBO', Korea's first walking full-size humanoid, unveiled at the turn of 2005 with speech synthesis and recognition.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kaist-hubo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kaist-hubo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: KAIST (South Korea)

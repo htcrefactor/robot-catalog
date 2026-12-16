@@ -3,6 +3,7 @@
 > Honda's 1996 self-contained bipedal humanoid, the first to walk wirelessly, climb stairs and push carts.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honda-p2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honda-p2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Honda (Japan)

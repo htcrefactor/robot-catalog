@@ -3,6 +3,7 @@
 > Commercial logistics AMR with 50 kg payload, 1.2 m/s, app/API/call-button control and 8–15 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-fd10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anseboo-fd10.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Anseboo (China)

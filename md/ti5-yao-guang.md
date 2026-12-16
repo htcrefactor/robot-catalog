@@ -3,6 +3,7 @@
 > Ti5 Robot's lightweight 1.7 m bipedal humanoid built on its in-house high-torque joint modules, shown at WAIC 2024.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ti5-yao-guang
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ti5-yao-guang.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Ti5 Robot (China)

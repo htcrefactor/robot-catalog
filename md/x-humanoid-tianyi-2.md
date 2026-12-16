@@ -3,6 +3,7 @@
 > Wheeled dual-arm humanoid for guided tours, patrol and inspection, and autonomous tasks like elevator riding, with VR teleoperation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-humanoid-tianyi-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/x-humanoid-tianyi-2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Beijing Humanoid Robot Innovation Center (X-Humanoid) (China)

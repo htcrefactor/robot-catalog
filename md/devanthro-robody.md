@@ -3,6 +3,7 @@
 > Munich-based Devanthro's teleoperated care robot: a soft-skinned wheeled humanoid that a remote operator or family member drives through a VR headset in a patient's home.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=devanthro-robody
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/devanthro-robody.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Devanthro (Germany)

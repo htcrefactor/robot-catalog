@@ -3,6 +3,7 @@
 > Compact 4WD hub-motor differential base for outdoor navigation research, sensor integration and mobile manipulation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agilex-scout-mini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agilex-scout-mini.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: AgileX Robotics (China)

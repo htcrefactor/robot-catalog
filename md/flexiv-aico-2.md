@@ -3,6 +3,7 @@
 > Wheeled dual-arm embodied-AI development platform built on two 7-DoF Rizon force-controlled arms, with laser-SLAM navigation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=flexiv-aico-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/flexiv-aico-2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Flexiv (China)

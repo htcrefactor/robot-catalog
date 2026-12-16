@@ -3,6 +3,7 @@
 > Outdoor autonomous delivery robot for sidewalks, campuses and parks, delivering food and goods and supporting collection and patrol services.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-gaemi-outdoor
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-gaemi-outdoor.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: ROBOTIS (South Korea)

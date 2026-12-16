@@ -3,6 +3,7 @@
 > Wheeled dual-arm humanoid platform with a lifting column for embodied-AI data collection, training and deployment.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-g1-d
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-g1-d.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Unitree Robotics (China)

@@ -3,6 +3,7 @@
 > Autonomous tow tractor (Motrec MT-160 with Cyngn DriveMod) that hauls cart trains up to 12,000 lb through live plant traffic with auto-unhitch.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cyngn-drivemod-tugger
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cyngn-drivemod-tugger.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Cyngn (United States)

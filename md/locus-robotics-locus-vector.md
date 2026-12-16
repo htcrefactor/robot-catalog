@@ -3,6 +3,7 @@
 > Heavy-payload omnidirectional warehouse AMR in lift or shelf configurations, orchestrated by LocusONE alongside Locus Origin.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=locus-robotics-locus-vector
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/locus-robotics-locus-vector.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Locus Robotics (United States)

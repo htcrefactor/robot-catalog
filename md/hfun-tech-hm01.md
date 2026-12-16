@@ -3,6 +3,7 @@
 > Jinhua HFun-Tech's full-size general-purpose humanoid base HM01, with dual hot-swap batteries, straight-knee walking and an open SDK.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hfun-tech-hm01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hfun-tech-hm01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: HFun-Tech (China)

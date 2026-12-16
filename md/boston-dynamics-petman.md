@@ -3,6 +3,7 @@
 > Anthropomorphic robot that walked, bent and did calisthenics while simulating sweat and body temperature to test chemical protective clothing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-petman
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-petman.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

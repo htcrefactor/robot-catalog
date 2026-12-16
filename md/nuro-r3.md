@@ -3,6 +3,7 @@
 > Passengerless electric on-road autonomous delivery vehicle with heated/cooled compartments and an external pedestrian airbag.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nuro-r3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nuro-r3.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Nuro (United States)

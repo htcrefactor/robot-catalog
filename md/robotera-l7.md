@@ -3,6 +3,7 @@
 > RobotEra's full-size bipedal humanoid: 1.71 m, 55 DOF with XHAND 1 hands, 20 kg dual-arm payload and a 4 m/s running speed, sold as a full body or upper-body M7 torso.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotera-l7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotera-l7.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: RobotEra (China)

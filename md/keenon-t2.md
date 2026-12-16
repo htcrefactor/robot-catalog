@@ -3,6 +3,7 @@
 > Enclosed-cabin restaurant delivery robot from KEENON with large 160 L capacity and double-sided doors.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-t2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-t2.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

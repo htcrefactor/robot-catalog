@@ -3,6 +3,7 @@
 > Light Origins' custom 90 cm research humanoid, 18.9 kg with 21 actuated joints, used to demonstrate onboard perceptive parkour with a single policy.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=light-origins-lightbot-0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/light-origins-lightbot-0.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Light Origins

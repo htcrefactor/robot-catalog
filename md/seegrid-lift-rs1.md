@@ -3,6 +3,7 @@
 > Seegrid's autonomous lift truck for low-lift pallet staging, buffer management and parts-to-line up to 6 ft.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=seegrid-lift-rs1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/seegrid-lift-rs1.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Seegrid (United States)

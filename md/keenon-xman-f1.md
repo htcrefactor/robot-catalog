@@ -3,6 +3,7 @@
 > KEENON's first bipedal service humanoid (1.75 m, 68 kg, 43 DoF), demonstrated at WAIC 2025 making drinks, popcorn and presentations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-xman-f1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-xman-f1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: KEENON Robotics (China)

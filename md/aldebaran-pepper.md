@@ -3,6 +3,7 @@
 > Wheeled (bimanual torso on a wheeled base) humanoid from Aldebaran; discontinued, anyone can order.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aldebaran-pepper
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aldebaran-pepper.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Aldebaran (France)

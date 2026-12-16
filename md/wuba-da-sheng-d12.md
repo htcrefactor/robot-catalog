@@ -3,6 +3,7 @@
 > Full-size bipedal humanoid for special operations and industry, with teleoperation cockpit, 3D LiDAR and dexterous hands.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=wuba-da-sheng-d12
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/wuba-da-sheng-d12.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Wuba Intelligent (China)

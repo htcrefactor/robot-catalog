@@ -3,6 +3,7 @@
 > First-generation (Gen B) ANYmal research quadruped with torque-controlled ANYdrive joints, sold to research groups and early industrial pilots.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anybotics-anymal-b
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anybotics-anymal-b.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: ANYbotics (Switzerland)

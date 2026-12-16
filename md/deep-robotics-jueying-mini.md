@@ -3,6 +3,7 @@
 > Mid-size DEEP Robotics research/education quadruped with LiDAR and vision for autonomous navigation, mapping and person following.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-jueying-mini
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-jueying-mini.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: DEEP Robotics (China)

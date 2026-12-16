@@ -3,6 +3,7 @@
 > Larger following cargo robot from Piaggio Fast Forward that carries up to 40 lb behind its user.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=piaggio-gitaplus
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/piaggio-gitaplus.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Piaggio Fast Forward (United States)

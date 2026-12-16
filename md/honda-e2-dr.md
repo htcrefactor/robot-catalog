@@ -3,6 +3,7 @@
 > Honda R&D's experimental disaster-response biped that climbs ladders, crawls over debris and works in rain, shown at IROS 2017.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honda-e2-dr
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honda-e2-dr.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Honda (Japan)

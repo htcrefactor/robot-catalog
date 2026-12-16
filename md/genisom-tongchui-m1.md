@@ -3,6 +3,7 @@
 > Mid-size industrial wheel-legged quadruped, 41 kg with 30 kg payload, IP67, 6 m/s, hot-swap dual batteries up to 5 h.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=genisom-tongchui-m1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/genisom-tongchui-m1.json
 - Category: Quadruped
 - Locomotion: Wheel-legged
 - Manufacturer: GENISOM AI (ZsiBot) (China)

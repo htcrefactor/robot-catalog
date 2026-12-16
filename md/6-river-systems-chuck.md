@@ -3,6 +3,7 @@
 > Collaborative person-to-goods picking cart AMR that guides warehouse associates and carries up to 90 kg of orders.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=6-river-systems-chuck
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/6-river-systems-chuck.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: 6 River Systems (Ocado Intelligent Automation) (United States)

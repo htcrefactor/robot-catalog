@@ -3,6 +3,7 @@
 > Ultra-robust IP67 industrial quadruped that climbs 45° stairs, compatible with SLAM and ROS/ROS2.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=manoid-mq03
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/manoid-mq03.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Manoïd (France)

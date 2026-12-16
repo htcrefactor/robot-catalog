@@ -3,6 +3,7 @@
 > Lightberry's interactive humanoid on a Unitree G1 body: 1.3 m, 34 DoF, Jetson Thor compute and 2.5-3.5 h of battery, sold for public-facing conversation and entertainment work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lightberry-lumi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lightberry-lumi.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Lightberry (United States)

@@ -3,6 +3,7 @@
 > Full-size 1.66 m bipedal humanoid platform for research, imitation-learning data collection and commercial guidance services.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=leju-kuavo-4-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/leju-kuavo-4-pro.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Leju Robotics (China)

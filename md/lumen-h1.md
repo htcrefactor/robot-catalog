@@ -3,6 +3,7 @@
 > Guanggu Dongzhi's Lumen H1 service humanoid: 1.69 m, 69 kg, 40 active DoF, a 700 Wh battery and 2 h of use, built for reception, guiding and retail service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lumen-h1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lumen-h1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Lumen Embodied Intelligence (HECbot) (China)

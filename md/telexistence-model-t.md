@@ -1,6 +1,7 @@
 # Telexistence Model-T
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=telexistence-model-t
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/telexistence-model-t.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Telexistence (Japan)

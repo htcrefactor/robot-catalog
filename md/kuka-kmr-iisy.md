@@ -3,6 +3,7 @@
 > KUKA autonomous mobile cobot combining a SLAM-navigating platform (up to 200 kg) with an LBR iisy arm for machine tending, pick-and-place and cleanroom logistics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmr-iisy
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kuka-kmr-iisy.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: KUKA (Germany)

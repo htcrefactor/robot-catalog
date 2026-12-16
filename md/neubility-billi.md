@@ -3,6 +3,7 @@
 > Wheeled hybrid humanoid with height-adjustable rotating torso, arms and modular cargo bay for material transport and loading in factories and logistics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neubility-billi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neubility-billi.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Neubility (South Korea)

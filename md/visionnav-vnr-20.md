@@ -3,6 +3,7 @@
 > Autonomous reach-truck forklift rated for 2,000 kg with a 7 m standard lift (up to 11.4 m optional).
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=visionnav-vnr-20
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/visionnav-vnr-20.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: VisionNav Robotics (China)

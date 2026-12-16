@@ -3,6 +3,7 @@
 > Full-size bipedal humanoid with terrain-adaptive walking, hot-swappable dual batteries and 16 kg dual-arm payload for industrial and logistics work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-humanoid-tiangong-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/x-humanoid-tiangong-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Beijing Humanoid Robot Innovation Center (X-Humanoid) (China)

@@ -3,6 +3,7 @@
 > DLR's family of elastic quadrupeds built to exploit mechanical resonance for energy-efficient locomotion, tested for space exploration.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dlr-bert
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dlr-bert.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: German Aerospace Center (DLR) (Germany)

@@ -3,6 +3,7 @@
 > Vanar Robots' first humanoid: a 5 ft 9 in, about 60 kg biped with in-house actuators and tendon-driven manipulators for industrial work, with industrial beta deployment targeted for 2027.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vanar-robots-vanar-gen-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vanar-robots-vanar-gen-1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Vanar Robots (India)

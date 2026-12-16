@@ -3,6 +3,7 @@
 > Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-spot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-spot.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

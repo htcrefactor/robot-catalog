@@ -1,6 +1,7 @@
 # Star Robotics Watchbot
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=star-robotics-watchbot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/star-robotics-watchbot.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Star Robotics (Spain)

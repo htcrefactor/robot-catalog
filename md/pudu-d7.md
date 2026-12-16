@@ -3,6 +3,7 @@
 > Semi-humanoid service robot on a 360° omni chassis with dual arms for retail, logistics and commercial service tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-d7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-d7.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

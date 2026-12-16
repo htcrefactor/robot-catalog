@@ -3,6 +3,7 @@
 > Teleoperated humanoid avatar that lets specialists do hazardous energy-site and bomb-disposal work from a safe distance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=minerva-humanoids-roger
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/minerva-humanoids-roger.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Minerva Humanoids (United States)

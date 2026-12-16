@@ -3,6 +3,7 @@
 > DEEP Robotics' original 30 kg wheel-legged all-terrain robot that climbs 80 cm platforms and reaches 5 m/s.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-lynx
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/deep-robotics-lynx.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: DEEP Robotics (China)

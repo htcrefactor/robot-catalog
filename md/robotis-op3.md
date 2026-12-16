@@ -3,6 +3,7 @@
 > ROBOTIS OP3 is the XM430-based successor to OP2 with an Intel i3 NUC and ROS 2 support, the current miniature humanoid platform for research and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-op3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-op3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Robotis (South Korea)

@@ -3,6 +3,7 @@
 > Turkish quadruped prototype for industrial inspection and defence trials, with a stabilised stair-climbing controller.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hyperever-proteo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hyperever-proteo.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Hyperever (Turkey)

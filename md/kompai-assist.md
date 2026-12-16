@@ -1,6 +1,7 @@
 # Kompai Robotics KOMPAÏ assist
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kompai-assist
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kompai-assist.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Kompai Robotics (France)

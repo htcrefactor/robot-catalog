@@ -3,6 +3,7 @@
 > Li-Gong's 189 cm wheeled humanoid with a triple-folding waist, SLAM navigation and 42 kg peak dual-arm payload for factories, labs and retail.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ligong-f1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ligong-f1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Li-Gong (China)

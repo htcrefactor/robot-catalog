@@ -3,6 +3,7 @@
 > NineRay's 173 cm industrial humanoid with linear plus harmonic SEA joints and 44 force-control units, rated for 100 kg deadlift, 80 kg back-carry and 8 h runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jiuguang-raynex-g3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jiuguang-raynex-g3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: NineRay Technology (Jiuguang) (China)

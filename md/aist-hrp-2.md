@@ -3,6 +3,7 @@
 > Human-sized research humanoid from Japan's Humanoid Robotics Project that could lie down and get up; widely used as a research platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aist-hrp-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aist-hrp-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AIST (Japan)

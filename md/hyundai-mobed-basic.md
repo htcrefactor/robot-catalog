@@ -3,6 +3,7 @@
 > R&D version of MobED without pre-installed autonomy (manual drive, RS422 API) built on the eccentric Drive-and-Lift wheel modules; sales scheduled H1 2026.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hyundai-mobed-basic
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hyundai-mobed-basic.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Hyundai Motor Group (Robotics LAB) (South Korea)

@@ -3,6 +3,7 @@
 > Full-size 163 cm bipedal humanoid with 275 TOPS compute, LLM voice chat, face tracking and voiceprint ID for showrooms, retail and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=casbot-02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/casbot-02.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: CASBOT (China)

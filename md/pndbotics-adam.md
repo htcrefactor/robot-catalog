@@ -3,6 +3,7 @@
 > PNDbotics' full-size humanoid Adam: 1.67 m, 61 kg and 29 DoF in the Standard edition, walking at 1.5 m/s on a 1,172 Wh pack.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pndbotics-adam
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pndbotics-adam.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: PNDbotics (China)

@@ -3,6 +3,7 @@
 > Heavy-duty industrial quadruped for inspection and security patrol carrying up to 20 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=addverb-trakr-20
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/addverb-trakr-20.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Addverb Technologies (India)

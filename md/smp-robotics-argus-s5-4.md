@@ -3,6 +3,7 @@
 > Outdoor autonomous security patrol robot with onboard Jetson Orin NX for running third-party video analytics and AI applications.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=smp-robotics-argus-s5-4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/smp-robotics-argus-s5-4.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: SMP Robotics (United States)

@@ -3,6 +3,7 @@
 > IIT research humanoid designed for ergonomic physical collaboration with workers, e.g. sharing heavy-lifting tasks to cut musculoskeletal risk.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-ergocub
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-ergocub.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

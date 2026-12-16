@@ -3,6 +3,7 @@
 > Wheeled dual-arm robot (Y2-P) from Sichuan TLIBOT that adds a 700 mm lift stroke and torso pitch to the Y2 platform for multi-height picking and inspection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tianlian-y2-p
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tianlian-y2-p.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Sichuan Tianlian Robotics (TliBot) (China)

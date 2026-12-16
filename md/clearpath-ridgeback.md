@@ -3,6 +3,7 @@
 > Indoor omnidirectional mecanum-wheel base for carrying manipulators and heavy payloads in mobile-manipulation research.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=clearpath-ridgeback
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/clearpath-ridgeback.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Clearpath Robotics (Rockwell Automation) (Canada)

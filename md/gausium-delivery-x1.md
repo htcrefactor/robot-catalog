@@ -3,6 +3,7 @@
 > Three-tray restaurant delivery robot (10 kg per tray) with LiDAR and 3D camera, 1.2 m/s and 14–20 h uptime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=gausium-delivery-x1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/gausium-delivery-x1.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Gausium (China)

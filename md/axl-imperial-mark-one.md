@@ -3,6 +3,7 @@
 > Greek mobile industrial humanoid on an AMR base with a 5-axis uplifter and two 6-axis arms for pick-and-place, machine tending, palletizing and welding.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=axl-imperial-mark-one
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/axl-imperial-mark-one.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Axl Imperial (Greece)

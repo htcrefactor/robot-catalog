@@ -3,6 +3,7 @@
 > Pudu's multi-compartment building-delivery robot that rides elevators to deliver to hotel rooms and offices.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-flashbot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-flashbot.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

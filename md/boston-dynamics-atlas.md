@@ -3,6 +3,7 @@
 > Boston Dynamics' electric Atlas: a 1.9 m, 56-DoF humanoid built for factory part sequencing, machine tending and order fulfilment, with autonomous battery swap.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-atlas
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-atlas.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

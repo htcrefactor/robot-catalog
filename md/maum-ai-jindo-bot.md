@@ -3,6 +3,7 @@
 > Domestically produced full-autonomy quadruped from maum.ai for security patrol, defence and industrial safety, running on-device Physical AI.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=maum-ai-jindo-bot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/maum-ai-jindo-bot.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Maum AI (South Korea)

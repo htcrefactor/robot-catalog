@@ -3,6 +3,7 @@
 > Chinese military quadruped 'wolf' family shown as a swarming ground-combat system with reconnaissance, strike and support units.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jianshe-robot-wolf
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jianshe-robot-wolf.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Jianshe Industry (China)

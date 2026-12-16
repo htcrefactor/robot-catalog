@@ -3,6 +3,7 @@
 > Linde MH's series of customised heavy-duty automated forklifts/AGVs for special applications, moving up to 4 t and lifting up to 6.7 m.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=linde-i-matic-core
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/linde-i-matic-core.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: Linde Material Handling (Germany)

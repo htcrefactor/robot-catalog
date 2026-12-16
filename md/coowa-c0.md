@@ -3,6 +3,7 @@
 > Community last-mile delivery quadruped with an in-house 7-DoF arm that rides the lift and hands parcels over at the door.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=coowa-c0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/coowa-c0.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: COOWA (China)

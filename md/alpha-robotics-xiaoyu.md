@@ -3,6 +3,7 @@
 > Reception and interaction robot for schools, nursing homes, education and retail.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=alpha-robotics-xiaoyu
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/alpha-robotics-xiaoyu.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

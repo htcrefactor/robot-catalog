@@ -3,6 +3,7 @@
 > Industrial IP67 wheel-legged quadruped with 25 kg rated payload, hot-swappable dual batteries and ≥5 h unloaded runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-d1-max
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-d1-max.json
 - Category: Quadruped
 - Locomotion: Wheel-legged
 - Manufacturer: AgiBot (China)

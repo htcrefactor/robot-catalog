@@ -3,6 +3,7 @@
 > Factory/warehouse AMR carrying up to 150 kg with LiDAR, three depth cameras and V-SLAM, 12 h runtime and 500+ open APIs.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=orionstar-carrybot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/orionstar-carrybot.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OrionStar (China)

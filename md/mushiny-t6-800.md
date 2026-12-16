@@ -3,6 +3,7 @@
 > Shelf-lifting AMR carrying 800 kg at 2.2 m/s with 210° LiDAR obstacle avoidance and -20 to 50 °C operation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mushiny-t6-800
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mushiny-t6-800.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mushiny (China)

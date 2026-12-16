@@ -3,6 +3,7 @@
 > MiR's heaviest-duty AMR for autonomous pallet and heavy-load transport up to 1,350 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mir-mir1350
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mir-mir1350.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mobile Industrial Robots (MiR) (Denmark)

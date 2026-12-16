@@ -3,6 +3,7 @@
 > Shenzhen Cyborg's full-size bipedal industrial humanoid with 62 DoF and 20 kg dual-arm load for inspection, logistics and heavy-industry work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cyborg-robotics-r01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cyborg-robotics-r01.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Cyborg Robotics (China)

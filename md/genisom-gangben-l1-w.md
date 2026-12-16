@@ -3,6 +3,7 @@
 > 22 kg wheel-legged robot dog with 12 joints plus 4 hub motors, 5.5 m/s limit speed, 65 cm obstacle crossing, IP54.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=genisom-gangben-l1-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/genisom-gangben-l1-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: GENISOM AI (ZsiBot) (China)

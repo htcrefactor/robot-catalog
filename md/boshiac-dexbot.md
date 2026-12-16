@@ -3,6 +3,7 @@
 > A humanoid platform that BOSHIAC (Harbin Boshi Automation) and Harbin Institute of Technology were credited with building for industrial manipulation; no maker material has been found for it.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boshiac-dexbot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boshiac-dexbot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: BOSHIAC

@@ -3,6 +3,7 @@
 > TARS Robotics (它石智航) builds two humanoid lines on one upper body - the wheeled or fixed A Series for industrial work and the bipedal T Series - driven by its AWE world-engine model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=tars-robotics-tars
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/tars-robotics-tars.json
 - Category: Humanoid
 - Manufacturer: TARS Robotics (China)
 - Verification: official — checked against a maker source

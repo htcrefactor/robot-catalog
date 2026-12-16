@@ -3,6 +3,7 @@
 > Sunday Robotics' Memo is a wheeled two-armed home robot trained from glove-captured human demonstrations, sold as a founding-family beta for clearing tables, dishes, coffee and laundry.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sunday-robotics-memo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sunday-robotics-memo.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Sunday Robotics (United States)

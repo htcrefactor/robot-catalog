@@ -3,6 +3,7 @@
 > Techman Robot's first humanoid platform: a humanoid upper body on a wheeled mobile base, developed with Quanta Cloud Technology and NVIDIA for semiconductor, electronics and automotive work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=techman-tm-xplore-i
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/techman-tm-xplore-i.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Techman Robot (Taiwan)

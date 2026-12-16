@@ -3,6 +3,7 @@
 > Flagship wheeled quadruped with 18 km/h top speed, 50 kg walking load and IP68 rating for high-end all-terrain work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=microrobotech-movenew-t1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/microrobotech-movenew-t1.json
 - Category: Quadruped
 - Locomotion: Wheel-legged
 - Manufacturer: MICBOT (Hangzhou Juwei Technology) (China)

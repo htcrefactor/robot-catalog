@@ -3,6 +3,7 @@
 > Collaborative logistics AMR carrying 100 kg on shelves with LiDAR and camera obstacle detection and auto-charging, 8–11 h battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bear-robotics-carti-100
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bear-robotics-carti-100.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Bear Robotics (United States)

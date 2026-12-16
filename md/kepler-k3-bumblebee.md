@@ -3,6 +3,7 @@
 > Kepler's third-generation industrial bipedal humanoid with 30 kg dual-arm payload and roller-screw actuators, successor to K2.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kepler-k3-bumblebee
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kepler-k3-bumblebee.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kepler Robotics (China)

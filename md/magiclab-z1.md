@@ -3,6 +3,7 @@
 > MagicLab's compact MagicBot Z1: 1.37 m, about 40 kg, 24 DoF expandable to 50 and 2 kg per arm, sold in Standard and Developer editions.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=magiclab-z1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/magiclab-z1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: MagicLab (China)

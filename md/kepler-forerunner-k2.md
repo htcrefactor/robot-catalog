@@ -3,6 +3,7 @@
 > Shanghai Kepler's full-size industrial humanoid with planetary roller-screw actuators, 8 h on a 2.33 kWh pack and a 30 kg bimanual rating.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kepler-forerunner-k2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kepler-forerunner-k2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Shanghai Kepler Robotics (China)

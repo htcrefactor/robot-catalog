@@ -3,6 +3,7 @@
 > Four-wheeled sidewalk courier robot with swappable battery and wireless charging, delivering Uber Eats orders in US cities.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=avride-delivery-robot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/avride-delivery-robot.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Avride (United States)

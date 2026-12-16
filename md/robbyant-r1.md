@@ -3,6 +3,7 @@
 > Wheeled dual-arm service humanoid from Ant Group's Robbyant for commercial, home and office scenarios with multimodal interaction.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robbyant-r1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robbyant-r1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Robbyant (Ant Group) (China)

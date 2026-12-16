@@ -3,6 +3,7 @@
 > 13-DoF intelligent quadruped for research, education, entertainment and companion use, with SDK, ROS2 and graphical programming.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=magiclab-magicdog
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/magiclab-magicdog.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MagicLab (China)

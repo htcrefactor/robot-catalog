@@ -3,6 +3,7 @@
 > Japanese-designed open-hardware quadruped from RT Corporation, a first-step development model for light inspection and surveying.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rt-corporation-mujina
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rt-corporation-mujina.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: RT Corporation (Japan)

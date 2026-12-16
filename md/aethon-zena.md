@@ -3,6 +3,7 @@
 > Hotel delivery robot with lockable, reconfigurable compartments opened by a PIN sent to the guest's phone.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aethon-zena
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aethon-zena.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Aethon (ST Engineering) (United States)

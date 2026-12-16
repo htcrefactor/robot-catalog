@@ -1,6 +1,7 @@
 # Zeroth W1
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zeroth-w1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zeroth-w1.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Zeroth (China)

@@ -3,6 +3,7 @@
 > RobotEra's full-size bipedal humanoid with 55 DoF and dexterous XHAND1 hands, built for embodied-AI research and dynamic running.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotera-star1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotera-star1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: RobotEra (China)

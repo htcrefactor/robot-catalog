@@ -3,6 +3,7 @@
 > Compact omnidirectional home-assistance mobile manipulator from Toyota that picks up and fetches objects for elderly and disabled users.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=toyota-hsr
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/toyota-hsr.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Toyota (Japan)

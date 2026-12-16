@@ -3,6 +3,7 @@
 > ugo's full-specification autonomous service robot: a wheeled body with two 7-axis arms, a lifting column and three HD cameras for security patrol, inspection and guidance across floors.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ugo-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ugo-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: ugo (Japan)

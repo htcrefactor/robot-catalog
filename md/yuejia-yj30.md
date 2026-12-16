@@ -1,6 +1,7 @@
 # Yuejia Lingdong YJ30
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yuejia-yj30
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yuejia-yj30.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Yuejia Lingdong (China)

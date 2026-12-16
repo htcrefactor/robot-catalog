@@ -3,6 +3,7 @@
 > Compact 12-DoF quadruped for remote operation and entertainment with RL gait control; Edu version adds SDK and expansion ports.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-d1-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-d1-pro.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

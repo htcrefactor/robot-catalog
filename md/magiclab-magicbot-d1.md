@@ -3,6 +3,7 @@
 > MagicLab industrial wheeled humanoid with two 7-DoF arms and liftable torso for factory material handling and line loading.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=magiclab-magicbot-d1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/magiclab-magicbot-d1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: MagicLab (China)

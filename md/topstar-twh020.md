@@ -3,6 +3,7 @@
 > Wheeled industrial humanoid (Xiao Tuo, 小拓) from Topstar with two 7-DoF arms, a bending and lifting waist and a four-swerve-wheel chassis.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=topstar-twh020
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/topstar-twh020.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Topstar (China)

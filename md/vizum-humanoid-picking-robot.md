@@ -3,6 +3,7 @@
 > Vizum's humanoid picking robot: a humanoid upper body on a wheeled navigation chassis with line-laser stereo vision and marker-tracked hands, harvesting tomatoes in a smart greenhouse in Xiong'an.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vizum-humanoid-picking-robot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vizum-humanoid-picking-robot.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Vizum (China)

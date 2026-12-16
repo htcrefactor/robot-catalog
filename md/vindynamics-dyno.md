@@ -3,6 +3,7 @@
 > Vingroup VinDynamics' first humanoid, piloted as a multilingual tour guide and aimed at security patrol and home assistance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vindynamics-dyno
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vindynamics-dyno.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: VinDynamics (Vingroup) (Vietnam)

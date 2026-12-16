@@ -3,6 +3,7 @@
 > Unitree's next-generation full-size security humanoid (about 170 cm, 65+ kg, 31 DoF) with dual hot-swappable batteries and a head LED display.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-h2-x
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-h2-x.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Unitree Robotics (China)

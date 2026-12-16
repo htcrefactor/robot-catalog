@@ -3,6 +3,7 @@
 > Wheeled composite humanoid for commercial service, with omnidirectional steering chassis and in-house VLA model for retail and public service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hhs-juliet
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hhs-juliet.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: HHS Robotics (China)

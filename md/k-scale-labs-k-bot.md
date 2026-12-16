@@ -3,6 +3,7 @@
 > K-Scale Labs' open-source full-size humanoid reference design, built from 20 Robstride actuators on a 48 V CAN bus.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=k-scale-labs-k-bot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/k-scale-labs-k-bot.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: K-Scale Labs (United States)

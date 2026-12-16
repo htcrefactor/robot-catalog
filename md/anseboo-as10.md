@@ -3,6 +3,7 @@
 > Hotel cross-floor delivery robot with elevator control, locking door, 20 kg payload, 1.2 m/s and 6–8 h battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-as10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anseboo-as10.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Anseboo (China)

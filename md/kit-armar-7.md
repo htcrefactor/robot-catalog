@@ -3,6 +3,7 @@
 > KIT's dual-arm humanoid assistance robot with torque-controlled 8-DOF arms, camera-equipped hands and a three-omni-wheel holonomic base for household tasks.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kit-armar-7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kit-armar-7.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Karlsruhe Institute of Technology (KIT) (Germany)

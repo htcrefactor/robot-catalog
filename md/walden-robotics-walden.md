@@ -3,6 +3,7 @@
 > Wheeled dual-arm robot from Walden Robotics (a Toyota Research Institute spin-out) doing machine tending, tool setting, parts kitting and assembly in production, including at a Toyota plant in North America.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=walden-robotics-walden
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/walden-robotics-walden.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Walden Robotics (United States)

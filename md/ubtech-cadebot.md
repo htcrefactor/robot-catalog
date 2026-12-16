@@ -1,6 +1,7 @@
 # UBTECH Robotics CadeBot
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-cadebot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-cadebot.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: UBTECH Robotics (China)

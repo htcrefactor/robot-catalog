@@ -3,6 +3,7 @@
 > Mid-range bipedal humanoid prototype for industrial and service applications; demonstrated perceptive stair climbing with onboard depth sensing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vinrobotics-vr-m3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/vinrobotics-vr-m3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: VinRobotics (Vingroup) (Vietnam)

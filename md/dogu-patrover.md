@@ -1,6 +1,7 @@
 # DOGU Patrover
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dogu-patrover
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dogu-patrover.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: DOGU

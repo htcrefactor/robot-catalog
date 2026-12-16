@@ -3,6 +3,7 @@
 > Highlanders' Japan-made full-size humanoid N, heading to mass production with Mitsubishi Motors for shipments from 2027.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=highlanders-n
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/highlanders-n.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Highlanders (Japan)

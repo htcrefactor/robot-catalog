@@ -3,6 +3,7 @@
 > Autonomous multilingual social robot with LED face and touchscreen for guiding and informing visitors in hotels, museums, hospitals and retail.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=akinrobotics-ada-7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/akinrobotics-ada-7.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: AKINROBOTICS (Turkey)

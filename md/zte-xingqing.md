@@ -3,6 +3,7 @@
 > Heavy-duty bipedal industrial humanoid preloaded with manufacturing and inspection skills.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zte-xingqing
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zte-xingqing.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: ZTE (China)

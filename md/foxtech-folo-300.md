@@ -3,6 +3,7 @@
 > 4WD person-following heavy-duty chassis carrying up to 300 kg, LiFePO4 battery for about 5 h, for farms, patrols and equipment transport.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=foxtech-folo-300
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/foxtech-folo-300.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Foxtech (China)

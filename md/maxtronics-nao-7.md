@@ -3,6 +3,7 @@
 > Next-generation NAO small humanoid in development at Maxtronics, with on-device AI, new 4-finger hands, torso touch screen, ToF sensors and a bigger battery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=maxtronics-nao-7
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/maxtronics-nao-7.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Maxtronics (France)

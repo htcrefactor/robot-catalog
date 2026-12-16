@@ -3,6 +3,7 @@
 > Lightweight full-size bipedal commercial-service humanoid for reception, exhibition guidance and enquiries.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=zte-xingzai
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/zte-xingzai.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: ZTE (China)

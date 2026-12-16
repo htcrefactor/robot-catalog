@@ -3,6 +3,7 @@
 > Heavy-load delivery robot carrying up to 300 kg and shelves up to 1200×1200 mm, using 3D vision, dual LiDAR and VSLAM.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-s300
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-s300.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

@@ -3,6 +3,7 @@
 > DARwIn-OP, the open-platform miniature humanoid ROBOTIS built with the University of Pennsylvania, became the standard small-size robot for RoboCup research and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-darwin-op
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-darwin-op.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: ROBOTIS (South Korea)

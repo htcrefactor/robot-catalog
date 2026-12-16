@@ -3,6 +3,7 @@
 > Compact wheel-legged quadruped with 7-inch wheels, side-follow mode and SDK/APIs for security, inspection and outdoor carrying; 0–3.7 m/s normal, ~6 m/s max.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-as2-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/unitree-as2-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Unitree Robotics (China)

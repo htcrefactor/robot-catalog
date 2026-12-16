@@ -3,6 +3,7 @@
 > Compact heavy-duty AMR that moves payloads up to 1,200 kg through narrow factory aisles with adaptive safety fieldsets and 30-minute opportunity charging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=otto-otto-1200
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/otto-otto-1200.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: OTTO by Rockwell Automation (Canada)

@@ -3,6 +3,7 @@
 > Open-source 23-DoF humanoid platform on DYNAMIXEL-Q actuators for physical-AI research, imitation and reinforcement learning on real hardware.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-ai-sapiens-k1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-ai-sapiens-k1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: ROBOTIS (South Korea)

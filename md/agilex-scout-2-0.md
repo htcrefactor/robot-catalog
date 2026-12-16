@@ -3,6 +3,7 @@
 > Heavy-duty four-wheel-differential off-road UGV chassis for outdoor patrol, inspection, agriculture and field research builds.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agilex-scout-2-0
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agilex-scout-2-0.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: AgileX Robotics (China)

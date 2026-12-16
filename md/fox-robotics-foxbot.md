@@ -3,6 +3,7 @@
 > Autonomous Class 1 electric forklift that loads and unloads palletized trailers at warehouse docks using deep-learning vision and LiDAR.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fox-robotics-foxbot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fox-robotics-foxbot.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Fox Robotics (United States)

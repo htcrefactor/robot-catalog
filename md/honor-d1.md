@@ -3,6 +3,7 @@
 > HONOR's D1 racing humanoid, which won the 2026 Beijing Yizhuang half-marathon for humanoids and set speed records.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honor-d1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honor-d1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: HONOR (China)

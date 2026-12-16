@@ -3,6 +3,7 @@
 > Kanop (CRP Robotics)'s second-generation wheeled humanoid for factories, pairing a SLAM wheeled base with a humanoid upper body, 33 in-house joints and 12-DOF hands.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kanop-rhm-t1w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kanop-rhm-t1w.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: CRP (Chengdu CRP Robot Technology) (China)

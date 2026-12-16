@@ -3,6 +3,7 @@
 > The JiangHuai (JAC) Advanced Technology Center's Qijiang humanoid, a 1.8 m, 38-DoF biped aimed at home service and industrial work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jianghuai-qijiang-humanoid
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jianghuai-qijiang-humanoid.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: JiangHuai Advanced Technology Center (China)

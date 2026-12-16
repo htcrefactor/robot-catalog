@@ -3,6 +3,7 @@
 > Indoor/outdoor last-mile delivery robot with L4 autonomous driving, 100 kg payload, elevator and gate integration, about 40 km range.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-speedybot-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-speedybot-pro.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

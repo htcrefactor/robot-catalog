@@ -3,6 +3,7 @@
 > Korean outdoor quadruped platform for patrol, inspection, observation and research with sensor expansion.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=rainbow-robotics-rbq-10
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/rainbow-robotics-rbq-10.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Rainbow Robotics (South Korea)

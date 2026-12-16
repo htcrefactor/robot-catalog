@@ -1,6 +1,7 @@
 # CSJBot (Alpha Robotics) CatCop
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-catcop
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-catcop.json
 - Category: Humanoid
 - Manufacturer: CSJBot (Alpha Robotics) (China)
 - Verification: not recorded

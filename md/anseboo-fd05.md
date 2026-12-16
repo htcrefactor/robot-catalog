@@ -1,6 +1,7 @@
 # Anseboo FD05
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-fd05
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anseboo-fd05.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Anseboo (China)

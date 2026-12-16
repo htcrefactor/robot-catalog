@@ -3,6 +3,7 @@
 > Bipedal humanoid research platform from Foxtech.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=foxtech-xtron-t170a
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/foxtech-xtron-t170a.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Foxtech (China)

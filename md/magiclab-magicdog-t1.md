@@ -3,6 +3,7 @@
 > Lightweight modular MagicLab quadruped for light-industrial and campus inspection, able to carry arms and sensors.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=magiclab-magicdog-t1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/magiclab-magicdog-t1.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: MagicLab (China)

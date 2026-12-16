@@ -3,6 +3,7 @@
 > Wheeled dual-arm humanoid with 32 DoF (two 7-DoF arms), 8 kg rated payload, ≥6 h runtime, for CNC tending, handling and guiding.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=guohua-zhishu-no-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/guohua-zhishu-no-2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Guohua Intelligent (China)

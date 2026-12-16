@@ -3,6 +3,7 @@
 > Wheeled general-purpose humanoid from Beyond Imagination, teleoperated via VR and driven by its learning Beomni AI brain.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=beyond-imagination-beomni-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/beyond-imagination-beomni-1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Beyond Imagination (United States)

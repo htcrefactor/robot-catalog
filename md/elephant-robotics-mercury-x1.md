@@ -3,6 +3,7 @@
 > Wheeled humanoid with 19 DoF dual 7-axis arms, Jetson Orin Nano Super, 1.2 m/s base and up to 8 h battery, for research and service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=elephant-robotics-mercury-x1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/elephant-robotics-mercury-x1.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Elephant Robotics (China)

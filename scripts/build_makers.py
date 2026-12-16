@@ -175,10 +175,13 @@ def short_url(u):
 
 
 def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml"):
+    """The page head. `jsonld` is one block or a list of them (a maker page carries an Organization
+    and an ItemList, issue #183); each becomes its own <script type="application/ld+json">."""
     alt = "".join('<link rel="alternate" hreflang="%s" href="%s">' % (code, esc(url))
                   for code, url in alternates)
-    ld = ('<script type="application/ld+json">%s</script>'
-          % json.dumps(jsonld, ensure_ascii=False, separators=(",", ":"))) if jsonld else ""
+    nodes = jsonld if isinstance(jsonld, list) else ([jsonld] if jsonld else [])
+    ld = "".join('<script type="application/ld+json">%s</script>'
+                 % json.dumps(node, ensure_ascii=False, separators=(",", ":")) for node in nodes)
     return (
         '<!doctype html><html lang="%s"><head>'
         '<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script>'
@@ -257,7 +260,8 @@ def render_page(e, entries, meta, strings, value_ko, lang):
     desc = meta_description(e, lang, T_, value_ko, cats)
 
     jsonld = {"@context": "https://schema.org", "@type": "Organization",
-              "@id": url + "#organization", "name": e["name"], "mainEntityOfPage": url}
+              "@id": url + "#organization", "name": e["name"], "mainEntityOfPage": url,
+              "inLanguage": lang}
     if sub:
         jsonld["alternateName"] = sub
     if len(cols) == 1:
@@ -265,7 +269,23 @@ def render_page(e, entries, meta, strings, value_ko, lang):
     if sub == e["name"]:
         jsonld.pop("alternateName", None)
 
-    out = [head_html(lang, name + " — Robot Catalog", desc, url, alternates, jsonld),
+    # The maker's models as one ItemList (issue #183): the same models the table below lists, in the
+    # same alphabetical order, each linking to its robot page. A position here is list order, never a
+    # ranking: no model is scored, and the page says the order is alphabetical.
+    models = {"@context": "https://schema.org", "@type": "ItemList", "@id": url + "#models",
+              "name": "%s — %s" % (name, T_("mk_n", {"n": e["count"]})), "url": url,
+              "inLanguage": lang,
+              "numberOfItems": e["count"],
+              "itemListOrder": "https://schema.org/ItemListOrderAscending",
+              "itemListElement": [
+                  {"@type": "ListItem", "position": i + 1,
+                   "url": BASE + "robot.html?id=" + quote(r.get("id") or ""),
+                   "name": "%s — %s" % ((r.get("name_ko") or r.get("name") or r.get("id"))
+                                        if lang == "ko" else (r.get("name") or r.get("id")),
+                                        maker_name(e, lang))}
+                  for i, r in enumerate(rows)]}
+
+    out = [head_html(lang, name + " — Robot Catalog", desc, url, alternates, [jsonld, models]),
            body_open(lang, e["slug"])]
     out.append("<main>\n")
     out.append('<p class="small"><a href="maker/index%s.html">%s</a></p>\n'

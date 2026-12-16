@@ -3,6 +3,7 @@
 > Restaurant and hospitality serving robot with four height-adjustable shelves, weight-sensing trays and six-wheel independent suspension.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lg-cloi-servebot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/lg-cloi-servebot.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: LG Electronics (South Korea)

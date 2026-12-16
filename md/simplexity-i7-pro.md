@@ -3,6 +3,7 @@
 > Simplexity Robotics' i7 Pro wheeled humanoid for retail and logistics sorting: 18 active DOF excluding hands, a 650 mm lifting column, two 1,650 Wh batteries and the SimpleWAM world-action model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=simplexity-i7-pro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/simplexity-i7-pro.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Simplexity Robotics (China)

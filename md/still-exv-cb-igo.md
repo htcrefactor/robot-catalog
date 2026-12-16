@@ -3,6 +3,7 @@
 > Automated counterbalance high-lift pallet stacker with cantilever forks for picking up pallets and special load carriers at any transfer point, up to 3.8 m.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=still-exv-cb-igo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/still-exv-cb-igo.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: STILL (Germany)

@@ -3,6 +3,7 @@
 > Compact humanoid from AiMOGA Robotics (Chery); waitlist, anyone can order.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aimoga-mobo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aimoga-mobo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AiMOGA Robotics (Chery) (China)

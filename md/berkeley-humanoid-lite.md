@@ -3,6 +3,7 @@
 > Compact humanoid from UC Berkeley; research only, anyone can order.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=berkeley-humanoid-lite
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/berkeley-humanoid-lite.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UC Berkeley (United States)

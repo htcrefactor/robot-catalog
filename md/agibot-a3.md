@@ -3,6 +3,7 @@
 > Full-size humanoid from AgiBot; b2b only, sold to businesses.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-a3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-a3.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

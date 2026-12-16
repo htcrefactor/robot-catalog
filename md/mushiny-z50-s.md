@@ -3,6 +3,7 @@
 > Chain-lift tote shuttle AMR reaching up to 6 m for high-density bin storage.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mushiny-z50-s
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mushiny-z50-s.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mushiny (China)

@@ -3,6 +3,7 @@
 > Sber's Green humanoid from the Sber Robotics Center: a 180 cm, 41-DOF bipedal robot driven by GigaChat, demonstrated at AI Journey 2025 for kitting, sorting and lab-sample handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sber-green
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sber-green.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Sber (Russia)

@@ -3,6 +3,7 @@
 > Compact autonomous forklift for material cart handling with elevator integration for cross-floor delivery.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-titan-mini-autonomous-forklift
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/reeman-titan-mini-autonomous-forklift.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Reeman (China)

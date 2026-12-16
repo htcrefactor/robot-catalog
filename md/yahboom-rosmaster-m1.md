@@ -1,6 +1,7 @@
 # Yahboom ROSMASTER M1
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yahboom-rosmaster-m1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yahboom-rosmaster-m1.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Yahboom (China)

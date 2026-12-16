@@ -3,6 +3,7 @@
 > Richtech's wheeled industrial humanoid that pairs the Titan AMR base with ADAM's two arms, sold as the mobile DEX-M or the fixed DEX-F for machine tending, sorting and inspection.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=richtech-dex
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/richtech-dex.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Richtech Robotics (United States)

@@ -3,6 +3,7 @@
 > Pickle Robot's mobile truck- and container-unloading robot that picks floor-loaded boxes onto conveyors, run by the Dill Autonomy Engine.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pickle-robot-dill
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pickle-robot-dill.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Pickle Robot (United States)

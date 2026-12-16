@@ -3,6 +3,7 @@
 > Compact restaurant serving robot that navigates 45 cm aisles and carries up to 30 kg across 1-3 trays, with an 18.5-inch ad display.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bear-robotics-servi-q
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/bear-robotics-servi-q.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Bear Robotics (United States)

@@ -3,6 +3,7 @@
 > Addverb's fleet-based robotic parcel/SKU sorter that drops items into destination chutes at up to 30,000 sorts/hour.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=addverb-zippy
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/addverb-zippy.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Addverb Technologies (India)

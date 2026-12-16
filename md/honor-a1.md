@@ -3,6 +3,7 @@
 > HONOR's compact companion humanoid ('Yuanqi Zai') with voice dialogue, scene understanding and autonomous navigation, winner of the Best Gait Award at the 2026 Beijing E-Town half-marathon.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honor-a1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honor-a1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: HONOR (China)

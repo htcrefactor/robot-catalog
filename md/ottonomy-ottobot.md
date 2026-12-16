@@ -3,6 +3,7 @@
 > Ottonomy's four-wheel swerve-drive autonomous delivery robot with modular lockable compartments for airports, hospitals and campuses, indoors and out.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ottonomy-ottobot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ottonomy-ottobot.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Ottonomy (United States)

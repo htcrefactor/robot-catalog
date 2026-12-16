@@ -1,6 +1,7 @@
 # temi temi V3
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=temi-v3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/temi-v3.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: temi (United States)

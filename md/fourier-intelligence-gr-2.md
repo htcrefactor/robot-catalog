@@ -3,6 +3,7 @@
 > Fourier's second-generation GRx humanoid: a 1.75 m, 53-DoF biped with 12-DoF dexterous hands and an open SDK for embodied-AI research and service work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=fourier-intelligence-gr-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/fourier-intelligence-gr-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Fourier (China)

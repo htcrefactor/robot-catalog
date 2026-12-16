@@ -3,6 +3,7 @@
 > Autonomous pallet jack that detects, lifts and delivers EU pallets up to 1,200 kg using AI-based perception.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mir-mir1200-pallet-jack
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mir-mir1200-pallet-jack.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Mobile Industrial Robots (MiR) (Denmark)

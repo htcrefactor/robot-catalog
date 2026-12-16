@@ -1,6 +1,7 @@
 # KEENON Robotics Keenon T5
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-t5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-t5.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

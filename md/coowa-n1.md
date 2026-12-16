@@ -3,6 +3,7 @@
 > COOWA's full-size industrial humanoid on the Nexus platform: a 1.75 m two-arm worker rated for 30 kg per arm and 50 kg with both, driven by the company's COOWAM world model.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=coowa-n1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/coowa-n1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: COOWA (China)

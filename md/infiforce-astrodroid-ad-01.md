@@ -3,6 +3,7 @@
 > INFIFORCE's full-size wheeled AstroDroid AD-01, driven by the company's Hyper-VLA model for warehouse order picking and packing.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=infiforce-astrodroid-ad-01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/infiforce-astrodroid-ad-01.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: INFIFORCE (China)

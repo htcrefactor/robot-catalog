@@ -3,6 +3,7 @@
 > Bipedal humanoid built as an AI model carrier, with Westlake's GAE motion model for real-time human motion imitation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=westlake-robotics-titan-o1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/westlake-robotics-titan-o1.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Westlake Robotics (China)

@@ -3,6 +3,7 @@
 > Dexterity's wheeled two-armed industrial robot for truck loading, unloading and palletizing in logistics facilities.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dexterity-mech
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/dexterity-mech.json
 - Category: Mobile platform
 - Locomotion: Wheeled
 - Manufacturer: Dexterity (United States)

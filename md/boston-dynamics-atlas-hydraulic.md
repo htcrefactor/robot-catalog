@@ -3,6 +3,7 @@
 > The original hydraulic Atlas that Boston Dynamics built for DARPA's Robotics Challenge in 2013, retired in April 2024 when the electric Atlas replaced it.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-atlas-hydraulic
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-atlas-hydraulic.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

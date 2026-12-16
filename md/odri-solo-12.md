@@ -3,6 +3,7 @@
 > Lightweight open-source torque-controlled research quadruped from the Open Dynamic Robot Initiative, formerly sold as a kit by PAL Robotics.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=odri-solo-12
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/odri-solo-12.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Open Dynamic Robot Initiative (ODRI) / PAL Robotics (Spain)

@@ -3,6 +3,7 @@
 > Narrow (405 mm wide) indoor AMR that picks up floor dollies carrying small load carriers with an integrated 260 kg lifting platform; laser natural-landmark navigation, VDA 5050 fleet support.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neura-mobile-robots-trolley-move
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neura-mobile-robots-trolley-move.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: NEURA Mobile Robots (Germany)

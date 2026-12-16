@@ -3,6 +3,7 @@
 > Top C-series AlphaDog developer quadruped adding depth vision, visual mapping and autonomous navigation; Linux/ROS.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=weilan-alphadog-c501
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/weilan-alphadog-c501.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: WEILAN (China)

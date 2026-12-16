@@ -3,6 +3,7 @@
 > Bipedal humanoid for warehouse tote handling, commercially deployed under robots-as-a-service with logistics customers such as GXO.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agility-robotics-digit-v4
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agility-robotics-digit-v4.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Agility Robotics (United States)

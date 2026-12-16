@@ -3,6 +3,7 @@
 > Wheeled quadruped combining legs with pneumatic wheels for research, demos, patrol and surveying; 10 kg payload, 3 m/s.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=magiclab-magicdog-w
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/magiclab-magicdog-w.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: MagicLab (China)

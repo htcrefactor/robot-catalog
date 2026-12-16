@@ -3,6 +3,7 @@
 > Multi-tray food delivery robot for restaurants, hotels and reception areas, carrying about 30 kg with autonomous navigation and charging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-panda
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/csjbot-panda.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: CSJBot (Alpha Robotics) (China)

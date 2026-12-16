@@ -3,6 +3,7 @@
 > Aldebaran's 1.47 m biped humanoid research platform, developed to study assistance for elderly and dependent people.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aldebaran-romeo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aldebaran-romeo.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Aldebaran (SoftBank Robotics) (France)

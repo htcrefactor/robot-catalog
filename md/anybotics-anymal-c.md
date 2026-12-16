@@ -3,6 +3,7 @@
 > ANYbotics' IP67 autonomous inspection quadruped with LiDAR and depth cameras, 10 kg payload and self-docking charging.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anybotics-anymal-c
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anybotics-anymal-c.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: ANYbotics (Switzerland)

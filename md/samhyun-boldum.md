@@ -3,6 +3,7 @@
 > Heavy-duty indoor/outdoor autonomous mobile robot carrying up to 3 t between and inside factories; 5.7 km/h standard, 20 km/h high-power option.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=samhyun-boldum
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/samhyun-boldum.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Samhyun (South Korea)

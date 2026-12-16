@@ -3,6 +3,7 @@
 > Empathetic humanoid companion robot for aged care residents, offering multilingual conversation, group activities and 1:1 companionship.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=andromeda-robotics-abi
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/andromeda-robotics-abi.json
 - Category: Humanoid
 - Manufacturer: Andromeda Robotics (Australia)
 - Verification: official — checked against a maker source

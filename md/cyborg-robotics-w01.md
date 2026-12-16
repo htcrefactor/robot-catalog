@@ -3,6 +3,7 @@
 > Cyborg's wheeled industrial humanoid on a rotating chassis with 53 DoF, 15 kg dual-arm load and a 5 h battery for plant inspection and material handling.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=cyborg-robotics-w01
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/cyborg-robotics-w01.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Cyborg Robotics (China)

@@ -3,6 +3,7 @@
 > LimX's interactive humanoid Luna: 1.6 m, 27 DoF, 3 kg per arm, about 4 h on two swappable packs and an AI task editor for building motion routines.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=limx-luna
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/limx-luna.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: LimX Dynamics (China)

@@ -3,6 +3,7 @@
 > Rack-climbing goods-to-person warehouse robot that drives at up to 4 m/s and climbs racks up to 14 m to deliver 30 kg bins to picking workstations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=exotec-skypod
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/exotec-skypod.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Exotec (France)

@@ -3,6 +3,7 @@
 > RD3 Ultra is Tianjin-based Shiyun Technology's industrial full-size humanoid for hazardous work, built for 24/7 duty with 8-hour standard runtime and 10-second battery swap.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=shiyun-rd3-ultra
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/shiyun-rd3-ultra.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Shiyun (China)

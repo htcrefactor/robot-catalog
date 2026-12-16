@@ -3,6 +3,7 @@
 > Yunmu's heavy industrial wheeled humanoid (YMBot D2): force-controlled dual arms on a 150 kg two-wheel differential base with a silent lift and 20 kg hoisting capacity.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=yunmu-ymbot-d2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/yunmu-ymbot-d2.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Yunmu Intelligent Manufacturing (China)

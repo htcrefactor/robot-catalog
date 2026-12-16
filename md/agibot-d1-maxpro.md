@@ -3,6 +3,7 @@
 > Ultra-heavy-payload IP67 quadruped carrying up to 50 kg with a 2081 Wh swappable battery and 5.5 h unloaded runtime.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agibot-d1-maxpro
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agibot-d1-maxpro.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: AgiBot (China)

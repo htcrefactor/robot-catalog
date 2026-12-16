@@ -3,6 +3,7 @@
 > Corenetic's larger wheeled humanoid variant with a magnesium-aluminium frame, 6.5 kg per arm and quick-swap end effectors for lab and industrial work.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=corenetic-monte02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/corenetic-monte02.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Corenetic (China)

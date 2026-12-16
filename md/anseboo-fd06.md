@@ -3,6 +3,7 @@
 > Factory/warehouse transport AGV with 50 mm lift, 150 kg payload, 1.5 m/s and about 10 h runtime on SLAM navigation.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-fd06
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/anseboo-fd06.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Anseboo (China)

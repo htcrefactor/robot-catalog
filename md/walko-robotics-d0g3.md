@@ -1,6 +1,7 @@
 # Walko Robotics D0G3
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=walko-robotics-d0g3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/walko-robotics-d0g3.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Walko Robotics (France)

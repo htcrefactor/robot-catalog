@@ -3,6 +3,7 @@
 > Early Turkish walking humanoid prototype that speaks Turkish, with moving fingers, facial expressions and push-recovery balance.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=akinrobotics-akinci-2
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/akinrobotics-akinci-2.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AKINROBOTICS (Turkey)

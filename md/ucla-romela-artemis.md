@@ -3,6 +3,7 @@
 > UCLA RoMeLa's open-source full-size bipedal research humanoid with proprioceptive actuators, built for fast walking, running and RoboCup soccer.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ucla-romela-artemis
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ucla-romela-artemis.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UCLA RoMeLa (United States)

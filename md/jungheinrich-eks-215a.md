@@ -3,6 +3,7 @@
 > Jungheinrich automated high-lift stacker AGV with lithium-ion power, lifting 1,500 kg up to 6 m in mixed warehouse operations.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=jungheinrich-eks-215a
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/jungheinrich-eks-215a.json
 - Category: AGV
 - Locomotion: Wheeled
 - Manufacturer: Jungheinrich (Germany)

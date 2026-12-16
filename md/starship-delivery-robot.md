@@ -3,6 +3,7 @@
 > Six-wheeled insulated sidewalk robot delivering groceries and food within about 2 miles, the most deployed fleet worldwide.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=starship-delivery-robot
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/starship-delivery-robot.json
 - Category: Outdoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Starship Technologies (United States)

@@ -3,6 +3,7 @@
 > Fifth-generation Leju humanoid for industrial and research work: 1.73 m, 63.5 kg, 41 DoF, 20 kg whole-body payload and up to 5 km/h running.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=leju-kuavo-5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/leju-kuavo-5.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Leju Robotics (China)

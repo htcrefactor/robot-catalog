@@ -3,6 +3,7 @@
 > 133 cm, 45 kg commercial service humanoid with 31 DoF and Orin NX for showroom tours, retail reception and education.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hisense-harley
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hisense-harley.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Hisense (China)

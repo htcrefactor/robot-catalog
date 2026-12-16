@@ -3,6 +3,7 @@
 > Uncrewed transforming Ultimate Mobility Vehicle concept (TIGER X-1) with four leg-and-wheel units that drives on retracted legs and walks over terrain that stops a wheeled vehicle, built around an internal cargo bay.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hyundai-tiger-x-1
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/hyundai-tiger-x-1.json
 - Category: Wheel-legged
 - Locomotion: Wheel-legged
 - Manufacturer: Hyundai Motor Group (South Korea)

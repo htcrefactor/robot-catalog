@@ -3,6 +3,7 @@
 > Wheeled dual-arm humanoid offered as robot-as-a-service for kitchen assist, packing, picking, linen folding and hosting roles.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robot-com-r-noid
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robot-com-r-noid.json
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Robot.com (United States)

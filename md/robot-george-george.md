@@ -3,6 +3,7 @@
 > Czech industrial humanoid from Robot George a.s. in Zlin, sold as one upper body that can mount on a pedestal, a scissor lift or legs, running the GeorgeOS platform.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robot-george-george
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robot-george-george.json
 - Category: Humanoid
 - Manufacturer: Robot George (Czech Republic)
 - Verification: official — checked against a maker source

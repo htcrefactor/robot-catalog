@@ -3,6 +3,7 @@
 > Hotel and building delivery robot with up to four lockable compartments that rides elevators via IoT for multi-floor service.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=keenon-butlerbot-w3
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/keenon-butlerbot-w3.json
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: KEENON Robotics (China)

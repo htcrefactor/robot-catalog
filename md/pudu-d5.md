@@ -3,6 +3,7 @@
 > Industry-grade IP67 autonomous quadruped for delivery, inspection and security with 275 TOPS compute and 360° LiDAR perception.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-d5
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-d5.json
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Pudu Robotics (China)

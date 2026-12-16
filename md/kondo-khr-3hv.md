@@ -3,6 +3,7 @@
 > Kondo's 22-axis biped kit (Ver.3.1) that buyers assemble themselves and program in HeartToHeart4; 40 cm tall and about 1.8 kg.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kondo-khr-3hv
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kondo-khr-3hv.json
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kondo Kagaku (Japan)

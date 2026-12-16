@@ -3,6 +3,7 @@
 > Haier's HIVA (海娃) home-service humanoid, co-developed with Robot Era, that operates Haier appliances for laundry, cooking and cleaning.
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=haier-hiva-haiwa
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/haier-hiva-haiwa.json
 - Category: Humanoid
 - Manufacturer: Haier
 - Verification: official — checked against a maker source

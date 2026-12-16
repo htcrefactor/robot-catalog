@@ -1,6 +1,7 @@
 # Enabled Robotics ER-MAX 600
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=enabled-robotics-er-max-600
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/enabled-robotics-er-max-600.json
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Enabled Robotics (Denmark)
