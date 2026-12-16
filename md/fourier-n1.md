@@ -20,6 +20,11 @@
 | Max slope | 15 ° |
 | Max step height | 200 mm |
 | Status | Commercial |
+| API | yes |
+| SDK | yes |
+| SDK languages | Python |
+| Simulation models | URDF, USD |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core high-performance CPU |
 | Sensors | Head expansion port for a stereo camera |
@@ -100,7 +105,10 @@ Media (2026-11-17): product render images/n1/robot.png and the hero film videos/
 - Official page: [support-old.fftai.com](https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/)
 - [humanoidstore.co](https://humanoidstore.co/robots/fourier-n1)
 - [fftai.com](https://www.fftai.com/ecosystem/n1)
+- [github.com](https://github.com/FFTAI/fourier-grx-client)
+- [github.com](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/urdf/N1_rotor.urdf)
+- [github.com](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

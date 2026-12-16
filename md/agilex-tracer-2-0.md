@@ -30,6 +30,9 @@
 | SDK | yes |
 | SDK name | AgileX UGV SDK (C++) + CAN protocol |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| API access | open |
 | On-board compute | no |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -177,4 +180,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

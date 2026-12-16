@@ -26,6 +26,10 @@
 | SDK | yes |
 | SDK name | Python SDK + ROS 2 |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | Python |
+| Simulation models | URDF, MuJoCo |
+| API access | open |
 | On-board compute | yes |
 | Compute | Intel NUC 12 |
 | Sensors | Head RGB-D camera, Gripper RGB-D camera, Navigation 2D laser, Microphone array, IMU |
@@ -187,4 +191,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

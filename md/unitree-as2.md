@@ -30,6 +30,9 @@
 | Status | Commercial |
 | API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core high-performance CPU |
 | Sensors | Ultra-wide-angle LiDAR (Unitree L2 or 64–128-line), HD camera, Microphone, GPS (Pro/X/EDU) |
@@ -64,4 +67,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

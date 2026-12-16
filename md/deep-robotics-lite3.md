@@ -27,6 +27,9 @@
 | SDK | yes |
 | SDK name | Lite3 Motion SDK |
 | ROS | yes |
+| SDK languages | C++ |
+| Simulation models | URDF, MJCF, USD, Isaac Sim |
+| API access | open |
 | On-board compute | yes |
 | Compute | RK3588 motion host; NVIDIA Jetson Xavier NX perception host on Pro/LiDAR versions |
 | Sensors | Wide-angle camera, Depth camera (Intel RealSense D435i, Pro/LiDAR), LiDAR (LiDAR version) |
@@ -237,4 +240,4 @@ Maker page: Basic 610 x 370 x 406 mm, 12 kg, 5 kg payload, 1.5-2 h operation (1.
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

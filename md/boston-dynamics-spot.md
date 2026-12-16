@@ -29,6 +29,8 @@
 | API | yes |
 | SDK | yes |
 | SDK name | Spot SDK (Python client + gRPC/protobuf API) |
+| SDK languages | C++, Python |
+| API access | open |
 | Sensors | 360° terrain-sensing cameras (4 m range) |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -477,4 +479,4 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

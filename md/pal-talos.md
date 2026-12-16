@@ -23,6 +23,9 @@
 | Battery | 1,080 Wh |
 | Status | Commercial |
 | Price | PAL publishes no price; the earlier 1,000,000 EUR figure came from a reseller listing |
+| ROS | yes |
+| ROS 2 | yes |
+| Simulation models | URDF, Gazebo |
 | Sensors | Full torque-sensor feedback in all joints (except head, wrists and grippers), 4x 6-axis F/T sensors at wrists and ankles, AHRS/IMU at 1 kHz |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -106,7 +109,10 @@ PAL's TALOS page and datasheet (checked 2026-11-17): 175 cm, 95 kg, 32 DoF (6 pe
 - [pal-robotics.com](https://pal-robotics.com/wp-content/uploads/2025/09/TALOS-DataSheet-1.pdf)
 - [pal-robotics.com](https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf)
 - [pal-robotics.com](https://pal-robotics.com/contact/)
+- [github.com](https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_v2.urdf.xacro)
+- [github.com](https://github.com/pal-robotics/talos_simulation)
+- [github.com](https://github.com/pal-robotics/talos_robot)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

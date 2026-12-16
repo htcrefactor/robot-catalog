@@ -33,6 +33,7 @@
 | Price | Contact sales |
 | API | yes |
 | SDK | yes |
+| Simulation models | URDF |
 | Compute | 8-core high-performance CPU; optional high-compute expansion dock (e.g. Orin NX, 150 TOPS module) |
 | Sensors | 64–128-line LiDAR, HD camera, GPS, Microphone |
 
@@ -191,4 +192,4 @@ Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with ba
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

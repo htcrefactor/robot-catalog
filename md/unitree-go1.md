@@ -18,7 +18,11 @@
 | Max speed | 3.7 m/s (13.3 km/h) |
 | Degrees of freedom | 12 |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF |
+| API access | open |
 | On-board compute | yes |
 | Compute | 16-core CPU + GPU (384 cores, 1.5 TFLOPS); Edu: Jetson Nano/NX |
 | Sensors | Fisheye stereo depth cameras (up to 5 pairs), Ultrasonic sensors, Foot-end force sensors (Edu), 2D/3D LiDAR (Edu option) |
@@ -52,4 +56,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

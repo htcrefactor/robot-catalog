@@ -30,6 +30,10 @@
 | IP rating | IP66 |
 | Status | Commercial |
 | Price | Price on request |
+| API | yes |
+| SDK languages | C++ |
+| Simulation models | URDF, MJCF, USD |
+| API access | open |
 | Compute | Dual octa-core 64-bit industrial processors (16GB+128GB) ×2 (M20 Pro: ×3) |
 | Sensors | 96-line LiDAR ×2, Wide-angle camera ×2 |
 
@@ -207,7 +211,8 @@ DEEP Robotics Lynx M20 product page (checked 2026-11-17): standing 820 x 430 x 5
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd)
+- [github.com](https://github.com/DeepRoboticsLab/sdk_deploy)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

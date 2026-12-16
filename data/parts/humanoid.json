@@ -50,7 +50,10 @@
       "https://github.com/unitreerobotics/unitree_ros2",
       "https://github.com/unitreerobotics/unitree_mujoco",
       "https://shop.unitree.com/products/unitree-g1",
-      "https://www.younginmobility.com/"
+      "https://www.younginmobility.com/",
+      "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml",
+      "https://github.com/unitreerobotics/unitree_model/blob/main/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd",
+      "https://github.com/unitreerobotics/unitree_rl_lab"
     ],
     "summary": "Unitree's small full-body humanoid for research and development, with 23 joints on the base model, expandable to 43 on the EDU version with dexterous hands.",
     "note": "Maker page unitree.com/g1 re-checked 2026-11-17: standing 1,320 x 450 x 200 mm (H x W x T), folded 690 x 450 x 300 mm, 35 kg with battery, 23 DoF base (23-43 EDU), arm load about 2 kg (3 kg EDU), about 2 h, US$13.5K base (tax and shipping excluded). The stored height is the maker's standing figure; an earlier G1 manual and the May-2024 launch coverage give 1,270 mm (127 cm), which the current maker page does not state. | Maker figures: 1320 x 450 x 200 mm standing (690 x 450 x 300 folded), ~35 kg, 23 DoF (G1) or 23-43 (G1 EDU), 6 per leg, 1 waist (+2 optional), 5 per arm, optional 7-DoF three-finger hand, 90 Nm knee (120 Nm on EDU), about 2 kg arm load (3 kg on EDU), 9000 mAh quick-release pack, about 2 h, depth camera plus 3D LiDAR, 4-microphone array, 5 W speaker, Wi-Fi 6 and Bluetooth 5.2, 8-core CPU; trotting speed above 2 m/s. Price US$13,500 for G1.",
@@ -69,6 +72,18 @@
       "urdf": {
         "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf",
         "license": "BSD-3-Clause"
+      },
+      "mjcf": {
+        "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml",
+        "license": "BSD-3-Clause"
+      },
+      "usd": {
+        "url": "https://github.com/unitreerobotics/unitree_model/blob/main/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd",
+        "license": "BSD-3-Clause"
+      },
+      "isaac": {
+        "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+        "license": "Apache-2.0"
       }
     },
     "open_source_repos": [
@@ -103,7 +118,9 @@
     "compute_memory_gb": 16,
     "compute_source": "https://www.unitree.com/g1",
     "compute_tops": null,
-    "compute_soc": "NVIDIA Jetson Orin NX"
+    "compute_soc": "NVIDIA Jetson Orin NX",
+    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+    "api_access": "open"
   },
   {
     "id": "unitree-h1",
@@ -153,7 +170,10 @@
       "https://github.com/unitreerobotics/unitree_ros",
       "https://github.com/unitreerobotics/unitree_mujoco",
       "https://shop.unitree.com/products/unitree-h1",
-      "https://www.younginmobility.com/"
+      "https://www.younginmobility.com/",
+      "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h1/h1.xml",
+      "https://github.com/unitreerobotics/unitree_model/blob/main/H1/h1/usd/h1.usd",
+      "https://github.com/unitreerobotics/unitree_rl_lab"
     ],
     "summary": "Unitree's first full-size humanoid, the H1, able to walk and run at up to 3.3 m/s on a 360-degree LiDAR and depth-camera perception stack.",
     "verification": "official",
@@ -175,8 +195,16 @@
         "license": "BSD-3-Clause"
       },
       "mjcf": {
-        "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_description/mjcf/h1.xml",
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h1/h1.xml",
         "license": "BSD-3-Clause"
+      },
+      "usd": {
+        "url": "https://github.com/unitreerobotics/unitree_model/blob/main/H1/h1/usd/h1.usd",
+        "license": "BSD-3-Clause"
+      },
+      "isaac": {
+        "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+        "license": "Apache-2.0"
       }
     },
     "open_source_repos": [
@@ -217,7 +245,14 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.unitree.com/h1",
     "compute_tops": null,
-    "compute_soc": "Intel Core i5"
+    "compute_soc": "Intel Core i5",
+    "ros_distros": [
+      "foxy",
+      "humble"
+    ],
+    "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+    "api_access": "open"
   },
   {
     "id": "unitree-h2",
@@ -268,7 +303,9 @@
       "https://github.com/unitreerobotics/unitree_ros2",
       "https://github.com/unitreerobotics/unitree_mujoco",
       "https://shop.unitree.com/products/unitree-h2",
-      "https://www.younginmobility.com/"
+      "https://www.younginmobility.com/",
+      "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml",
+      "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd"
     ],
     "summary": "Unitree's 1.82 m humanoid with a bionic head and 31 DoF, built for heavier industrial and research work with 360 Nm leg joints.",
     "verification": "official",
@@ -286,6 +323,14 @@
     "sim_models": {
       "urdf": {
         "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h2_description/H2.urdf",
+        "license": "BSD-3-Clause"
+      },
+      "mjcf": {
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml",
+        "license": "BSD-3-Clause"
+      },
+      "usd": {
+        "url": "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd",
         "license": "BSD-3-Clause"
       }
     },
@@ -321,7 +366,9 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.unitree.com/H2",
     "compute_tops": null,
-    "compute_soc": "Intel Core i5"
+    "compute_soc": "Intel Core i5",
+    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+    "api_access": "open"
   },
   {
     "id": "agility-digit-5",
@@ -633,7 +680,7 @@
     "runtime_h": 3,
     "battery_wh": 936,
     "ip_rating": null,
-    "api_support": null,
+    "api_support": true,
     "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": true,
@@ -652,7 +699,10 @@
     "sources": [
       "https://support.fftai.com/en/gr3/getting-started/general-information",
       "https://humanoidstore.co/robots/fourier-gr3",
-      "https://www.fftai.com/grx/gr3"
+      "https://www.fftai.com/grx/gr3",
+      "https://github.com/FFTAI/fourier-grx-client",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml"
     ],
     "summary": "'Care-bot' companion humanoid for public service and care settings; DoF is up to 55 with optional 12-DoF hands; 702+234 Wh hot-swap batteries; 6.1 km/h walk converted.",
     "image_url": "https://www.fftai.com/images/gr3/gr3-mb.png",
@@ -692,7 +742,27 @@
     "compute_tops": null,
     "compute_soc": "AMD Ryzen 7 8845HS",
     "terrain_source": "https://support.fftai.com/en/gr3/getting-started/general-information",
-    "max_slope_deg": 15
+    "max_slope_deg": 15,
+    "sim_models": {
+      "urdf": {
+        "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf",
+        "license": "GPL-3.0"
+      },
+      "mjcf": {
+        "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml",
+        "license": "GPL-3.0"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "Python"
+      ],
+      "open_source": true,
+      "license": "MIT",
+      "url": "https://github.com/FFTAI/fourier-grx-client"
+    },
+    "api_access": "open",
+    "api_source": "https://github.com/FFTAI/fourier-grx-client"
   },
   {
     "id": "agibot-a2-ultra",
@@ -821,12 +891,12 @@
     "runtime_h": 2,
     "battery_wh": null,
     "ip_rating": null,
-    "api_support": null,
+    "api_support": true,
     "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": true,
     "compute_detail": "NVIDIA Jetson AGX Orin (200 TOPS) in Basic; Standard and Customized add an Intel i7 board",
-    "ros_support": null,
+    "ros_support": true,
     "sensors": [
       "Depth camera",
       "Microphone array",
@@ -842,7 +912,8 @@
       "https://github.com/BoosterRobotics/booster_robotics_sdk",
       "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf",
       "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml",
-      "https://github.com/BoosterRobotics/booster_assets"
+      "https://github.com/BoosterRobotics/booster_assets",
+      "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
     ],
     "summary": "Booster Robotics' 1.18 m developer humanoid that won the RoboCup AdultSize 2025 title and is now superseded by T2 and K1.",
     "verification": "official",
@@ -881,7 +952,11 @@
     "compute_memory_gb": 32,
     "compute_source": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/",
     "compute_tops": 200,
-    "compute_soc": "NVIDIA Jetson AGX Orin 32GB"
+    "compute_soc": "NVIDIA Jetson AGX Orin 32GB",
+    "ros2_support": true,
+    "ros2_url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+    "api_access": "open",
+    "api_source": "https://github.com/BoosterRobotics/booster_robotics_sdk"
   },
   {
     "id": "engineai-pm01",
@@ -1760,23 +1835,49 @@
     "runtime_h": 1.17,
     "battery_wh": null,
     "ip_rating": null,
-    "api_support": null,
-    "sdk_available": null,
+    "api_support": true,
+    "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": null,
     "compute_detail": null,
-    "ros_support": null,
+    "ros_support": true,
     "sensors": [],
     "price_usd": null,
     "price_note": null,
     "official_url": "https://www.booster.tech/booster-k1",
     "sources": [
       "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications",
-      "https://www.booster.tech/booster-k1"
+      "https://www.booster.tech/booster-k1",
+      "https://github.com/BoosterRobotics/booster_robotics_sdk",
+      "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.urdf",
+      "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.xml",
+      "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
     ],
     "summary": "Compact humanoid from Booster Robotics; shipping now, anyone can order.",
     "verification": "official",
-    "notes": "Issue #17 (2026-11-17): K1 values from Booster's product manual (0.95 m, 19.5 kg, 22 DoF = legs 6x2 + arms 4x2 + head 2, 70 min at 1.1 m/s). HumanoidStore's reseller EUR 9,000 removed. [emptied (no maker value) price_usd=10103; price_note=list 9000 EUR (reseller), per HumanoidStore, checked 2026-10]"
+    "notes": "Issue #17 (2026-11-17): K1 values from Booster's product manual (0.95 m, 19.5 kg, 22 DoF = legs 6x2 + arms 4x2 + head 2, 70 min at 1.1 m/s). HumanoidStore's reseller EUR 9,000 removed. [emptied (no maker value) price_usd=10103; price_note=list 9000 EUR (reseller), per HumanoidStore, checked 2026-10]",
+    "sim_models": {
+      "urdf": {
+        "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.urdf",
+        "license": "BSD-3-Clause"
+      },
+      "mjcf": {
+        "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.xml",
+        "license": "BSD-3-Clause"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "C++"
+      ],
+      "open_source": true,
+      "license": null,
+      "url": "https://github.com/BoosterRobotics/booster_robotics_sdk"
+    },
+    "ros2_support": true,
+    "ros2_url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+    "api_access": "open",
+    "api_source": "https://github.com/BoosterRobotics/booster_robotics_sdk"
   },
   {
     "id": "booster-t2",
@@ -1800,12 +1901,12 @@
     "runtime_h": 2.0,
     "battery_wh": 480,
     "ip_rating": null,
-    "api_support": null,
-    "sdk_available": null,
+    "api_support": true,
+    "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": true,
     "compute_detail": "High-performance ARM processor, 375 TOPS AI compute",
-    "ros_support": null,
+    "ros_support": true,
     "sensors": [
       "Binocular camera (head)",
       "Binocular camera (waist)",
@@ -1819,12 +1920,38 @@
     "sources": [
       "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications",
       "https://www.booster.tech/booster-t2/",
-      "https://humanoidstore.co/robots/booster-t2"
+      "https://humanoidstore.co/robots/booster-t2",
+      "https://github.com/BoosterRobotics/booster_robotics_sdk",
+      "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.urdf",
+      "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.xml",
+      "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
     ],
     "summary": "Booster Robotics' 1.4 m flagship embodied-development humanoid (31 DoF, 3 m/s walking, 375 TOPS) sold with an education configuration.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): T2 values from Booster's product manual (1.4 m, 42 kg, 31 DoF = legs 6x2 + arms 7x2 + waist 3 + head 2, 2 h). HumanoidStore's reseller EUR 27,060 removed. [emptied (no maker value) price_usd=37999; price_note=list 27060 EUR (reseller), per HumanoidStore, checked 2026-10]",
-    "note": "Maker product page (booster.tech/booster-t2, Specifications tab): standing height ~1.4 m (140 cm), weight ~42 kg, 31 DoF (6 per leg, 7 per arm, 3 waist, 2 head), max dual-arm payload 10 kg, max peak torque 140 N.m, walking speed 3 m/s, battery 48 V 10 Ah with 2 h of continuous walking (battery_wh = 48x10 = 480 Wh, computed), magnetic charging port that allows charging while in use, 375 TOPS ARM compute, head and waist binocular cameras, optional wrist camera, mic array + speaker, Wi-Fi 6 / BT 5.2, optional LiDAR. payload_kg is the maker's maximum dual-arm payload, not a whole-body rated load. Maker publishes no runtime figure beyond the walking 2 h, no IP rating and no price; price is the HumanoidStore reseller figure."
+    "note": "Maker product page (booster.tech/booster-t2, Specifications tab): standing height ~1.4 m (140 cm), weight ~42 kg, 31 DoF (6 per leg, 7 per arm, 3 waist, 2 head), max dual-arm payload 10 kg, max peak torque 140 N.m, walking speed 3 m/s, battery 48 V 10 Ah with 2 h of continuous walking (battery_wh = 48x10 = 480 Wh, computed), magnetic charging port that allows charging while in use, 375 TOPS ARM compute, head and waist binocular cameras, optional wrist camera, mic array + speaker, Wi-Fi 6 / BT 5.2, optional LiDAR. payload_kg is the maker's maximum dual-arm payload, not a whole-body rated load. Maker publishes no runtime figure beyond the walking 2 h, no IP rating and no price; price is the HumanoidStore reseller figure.",
+    "sim_models": {
+      "urdf": {
+        "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.urdf",
+        "license": "BSD-3-Clause"
+      },
+      "mjcf": {
+        "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.xml",
+        "license": "BSD-3-Clause"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "C++"
+      ],
+      "open_source": true,
+      "license": null,
+      "url": "https://github.com/BoosterRobotics/booster_robotics_sdk"
+    },
+    "ros2_support": true,
+    "ros2_url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+    "api_access": "open",
+    "api_source": "https://github.com/BoosterRobotics/booster_robotics_sdk"
   },
   {
     "id": "lingbao-casbot-casbot-01",
@@ -1932,12 +2059,12 @@
     "runtime_h": 3.0,
     "battery_wh": 1440,
     "ip_rating": "IP66",
-    "api_support": null,
-    "sdk_available": null,
+    "api_support": true,
+    "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": true,
     "compute_detail": "Octa-core 64-bit industrial processor plus NVIDIA AGX Orin (275 TOPS), AGX Thor (2,070 TOPS) optional",
-    "ros_support": null,
+    "ros_support": true,
     "sensors": [
       "LiDAR",
       "3 depth cameras",
@@ -1956,7 +2083,9 @@
       "https://humanoidstore.co/robots/deep-robotics-dr02",
       "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/urdf/standard/DR02-std.urdf",
       "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/mjcf/standard/DR02_std.xml",
-      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/usd/standard/DR02-std.usd"
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/usd/standard/DR02-std.usd",
+      "https://github.com/DeepRoboticsLab/sdk_deploy",
+      "https://github.com/DeepRoboticsLab/deep-robotics-sdk2"
     ],
     "summary": "DEEP Robotics' IP66 all-weather industrial humanoid for power-station inspection, emergency response and security patrols, sold in DR02 and DR02 Pro configurations.",
     "verification": "official",
@@ -1975,7 +2104,24 @@
         "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/usd/standard/DR02-std.usd",
         "license": "BSD-3-Clause"
       }
-    }
+    },
+    "sdk": {
+      "languages": [
+        "C++"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+    },
+    "ros2_support": true,
+    "ros2_url": "https://github.com/DeepRoboticsLab/deep-robotics-sdk2",
+    "ros_distros": [
+      "humble",
+      "jazzy"
+    ],
+    "ros_source": "https://github.com/DeepRoboticsLab/deep-robotics-sdk2",
+    "api_access": "open",
+    "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy"
   },
   {
     "id": "devanthro-robody",
@@ -2633,7 +2779,7 @@
     "runtime_h": 2.0,
     "battery_wh": 950,
     "ip_rating": null,
-    "api_support": null,
+    "api_support": true,
     "sdk_available": true,
     "sdk_name": "Fourier Toolkit (ROS, NVIDIA Isaac Lab, MuJoCo)",
     "onboard_compute": true,
@@ -2651,14 +2797,32 @@
       "https://humanoidstore.co/robots/fourier-intelligence-gr-2",
       "https://www.fftai.com/grx/gr3",
       "https://www.fftai.com/pdf/en/gr2.pdf",
-      "https://www.prnewswire.com/news-releases/fourier-unveils-the-next-generation-humanoid-robot-gr-2-302262432.html"
+      "https://www.prnewswire.com/news-releases/fourier-unveils-the-next-generation-humanoid-robot-gr-2-302262432.html",
+      "https://github.com/FFTAI/fourier-grx-client",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR2/GR2v3.0.1/urdf/GR2v3.0.1.urdf"
     ],
     "summary": "Fourier's second-generation GRx humanoid: a 1.75 m, 53-DoF biped with 12-DoF dexterous hands and an open SDK for embodied-AI research and service work.",
     "image_url": "https://www.fftai.com/images/grx/gr2.jpg",
     "note": "Media (2026-11-17): product image grx/gr2.jpg is the GR-2 card in Fourier's GRx family section on the official GR-3 page; the section carries no video.",
     "image_source": "https://www.fftai.com/grx/gr3",
     "verification": "official",
-    "notes": "Issue #17 (2026-11-17): Fourier GR-2 datasheet - 1750x552x275 mm, about 63 kg, 53 DoF with 12-DoF hands, 3 kg per arm, 5 km/h (1.39 m/s), about 950 Wh, about 2 h. [replaced battery_wh: None -> 950]"
+    "notes": "Issue #17 (2026-11-17): Fourier GR-2 datasheet - 1750x552x275 mm, about 63 kg, 53 DoF with 12-DoF hands, 3 kg per arm, 5 km/h (1.39 m/s), about 950 Wh, about 2 h. [replaced battery_wh: None -> 950]",
+    "sim_models": {
+      "urdf": {
+        "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR2/GR2v3.0.1/urdf/GR2v3.0.1.urdf",
+        "license": "GPL-3.0"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "Python"
+      ],
+      "open_source": true,
+      "license": "MIT",
+      "url": "https://github.com/FFTAI/fourier-grx-client"
+    },
+    "api_access": "open",
+    "api_source": "https://github.com/FFTAI/fourier-grx-client"
   },
   {
     "id": "fourier-n1",
@@ -2682,8 +2846,8 @@
     "runtime_h": null,
     "battery_wh": null,
     "ip_rating": null,
-    "api_support": null,
-    "sdk_available": null,
+    "api_support": true,
+    "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": true,
     "compute_detail": "8-core high-performance CPU",
@@ -2697,7 +2861,10 @@
     "sources": [
       "https://humanoidstore.co/robots/fourier-n1",
       "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
-      "https://www.fftai.com/ecosystem/n1"
+      "https://www.fftai.com/ecosystem/n1",
+      "https://github.com/FFTAI/fourier-grx-client",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/urdf/N1_rotor.urdf",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd"
     ],
     "summary": "Fourier's 1.3 m Nexus-01 general-purpose biped, built for dynamic locomotion with a 3.5 m/s measured run and 20 cm stair climbing.",
     "image_url": "https://www.fftai.com/images/n1/robot.png",
@@ -2714,7 +2881,27 @@
     "notes": "Issue #17 (2026-11-17): N1 - 1.3 m, 38 kg from Fourier's N1 documentation. HumanoidStore's US$40,000 removed: Fourier publishes no price. [emptied (no maker value) price_usd=40000; price_note=list 40000 USD (maker), per HumanoidStore, checked 2026-10] Terrain (issue #166): slope stated as 15–20°, kept at the lower bound.",
     "terrain_source": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
     "max_step_height_mm": 200,
-    "max_slope_deg": 15
+    "max_slope_deg": 15,
+    "sim_models": {
+      "urdf": {
+        "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/urdf/N1_rotor.urdf",
+        "license": "GPL-3.0"
+      },
+      "usd": {
+        "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd",
+        "license": "GPL-3.0"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "Python"
+      ],
+      "open_source": true,
+      "license": "MIT",
+      "url": "https://github.com/FFTAI/fourier-grx-client"
+    },
+    "api_access": "open",
+    "api_source": "https://github.com/FFTAI/fourier-grx-client"
   },
   {
     "id": "galaxea-r1",
@@ -4013,8 +4200,8 @@
     "runtime_h": 3.0,
     "battery_wh": 244.8,
     "ip_rating": null,
-    "api_support": null,
-    "sdk_available": null,
+    "api_support": true,
+    "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": null,
     "compute_detail": null,
@@ -4025,13 +4212,31 @@
     "official_url": "https://www.noetixrobotics.com",
     "sources": [
       "https://webuildhumanoids.com/compare/noetix-bumi-vs-noetix-n2",
-      "https://www.noetixrobotics.com"
+      "https://www.noetixrobotics.com",
+      "https://github.com/Noetix-Robotics/noetix_sdk_bumi",
+      "https://github.com/Noetix-Robotics/noetix_bumi_lab"
     ],
     "summary": "Noetix's consumer companion humanoid Bumi: 98 cm, about 17 kg, 21 DoF and 2-3 h of use, sold with graphical programming and dance routines.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): Noetix Bumi - 98 cm, 17 kg, 21 DoF, up to 3 h, 48 V 5.1 Ah (244.8 Wh), 0.5 m/s from Noetix's own pages. HumanoidStore's price removed: Noetix quotes through distributors. [replaced runtime_h: 2.0 -> 3.0; battery_wh: None -> 244.8] HumanoidStore price (US$1400) removed: no maker list price confirmed.",
     "note": "Noetix product page and WRC 2026 profile (checked 2026-11-17): 98 cm, about 17 kg, 21 DoF (6 per leg, 4 per arm, 1 waist), 0.5 m/s, 2-3 h on a 48 V 5.1 Ah quick-release pack (244.8 Wh computed as V x Ah), camera and IMU, 6 TOPS motion board. The Pro edition adds high-dynamic dance; the EDU Pro adds a Jetson Orin Nano Super.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "sim_models": {
+      "isaac": {
+        "url": "https://github.com/Noetix-Robotics/noetix_bumi_lab",
+        "license": "BSD-3-Clause"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "C++"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/Noetix-Robotics/noetix_sdk_bumi"
+    },
+    "api_access": "open",
+    "api_source": "https://github.com/Noetix-Robotics/noetix_sdk_bumi"
   },
   {
     "id": "noetix-n2",
@@ -4055,8 +4260,8 @@
     "runtime_h": 2.0,
     "battery_wh": 336.0,
     "ip_rating": null,
-    "api_support": null,
-    "sdk_available": null,
+    "api_support": true,
+    "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": "RK3588S",
     "compute_detail": "6 TOPS motion-control board; the EDU edition adds an NVIDIA Jetson Orin Nano Super (67 TOPS)",
@@ -4070,13 +4275,31 @@
     "official_url": "https://www.noetixrobotics.com",
     "sources": [
       "https://webuildhumanoids.com/compare/noetix-bumi-vs-noetix-n2",
-      "https://www.noetixrobotics.com"
+      "https://www.noetixrobotics.com",
+      "https://github.com/Noetix-Robotics/noetix_sdk_n2",
+      "https://github.com/Noetix-Robotics/noetix_n2_gym"
     ],
     "summary": "Noetix's athletic compact humanoid N2: 1.14 m, 30 kg, 18 DoF and 3.2 m/s running, with a 5 kg payload and an educational EDU edition.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): Noetix N2 - 114 cm, 30 kg, 18 DoF (18-20 EDU), 1-2 h, 48 V 7.5 Ah. Noetix publishes no payload, so that field was emptied; its price is quoted by distributors only. [emptied (no maker value) payload_kg=5; price_usd=5500; price_note=list 5500 USD (maker), per HumanoidStore, checked 2026-10]",
     "note": "Noetix N2 page and brochure (checked 2026-11-17): 114 cm standing (118 x 47 x 29 cm in the brochure), 30 kg, 18 DoF for the whole body (6 per leg, 5 per arm, 1 waist), 5 kg maximum continuous-walking payload, 3.2 m/s top speed, 1-2 h on a 48 V 7 Ah quick-release pack (336 Wh computed as V x Ah), 150 N.m peak joint torque. Runtime is recorded as the published upper bound.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "sim_models": {
+      "isaac": {
+        "url": "https://github.com/Noetix-Robotics/noetix_n2_gym",
+        "license": "BSD-3-Clause"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "C++"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/Noetix-Robotics/noetix_sdk_n2"
+    },
+    "api_access": "open",
+    "api_source": "https://github.com/Noetix-Robotics/noetix_sdk_n2"
   },
   {
     "id": "nori-robotics-nori-a3",
@@ -4358,7 +4581,7 @@
     "sdk_name": null,
     "onboard_compute": null,
     "compute_detail": null,
-    "ros_support": null,
+    "ros_support": true,
     "sensors": [
       "Full torque-sensor feedback in all joints (except head, wrists and grippers)",
       "4x 6-axis F/T sensors at wrists and ankles",
@@ -4371,7 +4594,10 @@
       "https://pal-robotics.com/robot/talos/",
       "https://pal-robotics.com/wp-content/uploads/2025/09/TALOS-DataSheet-1.pdf",
       "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
-      "https://pal-robotics.com/contact/"
+      "https://pal-robotics.com/contact/",
+      "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_v2.urdf.xacro",
+      "https://github.com/pal-robotics/talos_simulation",
+      "https://github.com/pal-robotics/talos_robot"
     ],
     "summary": "PAL's torque-controlled industrial research humanoid: 1.75 m, 95 kg, 32 DoF, 6 kg per arm and 1.5 h of walking, with EtherCAT control at 2 kHz.",
     "verification": "official",
@@ -4386,7 +4612,19 @@
       ],
       "ordering": "quote-only",
       "source": "https://pal-robotics.com/contact/"
-    }
+    },
+    "sim_models": {
+      "urdf": {
+        "url": "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_v2.urdf.xacro",
+        "license": "Apache-2.0"
+      },
+      "gazebo": {
+        "url": "https://github.com/pal-robotics/talos_simulation",
+        "license": "Apache-2.0"
+      }
+    },
+    "ros2_support": true,
+    "ros2_url": "https://github.com/pal-robotics/talos_robot"
   },
   {
     "id": "pndbotics-adam",
@@ -5452,7 +5690,9 @@
       "https://www.unitree.com/h1/",
       "https://humanoidstore.co/robots/unitree-h1-2",
       "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.urdf",
-      "https://www.younginmobility.com/"
+      "https://www.younginmobility.com/",
+      "https://github.com/unitreerobotics/unitree_sdk2",
+      "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.xml"
     ],
     "summary": "The H1-2 update of Unitree's full-size humanoid: 27 DoF, 7-DoF arms and a 21 kg peak arm payload, for heavier manipulation than the H1.",
     "verification": "official",
@@ -5462,6 +5702,10 @@
       "urdf": {
         "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.urdf",
         "license": "BSD-3-Clause"
+      },
+      "mjcf": {
+        "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.xml",
+        "license": "BSD-3-Clause"
       }
     },
     "kr_distributors": [
@@ -5470,7 +5714,18 @@
         "kind": "distributor",
         "url": "https://www.younginmobility.com/"
       }
-    ]
+    ],
+    "sdk": {
+      "languages": [
+        "C++",
+        "Python"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2"
+    },
+    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+    "api_access": "open"
   },
   {
     "id": "unitree-r1",
@@ -5521,7 +5776,8 @@
       "https://github.com/unitreerobotics/unitree_ros2",
       "https://github.com/unitreerobotics/unitree_mujoco",
       "https://shop.unitree.com/products/unitree-r1",
-      "https://www.younginmobility.com/"
+      "https://www.younginmobility.com/",
+      "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml"
     ],
     "summary": "Unitree's lightweight companion humanoid: 123 cm and about 29 kg with 26 DoF, a 2-DoF waist and head, and a multimodal voice and image model.",
     "verification": "official",
@@ -5539,6 +5795,10 @@
     "sim_models": {
       "urdf": {
         "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/r1_description/R1.urdf",
+        "license": "BSD-3-Clause"
+      },
+      "mjcf": {
+        "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml",
         "license": "BSD-3-Clause"
       }
     },
@@ -5578,7 +5838,9 @@
         "kind": "distributor",
         "url": "https://www.younginmobility.com/"
       }
-    ]
+    ],
+    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+    "api_access": "open"
   },
   {
     "id": "vstone-robovie-nano",
@@ -7496,7 +7758,7 @@
     "runtime_h": null,
     "battery_wh": 460,
     "ip_rating": null,
-    "api_support": null,
+    "api_support": true,
     "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": true,
@@ -7515,7 +7777,9 @@
       "https://fftai.github.io/fourier-grx-GR1/",
       "https://www.fftai.com/resources/download",
       "https://www.fftai.com/pdf/en/Fourier_GR_Family_Product_Catalog_202610.pdf",
-      "https://www.fftai.com/grx/gr3"
+      "https://www.fftai.com/grx/gr3",
+      "https://github.com/FFTAI/fourier-grx-client",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR1/gr1t1/urdf/gr1t1_fourier_hand_6dof.urdf"
     ],
     "summary": "Fourier's first mass-produced full-size bipedal humanoid, a 1.65 m, 55 kg research and service platform with FSA actuators.",
     "image_url": "https://www.fftai.com/images/grx/gr1.jpg",
@@ -7532,7 +7796,23 @@
     "compute_memory_gb": null,
     "compute_source": "https://static-gcs.edit.site/users-files/75329df683dc786c44cd1ae27c78c5f8/fourier-gr-1-humanoid-robot-introduction-3.pdf?dl=1",
     "compute_tops": null,
-    "compute_soc": "Intel Core i7-13700H"
+    "compute_soc": "Intel Core i7-13700H",
+    "sim_models": {
+      "urdf": {
+        "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR1/gr1t1/urdf/gr1t1_fourier_hand_6dof.urdf",
+        "license": "GPL-3.0"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "Python"
+      ],
+      "open_source": true,
+      "license": "MIT",
+      "url": "https://github.com/FFTAI/fourier-grx-client"
+    },
+    "api_access": "open",
+    "api_source": "https://github.com/FFTAI/fourier-grx-client"
   },
   {
     "id": "agibot-g1-max",
@@ -7609,7 +7889,7 @@
     "runtime_h": 2,
     "battery_wh": null,
     "ip_rating": null,
-    "api_support": null,
+    "api_support": true,
     "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": true,
@@ -7621,7 +7901,9 @@
     "official_url": "https://www.noetixrobotics.com/en/detail/E1",
     "sources": [
       "https://www.noetixrobotics.com/en/detail/E1",
-      "https://www.noetixrobotics.com/detail/E1"
+      "https://www.noetixrobotics.com/detail/E1",
+      "https://github.com/Noetix-Robotics/noetix_sdk_e1",
+      "https://github.com/Noetix-Robotics/noetix_e1_lab"
     ],
     "summary": "1.4 m bipedal humanoid for guidance, enterprise service, companionship and education, with swappable battery and an open EDU edition.",
     "image_url": null,
@@ -7637,7 +7919,23 @@
     "compute_memory_gb": null,
     "compute_source": null,
     "compute_tops": 67,
-    "compute_soc": null
+    "compute_soc": null,
+    "sim_models": {
+      "isaac": {
+        "url": "https://github.com/Noetix-Robotics/noetix_e1_lab",
+        "license": "BSD-3-Clause"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "C++"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/Noetix-Robotics/noetix_sdk_e1"
+    },
+    "api_access": "open",
+    "api_source": "https://github.com/Noetix-Robotics/noetix_sdk_e1"
   },
   {
     "id": "noetix-w1",
@@ -11175,7 +11473,8 @@
       "https://www.unitree.com/G1-D/",
       "https://support.unitree.com/home/en/G1D_Developer/about",
       "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d.urdf",
-      "https://www.younginmobility.com/"
+      "https://www.younginmobility.com/",
+      "https://github.com/unitreerobotics/unitree_sdk2"
     ],
     "summary": "Wheeled dual-arm humanoid platform with a lifting column for embodied-AI data collection, training and deployment.",
     "image_url": null,
@@ -11203,7 +11502,18 @@
     "compute_memory_gb": 16,
     "compute_source": "https://www.unitree.com/G1-D/",
     "compute_tops": 100,
-    "compute_soc": "NVIDIA Jetson Orin NX 16GB"
+    "compute_soc": "NVIDIA Jetson Orin NX 16GB",
+    "sdk": {
+      "languages": [
+        "C++",
+        "Python"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2"
+    },
+    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+    "api_access": "open"
   },
   {
     "id": "unitree-h2-d",
@@ -11247,7 +11557,10 @@
     "official_url": "https://www.unitree.com/H2-D/",
     "sources": [
       "https://www.unitree.com/H2-D/",
-      "https://www.younginmobility.com/"
+      "https://www.younginmobility.com/",
+      "https://github.com/unitreerobotics/unitree_sdk2",
+      "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd",
+      "https://github.com/unitreerobotics/unitree_sim_isaaclab"
     ],
     "summary": "Dual-arm humanoid on a lifting column and mobile chassis for industrial mobile manipulation and embodied-AI training.",
     "image_url": null,
@@ -11269,7 +11582,28 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.unitree.com/H2-D/",
     "compute_tops": null,
-    "compute_soc": "Intel Core i5 + Intel Core i7"
+    "compute_soc": "Intel Core i5 + Intel Core i7",
+    "sim_models": {
+      "usd": {
+        "url": "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd",
+        "license": "BSD-3-Clause"
+      },
+      "isaac": {
+        "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab",
+        "license": "Apache-2.0"
+      }
+    },
+    "sdk": {
+      "languages": [
+        "C++",
+        "Python"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2"
+    },
+    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+    "api_access": "open"
   },
   {
     "id": "westwood-robotics-bruce",
@@ -18364,7 +18698,9 @@
         "url": "https://github.com/flexivrobotics/flexiv_rdk",
         "license": "Apache-2.0"
       }
-    ]
+    ],
+    "api_access": "open",
+    "api_source": "https://github.com/flexivrobotics/flexiv_rdk"
   },
   {
     "id": "gac-gomate-mini",
@@ -28275,7 +28611,7 @@
     "runtime_h": 4,
     "battery_wh": 1152,
     "ip_rating": null,
-    "api_support": null,
+    "api_support": true,
     "sdk_available": true,
     "sdk_name": null,
     "onboard_compute": true,
@@ -28302,7 +28638,8 @@
     "sources": [
       "https://www.unitree.com/H2-X/",
       "https://www.unitree.com/cn/H2-X",
-      "https://www.stdaily.com/web/English/2026-12/15/content_629613.html"
+      "https://www.stdaily.com/web/English/2026-12/15/content_629613.html",
+      "https://github.com/unitreerobotics/unitree_sdk2"
     ],
     "summary": "Unitree's next-generation full-size security humanoid (about 170 cm, 65+ kg, 31 DoF) with dual hot-swappable batteries and a head LED display.",
     "image_url": null,
@@ -28313,6 +28650,17 @@
     "note": "Maker page: 1725x455x245 mm standing, 65+ kg with battery (varies by configuration), 31 DoF (6 per leg, 7 per arm, 3 waist, 2 head), 300 N.m leg / 150 N.m arm peak joint torque, arm payload peak ~15 kg and rated ~7 kg, dual 20 Ah (1.152 kWh) hot-swappable batteries. Battery life ~8 h static and ~4 h continuous walking; runtime_h records the walking figure. Unitree's promotional 'Kung Fu Legend Guardian' video (Oct 2026) was re-reported by Chinese press on 15 Dec 2026. Price US$25,400 for H2-X; EDU by quote.",
     "name_ko": null,
     "manufacturer_ko": null,
-    "last_verified": "2026-12-16"
+    "last_verified": "2026-12-16",
+    "sdk": {
+      "languages": [
+        "C++",
+        "Python"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/unitreerobotics/unitree_sdk2"
+    },
+    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+    "api_access": "open"
   }
 ]

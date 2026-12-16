@@ -29,6 +29,7 @@
 | Status | Commercial |
 | API | yes |
 | ROS | yes |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | 2× 8th Gen Intel Core i7 (6-core), 2× 8 GB RAM, 2× 240 GB SSD, Ubuntu 20.04 |
 | Sensors | LiDAR (16-channel), Depth cameras, Tele-operation cameras, Zoom camera (20× optical, payload), Thermal camera (payload), Ultrasonic microphone (payload), Spotlight |
@@ -248,4 +249,4 @@ ANYmal technical specifications (V.1 May 2022) and the Apr 2024 sheet: 930x530x8
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

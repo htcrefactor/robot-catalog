@@ -24,6 +24,8 @@
 | API | yes |
 | SDK name | Franka Control Interface (FCI, 1 kHz) |
 | ROS | yes |
+| ROS 2 | yes |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | NVIDIA Jetson AGX Orin |
 | Sensors | 14 arm torque sensors, 2x LiDAR, Cameras (7-8), IMU |
@@ -53,4 +55,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

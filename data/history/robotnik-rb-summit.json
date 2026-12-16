@@ -1,0 +1,42 @@
+{
+ "id": "robotnik-rb-summit",
+ "name": "RB-SUMMIT",
+ "manufacturer": "Robotnik",
+ "updated": "2026-12-17",
+ "events": [
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://github.com/RobotnikAutomation/summit_x_common/blob/indigo-devel/summit_x_description/urdf/bases/summit_x_base.urdf.xacro",
+   "changes": [
+    {
+     "field": "ros_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sim_models",
+     "from": null,
+     "to": {
+      "urdf": {
+       "url": "https://github.com/RobotnikAutomation/summit_x_common/blob/indigo-devel/summit_x_description/urdf/bases/summit_x_base.urdf.xacro",
+       "license": "BSD-2-Clause"
+      },
+      "gazebo": {
+       "url": "https://github.com/RobotnikAutomation/summit_x_sim",
+       "license": "BSD-2-Clause"
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [],
+     "to": [
+      "https://github.com/RobotnikAutomation/summit_x_common/blob/indigo-devel/summit_x_description/urdf/bases/summit_x_base.urdf.xacro",
+      "https://github.com/RobotnikAutomation/summit_x_sim"
+     ]
+    }
+   ]
+  }
+ ]
+}

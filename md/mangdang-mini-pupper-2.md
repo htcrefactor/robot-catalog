@@ -23,6 +23,8 @@
 | Price | US$649 (pre-assembled kit, maker store) |
 | SDK | yes |
 | ROS | yes |
+| ROS 2 | yes |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | Raspberry Pi CM4 + ESP32-S3 MCU |
 | Sensors | IMU, Touch sensor, Microphone, Optional LiDAR (STL-06P), Optional camera |
@@ -51,4 +53,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

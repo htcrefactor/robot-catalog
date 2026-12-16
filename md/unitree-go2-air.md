@@ -25,6 +25,7 @@
 | Runtime | 1 h |
 | Status | Commercial |
 | SDK | no |
+| Simulation models | URDF, MuJoCo |
 | Sensors | 4D LiDAR L2, HD wide-angle camera |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -194,4 +195,4 @@ Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

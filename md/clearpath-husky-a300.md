@@ -33,6 +33,9 @@
 | SDK | yes |
 | SDK name | ROS 2 Jazzy (Clearpath packages) |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| API access | open |
 | On-board compute | yes |
 | Compute | Standard Intel i3-13100TE; Performance Intel i7-13700TE (GPU optional) |
 | Sensors | Wheel encoders |
@@ -279,4 +282,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

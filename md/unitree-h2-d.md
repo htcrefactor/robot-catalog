@@ -23,6 +23,9 @@
 | Status | Commercial |
 | API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | USD, Isaac Sim |
+| API access | open |
 | On-board compute | yes |
 | Compute | PC1 Intel Core i5 (platform) + PC2 Intel Core i7 (custom development) |
 | Sensors | Wide-FOV binocular head camera, Wrist HD camera x2, LiDAR, Depth camera, Collision sensors x2, Ultrasonic x2, Microphone array |
@@ -41,6 +44,9 @@ H2 dual-arm series: H2-A (fixed base), H2-D Standard (manual base), H2-D Flagshi
 
 - Official page: [unitree.com](https://www.unitree.com/H2-D/)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_sdk2)
+- [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd)
+- [github.com](https://github.com/unitreerobotics/unitree_sim_isaaclab)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -49,4 +55,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

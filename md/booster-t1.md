@@ -19,7 +19,13 @@
 | Degrees of freedom | 23 |
 | Runtime | 2 h |
 | Status | Discontinued |
+| API | yes |
 | SDK | yes |
+| ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++ |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | NVIDIA Jetson AGX Orin (200 TOPS) in Basic; Standard and Customized add an Intel i7 board |
 | Sensors | Depth camera, Microphone array, Speaker |
@@ -197,7 +203,8 @@ Maker T1 manual (docs.booster.tech > T1 > Specifications): height 1.18 m, ~30 kg
 - [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf)
 - [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml)
 - [github.com](https://github.com/BoosterRobotics/booster_assets)
+- [github.com](https://github.com/BoosterRobotics/booster_robotics_sdk_ros2)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

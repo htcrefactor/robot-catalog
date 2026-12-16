@@ -26,6 +26,10 @@
 | Runtime | 3 h |
 | IP rating | IP66 |
 | Status | Commercial |
+| API | yes |
+| SDK languages | C++ |
+| Simulation models | URDF, MJCF, USD |
+| API access | open |
 | Compute | Octa-core 64-bit industrial processor (×1 S10, ×2 S10 Pro) |
 | Sensors | LiDAR (front/rear on Pro), Wide-angle cameras (×4 on Pro), Microphone array |
 
@@ -45,6 +49,7 @@ max_speed_mps uses the stated max operating speed (2 m/s); the page also cites a
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/urdf/S10.urdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/mjcf/S10.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/usd/S10.usd)
+- [github.com](https://github.com/DeepRoboticsLab/sdk_deploy)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -56,4 +61,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

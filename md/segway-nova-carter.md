@@ -28,6 +28,9 @@
 | SDK | yes |
 | SDK name | NVIDIA Isaac ROS (nova_carter packages) |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | NVIDIA Jetson AGX Orin 64GB (2TB SSD, 10GbE) |
 | Sensors | 3D LiDAR (Hesai XT32), 2x 2D LiDAR (RPLidar S2E), 4x stereo cameras (Hawk), 4x fisheye cameras (Owl), IMU, Magnetometer, Barometer |
@@ -57,4 +60,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

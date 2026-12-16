@@ -99,4 +99,4 @@ Pollen's datasheet and docs (checked 2026-11-17): height adjustable 136-166 cm (
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -28,6 +28,10 @@
 | SDK | yes |
 | SDK name | ROS 2 (TurtleBot 4 packages) |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, Gazebo |
+| API access | open |
 | On-board compute | yes |
 | Compute | Raspberry Pi 4B 4GB |
 | Sensors | 2D LiDAR (RPLIDAR A1M8), Depth camera (OAK-D-Pro) |
@@ -168,4 +172,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

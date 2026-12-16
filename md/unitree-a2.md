@@ -29,7 +29,11 @@
 | IP rating | IP56 |
 | Status | Commercial |
 | Price | contact sales |
+| API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core CPU (platform) + Intel Core i7 (user development); optional compute expansion dock |
 | Sensors | LiDAR, HD camera, Microphone array |
@@ -204,4 +208,4 @@ Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with ba
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

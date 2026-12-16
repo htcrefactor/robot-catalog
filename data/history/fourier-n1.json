@@ -2,7 +2,7 @@
  "id": "fourier-n1",
  "name": "N1",
  "manufacturer": "Fourier",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-12",
@@ -28,6 +28,75 @@
      "field": "terrain_source",
      "from": null,
      "to": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
+   "changes": [
+    {
+     "field": "api_access",
+     "from": null,
+     "to": "open"
+    },
+    {
+     "field": "api_source",
+     "from": null,
+     "to": "https://github.com/FFTAI/fourier-grx-client"
+    },
+    {
+     "field": "api_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sdk",
+     "from": null,
+     "to": {
+      "languages": [
+       "Python"
+      ],
+      "open_source": true,
+      "license": "MIT",
+      "url": "https://github.com/FFTAI/fourier-grx-client"
+     }
+    },
+    {
+     "field": "sdk_available",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sim_models",
+     "from": null,
+     "to": {
+      "urdf": {
+       "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/urdf/N1_rotor.urdf",
+       "license": "GPL-3.0"
+      },
+      "usd": {
+       "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd",
+       "license": "GPL-3.0"
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://humanoidstore.co/robots/fourier-n1",
+      "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
+      "https://www.fftai.com/ecosystem/n1"
+     ],
+     "to": [
+      "https://humanoidstore.co/robots/fourier-n1",
+      "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
+      "https://www.fftai.com/ecosystem/n1",
+      "https://github.com/FFTAI/fourier-grx-client",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/urdf/N1_rotor.urdf",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd"
+     ]
     }
    ]
   }

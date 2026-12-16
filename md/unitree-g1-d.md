@@ -24,6 +24,9 @@
 | Status | Commercial |
 | API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core CPU; optional high-compute module e.g. NVIDIA Orin NX 16GB (100 TOPS) |
 | Sensors | Head HD binocular camera, Wrist HD camera x2, Chassis LiDAR, Depth camera x2, Collision sensors, Low-obstacle sensors |
@@ -44,6 +47,7 @@ Wheeled dual-arm G1 variant on a lifting column; Standard (manual push base) vs 
 - [support.unitree.com](https://support.unitree.com/home/en/G1D_Developer/about)
 - [github.com](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d.urdf)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_sdk2)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -52,4 +56,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

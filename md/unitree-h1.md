@@ -27,6 +27,11 @@
 | SDK | yes |
 | SDK name | unitree_sdk2 |
 | ROS | yes |
+| ROS 2 | yes |
+| ROS distributions | foxy, humble |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF, USD, Isaac Sim |
+| API access | open |
 | On-board compute | yes |
 | Compute | Intel Core i5 (platform) + Intel Core i7 (user development); optional Orin NX |
 | Sensors | 3D LiDAR, Depth camera |
@@ -185,7 +190,10 @@ Maker figures: about 180 cm, about 47 kg, (1520+285) x 570 x 220 mm, 5 DoF per l
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [shop.unitree.com](https://shop.unitree.com/products/unitree-h1)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h1/h1.xml)
+- [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/H1/h1/usd/h1.usd)
+- [github.com](https://github.com/unitreerobotics/unitree_rl_lab)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

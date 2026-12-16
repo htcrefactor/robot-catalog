@@ -26,7 +26,12 @@ const FEATURES=[["api_support","api"],["sdk_available","sdk"],["ros_support","ro
 // Developer-readiness filters (issue #29): each one narrows the list, nothing is scored.
 const SIMK=["urdf","mjcf","usd","isaac","mujoco","gazebo"];
 const hasSim=(r,k)=>!!(r.sim_models&&r.sim_models[k]);
-const DEV_FILTERS=[["sdk",r=>r.sdk_available===true||!!r.sdk],["ros2",r=>r.ros2_support===true],["urdf",r=>hasSim(r,"urdf")],["mjcf",r=>hasSim(r,"mjcf")],["usd",r=>hasSim(r,"usd")||hasSim(r,"isaac")],["mujoco",r=>hasSim(r,"mjcf")||hasSim(r,"mujoco")],["oss",r=>!!(r.sdk&&r.sdk.open_source===true)||(r.open_source_repos||[]).length>0]];
+// Software ecosystem (issue #186): the SDK languages, the simulation formats and the ROS distributions a
+// record states. Every one of these reads a maker value the record already holds; nothing is derived.
+const sdkLangs=r=>(r.sdk&&Array.isArray(r.sdk.languages))?r.sdk.languages:[];
+const simFormats=r=>SIMK.filter(k=>hasSim(r,k));
+const rosDistros=r=>Array.isArray(r.ros_distros)?r.ros_distros:[];
+const DEV_FILTERS=[["sdk",r=>r.sdk_available===true||!!r.sdk],["ros2",r=>r.ros2_support===true],["urdf",r=>hasSim(r,"urdf")],["mjcf",r=>hasSim(r,"mjcf")],["usd",r=>hasSim(r,"usd")||hasSim(r,"isaac")],["mujoco",r=>hasSim(r,"mjcf")||hasSim(r,"mujoco")],["oss",r=>!!(r.sdk&&r.sdk.open_source===true)||(r.open_source_repos||[]).length>0],["apio",r=>r.api_access==="open"],["distro",r=>rosDistros(r).length>0]];
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt=(v,u="")=>v===null||v===undefined||v===""?"—":(typeof v==="number"?(+v.toFixed(2)).toLocaleString():esc(v))+(u?` ${u}`:"");
 const yn=v=>v===true?`<span class="badge yes">${t("yes")}</span>`:v===false?`<span class="badge no">${t("no")}</span>`:`<span class="badge unk">${t("ns")}</span>`;

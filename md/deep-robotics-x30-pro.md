@@ -28,6 +28,8 @@
 | IP rating | IP67 |
 | Status | Commercial |
 | API | yes |
+| Simulation models | URDF, MJCF, USD |
+| API access | open |
 | On-board compute | yes |
 | Compute | Separate motion-control and perception hosts plus an Intelligent Controller host for navigation (SSH access) |
 | Sensors | LiDAR ×4, Wide-angle camera, Bi-spectrum PTZ camera (optional) |
@@ -204,7 +206,8 @@ Maker X30 page: X30 Pro is ~1000 x 470 x 715 mm and ~59 kg (X30: 695 mm, ~56 kg)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf) · [archived copy](https://web.archive.org/web/20261113074534/https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd)
+- [github.com](https://github.com/DeepRoboticsLab/sdk_deploy)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

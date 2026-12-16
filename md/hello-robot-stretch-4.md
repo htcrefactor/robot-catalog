@@ -31,6 +31,10 @@
 | SDK | yes |
 | SDK name | Stretch ROS 2 and Python SDK (open source) |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | Python |
+| Simulation models | URDF, MuJoCo |
+| API access | open |
 | On-board compute | yes |
 | Sensors | 2x hemispherical 3D LiDAR, 2x fisheye RGB cameras, 12 MP camera, Wrist depth camera, 6 laser line sensors |
 
@@ -63,4 +67,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

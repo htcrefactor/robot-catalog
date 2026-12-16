@@ -19,6 +19,8 @@
 | API | yes |
 | SDK | yes |
 | SDK name | Hugging Face LeRobot |
+| SDK languages | Python |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | Raspberry Pi (typical) |
 
@@ -46,4 +48,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -22,6 +22,11 @@
 | Battery | 244.8 Wh |
 | Status | Commercial |
 | Price | Noetix describes Bumi as a 万元-class (about CNY 10,000) consumer humanoid; no USD list price |
+| API | yes |
+| SDK | yes |
+| SDK languages | C++ |
+| Simulation models | Isaac Sim |
+| API access | open |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
@@ -86,7 +91,9 @@ Noetix product page and WRC 2026 profile (checked 2026-11-17): 98 cm, about 17 k
 
 - Official page: [noetixrobotics.com](https://www.noetixrobotics.com)
 - [webuildhumanoids.com](https://webuildhumanoids.com/compare/noetix-bumi-vs-noetix-n2)
+- [github.com](https://github.com/Noetix-Robotics/noetix_sdk_bumi)
+- [github.com](https://github.com/Noetix-Robotics/noetix_bumi_lab)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

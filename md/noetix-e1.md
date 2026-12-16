@@ -19,7 +19,11 @@
 | Max speed | 3.5 m/s (12.6 km/h) |
 | Runtime | 2 h |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
+| SDK languages | C++ |
+| Simulation models | Isaac Sim |
+| API access | open |
 | On-board compute | yes |
 | Compute | 67 TOPS compute board (EDU edition) |
 
@@ -37,6 +41,8 @@ Official Noetix page re-checked 2026-11-17: BIPEDAL humanoid, 140 cm, 40 kg, max
 
 - Official page: [noetixrobotics.com](https://www.noetixrobotics.com/en/detail/E1)
 - [noetixrobotics.com](https://www.noetixrobotics.com/detail/E1)
+- [github.com](https://github.com/Noetix-Robotics/noetix_sdk_e1)
+- [github.com](https://github.com/Noetix-Robotics/noetix_e1_lab)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -46,4 +52,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

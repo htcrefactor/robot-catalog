@@ -21,6 +21,7 @@
 | Status | Commercial |
 | API | yes |
 | ROS | yes |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | 3 onboard computers with Intel i7 hexa-core (one free for custom software); optional NVIDIA Jetson AGX Xavier |
 | Sensors | LiDAR, 4x depth camera, 2x wide-angle camera, IMU |
@@ -49,4 +50,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

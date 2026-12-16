@@ -2,7 +2,7 @@
  "id": "pal-talos",
  "name": "TALOS",
  "manufacturer": "PAL Robotics",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-15",
@@ -34,6 +34,60 @@
       "https://pal-robotics.com/wp-content/uploads/2025/09/TALOS-DataSheet-1.pdf",
       "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
       "https://pal-robotics.com/contact/"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://pal-robotics.com/robot/talos/",
+   "changes": [
+    {
+     "field": "ros2_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "ros2_url",
+     "from": null,
+     "to": "https://github.com/pal-robotics/talos_robot"
+    },
+    {
+     "field": "ros_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sim_models",
+     "from": null,
+     "to": {
+      "urdf": {
+       "url": "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_v2.urdf.xacro",
+       "license": "Apache-2.0"
+      },
+      "gazebo": {
+       "url": "https://github.com/pal-robotics/talos_simulation",
+       "license": "Apache-2.0"
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://pal-robotics.com/robot/talos/",
+      "https://pal-robotics.com/wp-content/uploads/2025/09/TALOS-DataSheet-1.pdf",
+      "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+      "https://pal-robotics.com/contact/"
+     ],
+     "to": [
+      "https://pal-robotics.com/robot/talos/",
+      "https://pal-robotics.com/wp-content/uploads/2025/09/TALOS-DataSheet-1.pdf",
+      "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-TALOS.pdf",
+      "https://pal-robotics.com/contact/",
+      "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_v2.urdf.xacro",
+      "https://github.com/pal-robotics/talos_simulation",
+      "https://github.com/pal-robotics/talos_robot"
      ]
     }
    ]

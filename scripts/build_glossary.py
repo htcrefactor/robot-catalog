@@ -59,8 +59,9 @@ FIELDS = [
     ("min_door_width_mm", "t_door", "mm"),
     ("certifications", "certifications", ""), ("safety_standards", "standards", ""),
     ("safety_pl", "perf_level", ""),
-    ("api_support", "api", ""), ("sdk_available", "sdk", ""), ("ros_support", "ros", ""),
-    ("ros2_support", "ros2", ""), ("onboard_compute", "onboard", ""),
+    ("api_support", "api", ""), ("api_access", "api_access", ""), ("sdk_available", "sdk", ""),
+    ("ros_support", "ros", ""), ("ros2_support", "ros2", ""), ("ros_distros", "ros_distros", ""),
+    ("onboard_compute", "onboard", ""),
     ("compute_detail", "compute", ""), ("compute_soc", "compute_soc", ""),
     ("compute_tops", "compute_tops", "TOPS"), ("compute_memory_gb", "compute_memory", "GB"),
 ]

@@ -29,6 +29,11 @@ TERRAIN_NUM = {"max_slope_deg": (0, 60), "max_step_height_mm": (0, 1200), "stair
 TERRAIN_STAIRS = {"yes", "no", "unspecified"}
 SDK_KEYS = {"languages", "open_source", "license", "url"}
 SIM_KEYS = {"urdf", "mjcf", "usd", "isaac", "mujoco", "gazebo"}
+# Software ecosystem (issue #186): the distributions a record may name, the languages an SDK is
+# published in, and the three ways a developer can obtain it.
+ROS_DISTROS = {"kinetic", "melodic", "noetic", "foxy", "galactic", "humble", "iron", "jazzy", "kilted", "rolling"}
+SDK_LANGS = {"C", "C++", "C#", "Python", "Rust", "Java", "Go", "JavaScript", "TypeScript", "Kotlin", "Swift", "MATLAB", "LabVIEW"}
+API_ACCESS = {"open", "gated", "none"}
 def is_url(v): return isinstance(v, str) and v.startswith(("http://", "https://"))
 def check_dev(r, rid):
     s = r.get("sdk")
@@ -40,6 +45,10 @@ def check_dev(r, rid):
             l = s.get("languages")
             if l is not None and (not isinstance(l, list) or not all(isinstance(x, str) and x for x in l)):
                 err.append(f"{rid}: sdk.languages must be a list of strings")
+            elif isinstance(l, list):
+                for x in l:
+                    if x not in SDK_LANGS:
+                        err.append(f"{rid}: sdk.languages has unknown language {x!r}")
             if s.get("open_source") not in (None, True, False): err.append(f"{rid}: sdk.open_source must be true/false/null")
             if s.get("license") is not None and not isinstance(s["license"], str): err.append(f"{rid}: sdk.license must be a string or null")
             if not is_url(s.get("url")): err.append(f"{rid}: sdk.url must be an http(s) URL")
@@ -47,6 +56,7 @@ def check_dev(r, rid):
     if r.get("ros2_support") not in (None, True, False): err.append(f"{rid}: ros2_support must be true/false/null")
     if r.get("ros2_url") is not None and not is_url(r["ros2_url"]): err.append(f"{rid}: ros2_url must be an http(s) URL")
     if r.get("ros2_support") is True and not r.get("ros2_url"): err.append(f"{rid}: ros2_support is true but ros2_url is empty")
+    check_software(r, rid)
     sm = r.get("sim_models")
     if sm is not None:
         if not isinstance(sm, dict): err.append(f"{rid}: sim_models must be an object or null")
@@ -66,6 +76,46 @@ def check_dev(r, rid):
                 if not isinstance(o, dict) or not o.get("name") or not is_url(o.get("url")):
                     err.append(f"{rid}: every open_source_repos entry needs a name and an http(s) url")
                 elif set(o) - {"name", "url", "license"}: err.append(f"{rid}: open_source_repos entry has unknown keys {sorted(set(o) - {'name', 'url', 'license'})}")
+
+
+def check_software(r, rid):
+    """A record's software-ecosystem values (issue #186): the ROS distributions and the way the SDK is
+    obtained. Only a maker-stated distribution, a source URL that is also in the record's `sources`,
+    and an access mode that agrees with `api_support` pass."""
+    rd = r.get("ros_distros")
+    if rd is not None:
+        if not isinstance(rd, list) or not rd or not all(isinstance(x, str) and x for x in rd):
+            err.append(f"{rid}: ros_distros must be a non-empty list of strings")
+        else:
+            for x in rd:
+                if x not in ROS_DISTROS:
+                    err.append(f"{rid}: ros_distros has unknown distribution {x!r}")
+            if rd != sorted(set(rd)):
+                err.append(f"{rid}: ros_distros must be sorted with no duplicates")
+        if r.get("ros_support") is not True:
+            err.append(f"{rid}: ros_distros is filled but ros_support is not true")
+        if not is_url(r.get("ros_source")):
+            err.append(f"{rid}: ros_distros needs ros_source as an http(s) URL")
+    if r.get("ros_source") is not None:
+        if not is_url(r["ros_source"]):
+            err.append(f"{rid}: ros_source must be an http(s) URL")
+        elif r["ros_source"] not in (r.get("sources") or []):
+            err.append(f"{rid}: ros_source is not listed in sources")
+    aa = r.get("api_access")
+    if aa is not None:
+        if aa not in API_ACCESS:
+            err.append(f"{rid}: api_access must be one of {sorted(API_ACCESS)}")
+        if not is_url(r.get("api_source")):
+            err.append(f"{rid}: api_access needs api_source as an http(s) URL")
+        if aa in ("open", "gated") and r.get("api_support") is not True:
+            err.append(f"{rid}: api_access {aa} needs api_support true")
+        if aa == "none" and r.get("api_support") is not False:
+            err.append(f"{rid}: api_access none needs api_support false")
+    if r.get("api_source") is not None:
+        if not is_url(r["api_source"]):
+            err.append(f"{rid}: api_source must be an http(s) URL")
+        elif r["api_source"] not in (r.get("sources") or []):
+            err.append(f"{rid}: api_source is not listed in sources")
 
 
 def check_availability(r, rid):

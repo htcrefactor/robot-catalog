@@ -26,6 +26,7 @@
 | SDK | yes |
 | SDK name | ANYmal Research (ROS 1 control software, released to community members) |
 | ROS | yes |
+| Simulation models | URDF |
 | Sensors | Rotating lidar, Depth cameras, Joint torque sensors (ANYdrive), IMU, Foot contact sensors |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -42,6 +43,7 @@ No Gen B product page remains on anybotics.com (the current ANYmal page is Gen D
 
 - [anybotics.com](https://www.anybotics.com/hazardex_december_2018.pdf) · [archived copy](https://web.archive.org/web/20261208074207/https://www.anybotics.com/hazardex_december_2018.pdf)
 - [github.com](https://github.com/ANYbotics/anymal_b_simple_description) · [archived copy](https://web.archive.org/web/20260424075355/https://github.com/ANYbotics/anymal_b_simple_description)
+- [github.com](https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -49,4 +51,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

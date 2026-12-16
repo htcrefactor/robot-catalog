@@ -20,8 +20,12 @@
 | Runtime | 1 h |
 | Battery | 7.4 Wh |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
 | SDK name | OpenCat (C++/Arduino), OpenCat Python API, Petoi Coding Blocks |
+| SDK languages | C++ |
+| Simulation models | URDF |
+| API access | open |
 | On-board compute | yes |
 | Compute | BiBoard ESP32-WROOM-32D (optional Raspberry Pi mount) |
 | Sensors | 6-axis IMU, Voice command module (mic) |
@@ -51,4 +55,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

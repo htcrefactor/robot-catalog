@@ -47,6 +47,7 @@
   "note": "Maker product page specifications: length 1100 mm, width 500 mm, walking height 610 mm, 33.8 kg with battery, 1.6 m/s, +/-30 deg slope, 300 mm step, IP54, -20 to 55 C, 564 Wh battery, 90 min average runtime and 60 min recharge, 360 deg perception. Payload is not stated on the page (its 20.43 kg figure is the Spot Arm's max lift), so the catalogue's 14 kg payload is cleared rather than asserted. Terrain (issue #166): step height 300 mm from the product page; the user manual states 35 cm on elevated ground.",
   "sdk": {
    "languages": [
+    "C++",
     "Python"
    ],
    "open_source": false,
@@ -79,7 +80,9 @@
   "max_step_height_mm": 300,
   "stairs": "yes",
   "max_slope_deg": 30,
-  "stairs_max_riser_mm": 220
+  "stairs_max_riser_mm": 220,
+  "api_access": "open",
+  "api_source": "https://github.com/boston-dynamics/spot-sdk"
  },
  {
   "id": "anybotics-anymal-d",
@@ -402,7 +405,7 @@
   "sdk_name": "unitree_sdk2",
   "onboard_compute": true,
   "compute_detail": "8-core high-performance CPU; optional high-compute module (e.g. NVIDIA Orin, 40-100 TOPS)",
-  "ros_support": null,
+  "ros_support": true,
   "sensors": [
    "4D LiDAR L2",
    "HD wide-angle camera",
@@ -420,7 +423,9 @@
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://github.com/unitreerobotics/unitree_sdk2_python",
    "https://github.com/unitreerobotics/unitree_ros",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd",
+   "https://github.com/unitreerobotics/unitree_rl_lab"
   ],
   "summary": "Research and education version of Go2 with secondary-development access, foot force sensors and a long-endurance battery.",
   "note": "Unitree Go2 page comparison table (EDU column, checked 2026-11-17): 70 x 31 x 40 cm, about 15 kg, payload about 8 kg (max ~12 kg), 0-3.7 m/s (max ~5 m/s), 12 joint motors, long-endurance 15000 mAh battery, about 2-4 h (2 h recorded is the lower bound), foot-end force sensor, depth camera, secondary development supported; optional Orin module 40-100 TOPS. Only EDU supports the full SDK and secondary development.",
@@ -443,6 +448,14 @@
    "mujoco": {
     "url": "https://github.com/unitreerobotics/unitree_mujoco",
     "license": "BSD-3-Clause"
+   },
+   "usd": {
+    "url": "https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd",
+    "license": "BSD-3-Clause"
+   },
+   "isaac": {
+    "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+    "license": "Apache-2.0"
    }
   },
   "open_source_repos": [
@@ -477,7 +490,14 @@
   ],
   "terrain_source": "https://www.unitree.com/go2",
   "max_step_height_mm": 160,
-  "max_slope_deg": 40
+  "max_slope_deg": 40,
+  "ros_distros": [
+   "foxy",
+   "humble"
+  ],
+  "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "api_access": "open"
  },
  {
   "id": "unitree-b2",
@@ -501,12 +521,12 @@
   "runtime_h": 4,
   "battery_wh": 2250,
   "ip_rating": "IP67",
-  "api_support": null,
+  "api_support": true,
   "sdk_available": null,
   "sdk_name": null,
   "onboard_compute": true,
   "compute_detail": "Intel Core i5 (platform) + Intel Core i7 (user development); optional i7 or Orin NX (up to 3 devices)",
-  "ros_support": null,
+  "ros_support": true,
   "sensors": [
    "3D LiDAR",
    "Depth camera ×2",
@@ -524,7 +544,9 @@
    "https://github.com/unitreerobotics/unitree_sdk2_python",
    "https://github.com/unitreerobotics/unitree_ros",
    "https://github.com/unitreerobotics/unitree_mujoco",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+   "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd"
   ],
   "summary": "Heavy industrial quadruped for power inspection, emergency rescue and logistics with 40 kg walking load.",
   "note": "Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.",
@@ -545,7 +567,11 @@
     "license": "BSD-3-Clause"
    },
    "mjcf": {
-    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description_mujoco/xml/b2.xml",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+    "license": "BSD-3-Clause"
+   },
+   "usd": {
+    "url": "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
     "license": "BSD-3-Clause"
    }
   },
@@ -582,7 +608,14 @@
   "max_step_height_mm": 400,
   "stairs": "yes",
   "max_slope_deg": 45,
-  "stairs_max_riser_mm": 200
+  "stairs_max_riser_mm": 200,
+  "ros_distros": [
+   "foxy",
+   "humble"
+  ],
+  "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "api_access": "open"
  },
  {
   "id": "unitree-a2",
@@ -606,7 +639,7 @@
   "runtime_h": 3,
   "battery_wh": 907.2,
   "ip_rating": "IP56",
-  "api_support": null,
+  "api_support": true,
   "sdk_available": true,
   "sdk_name": null,
   "onboard_compute": true,
@@ -680,7 +713,9 @@
   "max_step_height_mm": 300,
   "stairs": "yes",
   "max_slope_deg": 45,
-  "stairs_max_riser_mm": 300
+  "stairs_max_riser_mm": 300,
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "api_access": "open"
  },
  {
   "id": "deep-robotics-x30-pro",
@@ -723,7 +758,8 @@
    "https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf",
    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf",
    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml",
-   "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd"
+   "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd",
+   "https://github.com/DeepRoboticsLab/sdk_deploy"
   ],
   "summary": "Flagship IP67 industrial quadruped for inspection, security and emergency response in extreme weather.",
   "verification": "official",
@@ -745,7 +781,9 @@
   "max_slope_deg": 30,
   "terrain_source": "https://www.deeprobotics.cn/en/index/product3.html",
   "stairs_max_riser_mm": 200,
-  "stairs": "yes"
+  "stairs": "yes",
+  "api_access": "open",
+  "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy"
  },
  {
   "id": "deep-robotics-lite3",
@@ -849,7 +887,9 @@
   "terrain_source": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf",
   "max_step_height_mm": 150,
   "stairs": "yes",
-  "max_slope_deg": 40
+  "max_slope_deg": 40,
+  "api_access": "open",
+  "api_source": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
  },
  {
   "id": "ghost-robotics-vision-60",
@@ -1298,7 +1338,7 @@
   "runtime_h": null,
   "battery_wh": null,
   "ip_rating": null,
-  "api_support": null,
+  "api_support": true,
   "sdk_available": true,
   "sdk_name": null,
   "onboard_compute": null,
@@ -1350,7 +1390,9 @@
     "url": "https://github.com/open-dynamic-robot-initiative/robot_properties_solo",
     "license": "BSD-3-Clause"
    }
-  ]
+  ],
+  "api_access": "open",
+  "api_source": "https://github.com/open-dynamic-robot-initiative/solo"
  },
  {
   "id": "deep-robotics-jueying-mini",
@@ -1592,7 +1634,9 @@
   ],
   "terrain_source": "https://www.unitree.com/aliengo/",
   "stairs": "yes",
-  "max_slope_deg": 25
+  "max_slope_deg": 25,
+  "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk",
+  "api_access": "open"
  },
  {
   "id": "unitree-b1",
@@ -1682,7 +1726,7 @@
   "runtime_h": null,
   "battery_wh": null,
   "ip_rating": null,
-  "api_support": null,
+  "api_support": true,
   "sdk_available": true,
   "sdk_name": null,
   "onboard_compute": true,
@@ -1769,7 +1813,9 @@
     "kind": "distributor",
     "url": "https://www.younginmobility.com/"
    }
-  ]
+  ],
+  "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk",
+  "api_access": "open"
  },
  {
   "id": "hengbot-sirius",
@@ -2711,7 +2757,7 @@
   "runtime_h": 1,
   "battery_wh": 7.4,
   "ip_rating": null,
-  "api_support": null,
+  "api_support": true,
   "sdk_available": true,
   "sdk_name": "OpenCat (C++/Arduino), OpenCat Python API, Petoi Coding Blocks",
   "onboard_compute": true,
@@ -2770,7 +2816,9 @@
   "compute_memory_gb": null,
   "compute_source": "https://www.petoi.com/products/petoi-robot-dog-bittle-x-voice-controlled",
   "compute_tops": null,
-  "compute_soc": "Espressif ESP32"
+  "compute_soc": "Espressif ESP32",
+  "api_access": "open",
+  "api_source": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot"
  },
  {
   "id": "mangdang-mini-pupper-2",
@@ -3533,7 +3581,9 @@
   "max_step_height_mm": 500,
   "stairs": "yes",
   "max_slope_deg": 40,
-  "stairs_max_riser_mm": 250
+  "stairs_max_riser_mm": 250,
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "api_access": "open"
  },
  {
   "id": "kawasaki-corleo",
@@ -4073,7 +4123,8 @@
   "official_url": null,
   "sources": [
    "https://www.anybotics.com/hazardex_december_2018.pdf",
-   "https://github.com/ANYbotics/anymal_b_simple_description"
+   "https://github.com/ANYbotics/anymal_b_simple_description",
+   "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf"
   ],
   "summary": "First-generation (Gen B) ANYmal research quadruped with torque-controlled ANYdrive joints, sold to research groups and early industrial pilots.",
   "image_url": null,
@@ -4083,7 +4134,13 @@
    "https://embodied.guide/robots/anybotics-anymal-b/"
   ],
   "verification": "official",
-  "note": "No Gen B product page remains on anybotics.com (the current ANYmal page is Gen D). Maker documents read: ANYbotics' own ANYmal overview sheet (2017/11) - 30 kg, payload up to 10 kg, 80x60x40 cm lying / 80x60x70 cm standing, up to 1.0 m/s, 2-4 h autonomy, IP67, ROS - and the ANYmal article by ANYbotics' P. Fankhauser in HazardEx (Dec 2018) - 30 kg, 12 ANYdrive joints, IP67, 2-4 h. Runtime recorded as the top of the maker's 2-4 h range; the maker's URDF package is on the ANYbotics GitHub organisation."
+  "note": "No Gen B product page remains on anybotics.com (the current ANYmal page is Gen D). Maker documents read: ANYbotics' own ANYmal overview sheet (2017/11) - 30 kg, payload up to 10 kg, 80x60x40 cm lying / 80x60x70 cm standing, up to 1.0 m/s, 2-4 h autonomy, IP67, ROS - and the ANYmal article by ANYbotics' P. Fankhauser in HazardEx (Dec 2018) - 30 kg, 12 ANYdrive joints, IP67, 2-4 h. Runtime recorded as the top of the maker's 2-4 h range; the maker's URDF package is on the ANYbotics GitHub organisation.",
+  "sim_models": {
+   "urdf": {
+    "url": "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
+    "license": "BSD-3-Clause"
+   }
+  }
  },
  {
   "id": "arl-llama",
@@ -7073,7 +7130,9 @@
     "url": "https://github.com/open-dynamic-robot-initiative/robot_properties_solo",
     "license": "BSD-3-Clause"
    }
-  ]
+  ],
+  "api_access": "open",
+  "api_source": "https://github.com/open-dynamic-robot-initiative/solo"
  },
  {
   "id": "pegatron-simba",

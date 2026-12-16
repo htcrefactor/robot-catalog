@@ -1,0 +1,44 @@
+{
+ "id": "robotnik-rb-vogui-plus",
+ "name": "RB-VOGUI+",
+ "manufacturer": "Robotnik",
+ "updated": "2026-12-17",
+ "events": [
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://robotnik.eu/products/mobile-robots/rb-vogui+",
+   "changes": [
+    {
+     "field": "sim_models",
+     "from": null,
+     "to": {
+      "urdf": {
+       "url": "https://github.com/RobotnikAutomation/rbvogui_common/blob/noetic-devel/rbvogui_description/urdf/bases/rbvogui_base.urdf.xacro",
+       "license": null
+      },
+      "gazebo": {
+       "url": "https://github.com/RobotnikAutomation/rbvogui_sim",
+       "license": null
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://robotnik.eu/products/mobile-robots/rb-vogui+",
+      "https://robotnik.eu/wp-content/uploads/2023/03/Robotnik-RB-VOGUIDatasheet-230301-EN.pdf",
+      "https://robotnik.eu/products/mobile-robots/rb-vogui/"
+     ],
+     "to": [
+      "https://robotnik.eu/products/mobile-robots/rb-vogui+",
+      "https://robotnik.eu/wp-content/uploads/2023/03/Robotnik-RB-VOGUIDatasheet-230301-EN.pdf",
+      "https://robotnik.eu/products/mobile-robots/rb-vogui/",
+      "https://github.com/RobotnikAutomation/rbvogui_common/blob/noetic-devel/rbvogui_description/urdf/bases/rbvogui_base.urdf.xacro",
+      "https://github.com/RobotnikAutomation/rbvogui_sim"
+     ]
+    }
+   ]
+  }
+ ]
+}

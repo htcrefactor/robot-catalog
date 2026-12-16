@@ -25,6 +25,7 @@
 | Runtime | 1 h |
 | Status | Commercial |
 | SDK | no |
+| Simulation models | URDF, MuJoCo |
 | Compute | 8-core high-performance CPU |
 | Sensors | 4D LiDAR L2, HD wide-angle camera, Wireless vector positioning module |
 
@@ -197,4 +198,4 @@ Unitree Go2 page comparison table (PRO column, checked 2026-11-17): 70 x 31 x 40
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

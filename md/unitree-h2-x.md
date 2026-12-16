@@ -23,7 +23,10 @@
 | Battery | 1,152 Wh |
 | Released | 2026 |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| API access | open |
 | On-board compute | yes |
 | Compute | PC1 8-core CPU (platform functions); EDU: PC2 Intel Core i7 or Orin NX for user development; optional PC3 Thor T5000 or Orin AGX |
 | Sensors | Binocular depth camera (head), Wide-angle monocular camera (chest), Array microphone |
@@ -164,7 +167,8 @@ Maker page: 1725x455x245 mm standing, 65+ kg with battery (varies by configurati
 - Official page: [unitree.com](https://www.unitree.com/H2-X/)
 - [unitree.com](https://www.unitree.com/cn/H2-X)
 - [stdaily.com](https://www.stdaily.com/web/English/2026-12/15/content_629613.html)
+- [github.com](https://github.com/unitreerobotics/unitree_sdk2)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

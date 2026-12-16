@@ -29,6 +29,9 @@
 | SDK | yes |
 | SDK name | ROS 2 Jazzy; MoveIt / MoveIt Pro |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| API access | open |
 | On-board compute | yes |
 | Sensors | 2D LiDAR (front, optional rear), IMU, Wheel encoders |
 
@@ -184,4 +187,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-16). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*

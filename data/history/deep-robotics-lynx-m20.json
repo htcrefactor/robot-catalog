@@ -2,7 +2,7 @@
  "id": "deep-robotics-lynx-m20",
  "name": "LYNX M20",
  "manufacturer": "DEEP Robotics",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-12",
@@ -51,6 +51,60 @@
      "field": "terrain_source",
      "from": null,
      "to": "https://www.deeprobotics.cn/en/index/lynx.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://www.deeprobotics.cn/en/index/lynx.html",
+   "changes": [
+    {
+     "field": "api_access",
+     "from": null,
+     "to": "open"
+    },
+    {
+     "field": "api_source",
+     "from": null,
+     "to": "https://github.com/DeepRoboticsLab/sdk_deploy"
+    },
+    {
+     "field": "api_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sdk",
+     "from": null,
+     "to": {
+      "languages": [
+       "C++"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.deeprobotics.us/products/lynx-m20",
+      "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd",
+      "https://www.deeprobotics.cn/en/index/lynx.html"
+     ],
+     "to": [
+      "https://www.deeprobotics.us/products/lynx-m20",
+      "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd",
+      "https://www.deeprobotics.cn/en/index/lynx.html",
+      "https://github.com/DeepRoboticsLab/sdk_deploy"
+     ]
     }
    ]
   }

@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/compute.js"></script><meta name="description" content="Mobile robots grouped by onboard compute chip (NVIDIA Jetson, Rockchip RK3588, Intel, Raspberry Pi), with the maker's own stated specs."><title>Chips — Robot Catalog</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/chips.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="Chips — Robot Catalog"><meta property="og:description" content="Mobile robots grouped by onboard compute chip (NVIDIA Jetson, Rockchip RK3588, Intel, Raspberry Pi), with the maker's own stated specs."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/chips.html"><meta name="twitter:card" content="summary"></head>
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/compute.js"></script><meta name="description" content="Mobile robots grouped by onboard compute chip (NVIDIA Jetson, Rockchip RK3588, Intel, Raspberry Pi) and by software ecosystem (ROS 2, SDK language, simulation model), with the maker's own stated specs."><title>Chips — Robot Catalog</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/chips.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="Chips — Robot Catalog"><meta property="og:description" content="Mobile robots grouped by onboard compute chip (NVIDIA Jetson, Rockchip RK3588, Intel, Raspberry Pi) and by software ecosystem (ROS 2, SDK language, simulation model), with the maker's own stated specs."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/chips.html"><meta name="twitter:card" content="summary"></head>
 <body><script>nav("chips.html")</script>
 <main>
 <h1 data-i18n="chips_title"></h1>
@@ -7,6 +7,10 @@
 <div class="stats" id="stats"></div>
 <div id="list"></div>
 <div id="nameless"></div>
+<h2 data-i18n="chips_sw_title"></h2>
+<p class="muted" data-i18n="chips_sw_sub"></p>
+<div class="controls"><input type="search" id="swq" data-i18n-ph="search"></div>
+<div id="sw"></div>
 <div class="panel small muted" data-i18n="chips_note"></div>
 </main><div id="foot"></div>
 <script>
@@ -29,10 +33,35 @@ function render(){
  // robots that state onboard compute but whose maker names no chip
  const named=new Set(all.filter(r=>chipIds(r).length).map(r=>r.id));
  const rest=all.filter(r=>!named.has(r.id)&&r.onboard_compute===true&&!q);
+ renderSoftware();
  document.getElementById("nameless").innerHTML=rest.length?`<details class="miss"><summary>${t("chip_nameless")} — ${rest.length}</summary><p class="small">${rest.sort((a,b)=>(a.manufacturer||"").localeCompare(b.manufacturer||"")).map(r=>`<a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(r.manufacturer)} ${esc(r.name)}</a>`).join(" · ")}</p></details>`:"";
+}
+// Software ecosystem (issue #186): robots grouped by the SDK language, the official simulation format and the
+// way the SDK is obtained, each group linking to the same filtered view in table.html. A robot appears in every
+// group its maker's values put it in, and a value the maker does not state keeps it out — nothing is scored.
+function swGroups(){
+ const out=[];
+ const by=(getter,titleKey,urlKey,label)=>{const m=new Map();
+  all.forEach(r=>getter(r).forEach(v=>{if(!m.has(v))m.set(v,[]);m.get(v).push(r);}));
+  [...m.entries()].sort((a,b)=>b[1].length-a[1].length||String(a[0]).localeCompare(String(b[0])))
+   .forEach(([v,list])=>out.push({titleKey,label:label?label(v):v,urlKey,v,list}));};
+ by(sdkLangs,"sw_lang","swl");
+ by(simFormats,"sw_sim","sws",v=>t("sim_"+v));
+ by(r=>r.api_access?[r.api_access]:[],"sw_api","swa",v=>t("api_"+v));
+ return out;
+}
+function renderSoftware(){
+ const el=document.getElementById("sw");if(!el)return;
+ const q=(document.getElementById("swq").value||"").toLowerCase();
+ const rows=swGroups().filter(g=>!q||String(g.label).toLowerCase().includes(q)||g.list.some(r=>(r.manufacturer+" "+r.name).toLowerCase().includes(q)));
+ el.innerHTML=rows.map(g=>`<div class="panel">
+ <h2>${esc(g.label)} <span class="muted small">${t(g.titleKey)} · ${g.list.length} ${t("chips_robots")}</span></h2>
+ <p class="small">${g.list.slice().sort((a,b)=>(a.manufacturer||"").localeCompare(b.manufacturer||"")||(a.name||"").localeCompare(b.name||""))
+   .map(r=>`<a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(r.manufacturer)} ${esc(r.name)}</a>`).join("<br>")}</p>
+ <p class="small"><a href="table.html?${g.urlKey}=${encodeURIComponent(g.v)}">${t("chip_see",{n:g.list.length})} →</a></p></div>`).join("")||`<p class="muted">${t("no_match")}</p>`;
 }
 (async()=>{const d=await loadData();all=d.robots;document.getElementById("foot").innerHTML=footer(d.meta);
  const withChip=all.filter(r=>chipIds(r).length).length;
  document.getElementById("stats").innerHTML=`<div class="stat"><b>${new Set(all.flatMap(r=>chipIds(r))).size}</b>${t("chip")}</div><div class="stat"><b>${withChip}</b>${t("chips_robots")}</div>`;
- document.getElementById("q").oninput=render;render();})();
+ document.getElementById("q").oninput=render;const swq=document.getElementById("swq");if(swq)swq.oninput=renderSoftware;render();})();
 </script></body></html>
