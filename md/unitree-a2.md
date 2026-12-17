@@ -29,7 +29,11 @@
 | IP rating | IP56 |
 | Status | Commercial |
 | Price | contact sales |
+| API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core CPU (platform) + Intel Core i7 (user development); optional compute expansion dock |
 | Sensors | LiDAR, HD camera, Microphone array |

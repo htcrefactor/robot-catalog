@@ -1,0 +1,37 @@
+{
+ "id": "anybotics-anymal-b",
+ "name": "ANYmal B",
+ "manufacturer": "ANYbotics",
+ "updated": "2026-12-17",
+ "events": [
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://www.anybotics.com/hazardex_december_2018.pdf",
+   "changes": [
+    {
+     "field": "sim_models",
+     "from": null,
+     "to": {
+      "urdf": {
+       "url": "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
+       "license": "BSD-3-Clause"
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.anybotics.com/hazardex_december_2018.pdf",
+      "https://github.com/ANYbotics/anymal_b_simple_description"
+     ],
+     "to": [
+      "https://www.anybotics.com/hazardex_december_2018.pdf",
+      "https://github.com/ANYbotics/anymal_b_simple_description",
+      "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf"
+     ]
+    }
+   ]
+  }
+ ]
+}

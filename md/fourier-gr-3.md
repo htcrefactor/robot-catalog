@@ -24,7 +24,11 @@
 | Runtime | 3 h |
 | Battery | 936 Wh |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
+| SDK languages | Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | AMD Ryzen 7 8845HS, 32 GB RAM, 1 TB storage, Radeon 780M, Ubuntu 22.04 |
 | Sensors | Monocular camera, 6-axis IMU, 360-degree microphone, Distributed tactile sensors (head, torso), 15 W speaker |
@@ -207,6 +211,9 @@ Media (2026-11-17): product render gr3-mb.png and the demo clips (walk, terrain-
 - Official page: [support.fftai.com](https://support.fftai.com/en/gr3/getting-started/general-information)
 - [humanoidstore.co](https://humanoidstore.co/robots/fourier-gr3)
 - [fftai.com](https://www.fftai.com/grx/gr3)
+- [github.com](https://github.com/FFTAI/fourier-grx-client)
+- [github.com](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf)
+- [github.com](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml)
 
 ---
 

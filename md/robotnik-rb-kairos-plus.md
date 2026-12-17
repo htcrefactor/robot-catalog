@@ -26,6 +26,7 @@
 | Released | 2020 |
 | Status | Commercial |
 | ROS | yes |
+| Simulation models | URDF, Gazebo |
 | On-board compute | yes |
 | Compute | Intel i7 CPU |
 | Sensors | RGBD camera, IMU, 2x 2D safety scanner |
@@ -45,6 +46,8 @@ Robotnik 2024 datasheet, UR5e version (UR16e version 1410 mm tall, 153 kg). Weig
 - Official page: [robotnik.eu](https://robotnik.eu/products/mobile-manipulators/rb-kairos/)
 - [robotnik.eu](https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-KAIROS-5e_2024_EN.pdf)
 - [robotnik.eu](https://robotnik.eu/kairos-mobile-robot)
+- [github.com](https://github.com/RobotnikAutomation/rbkairos_common/blob/melodic-devel/rbkairos_description/urdf/bases/rbkairos_base.urdf.xacro)
+- [github.com](https://github.com/RobotnikAutomation/rbkairos_sim)
 
 Listed by these directories (discovery only, never used as a spec source):
 

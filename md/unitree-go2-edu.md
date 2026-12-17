@@ -28,6 +28,12 @@
 | API | yes |
 | SDK | yes |
 | SDK name | unitree_sdk2 |
+| ROS | yes |
+| ROS 2 | yes |
+| ROS distributions | foxy, humble |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MuJoCo, USD, Isaac Sim |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core high-performance CPU; optional high-compute module (e.g. NVIDIA Orin, 40-100 TOPS) |
 | Sensors | 4D LiDAR L2, HD wide-angle camera, Depth camera, Foot-end force sensors |
@@ -213,6 +219,8 @@ Unitree Go2 page comparison table (EDU column, checked 2026-11-17): 70 x 31 x 40
 - [github.com](https://github.com/unitreerobotics/unitree_sdk2_python)
 - [github.com](https://github.com/unitreerobotics/unitree_ros)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd)
+- [github.com](https://github.com/unitreerobotics/unitree_rl_lab)
 
 ---
 

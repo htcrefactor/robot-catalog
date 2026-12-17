@@ -23,6 +23,8 @@
 | Price | US$649 (pre-assembled kit, maker store) |
 | SDK | yes |
 | ROS | yes |
+| ROS 2 | yes |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | Raspberry Pi CM4 + ESP32-S3 MCU |
 | Sensors | IMU, Touch sensor, Microphone, Optional LiDAR (STL-06P), Optional camera |

@@ -25,6 +25,9 @@
 | SDK | yes |
 | SDK name | unitree_sdk2 |
 | ROS | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF, USD |
+| API access | open |
 | On-board compute | yes |
 | Compute | PC1 Intel Core i5 (platform); EDU adds PC2 Intel Core i7 for custom development; optional module e.g. NVIDIA Thor |
 | Sensors | Bionic head with facial features |
@@ -255,6 +258,8 @@ Maker figures: 1820 x 456 x 218 mm, about 70 kg, 31 DoF (6 per leg, 7 per arm, 3
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [shop.unitree.com](https://shop.unitree.com/products/unitree-h2)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml)
+- [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd)
 
 ---
 

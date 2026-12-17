@@ -2,7 +2,7 @@
  "id": "agilex-scout-2-0",
  "name": "SCOUT 2.0",
  "manufacturer": "AgileX Robotics",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-12",
@@ -33,6 +33,82 @@
      "field": "notes",
      "from": "Maker page: 930 x 699 x 337 mm, 67 kg, 50 kg payload, 1.67 m/s, 2.5 h at full load, IP22, 30 deg climb, 115 mm ground clearance, differential drive with double-wishbone suspension. Battery capacity is not on the page; the 720 Wh figure comes from the user manual.",
      "to": "Maker page: 930 x 699 x 337 mm, 67 kg, 50 kg payload, 1.67 m/s, 2.5 h at full load, IP22, 30 deg climb, 115 mm ground clearance, differential drive with double-wishbone suspension. Battery capacity is not on the page; the 720 Wh figure comes from the user manual. Terrain (issue #166): ground clearance 115 mm from the product page (user manual: 135 mm)."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://global.agilex.ai/products/scout-2-0",
+   "changes": [
+    {
+     "field": "api_access",
+     "from": null,
+     "to": "open"
+    },
+    {
+     "field": "api_source",
+     "from": null,
+     "to": "https://github.com/agilexrobotics/ugv_sdk"
+    },
+    {
+     "field": "sdk",
+     "from": {
+      "languages": [
+       "C++"
+      ],
+      "open_source": true,
+      "license": "Apache-2.0",
+      "url": "https://github.com/agilexrobotics/ugv_sdk"
+     },
+     "to": {
+      "languages": [
+       "C++",
+       "Python"
+      ],
+      "open_source": true,
+      "license": "Apache-2.0",
+      "url": "https://github.com/agilexrobotics/ugv_sdk"
+     }
+    },
+    {
+     "field": "sim_models",
+     "from": {
+      "urdf": {
+       "url": "https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf",
+       "license": "Apache-2.0"
+      }
+     },
+     "to": {
+      "urdf": {
+       "url": "https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf",
+       "license": "Apache-2.0"
+      },
+      "gazebo": {
+       "url": "https://github.com/agilexrobotics/ugv_gazebo_sim",
+       "license": null
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://global.agilex.ai/products/scout-2-0",
+      "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361",
+      "https://github.com/agilexrobotics/ugv_sdk",
+      "https://github.com/agilexrobotics/scout_ros2",
+      "https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf",
+      "https://github.com/agilexrobotics/pyagxrobots"
+     ],
+     "to": [
+      "https://global.agilex.ai/products/scout-2-0",
+      "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361",
+      "https://github.com/agilexrobotics/ugv_sdk",
+      "https://github.com/agilexrobotics/scout_ros2",
+      "https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf",
+      "https://github.com/agilexrobotics/pyagxrobots",
+      "https://github.com/agilexrobotics/ugv_gazebo_sim"
+     ]
     }
    ]
   }

@@ -159,6 +159,49 @@ Developer-readiness fields (`sdk`, `ros2_support`/`ros2_url`, `sim_models`, `ope
 - `sim_models` keys: `urdf`, `mjcf` (MuJoCo XML), `usd`, `isaac`, `mujoco`, `gazebo`. Add only the ones
   the maker actually publishes, each with the link and the licence of that model. No scoring or ranking.
 
+## Software ecosystem (`ros_distros`, `api_access`, issue #186)
+
+A developer's first questions are whether the robot runs ROS 2, in which languages the SDK is
+published, whether an official simulation model exists, and how the SDK is obtained. The catalog
+already carried the yes/no and the assets (`ros_support`, `ros2_support`/`ros2_url`, `sdk`,
+`sim_models`); this issue adds the two values those fields cannot state.
+
+```json
+"ros_distros": ["humble", "jazzy"],  // ROS distributions the maker names, lowercase, sorted
+"ros_source": "https://github.com/unitreerobotics/unitree_ros2",  // maker URL that states them
+"api_access": "open",                // open | gated | none
+"api_source": "https://github.com/unitreerobotics/unitree_sdk2"  // maker URL that states how
+```
+
+- **`ros_distros`** — the ROS distributions the maker's own page, manual, repository or datasheet
+  names, in their own wording and lowercase (`kinetic`, `melodic`, `noetic`, `foxy`, `galactic`,
+  `humble`, `iron`, `jazzy`, `kilted`, `rolling`). Only with `ros_support: true`; absent when the
+  maker states ROS but no distribution. A distribution is never inferred from a `package.xml`, a
+  branch name or a binary that happens to exist: the maker has to say it.
+- **`ros_source`** — the one maker URL that states the ROS support and the distributions. It is
+  always also in the record's `sources`, and it is required whenever `ros_distros` is present.
+- **`api_access`** — how a developer obtains the SDK or API: `open` (the maker publishes it for
+  anyone to download or clone, for example a public repository or a public download page), `gated`
+  (only after registration, an account, approval, a licence agreement or a quote) or `none` (the
+  maker states it offers no public API or SDK). Only the maker's own page, repository or a maker
+  document counts; a reseller's developer portal or a community client is never a source.
+- **`api_source`** — the maker URL that shows how the SDK is obtained, always also in `sources`,
+  required whenever `api_access` is present.
+- `api_access` `open`/`gated` goes with `api_support: true`; `none` goes with `api_support: false`.
+- Each value is filled only where the maker states it; nothing is inferred from a third-party
+  repository, a distributor page or a competitor listing, and no field scores or ranks a robot.
+  `scripts/validate.py` fails on an unknown distribution, an unknown access value, a `ros_distros`
+  without `ros_support: true`, a source URL that is not in the record's `sources`, or an
+  `api_access`/`api_support` pair that contradicts itself.
+
+**Where it shows.** `robot.html` prints the distributions under ROS 2 and the access mode in the
+"Build with it" panel; `table.html` carries `ROS distros`, `SDK languages`, `Simulation models` and
+`API access` columns; `index.html` and `table.html` filter on ROS 2, a distribution, a language, a
+simulation format and the access mode (the choice kept in the address); `chips.html` groups robots
+by software ecosystem under the compute chips; `data/robots.csv`, `md/<id>.md`, `llms.txt` and the
+JSON-LD `additionalProperty` list all carry them. Every UI string is in `assets/i18n.js` in both
+languages.
+
 Safety fields: fill only from a maker source (site, datasheet, manual) or a certification registry, never from a
 competitor or store. Keep the maker's own wording; do not add a standard the maker does not name. When the maker
 states a standard with exclusions or calls it a design principle rather than a certificate, say so in

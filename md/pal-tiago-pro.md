@@ -24,6 +24,8 @@
 | SDK | yes |
 | SDK name | PAL SDK (Docker image) |
 | ROS | yes |
+| ROS 2 | yes |
+| Simulation models | URDF, Gazebo |
 | On-board compute | yes |
 | Compute | Intel i5, 16 GB RAM, 512 GB SSD (optional i7/32 GB, optional NVIDIA Jetson) |
 | Sensors | 2x 2D LiDAR (10 m, 360°), RGB-D head camera, Joint torque sensing (arms), 4-mic array, Optional wrist 6-axis F/T sensor |

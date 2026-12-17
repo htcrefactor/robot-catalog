@@ -33,6 +33,7 @@
 | Price | Contact sales |
 | API | yes |
 | SDK | yes |
+| Simulation models | URDF |
 | Compute | 8-core high-performance CPU; optional high-compute expansion dock (e.g. Orin NX, 150 TOPS module) |
 | Sensors | 64–128-line LiDAR, HD camera, GPS, Microphone |
 

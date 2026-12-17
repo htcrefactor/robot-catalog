@@ -29,6 +29,7 @@
 | Status | Commercial |
 | API | yes |
 | ROS | yes |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | 2× 8th Gen Intel Core i7 (6-core), 2× 8 GB RAM, 2× 240 GB SSD, Ubuntu 20.04 |
 | Sensors | LiDAR (16-channel), Depth cameras, Tele-operation cameras, Zoom camera (20× optical, payload), Thermal camera (payload), Ultrasonic microphone (payload), Spotlight |

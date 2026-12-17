@@ -26,7 +26,11 @@
 | Max step height | 700 mm |
 | Runtime | 1.5 h |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | Compute | 8-core high-performance CPU; optional expansion module (e.g. Orin NX) |
 | Sensors | Super-wide-angle 3D LiDAR, HD wide-angle camera |
 
@@ -153,6 +157,7 @@ Unitree Go2-W page (checked 2026-11-17): 70 x 43 x 50 cm, about 18 kg, 16 joint 
 - [github.com](https://github.com/unitreerobotics/unitree_ros2)
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/go2w/go2w.xml)
 
 ---
 

@@ -23,9 +23,13 @@
 | Runtime | 2 h |
 | Battery | 950 Wh |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
 | SDK name | Fourier Toolkit (ROS, NVIDIA Isaac Lab, MuJoCo) |
 | ROS | yes |
+| SDK languages | Python |
+| Simulation models | URDF |
+| API access | open |
 | On-board compute | yes |
 | Compute | Intel Core i7 14-core with an optional 275 TOPS computing unit, Ubuntu 20.04 |
 | Sensors | Stereo camera, 6-axis IMU, 6 array-type tactile sensors (hands) |
@@ -99,6 +103,8 @@ Media (2026-11-17): product image grx/gr2.jpg is the GR-2 card in Fourier's GRx 
 - [humanoidstore.co](https://humanoidstore.co/robots/fourier-intelligence-gr-2)
 - [fftai.com](https://www.fftai.com/grx/gr3)
 - [prnewswire.com](https://www.prnewswire.com/news-releases/fourier-unveils-the-next-generation-humanoid-robot-gr-2-302262432.html)
+- [github.com](https://github.com/FFTAI/fourier-grx-client)
+- [github.com](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR2/GR2v3.0.1/urdf/GR2v3.0.1.urdf)
 
 ---
 

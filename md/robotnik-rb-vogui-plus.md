@@ -25,6 +25,7 @@
 | IP rating | IP50 |
 | Status | Commercial |
 | ROS | yes |
+| Simulation models | URDF, Gazebo |
 | On-board compute | yes |
 | Compute | Integrated PC with Linux (Intel i7) |
 | Sensors | RGBD camera, IMU, 2D safety LiDAR |
@@ -44,6 +45,8 @@ Robotnik datasheet (2023, UR arm version). Weight = 165 kg base + 20.6 kg arm. N
 - Official page: [robotnik.eu](https://robotnik.eu/products/mobile-robots/rb-vogui+)
 - [robotnik.eu](https://robotnik.eu/wp-content/uploads/2023/03/Robotnik-RB-VOGUIDatasheet-230301-EN.pdf)
 - [robotnik.eu](https://robotnik.eu/products/mobile-robots/rb-vogui/)
+- [github.com](https://github.com/RobotnikAutomation/rbvogui_common/blob/noetic-devel/rbvogui_description/urdf/bases/rbvogui_base.urdf.xacro)
+- [github.com](https://github.com/RobotnikAutomation/rbvogui_sim)
 
 Listed by these directories (discovery only, never used as a spec source):
 

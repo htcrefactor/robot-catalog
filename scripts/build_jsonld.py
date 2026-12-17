@@ -79,6 +79,27 @@ PRODUCT_FIELDS = [
     ("verification", "verification", ""),
 ]
 
+# Software ecosystem (issue #186): the values a Product block states beyond the spec fields — the SDK
+# languages, the ROS distributions, the official simulation formats and how the SDK is obtained. Only a
+# value the record already holds is written; nothing is inferred.
+SIM_LABELS = {"urdf": "URDF", "mjcf": "MJCF", "usd": "USD", "isaac": "Isaac Sim", "mujoco": "MuJoCo", "gazebo": "Gazebo"}
+
+
+def software_props(r):
+    out = []
+    sdk = r.get("sdk") or {}
+    if sdk.get("languages"):
+        out.append({"@type": "PropertyValue", "name": "SDK languages", "value": "; ".join(sdk["languages"])})
+    if r.get("ros_distros"):
+        out.append({"@type": "PropertyValue", "name": "ROS distributions", "value": "; ".join(r["ros_distros"])})
+    sim = [SIM_LABELS[k] for k in (r.get("sim_models") or {}) if k in SIM_LABELS]
+    if sim:
+        out.append({"@type": "PropertyValue", "name": "Simulation models", "value": "; ".join(sim)})
+    if r.get("api_access"):
+        out.append({"@type": "PropertyValue", "name": "API access", "value": r["api_access"]})
+    return out
+
+
 # Keys the blocks need from assets/i18n.js, in both languages (the Dataset text).
 REQUIRED_I18N = ["jl_dataset_name", "jl_dataset_desc"]
 
@@ -277,6 +298,7 @@ def robot_node(r):
         if unit:
             prop["unitText"] = unit
         props.append(prop)
+    props.extend(software_props(r))
     if props:
         node["additionalProperty"] = props
     return node

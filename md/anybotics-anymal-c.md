@@ -21,6 +21,7 @@
 | Status | Commercial |
 | API | yes |
 | ROS | yes |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | 3 onboard computers with Intel i7 hexa-core (one free for custom software); optional NVIDIA Jetson AGX Xavier |
 | Sensors | LiDAR, 4x depth camera, 2x wide-angle camera, IMU |

@@ -2,7 +2,7 @@
  "id": "deep-robotics-lynx-s10",
  "name": "Lynx S10",
  "manufacturer": "DEEP Robotics",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-12",
@@ -33,6 +33,56 @@
      "field": "terrain_source",
      "from": null,
      "to": "https://www.deeprobotics.cn/en/products/detail/2.html"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://www.deeprobotics.cn/en/products/detail/2.html",
+   "changes": [
+    {
+     "field": "api_access",
+     "from": null,
+     "to": "open"
+    },
+    {
+     "field": "api_source",
+     "from": null,
+     "to": "https://github.com/DeepRoboticsLab/sdk_deploy"
+    },
+    {
+     "field": "api_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sdk",
+     "from": null,
+     "to": {
+      "languages": [
+       "C++"
+      ],
+      "open_source": true,
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.deeprobotics.cn/en/products/detail/2.html",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/urdf/S10.urdf",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/mjcf/S10.xml",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/usd/S10.usd"
+     ],
+     "to": [
+      "https://www.deeprobotics.cn/en/products/detail/2.html",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/urdf/S10.urdf",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/mjcf/S10.xml",
+      "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/usd/S10.usd",
+      "https://github.com/DeepRoboticsLab/sdk_deploy"
+     ]
     }
    ]
   }

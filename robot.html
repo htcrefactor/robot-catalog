@@ -20,7 +20,7 @@ const aLink=u=>ARE[u]?` · <a class="small muted" data-lt="archive" href="${esc(
 // on glossary.html / glossary.ko.html. GLF is the same field list as scripts/build_glossary.py FIELDS
 // (scripts/test_glossary.py fails when they drift), and a spec key links by its key.
 const GLBASE=LANG==="ko"?"glossary.ko.html":"glossary.html";
-const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","sdk_available","ros_support","ros2_support","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb"]);
+const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb"]);
 const glHref=id=>`${GLBASE}#${id}`;
 const glLink=(text,id)=>`<a class="glref" href="${glHref(id)}" title="${esc(t("gl_title"))}">${esc(text)}</a>`;
 const fieldLabel=(k,f)=>typeof f==="string"&&GLF.has(f)?glLink(t(k),"f-"+f):t(k);
@@ -93,9 +93,10 @@ const sdkBits=sdk?[(sdk.languages||[]).length?`${t("sdk_langs")}: ${esc(sdk.lang
 const simRows=SIMK.filter(k=>r.sim_models&&r.sim_models[k]).map(k=>{const v=r.sim_models[k];return `<tr><td>${t("sim_"+k)}</td><td>${link(v.url)}${v.license?` <span class="small muted">${esc(v.license)}</span>`:""}</td></tr>`}).join("");
 const buildPanel=`<div class="panel"><h2>${t("build_with_it")}</h2><table>
 ${row("api",yn(r.api_support),"api_support")}
+${r.api_access?row("api_access",`${t("api_"+r.api_access)}${r.api_source?` <span class="small">${link(r.api_source)}</span>`:""}`,"api_access"):""}
 ${row("sdk",yn(r.sdk_available==null&&sdk?true:r.sdk_available)+(r.sdk_name?` <span class="small">${esc(r.sdk_name)}</span>`:"")+(sdkBits?`<div class="small muted">${sdkBits}</div>`:"")+(sdk?`<div class="small">${link(sdk.url)}</div>`:""),["sdk_available","sdk_name"])}
 ${row("ros",yn(r.ros_support==null&&r.ros2_support===true?true:r.ros_support),"ros_support")}
-${row("ros2",yn(r.ros2_support)+(r.ros2_url?`<div class="small">${link(r.ros2_url)}</div>`:""))}
+${row("ros2",yn(r.ros2_support)+(r.ros2_url?`<div class="small">${link(r.ros2_url)}</div>`:"")+((r.ros_distros||[]).length?`<div class="small muted">${t("ros_distros")}: ${r.ros_distros.map(esc).join(", ")}${r.ros_source?` · ${link(r.ros_source)}`:""}</div>`:""),"ros2_support")}
 ${simRows||row("sim_models",`<span class="muted">${t("sim_none")}</span>`)}
 ${(r.open_source_repos||[]).length?row("oss_repos",`<ul class="small" style="margin:0;padding-left:18px">${r.open_source_repos.map(o=>`<li>${link(o.url)}${o.license?` <span class="muted">${esc(o.license)}</span>`:""}</li>`).join("")}</ul>`):""}
 ${row("onboard",yn(r.onboard_compute),"onboard_compute")}

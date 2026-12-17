@@ -27,6 +27,9 @@
 | SDK | yes |
 | SDK name | ROS 2 Jazzy (Clearpath packages) |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| API access | open |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 

@@ -18,7 +18,11 @@
 | Max speed | 3.7 m/s (13.3 km/h) |
 | Degrees of freedom | 12 |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF |
+| API access | open |
 | On-board compute | yes |
 | Compute | 16-core CPU + GPU (384 cores, 1.5 TFLOPS); Edu: Jetson Nano/NX |
 | Sensors | Fisheye stereo depth cameras (up to 5 pairs), Ultrasonic sensors, Foot-end force sensors (Edu), 2D/3D LiDAR (Edu option) |

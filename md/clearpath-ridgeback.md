@@ -29,6 +29,9 @@
 | SDK | yes |
 | SDK name | ROS 2 Jazzy; MoveIt / MoveIt Pro |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| API access | open |
 | On-board compute | yes |
 | Sensors | 2D LiDAR (front, optional rear), IMU, Wheel encoders |
 

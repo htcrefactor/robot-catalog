@@ -19,6 +19,13 @@
 | Degrees of freedom | 22 |
 | Runtime | 1.17 h |
 | Status | Commercial |
+| API | yes |
+| SDK | yes |
+| ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++ |
+| Simulation models | URDF, MJCF |
+| API access | open |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
@@ -116,6 +123,10 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 - Official page: [booster.tech](https://www.booster.tech/booster-k1) · [archived copy](https://web.archive.org/web/20260914015012/https://www.booster.tech/booster-k1)
 - [docs.booster.tech](https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications) · [archived copy](https://web.archive.org/web/20261108101639/https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications)
+- [github.com](https://github.com/BoosterRobotics/booster_robotics_sdk)
+- [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.urdf)
+- [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.xml)
+- [github.com](https://github.com/BoosterRobotics/booster_robotics_sdk_ros2)
 
 ---
 

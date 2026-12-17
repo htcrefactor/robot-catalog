@@ -26,6 +26,9 @@
 | SDK | yes |
 | SDK name | unitree_sdk2 |
 | ROS | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core high-performance processor; optional NVIDIA Jetson Orin (40-100 TOPS) on R1 EDU |
 | Sensors | Binocular camera (monocular on R1 AIR), 4-microphone array |
@@ -132,6 +135,7 @@ Maker figures: 1230 x 357 x 190 mm, about 29 kg for R1 (about 25 kg for R1 AIR o
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [shop.unitree.com](https://shop.unitree.com/products/unitree-r1)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml)
 
 ---
 

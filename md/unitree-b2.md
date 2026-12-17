@@ -27,6 +27,13 @@
 | Battery | 2,250 Wh |
 | IP rating | IP67 |
 | Status | Commercial |
+| API | yes |
+| ROS | yes |
+| ROS 2 | yes |
+| ROS distributions | foxy, humble |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF, USD |
+| API access | open |
 | On-board compute | yes |
 | Compute | Intel Core i5 (platform) + Intel Core i7 (user development); optional i7 or Orin NX (up to 3 devices) |
 | Sensors | 3D LiDAR, Depth camera ×2, Optical camera ×2 |
@@ -163,6 +170,8 @@ Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg 
 - [github.com](https://github.com/unitreerobotics/unitree_ros)
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml)
+- [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd)
 
 ---
 

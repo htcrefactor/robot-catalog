@@ -24,6 +24,14 @@
 | Battery | 1,440 Wh |
 | IP rating | IP66 |
 | Status | Commercial |
+| API | yes |
+| SDK | yes |
+| ROS | yes |
+| ROS 2 | yes |
+| ROS distributions | humble, jazzy |
+| SDK languages | C++ |
+| Simulation models | URDF, MJCF, USD |
+| API access | open |
 | On-board compute | yes |
 | Compute | Octa-core 64-bit industrial processor plus NVIDIA AGX Orin (275 TOPS), AGX Thor (2,070 TOPS) optional |
 | Sensors | LiDAR, 3 depth cameras, Wide-angle camera, Microphone array |
@@ -95,6 +103,8 @@ Maker product page (deeprobotics.cn/en/products/detail/5.html): standing size ap
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/urdf/standard/DR02-std.urdf)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/mjcf/standard/DR02_std.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/usd/standard/DR02-std.usd)
+- [github.com](https://github.com/DeepRoboticsLab/sdk_deploy)
+- [github.com](https://github.com/DeepRoboticsLab/deep-robotics-sdk2)
 
 ---
 

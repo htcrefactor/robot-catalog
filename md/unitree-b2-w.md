@@ -27,6 +27,10 @@
 | Max stair riser | 200 mm |
 | IP rating | IP67 |
 | Status | Commercial |
+| API | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | Intel Core i5 (platform) + Intel Core i7 (user development); optional Intel Core i7 or Orin NX, up to 3 devices |
 
@@ -127,6 +131,7 @@ Unitree B2-W page (checked 2026-11-17): standing about 1098 x 550 x 758 mm, abou
 - [github.com](https://github.com/unitreerobotics/unitree_ros2)
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2w/b2w.xml)
 
 ---
 

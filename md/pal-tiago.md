@@ -27,6 +27,8 @@
 | SDK | yes |
 | SDK name | PAL OS SDK (ROS/ROS 2) |
 | ROS | yes |
+| ROS 2 | yes |
+| Simulation models | URDF, Gazebo |
 | Sensors | Laser range-finder, Sonars, IMU, RGB-D camera, Stereo microphones, Wrist force/torque sensor (optional) |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.

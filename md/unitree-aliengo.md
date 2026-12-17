@@ -27,6 +27,9 @@
 | API | yes |
 | SDK | yes |
 | ROS | yes |
+| SDK languages | C++ |
+| Simulation models | URDF |
+| API access | open |
 | Sensors | Depth camera (x2), Visual odometry camera, LiDAR (optional), Foot-end sensors (x4) |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.

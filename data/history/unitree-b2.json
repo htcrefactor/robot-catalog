@@ -2,7 +2,7 @@
  "id": "unitree-b2",
  "name": "B2",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-12",
@@ -38,6 +38,100 @@
      "field": "terrain_source",
      "from": null,
      "to": "https://www.unitree.com/b2"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://www.unitree.com/b2",
+   "changes": [
+    {
+     "field": "api_access",
+     "from": null,
+     "to": "open"
+    },
+    {
+     "field": "api_source",
+     "from": null,
+     "to": "https://github.com/unitreerobotics/unitree_sdk2"
+    },
+    {
+     "field": "api_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "ros_distros",
+     "from": null,
+     "to": [
+      "foxy",
+      "humble"
+     ]
+    },
+    {
+     "field": "ros_source",
+     "from": null,
+     "to": "https://github.com/unitreerobotics/unitree_ros2"
+    },
+    {
+     "field": "ros_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sim_models",
+     "from": {
+      "urdf": {
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+       "license": "BSD-3-Clause"
+      },
+      "mjcf": {
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description_mujoco/xml/b2.xml",
+       "license": "BSD-3-Clause"
+      }
+     },
+     "to": {
+      "urdf": {
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+       "license": "BSD-3-Clause"
+      },
+      "mjcf": {
+       "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+       "license": "BSD-3-Clause"
+      },
+      "usd": {
+       "url": "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+       "license": "BSD-3-Clause"
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.unitree.com/b2",
+      "https://github.com/unitreerobotics/unitree_sdk2",
+      "https://github.com/unitreerobotics/unitree_ros2",
+      "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+      "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description_mujoco/xml/b2.xml",
+      "https://github.com/unitreerobotics/unitree_sdk2_python",
+      "https://github.com/unitreerobotics/unitree_ros",
+      "https://github.com/unitreerobotics/unitree_mujoco",
+      "https://www.younginmobility.com/"
+     ],
+     "to": [
+      "https://www.unitree.com/b2",
+      "https://github.com/unitreerobotics/unitree_sdk2",
+      "https://github.com/unitreerobotics/unitree_ros2",
+      "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+      "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description_mujoco/xml/b2.xml",
+      "https://github.com/unitreerobotics/unitree_sdk2_python",
+      "https://github.com/unitreerobotics/unitree_ros",
+      "https://github.com/unitreerobotics/unitree_mujoco",
+      "https://www.younginmobility.com/",
+      "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+      "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd"
+     ]
     }
    ]
   }

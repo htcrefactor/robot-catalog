@@ -28,6 +28,9 @@
 | SDK | yes |
 | SDK name | NVIDIA Isaac ROS (nova_carter packages) |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | NVIDIA Jetson AGX Orin 64GB (2TB SSD, 10GbE) |
 | Sensors | 3D LiDAR (Hesai XT32), 2x 2D LiDAR (RPLidar S2E), 4x stereo cameras (Hawk), 4x fisheye cameras (Owl), IMU, Magnetometer, Barometer |

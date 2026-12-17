@@ -315,3 +315,42 @@ python3 scripts/build_llms.py        # md/<id>.md links its jsonld file
 python3 scripts/validate.py
 python3 scripts/test_jsonld.py       # block structure, page code run in quickjs, idempotency
 ```
+
+## 11. Software ecosystem (`ros_distros`, `api_access`, issue #186)
+
+A developer asks whether the robot runs ROS 2 and which distribution, in which languages the SDK is
+published, whether an official simulation model exists, and how the SDK is obtained. The record
+already carried `ros_support`, `ros2_support`/`ros2_url`, `sdk` (`languages`, `open_source`,
+`license`, `url`) and `sim_models` (`urdf`, `mjcf`, `usd`, `isaac`, `mujoco`, `gazebo`, each with its
+own URL). Issue #186 adds the two values those fields cannot state:
+
+```json
+"ros_distros": ["humble", "jazzy"],   // distributions the maker names, lowercase, sorted
+"ros_source": "https://github.com/…", // maker URL that states them; also in `sources`
+"api_access": "open",                 // open | gated | none
+"api_source": "https://github.com/…"  // maker URL that shows how the SDK is obtained; also in `sources`
+```
+
+- **Official maker sources only.** The maker's own page, manual, repository or datasheet. A
+  distribution is never inferred from a branch name or a `package.xml`, a community driver is never
+  `ros_support`, and a reseller's or a third party's developer portal is never an `api_source`.
+- **`api_access`** — `open` (published for anyone to download or clone), `gated` (after registration,
+  approval, a licence agreement or a quote), `none` (the maker states it offers no public API/SDK).
+  `open`/`gated` go with `api_support: true`, `none` with `api_support: false`. Open access is not the
+  same as an open-source licence: Spot's SDK is public under a proprietary licence.
+- **Where it shows.** `robot.html` under ROS 2 and in the "Build with it" panel; `table.html` columns
+  ROS distros, SDK languages, Simulation models and API access, with three facet selects; `index.html`
+  filter chips (open API, ROS distro) in the "Build with it" row; `chips.html` groups robots by SDK
+  language, simulation format and access mode; `data/robots.csv`, `md/<id>.md`, `llms.txt` and the
+  JSON-LD `additionalProperty`. Every UI string is in `assets/i18n.js` in both languages.
+
+**To change a software value:** edit the record in `data/parts/`, put every URL it states in the
+record's `sources`, then run
+
+```
+python3 scripts/merge.py --notes "<what changed>"
+python3 scripts/build_sitemap.py && python3 scripts/build_llms.py
+python3 scripts/build_jsonld.py && python3 scripts/build_makers.py
+python3 scripts/validate.py
+python3 scripts/test_software.py      # data invariants, the page helpers, EN/KO parity
+```

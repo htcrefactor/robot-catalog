@@ -27,6 +27,9 @@
 | SDK | yes |
 | SDK name | unitree_sdk2 |
 | ROS | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | Intel Core i5 (platform) + Intel Core i7 (user development); up to 3 optional Orin NX modules |
 | Sensors | 3D LiDAR, Depth camera |
@@ -101,6 +104,8 @@ Maker figures: about 178 cm, about 70 kg, (1503+285) x 510 x 287 mm, 27 DoF tota
 - [humanoidstore.co](https://humanoidstore.co/robots/unitree-h1-2)
 - [github.com](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.urdf)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_sdk2)
+- [github.com](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.xml)
 
 ---
 

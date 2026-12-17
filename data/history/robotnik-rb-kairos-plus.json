@@ -1,0 +1,44 @@
+{
+ "id": "robotnik-rb-kairos-plus",
+ "name": "RB-KAIROS+",
+ "manufacturer": "Robotnik",
+ "updated": "2026-12-17",
+ "events": [
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+   "changes": [
+    {
+     "field": "sim_models",
+     "from": null,
+     "to": {
+      "urdf": {
+       "url": "https://github.com/RobotnikAutomation/rbkairos_common/blob/melodic-devel/rbkairos_description/urdf/bases/rbkairos_base.urdf.xacro",
+       "license": null
+      },
+      "gazebo": {
+       "url": "https://github.com/RobotnikAutomation/rbkairos_sim",
+       "license": null
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+      "https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-KAIROS-5e_2024_EN.pdf",
+      "https://robotnik.eu/kairos-mobile-robot"
+     ],
+     "to": [
+      "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+      "https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-KAIROS-5e_2024_EN.pdf",
+      "https://robotnik.eu/kairos-mobile-robot",
+      "https://github.com/RobotnikAutomation/rbkairos_common/blob/melodic-devel/rbkairos_description/urdf/bases/rbkairos_base.urdf.xacro",
+      "https://github.com/RobotnikAutomation/rbkairos_sim"
+     ]
+    }
+   ]
+  }
+ ]
+}

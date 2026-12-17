@@ -19,6 +19,8 @@
 | API | yes |
 | SDK | yes |
 | SDK name | Hugging Face LeRobot |
+| SDK languages | Python |
+| Simulation models | URDF |
 | On-board compute | yes |
 | Compute | Raspberry Pi (typical) |
 

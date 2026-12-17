@@ -30,6 +30,9 @@
 | SDK | yes |
 | SDK name | ROS 2 Jazzy (Clearpath packages) |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| API access | open |
 | On-board compute | yes |
 | Compute | Standard Intel i3-9100TE 16GB; Performance Intel i7-9700TE 16GB |
 | Sensors | GPS, IMU, Wheel encoders |

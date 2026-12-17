@@ -21,6 +21,9 @@
 | API | yes |
 | SDK | yes |
 | SDK name | solo (open-source C++/Python interface) |
+| SDK languages | C++ |
+| Simulation models | URDF |
+| API access | open |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 

@@ -30,6 +30,9 @@
 | Status | Commercial |
 | API | yes |
 | SDK | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core high-performance CPU |
 | Sensors | Ultra-wide-angle LiDAR (Unitree L2 or 64–128-line), HD camera, Microphone, GPS (Pro/X/EDU) |

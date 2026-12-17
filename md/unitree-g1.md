@@ -27,6 +27,9 @@
 | SDK | yes |
 | SDK name | unitree_sdk2 |
 | ROS | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, MJCF, USD, Isaac Sim |
+| API access | open |
 | On-board compute | yes |
 | Compute | 8-core high-performance CPU standard; EDU adds optional high-compute module (e.g. NVIDIA Orin) |
 | Sensors | Depth camera, 3D LiDAR, 4-microphone array |
@@ -271,6 +274,9 @@ Maker page unitree.com/g1 re-checked 2026-11-17: standing 1,320 x 450 x 200 mm (
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [shop.unitree.com](https://shop.unitree.com/products/unitree-g1)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [github.com](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml)
+- [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd)
+- [github.com](https://github.com/unitreerobotics/unitree_rl_lab)
 
 ---
 

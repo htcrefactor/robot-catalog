@@ -23,7 +23,11 @@
 | Battery | 460 Wh |
 | Released | 2023 |
 | Status | Commercial |
+| API | yes |
 | SDK | yes |
+| SDK languages | Python |
+| Simulation models | URDF |
+| API access | open |
 | On-board compute | yes |
 | Compute | Intel i7-13700H (20 threads) |
 | Sensors | Intel RealSense depth camera, IMU, Ring microphone |
@@ -45,6 +49,8 @@ Skeleton official_url (support.fftai.com/en/docs/.../GR-1_Introduction/) now 404
 - [fftai.com](https://www.fftai.com/resources/download)
 - [fftai.com](https://www.fftai.com/pdf/en/Fourier_GR_Family_Product_Catalog_202610.pdf)
 - [fftai.com](https://www.fftai.com/grx/gr3)
+- [github.com](https://github.com/FFTAI/fourier-grx-client)
+- [github.com](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR1/gr1t1/urdf/gr1t1_fourier_hand_6dof.urdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 

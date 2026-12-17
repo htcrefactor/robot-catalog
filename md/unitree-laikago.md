@@ -20,6 +20,7 @@
 | Degrees of freedom | 12 |
 | Released | 2017 |
 | Status | Discontinued |
+| Simulation models | URDF |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 

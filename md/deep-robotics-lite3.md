@@ -27,6 +27,9 @@
 | SDK | yes |
 | SDK name | Lite3 Motion SDK |
 | ROS | yes |
+| SDK languages | C++ |
+| Simulation models | URDF, MJCF, USD, Isaac Sim |
+| API access | open |
 | On-board compute | yes |
 | Compute | RK3588 motion host; NVIDIA Jetson Xavier NX perception host on Pro/LiDAR versions |
 | Sensors | Wide-angle camera, Depth camera (Intel RealSense D435i, Pro/LiDAR), LiDAR (LiDAR version) |

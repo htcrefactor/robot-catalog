@@ -191,6 +191,12 @@ def core_rows(r):
     put("SDK", r.get("sdk_available"))
     put("SDK name", r.get("sdk_name"))
     put("ROS", r.get("ros_support"))
+    put("ROS 2", r.get("ros2_support"))
+    put("ROS distributions", ", ".join(r.get("ros_distros") or []))
+    put("SDK languages", ", ".join((r.get("sdk") or {}).get("languages") or []))
+    sims = {"urdf": "URDF", "mjcf": "MJCF", "usd": "USD", "isaac": "Isaac Sim", "mujoco": "MuJoCo", "gazebo": "Gazebo"}
+    put("Simulation models", ", ".join(sims[k] for k in (r.get("sim_models") or {}) if k in sims))
+    put("API access", r.get("api_access"))
     put("On-board compute", r.get("onboard_compute"))
     put("Compute", r.get("compute_detail"))
     put("Sensors", ", ".join(r.get("sensors") or []))

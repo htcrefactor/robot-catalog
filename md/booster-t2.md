@@ -21,6 +21,13 @@
 | Runtime | 2 h |
 | Battery | 480 Wh |
 | Status | Commercial |
+| API | yes |
+| SDK | yes |
+| ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++ |
+| Simulation models | URDF, MJCF |
+| API access | open |
 | On-board compute | yes |
 | Compute | High-performance ARM processor, 375 TOPS AI compute |
 | Sensors | Binocular camera (head), Binocular camera (waist), Microphone array, Speaker, LiDAR (optional) |
@@ -134,6 +141,10 @@ Maker product page (booster.tech/booster-t2, Specifications tab): standing heigh
 - Official page: [booster.tech](https://www.booster.tech/booster-t2/) · [archived copy](https://web.archive.org/web/20260914015012/https://www.booster.tech/booster-t2/)
 - [docs.booster.tech](https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications) · [archived copy](https://web.archive.org/web/20261013180722/https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications)
 - [humanoidstore.co](https://humanoidstore.co/robots/booster-t2) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/booster-t2)
+- [github.com](https://github.com/BoosterRobotics/booster_robotics_sdk)
+- [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.urdf)
+- [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.xml)
+- [github.com](https://github.com/BoosterRobotics/booster_robotics_sdk_ros2)
 
 ---
 

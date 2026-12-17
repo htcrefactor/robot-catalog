@@ -32,6 +32,10 @@
 | SDK | yes |
 | SDK name | AgileX UGV SDK (C++) + CAN protocol |
 | ROS | yes |
+| ROS 2 | yes |
+| SDK languages | C++, Python |
+| Simulation models | URDF, Gazebo |
+| API access | open |
 | On-board compute | no |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -189,6 +193,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - [github.com](https://github.com/agilexrobotics/scout_ros2)
 - [github.com](https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
+- [github.com](https://github.com/agilexrobotics/ugv_gazebo_sim)
 
 ---
 

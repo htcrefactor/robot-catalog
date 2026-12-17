@@ -18,7 +18,11 @@
 | Weight | 2.5 kg |
 | Degrees of freedom | 12 |
 | Status | Discontinued |
+| API | yes |
 | SDK | yes |
+| SDK languages | C++ |
+| Simulation models | URDF |
+| API access | open |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 

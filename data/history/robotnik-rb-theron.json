@@ -1,0 +1,42 @@
+{
+ "id": "robotnik-rb-theron",
+ "name": "RB-THERON",
+ "manufacturer": "Robotnik",
+ "updated": "2026-12-17",
+ "events": [
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://github.com/RobotnikAutomation/rb_theron_common/blob/noetic-devel/rb_theron_description/urdf/bases/rb_theron_base_v4.urdf.xacro",
+   "changes": [
+    {
+     "field": "ros_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sim_models",
+     "from": null,
+     "to": {
+      "urdf": {
+       "url": "https://github.com/RobotnikAutomation/rb_theron_common/blob/noetic-devel/rb_theron_description/urdf/bases/rb_theron_base_v4.urdf.xacro",
+       "license": null
+      },
+      "gazebo": {
+       "url": "https://github.com/RobotnikAutomation/rb_theron_sim",
+       "license": null
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [],
+     "to": [
+      "https://github.com/RobotnikAutomation/rb_theron_common/blob/noetic-devel/rb_theron_description/urdf/bases/rb_theron_base_v4.urdf.xacro",
+      "https://github.com/RobotnikAutomation/rb_theron_sim"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -22,6 +22,11 @@
 | Battery | 336 Wh |
 | Status | Commercial |
 | Price | Noetix publishes a CNY price for N2 in China; no USD list price |
+| API | yes |
+| SDK | yes |
+| SDK languages | C++ |
+| Simulation models | Isaac Sim |
+| API access | open |
 | On-board compute | RK3588S |
 | Compute | 6 TOPS motion-control board; the EDU edition adds an NVIDIA Jetson Orin Nano Super (67 TOPS) |
 | Sensors | Depth camera, IMU |
@@ -96,6 +101,8 @@ Noetix N2 page and brochure (checked 2026-11-17): 114 cm standing (118 x 47 x 29
 
 - Official page: [noetixrobotics.com](https://www.noetixrobotics.com)
 - [webuildhumanoids.com](https://webuildhumanoids.com/compare/noetix-bumi-vs-noetix-n2)
+- [github.com](https://github.com/Noetix-Robotics/noetix_sdk_n2)
+- [github.com](https://github.com/Noetix-Robotics/noetix_n2_gym)
 
 ---
 

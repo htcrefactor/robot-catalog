@@ -2,7 +2,7 @@
  "id": "fourier-gr-3",
  "name": "GR-3",
  "manufacturer": "Fourier",
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-12",
@@ -18,6 +18,70 @@
      "field": "terrain_source",
      "from": null,
      "to": "https://support.fftai.com/en/gr3/getting-started/general-information"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://support.fftai.com/en/gr3/getting-started/general-information",
+   "changes": [
+    {
+     "field": "api_access",
+     "from": null,
+     "to": "open"
+    },
+    {
+     "field": "api_source",
+     "from": null,
+     "to": "https://github.com/FFTAI/fourier-grx-client"
+    },
+    {
+     "field": "api_support",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "sdk",
+     "from": null,
+     "to": {
+      "languages": [
+       "Python"
+      ],
+      "open_source": true,
+      "license": "MIT",
+      "url": "https://github.com/FFTAI/fourier-grx-client"
+     }
+    },
+    {
+     "field": "sim_models",
+     "from": null,
+     "to": {
+      "urdf": {
+       "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf",
+       "license": "GPL-3.0"
+      },
+      "mjcf": {
+       "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml",
+       "license": "GPL-3.0"
+      }
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://support.fftai.com/en/gr3/getting-started/general-information",
+      "https://humanoidstore.co/robots/fourier-gr3",
+      "https://www.fftai.com/grx/gr3"
+     ],
+     "to": [
+      "https://support.fftai.com/en/gr3/getting-started/general-information",
+      "https://humanoidstore.co/robots/fourier-gr3",
+      "https://www.fftai.com/grx/gr3",
+      "https://github.com/FFTAI/fourier-grx-client",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf",
+      "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml"
+     ]
     }
    ]
   }

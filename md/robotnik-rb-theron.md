@@ -9,7 +9,10 @@
 
 ## Core specs
 
-No core field is published for this robot yet.
+| Field | Value |
+|---|---|
+| ROS | yes |
+| Simulation models | URDF, Gazebo |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
@@ -19,7 +22,8 @@ The full spec sheet for this robot is still being researched; the catalog core f
 
 ## Sources
 
-- No source URL recorded for this robot yet.
+- [github.com](https://github.com/RobotnikAutomation/rb_theron_common/blob/noetic-devel/rb_theron_description/urdf/bases/rb_theron_base_v4.urdf.xacro)
+- [github.com](https://github.com/RobotnikAutomation/rb_theron_sim)
 
 Listed by these directories (discovery only, never used as a spec source):
 

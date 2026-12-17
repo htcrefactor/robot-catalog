@@ -24,6 +24,7 @@
 | Status | Commercial |
 | API | yes |
 | ROS | yes |
+| ROS 2 | yes |
 | Sensors | 2x LiDAR, RGB-D camera (optional) |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.

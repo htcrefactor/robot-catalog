@@ -2,7 +2,7 @@
  "id": "boston-dynamics-spot",
  "name": "Spot",
  "manufacturer": "Boston Dynamics",
- "updated": "2026-12-15",
+ "updated": "2026-12-17",
  "events": [
   {
    "date": "2026-12-12",
@@ -97,6 +97,43 @@
       "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
       "https://bostondynamics.com/partners/"
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://bostondynamics.com/products/spot/",
+   "changes": [
+    {
+     "field": "api_access",
+     "from": null,
+     "to": "open"
+    },
+    {
+     "field": "api_source",
+     "from": null,
+     "to": "https://github.com/boston-dynamics/spot-sdk"
+    },
+    {
+     "field": "sdk",
+     "from": {
+      "languages": [
+       "Python"
+      ],
+      "open_source": false,
+      "license": "Boston Dynamics SDK License",
+      "url": "https://github.com/boston-dynamics/spot-sdk"
+     },
+     "to": {
+      "languages": [
+       "C++",
+       "Python"
+      ],
+      "open_source": false,
+      "license": "Boston Dynamics SDK License",
+      "url": "https://github.com/boston-dynamics/spot-sdk"
+     }
     }
    ]
   }

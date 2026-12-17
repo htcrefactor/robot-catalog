@@ -25,6 +25,7 @@
 | Runtime | 1 h |
 | Status | Commercial |
 | SDK | no |
+| Simulation models | URDF, MuJoCo |
 | Compute | 8-core high-performance CPU |
 | Sensors | 4D LiDAR L2, HD wide-angle camera, Wireless vector positioning module |
 

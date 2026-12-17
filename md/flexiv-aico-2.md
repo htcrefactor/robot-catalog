@@ -18,6 +18,8 @@
 | SDK | yes |
 | SDK name | Flexiv RDK |
 | ROS | yes |
+| SDK languages | C++, Python |
+| API access | open |
 | Sensors | Laser SLAM (LiDAR), Joint force/torque sensing |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
