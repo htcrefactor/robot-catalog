@@ -2,7 +2,7 @@
  "id": "mir-mir250",
  "name": "MiR250",
  "manufacturer": "Mobile Industrial Robots (MiR)",
- "updated": "2026-12-15",
+ "updated": "2026-12-18",
  "events": [
   {
    "date": "2026-11-19",
@@ -92,6 +92,45 @@
       "https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf",
       "https://mobile-industrial-robots.com/ko/contacts",
       "https://mobile-industrial-robots.com/contacts/approved-system-integrators"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "source": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "changes": [
+    {
+     "field": "interop",
+     "from": null,
+     "to": {
+      "fleet_protocols": [
+       "VDA 5050"
+      ],
+      "integration_interfaces": [
+       "REST API"
+      ],
+      "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
+      "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://mobile-industrial-robots.com/products/robots/mir250",
+      "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
+      "https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf",
+      "https://mobile-industrial-robots.com/ko/contacts",
+      "https://mobile-industrial-robots.com/contacts/approved-system-integrators"
+     ],
+     "to": [
+      "https://mobile-industrial-robots.com/products/robots/mir250",
+      "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
+      "https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf",
+      "https://mobile-industrial-robots.com/ko/contacts",
+      "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
+      "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
      ]
     }
    ]

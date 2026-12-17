@@ -75,6 +75,25 @@ def availability_rows(r, archive=None):
     return rows
 
 
+def interop_rows(r, archive=None):
+    """The record's `interop` block (issue #187) as Markdown lines. Only stored values are printed —
+    a protocol or an interface the maker does not state never appears — and a record without the block
+    prints nothing."""
+    it = r.get("interop")
+    if not it:
+        return []
+    rows = []
+    if it.get("fleet_protocols"):
+        rows.append("Fleet protocols: " + ", ".join(it["fleet_protocols"]))
+    if it.get("integration_interfaces"):
+        rows.append("Integration interfaces: " + ", ".join(it["integration_interfaces"]))
+    for u in ([it["source"]] if it.get("source") else list(it.get("sources") or [])):
+        rows.append("Maker source: %s%s" % (link(u), archived(u, archive)))
+    if it.get("note"):
+        rows.append("Maker wording: " + plain(it["note"]))
+    return rows
+
+
 def load():
     data = json.load(open(os.path.join(ROOT, "data", "robots.json"), encoding="utf-8"))
     specs = {}
@@ -289,6 +308,18 @@ def robot_md(r, meta, spec, archive=None):
           "never filled in.")
         a("")
 
+    io_rows = interop_rows(r, archive)
+    if io_rows:
+        a("## Fleet interoperability")
+        a("")
+        for line in io_rows:
+            a("- " + line)
+        a("")
+        a("Only a fleet interface standard or an integration interface the maker states is recorded here. "
+          "Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states "
+          "nothing keeps no block.")
+        a("")
+
     if spec and spec.get("specs"):
         docs = spec.get("documents") or []
         a("## Full spec sheet")
@@ -397,6 +428,7 @@ def build_llms(data, specs):
     official = sum(1 for r in robots if r.get("verification") == "official")
     with_specs = sum(1 for r in robots if specs.get(r["id"], {}).get("specs"))
     with_availability = sum(1 for r in robots if r.get("availability"))
+    with_interop = sum(1 for r in robots if r.get("interop"))
 
     out = []
     a = out.append
@@ -425,6 +457,11 @@ def build_llms(data, specs):
       "(ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each "
       "taken from a maker page; the mega table filters on it with ?avail=<country code>. The other "
       "records leave it empty because the maker states nothing." % with_availability)
+    a("- Fleet interoperability: %d records state a standard fleet interface (VDA 5050, the MassRobotics "
+      "AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes "
+      "(REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table "
+      "filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose "
+      "maker states nothing keeps no block." % with_interop)
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -438,6 +475,10 @@ def build_llms(data, specs):
       "channel or with a Korean name, with counts and a link to each maker's page." % BASE)
     a("- [Mega table](%stable.html): every robot and every field in one sortable table, with CSV download."
       % BASE)
+    a("- [Fleet interoperability](%sinterop.html): the AMR, AGV, delivery and platform records grouped by "
+      "the fleet interface their maker states (VDA 5050, the MassRobotics AMR Interoperability Standard, "
+      "OPC UA, Open-RMF) with the integration interfaces the maker publishes, and what counts as "
+      "supported. A robot whose maker states nothing is listed apart, never assumed." % BASE)
     a("- [Will it fit?](%ssitefit.html): the catalog filtered by a site's door width, aisle width, "
       "lift car size, payload and ramp limits, with the clearance left as a plain number and robots "
       "whose maker publishes no value listed separately as cannot check." % BASE)

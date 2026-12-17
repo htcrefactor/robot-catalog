@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "2026.12.17",
-  "updated": "2026-12-17",
+  "version": "2026.12.18",
+  "updated": "2026-12-18",
   "count": 1011,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -91,9 +91,25 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q3/Product-Introduction/Quick-Start/Introduction-to-the-Product/Q3-600D-parameters",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050 v2"
+    ],
+    "integration_interfaces": [
+     "MQTT",
+     "WMS connector"
+    ],
+    "note": "Hikrobot's own 'Mobile robot device access specification' (document dated 2026-11-06) states that its protocol is based on VDA 5050 version 2.0.0 over MQTT 3.1.1 (topic VDA/V2.0.0/HikRobot/<serial>/…). The software page states that RCS-2000 docks with WMS, MES and ERP systems.",
+    "sources": [
+     "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+     "https://www.hikrobotics.com/en/mobilerobot/software/"
+    ]
+   },
    "sources": [
     "http://www.hikrobotics.com/en/mobilerobot/LMR",
-    "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q3/Product-Introduction/Quick-Start/Introduction-to-the-Product/Q3-600D-parameters"
+    "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q3/Product-Introduction/Quick-Start/Introduction-to-the-Product/Q3-600D-parameters",
+    "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+    "https://www.hikrobotics.com/en/mobilerobot/software/"
    ],
    "summary": "Hikrobot latent mobile robot that drives under racks or carts, lifts 600 kg by 60 mm and transports them in factories and warehouses.",
    "image_url": null,
@@ -142,9 +158,25 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.hikrobotics.com/en/mobilerobot/LMR/",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050 v2"
+    ],
+    "integration_interfaces": [
+     "MQTT",
+     "WMS connector"
+    ],
+    "note": "Hikrobot's own 'Mobile robot device access specification' (document dated 2026-11-06) states that its protocol is based on VDA 5050 version 2.0.0 over MQTT 3.1.1 (topic VDA/V2.0.0/HikRobot/<serial>/…). The software page states that RCS-2000 docks with WMS, MES and ERP systems.",
+    "sources": [
+     "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+     "https://www.hikrobotics.com/en/mobilerobot/software/"
+    ]
+   },
    "sources": [
     "https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html",
-    "https://www.hikrobotics.com/en/mobilerobot/LMR/"
+    "https://www.hikrobotics.com/en/mobilerobot/LMR/",
+    "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+    "https://www.hikrobotics.com/en/mobilerobot/software/"
    ],
    "summary": "Latent (under-ride) lifting robot that carries racks up to 1,000 kg on a 2D-code floor grid (1.8 m/s at rated load).",
    "verification": "official",
@@ -182,9 +214,25 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.hikrobotics.com/en/mobilerobot/LMR",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050 v2"
+    ],
+    "integration_interfaces": [
+     "MQTT",
+     "WMS connector"
+    ],
+    "note": "Hikrobot's own 'Mobile robot device access specification' (document dated 2026-11-06) states that its protocol is based on VDA 5050 version 2.0.0 over MQTT 3.1.1 (topic VDA/V2.0.0/HikRobot/<serial>/…). The software page states that RCS-2000 docks with WMS, MES and ERP systems.",
+    "sources": [
+     "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+     "https://www.hikrobotics.com/en/mobilerobot/software/"
+    ]
+   },
    "sources": [
     "http://www.hikrobotics.com/en/mobilerobot/LMR",
-    "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q8/Q8-2000-content"
+    "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q8/Q8-2000-content",
+    "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+    "https://www.hikrobotics.com/en/mobilerobot/software/"
    ],
    "summary": "Hikrobot's heavy-duty latent mobile robot that lifts and carries loads up to 2 t, e.g. pallets and fixtures in automotive plants.",
    "image_url": null,
@@ -228,10 +276,24 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.jungheinrich.co.uk/automation/mobile-robots/eks-215a-990468",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "integration_interfaces": [
+     "WMS connector"
+    ],
+    "note": "Jungheinrich factsheet (05/2026): 'Mobile robots from Jungheinrich are VDA 5050-compatible and have a standardised interface for communication with the master control' — a company-wide statement. The EKS 215a page states the connection to a WMS/ERP system through the Jungheinrich logistics interface.",
+    "sources": [
+     "https://www.jungheinrich.co.uk/automation/mobile-robots/eks-215a-990468",
+     "https://media-live2.prod.scw.jungheinrichcloud.com/resource/blob/2425782/e7383e29725dcf63ae1119bb8208152c/erc-2a-2019-factsheet-en-2026-05-pdf-data.pdf"
+    ]
+   },
    "sources": [
     "https://www.jungheinrich.co.uk/automation/mobile-robots/eks-215a-990468",
     "https://media-live2.prod.scw.jungheinrichcloud.com/resource/blob/1293128/85058cd4b3caef2773008e56814038ae/eks-215a-2021-factsheet-en-2023-01-pdf-data.pdf",
-    "https://media-live2.prod.scw.jungheinrichcloud.com/resource/blob/2425790/312df55c0b3279b2f0169ecd1e3a99e4/eks-215a-2021-specsheet-en-2026-05-pdf-data.pdf"
+    "https://media-live2.prod.scw.jungheinrichcloud.com/resource/blob/2425790/312df55c0b3279b2f0169ecd1e3a99e4/eks-215a-2021-specsheet-en-2026-05-pdf-data.pdf",
+    "https://media-live2.prod.scw.jungheinrichcloud.com/resource/blob/2425782/e7383e29725dcf63ae1119bb8208152c/erc-2a-2019-factsheet-en-2026-05-pdf-data.pdf"
    ],
    "summary": "Jungheinrich automated high-lift stacker AGV with lithium-ion power, lifting 1,500 kg up to 6 m in mixed warehouse operations.",
    "image_url": null,
@@ -278,9 +340,17 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker product page: 'Since the platform is VDA 5050 compatible, it can be easily and quickly integrated into any existing production system.'",
+    "source": "https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive"
+   },
    "sources": [
     "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
-    "https://www.kuka.com/ko-kr/"
+    "https://www.kuka.com/ko-kr/",
+    "https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive"
    ],
    "summary": "IP54 differential-drive lifting platform KUKA markets as an AGV for 600 kg production intralogistics on laser-mapped routes.",
    "kr_distributors": [
@@ -375,8 +445,16 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.still.de/en-DE/trucks/new-trucks/automated-industrial-trucks/axl-igo.html",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker: 'All new trucks that customers buy from STILL are prepared for VDA 5050' (STILL interview, 2024-02); the automation brochure states that STILL adapts its control and vehicle software to the VDA 5050 interface. A company-wide statement, not a per-model certificate.",
+    "source": "https://www.still.de/en-DE/blog/vda5050-schnittstelle.html"
+   },
    "sources": [
-    "https://www.still.de/en-DE/company/news-press/news/detail/still-presents-a-world-first-the-axl-15-igo-automates-the-loading-and-unloading-of-lorries.html"
+    "https://www.still.de/en-DE/company/news-press/news/detail/still-presents-a-world-first-the-axl-15-igo-automates-the-loading-and-unloading-of-lorries.html",
+    "https://www.still.de/en-DE/blog/vda5050-schnittstelle.html"
    ],
    "summary": "STILL's autonomous low-lift pallet truck that loads and unloads lorry trailers at the dock without fixed infrastructure.",
    "image_url": "https://data.still.de/assets/products/News/2026/Global/AXL_15/STILL-AXL-15-iGo_Content-Image_1.jpg?w=1920&fit=max&fm=webp&s=9c62b05a4d8aba9015216add1a91255c",
@@ -424,8 +502,19 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.still.de/en-DE/trucks/new-trucks/automated-industrial-trucks/exv-cb-igo.html",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "integration_interfaces": [
+     "WMS connector"
+    ],
+    "note": "Maker press release (2026-02-12): 'thanks to the standard, integrated VDA 5050 interface, integration into existing systems and connection to other solutions is straightforward'; the truck runs 'in either stand-alone mode or in conjunction with a warehouse management system'.",
+    "source": "https://www.still.de/en-DE/company/news-press/news/detail/exv-cb-igo-still-expands-automation-portfolio-with-new-automated-counterbalance-high-lift-pallet-truck.html"
+   },
    "sources": [
-    "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf"
+    "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf",
+    "https://www.still.de/en-DE/company/news-press/news/detail/exv-cb-igo-still-expands-automation-portfolio-with-new-automated-counterbalance-high-lift-pallet-truck.html"
    ],
    "summary": "Automated counterbalance high-lift pallet stacker with cantilever forks for picking up pallets and special load carriers at any transfer point, up to 3.8 m.",
    "image_url": null,
@@ -474,8 +563,16 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.still.de/en-DE/trucks/new-trucks/automated-industrial-trucks/fm-x-igo.html",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker: 'All new trucks that customers buy from STILL are prepared for VDA 5050' (STILL interview, 2024-02); the automation brochure states that STILL adapts its control and vehicle software to the VDA 5050 interface. A company-wide statement, not a per-model certificate.",
+    "source": "https://www.still.de/en-DE/blog/vda5050-schnittstelle.html"
+   },
    "sources": [
-    "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/FM-X_iGo/pdfs/FM-X-iGo_EN_TD.pdf"
+    "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/FM-X_iGo/pdfs/FM-X-iGo_EN_TD.pdf",
+    "https://www.still.de/en-DE/blog/vda5050-schnittstelle.html"
    ],
    "summary": "STILL's automated reach truck for wide-aisle storage and retrieval up to ~10 m and conveyor/VNA transfer stations.",
    "image_url": null,
@@ -861,8 +958,16 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.agilox.net/en/product/agilox-ocf",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050 v2"
+    ],
+    "note": "AGILOX FAQ: 'AGILOX offers a solution in the form of a software connector that enables the integration of AGILOX vehicles into the visualization and traffic management of central control systems via VDA 5050. This VDA 5050 connector is based on version 2.1 of the VDA 5050 standard.'",
+    "source": "https://www.agilox.net/en/products/"
+   },
    "sources": [
-    "https://www.agilox.net/media/agilox-ocf-datasheet-en.pdf"
+    "https://www.agilox.net/media/agilox-ocf-datasheet-en.pdf",
+    "https://www.agilox.net/en/products/"
    ],
    "summary": "Omnidirectional counterbalanced autonomous forklift that lifts pallets and closed load carriers up to 1,500 kg from floor to 1.6 m in narrow aisles, coordinated by AGILOX X-SWARM.",
    "image_url": null,
@@ -918,10 +1023,18 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.agilox.net/en/product/agilox-one",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050 v2"
+    ],
+    "note": "AGILOX FAQ: 'AGILOX offers a solution in the form of a software connector that enables the integration of AGILOX vehicles into the visualization and traffic management of central control systems via VDA 5050. This VDA 5050 connector is based on version 2.1 of the VDA 5050 standard.'",
+    "source": "https://www.agilox.net/en/products/"
+   },
    "sources": [
     "https://www.agilox.net/en/product/agilox-one",
     "https://www.agilox.net/media/data_sheet_one_a4_en.pdf",
-    "https://www.agilox.net/media/agilox_products-3.pdf"
+    "https://www.agilox.net/media/agilox_products-3.pdf",
+    "https://www.agilox.net/en/products/"
    ],
    "summary": "Compact omnidirectional floor-to-floor autonomous pallet AMR using AGILOX X-SWARM fleet intelligence, lifting up to 1,000 kg.",
    "image_url": null,
@@ -2664,11 +2777,22 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "integration_interfaces": [
+     "REST API"
+    ],
+    "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
+    "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+   },
    "sources": [
     "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack",
     "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications",
     "https://mobile-industrial-robots.com/ko/contacts",
-    "https://mobile-industrial-robots.com/contacts/approved-system-integrators"
+    "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
    ],
    "summary": "Autonomous pallet jack that detects, lifts and delivers EU pallets up to 1,200 kg using AI-based perception.",
    "safety_note": null,
@@ -2751,11 +2875,22 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://mobile-industrial-robots.com/products/robots/mir1350",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "integration_interfaces": [
+     "REST API"
+    ],
+    "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
+    "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+   },
    "sources": [
     "https://mobile-industrial-robots.com/products/robots/mir1350",
     "https://mobile-industrial-robots.com/products/robots/mir1350/specifications",
     "https://mobile-industrial-robots.com/ko/contacts",
-    "https://mobile-industrial-robots.com/contacts/approved-system-integrators"
+    "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
    ],
    "summary": "MiR's heaviest-duty AMR for autonomous pallet and heavy-load transport up to 1,350 kg.",
    "image_url": "https://a.storyblok.com/f/230581/2000x1248/c78fdbb2b7/mir1350-transparent.png",
@@ -2848,12 +2983,23 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "integration_interfaces": [
+     "REST API"
+    ],
+    "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
+    "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+   },
    "sources": [
     "https://mobile-industrial-robots.com/products/robots/mir250",
     "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
     "https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf",
     "https://mobile-industrial-robots.com/ko/contacts",
-    "https://mobile-industrial-robots.com/contacts/approved-system-integrators"
+    "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
    ],
    "summary": "Compact 250 kg indoor AMR for moving small and medium loads, carts and shelves around factories and warehouses.",
    "safety_note": "ISO 3691-4 except Clause 4.4, 4.9.4, 5.1, 6 and Annex A. 12 safety functions per ISO 13849-1.",
@@ -2941,12 +3087,23 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://mobile-industrial-robots.com/products/robots/mir600",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "integration_interfaces": [
+     "REST API"
+    ],
+    "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
+    "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+   },
    "sources": [
     "https://mobile-industrial-robots.com/products/robots/mir600",
     "https://mobile-industrial-robots.com/products/robots/mir600/specifications",
     "https://ai.motion.com/wp-content/uploads/2025/10/MiR600-Specifications-2.99.pdf",
     "https://mobile-industrial-robots.com/ko/contacts",
-    "https://mobile-industrial-robots.com/contacts/approved-system-integrators"
+    "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
    ],
    "summary": "IP52-rated 600 kg AMR that picks up and moves pallets and heavy loads as a forklift alternative.",
    "safety_note": "ISO 3691-4 except Clause 4.4, 4.9.4, 5.1, 5.2, 6 and Annex A. 13 safety functions per ISO 13849-1, certified by TÜV Rheinland.",
@@ -3264,6 +3421,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker product page and datasheet: fleet interface VDA 5050, stated for mixed-vendor fleets.",
+    "source": "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/"
+   },
    "sources": [
     "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/",
     "https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf",
@@ -3683,9 +3847,17 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://ottomotors.com/1200",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
+    "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
+   },
    "sources": [
     "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/OTTO1200-DS001G-EN-SEP2026.pdf",
-    "https://ottomotors.com/1200"
+    "https://ottomotors.com/1200",
+    "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
    ],
    "summary": "Compact heavy-duty AMR that moves payloads up to 1,200 kg through narrow factory aisles with adaptive safety fieldsets and 30-minute opportunity charging.",
    "image_url": null,
@@ -3747,9 +3919,17 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://ottomotors.com/600",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
+    "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
+   },
    "sources": [
     "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/OTTO600-DS001G-EN-SEP2026.pdf",
-    "https://ottomotors.com/600"
+    "https://ottomotors.com/600",
+    "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
    ],
    "summary": "Mid-size 600 kg-capacity AMR from OTTO by Rockwell Automation for moving carts and pallets in tight manufacturing spaces.",
    "image_url": null,
@@ -3878,10 +4058,18 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://ottomotors.com/100/",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
+    "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
+   },
    "sources": [
     "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf",
     "https://ottomotors.com/100/",
-    "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl="
+    "https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=",
+    "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
    ],
    "summary": "Compact all-metal AMR with an integrated lift for moving boxes, bins and carts up to 150 kg in manufacturing.",
    "safety_note": "Maker's “Standards compliance” list for OTTO 100.",
@@ -3945,11 +4133,19 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://ottomotors.com/1500",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
+    "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
+   },
    "sources": [
     "https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-1500-data-sheet.pdf",
     "https://ottomotors.com/1500",
     "https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf",
-    "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl="
+    "https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=",
+    "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
    ],
    "summary": "Heavy-duty AMR for pallet-sized loads up to 1,900 kg (capacity includes attachment) in demanding plants.",
    "safety_note": "Maker's “Standards compliance” list for OTTO 1500.",
@@ -5440,8 +5636,16 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.",
+    "source": "https://seegrid.com/vda-5050/"
+   },
    "sources": [
-    "https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr"
+    "https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr",
+    "https://seegrid.com/vda-5050/"
    ],
    "summary": "Autonomous lift truck that moves and stacks pallets up to 4,000 lb to 15 ft without floor infrastructure.",
    "verification": "official",
@@ -5482,8 +5686,16 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://seegrid.com/autonomous-mobile-robots/lift-rs1-amr/",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.",
+    "source": "https://seegrid.com/vda-5050/"
+   },
    "sources": [
-    "https://seegrid.com/autonomous-mobile-robots/lift-rs1-amr"
+    "https://seegrid.com/autonomous-mobile-robots/lift-rs1-amr",
+    "https://seegrid.com/vda-5050/"
    ],
    "summary": "Seegrid's autonomous lift truck for low-lift pallet staging, buffer management and parts-to-line up to 6 ft.",
    "image_url": "https://seegrid.com/wp-content/uploads/2024/02/LiftTruckMarketingRender_B_22-0118-1.png",
@@ -5531,8 +5743,16 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr/",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.",
+    "source": "https://seegrid.com/vda-5050/"
+   },
    "sources": [
-    "https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr"
+    "https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr",
+    "https://seegrid.com/vda-5050/"
    ],
    "summary": "Seegrid's infrastructure-free autonomous tugger that tows cart trains up to 10,000 lb on long-haul routes.",
    "image_url": "https://seegrid.com/wp-content/uploads/2024/03/Seegrid_GT10_S7_left-1-1-747x1024.png",
@@ -5762,11 +5982,19 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.vecnarobotics.com/atg-autonomous-tugger/",
+   "interop": {
+    "fleet_protocols": [
+     "MassRobotics"
+    ],
+    "note": "Maker article: 'Vecna Robotics' line of material handling AMRs, including an autonomous tugger, forklift and pallet truck, are AMR Interop certified' — the MassRobotics AMR Interoperability Standard v1.0. A company-wide statement.",
+    "source": "https://www.vecnarobotics.com/resources/the-interoperability-standard-material-handling-robots-rosetta-stone/"
+   },
    "sources": [
     "https://www.vecnarobotics.com/atg-autonomous-tugger/",
     "https://www.vecnarobotics.com/wp-content/uploads/2026/03/Tear-Sheet-ATG.pdf",
     "https://www.vecnarobotics.com/wp-content/uploads/2024/10/ATG-AutonomousTugger-2024Q4.pdf",
-    "https://www.vecnarobotics.com/wp-content/uploads/2023/08/Vecna_ATG.pdf"
+    "https://www.vecnarobotics.com/wp-content/uploads/2023/08/Vecna_ATG.pdf",
+    "https://www.vecnarobotics.com/resources/the-interoperability-standard-material-handling-robots-rosetta-stone/"
    ],
    "summary": "Self-driving tow tractor for lineside replenishment and long-haul transport, towing cart trains up to 9,920 lb.",
    "image_url": null,
@@ -5819,8 +6047,16 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://www.vecnarobotics.com/cobot-pallet-jack/",
+   "interop": {
+    "fleet_protocols": [
+     "MassRobotics"
+    ],
+    "note": "Maker article: 'Vecna Robotics' line of material handling AMRs, including an autonomous tugger, forklift and pallet truck, are AMR Interop certified' — the MassRobotics AMR Interoperability Standard v1.0. A company-wide statement.",
+    "source": "https://www.vecnarobotics.com/resources/the-interoperability-standard-material-handling-robots-rosetta-stone/"
+   },
    "sources": [
-    "https://www.vecnarobotics.com/wp-content/uploads/2026/03/Tear-Sheet-CPJ.pdf"
+    "https://www.vecnarobotics.com/wp-content/uploads/2026/03/Tear-Sheet-CPJ.pdf",
+    "https://www.vecnarobotics.com/resources/the-interoperability-standard-material-handling-robots-rosetta-stone/"
    ],
    "summary": "Vecna's collaborative autonomous pallet jack for short-distance case-picking and replenishment moves up to 1,500 kg.",
    "image_url": null,
@@ -38046,6 +38282,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://global.agilex.ai/products/bunker-pro",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
+    "source": "https://global.agilex.ai/products/bunker-pro"
+   },
    "sources": [
     "https://global.agilex.ai/products/bunker-pro",
     "https://github.com/agilexrobotics/ugv_sdk",
@@ -38172,6 +38415,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://global.agilex.ai/products/ranger-mini-3",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page FAQ: 'Does it support ROS 2? Yes. It supports the AgileX UGV SDK, CAN-based control, and ROS 1 / ROS 2 development resources.'",
+    "source": "https://global.agilex.ai/products/ranger-mini-3"
+   },
    "sources": [
     "https://global.agilex.ai/products/ranger-mini-3",
     "https://www.agilex.ai/products/ranger-mini",
@@ -38245,6 +38495,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://global.agilex.ai/products/scout-2-0",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
+    "source": "https://global.agilex.ai/products/scout-2-0"
+   },
    "sources": [
     "https://global.agilex.ai/products/scout-2-0",
     "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361",
@@ -38329,6 +38586,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://global.agilex.ai/products/scout-mini",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
+    "source": "https://global.agilex.ai/products/scout-mini"
+   },
    "sources": [
     "https://global.agilex.ai/products/scout-mini",
     "https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_MINI_USER_MANUAL_AgileX.pdf?v=1792636734",
@@ -38394,6 +38658,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page FAQ: 'TRACER 2.0 provides C++ SDK resources and ROS 1 / ROS 2 packages.'",
+    "source": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot"
+   },
    "sources": [
     "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot",
     "https://github.com/agilexrobotics/ugv_sdk",
@@ -38573,6 +38844,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
+    "source": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/"
+   },
    "sources": [
     "https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
     "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
@@ -38639,6 +38917,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: 'It ships with ROS 2'; the spec table lists ROS 2 Jazzy under ROS compatibility.",
+    "source": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/"
+   },
    "sources": [
     "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/",
     "https://storage.pardot.com/92812/1728925412aC5a34ww/Husky_A300_DataSheet_Oct24.pdf",
@@ -38737,6 +39022,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
+    "source": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/"
+   },
    "sources": [
     "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/",
     "https://storage.pardot.com/92812/1748526832JH1SIJ41/JACKAL_DATA_SHEET_May2025.pdf",
@@ -38818,6 +39110,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
+    "source": "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/"
+   },
    "sources": [
     "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/",
     "https://storage.pardot.com/92812/1748526548LF9RMqfY/RIDGEBACK_DATA_SHEET_May2025.pdf",
@@ -40458,6 +40757,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: 'All Robotnik robots are modular and have a ROS 2-based architecture.'",
+    "source": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/"
+   },
    "sources": [
     "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
     "https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-KAIROS-5e_2024_EN.pdf",
@@ -40635,6 +40941,13 @@
    "price_usd": null,
    "price_note": null,
    "official_url": "https://robotnik.eu/products/mobile-robots/rb-vogui+",
+   "interop": {
+    "integration_interfaces": [
+     "ROS 2"
+    ],
+    "note": "Maker product page: 'All Robotnik robots are modular and have a ROS 2-based architecture.'",
+    "source": "https://robotnik.eu/products/mobile-robots/rb-vogui+"
+   },
    "sources": [
     "https://robotnik.eu/products/mobile-robots/rb-vogui+",
     "https://robotnik.eu/wp-content/uploads/2023/03/Robotnik-RB-VOGUIDatasheet-230301-EN.pdf",

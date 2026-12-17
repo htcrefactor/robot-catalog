@@ -27,6 +27,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Maker source: [neura-mobile-robots.com](https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/)
+- Maker wording: Maker product page and datasheet: fleet interface VDA 5050, stated for mixed-vendor fleets.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
 40 values from 3 documents, checked against maker sources on 2026-12-13.
@@ -159,4 +167,4 @@ Series production started and first units are being delivered (NEURA press relea
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -37,7 +37,7 @@ const fmt=(v,u="")=>v===null||v===undefined||v===""?"—":(typeof v==="number"?(
 const yn=v=>v===true?`<span class="badge yes">${t("yes")}</span>`:v===false?`<span class="badge no">${t("no")}</span>`:`<span class="badge unk">${t("ns")}</span>`;
 const kmh=mps=>mps==null?null:mps*3.6;
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-function nav(on){const links=[["index.html","nav_robots"],["korea.html","nav_korea"],["use/index.html","nav_use"],["maker/index.html","nav_makers"],["chips.html","nav_chips"],["dashboard.html","nav_dash"],["table.html","nav_table"],["sitefit.html","nav_sitefit"],["pipeline.html","nav_pipeline"],["specs.html","nav_specs"],["glossary.html","nav_glossary"],["freshness.html","nav_fresh"],["data.html","nav_data"]];
+function nav(on){const links=[["index.html","nav_robots"],["korea.html","nav_korea"],["use/index.html","nav_use"],["maker/index.html","nav_makers"],["chips.html","nav_chips"],["dashboard.html","nav_dash"],["table.html","nav_table"],["interop.html","nav_interop"],["sitefit.html","nav_sitefit"],["pipeline.html","nav_pipeline"],["specs.html","nav_specs"],["glossary.html","nav_glossary"],["freshness.html","nav_fresh"],["data.html","nav_data"]];
 document.write(`<header class="top"><a class="brand" href="index.html">🤖 ${t("brand")}</a><nav>${links.map(([h,k])=>`<a href="${h}" class="${on===h?"on":""}">${t(k)}</a>`).join("")}</nav>
 <div class="tools"><div class="seg">${Object.entries(LANGS).map(([k,l])=>`<button class="${k===LANG?"on":""}" onclick="setLang('${k}')">${l}</button>`).join("")}</div>
 <button class="iconbtn" id="themeBtn" title="${t("theme_dark")} / ${t("theme_light")}" onclick="toggleTheme()">${THEME==="dark"?"☀️":"🌙"}</button></div></header>`);}
@@ -115,6 +115,22 @@ function countryFlag(code){return String(code||"").toUpperCase().replace(/[A-Z]/
 function availBlock(r){return (r&&r.availability)||null;}
 function soldIn(r){const a=availBlock(r);return (a&&a.sold_in)||[];}
 function availSource(r){const a=availBlock(r);return a?(a.source||(a.sources||[])[0]||""):"";}
+// ---- fleet interoperability (issue #187) ----
+// A record's `interop` block holds only what the maker's own documentation states: the standard fleet
+// interfaces it names (VDA 5050 and its version, the MassRobotics standard, OPC UA, Open-RMF, or
+// vendor-only when the maker says the robot works only with its own fleet software) and the integration
+// interfaces it publishes (REST API, MQTT, ROS 2, PLC I/O, WMS connector). Wording such as "open" is not
+// read as VDA 5050 support, nothing is inferred, and a record without the block matches no filter.
+const FLEET_PROTOCOLS=["VDA 5050 v1","VDA 5050 v2","VDA 5050 v3","VDA 5050","MassRobotics","OPC UA","Open-RMF","vendor-only"];
+const INTEGRATION_INTERFACES=["REST API","MQTT","ROS 2","PLC I/O","WMS connector"];
+function interopBlock(r){return (r&&r.interop)||null;}
+function fleetProtocols(r){const i=interopBlock(r);return (i&&i.fleet_protocols)||[];}
+function integrationInterfaces(r){const i=interopBlock(r);return (i&&i.integration_interfaces)||[];}
+function interopSource(r){const i=interopBlock(r);return i?(i.source||(i.sources||[])[0]||""):"";}
+const protoKey=v=>"fp_"+String(v).toLowerCase().replace(/[^a-z0-9]+/g,"_");
+const ifaceKey=v=>"if_"+String(v).toLowerCase().replace(/[^a-z0-9]+/g,"_");
+const protoLabel=v=>t(protoKey(v));
+const ifaceLabel=v=>t(ifaceKey(v));
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

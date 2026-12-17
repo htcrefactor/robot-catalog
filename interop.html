@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><script src="assets/i18n.js"></script><script src="assets/app.js"></script><meta name="description" content="AMR and AGV records grouped by the fleet interface their maker states — VDA 5050, MassRobotics AMR Interoperability, OPC UA, Open-RMF — with the integration interfaces the maker publishes and what counts as supported."><title>Fleet interoperability — Robot Catalog</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/interop.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="Fleet interoperability — Robot Catalog"><meta property="og:description" content="AMR and AGV records grouped by the fleet interface their maker states, with the integration interfaces the maker publishes and what counts as supported."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/interop.html"><meta name="twitter:card" content="summary"></head>
+<body><script>nav("interop.html")</script>
+<main>
+<h1 data-i18n="io_title"></h1>
+<p class="muted" data-i18n="io_sub"></p>
+<div class="controls"><input type="search" id="q" data-i18n-ph="search"><span class="chiprow" id="chips"></span><span class="small muted" id="n"></span></div>
+<div class="stats" id="stats"></div>
+<div id="list"></div>
+<div id="ifaces"></div>
+<div id="none"></div>
+<div class="panel"><h2 data-i18n="io_method_h"></h2><ul class="small"><li data-i18n="io_method_1"></li><li data-i18n="io_method_2"></li><li data-i18n="io_method_3"></li><li data-i18n="io_method_4"></li></ul><p class="small muted" data-i18n="io_note"></p><p class="small"><a href="glossary.html" data-i18n="io_glossary"></a></p></div>
+</main><div id="foot"></div>
+<script>
+document.title=t("io_title")+" — "+t("brand");
+let all=[],cur=""; // cur = the protocol chip that is on, "" for every protocol
+const P0=new URLSearchParams(location.search);
+function robotLine(r){
+ const ifc=integrationInterfaces(r);
+ return `<a href="robot.html?id=${encodeURIComponent(r.id)}">${esc(r.manufacturer)} ${esc(r.name)}</a>${ifc.length?` <span class="muted small">· ${ifc.map(x=>esc(ifaceLabel(x))).join(", ")}</span>`:""}`;
+}
+function render(){
+ const q=document.getElementById("q").value.toLowerCase();
+ const groups=new Map();
+ all.forEach(r=>fleetProtocols(r).forEach(p=>{if(!groups.has(p))groups.set(p,[]);groups.get(p).push(r);}));
+ const order=v=>{const i=FLEET_PROTOCOLS.indexOf(v);return i<0?99:i;};
+ const rows=[...groups.entries()].map(([p,list])=>({p,list})).sort((a,b)=>order(a.p)-order(b.p)||a.p.localeCompare(b.p))
+  .filter(g=>!cur||g.p===cur)
+  .filter(g=>!q||g.p.toLowerCase().includes(q)||g.list.some(r=>(r.manufacturer+" "+r.name).toLowerCase().includes(q)));
+ // the chips: one per protocol in the data, in the schema's order, with its record count
+ const chips=[["",all.filter(r=>fleetProtocols(r).length).length]].concat([...groups.keys()].sort((a,b)=>order(a)-order(b)||a.localeCompare(b)).map(p=>[p,groups.get(p).length]));
+ document.getElementById("chips").innerHTML=chips.map(([p,n])=>`<button class="chip ${p===cur?"on":""}" data-p="${esc(p)}">${p?esc(protoLabel(p)):t("io_all")} <span class="muted">(${n})</span></button>`).join("");
+ document.getElementById("chips").querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{cur=b.dataset.p;writeURL();render();});
+ document.getElementById("list").innerHTML=rows.map(g=>{
+  const list=g.list.slice().sort((a,b)=>(a.manufacturer||"").localeCompare(b.manufacturer||"")||(a.name||"").localeCompare(b.name||""));
+  return `<div class="panel" id="proto-${esc(g.p.replace(/[^a-z0-9]+/gi,"-").toLowerCase())}">
+ <h2>${esc(protoLabel(g.p))} <span class="muted small">${g.list.length} ${t("io_robots")}</span></h2>
+ <p class="small">${list.map(robotLine).join("<br>")}</p>
+ <p class="small"><a href="table.html?interop=${encodeURIComponent(g.p)}">${esc(t("io_see",{n:g.list.length}))}</a></p></div>`;}).join("")||`<p class="muted">${t("no_match")}</p>`;
+ // the integration interfaces, from the same maker documentation
+ const ifs=new Map();
+ all.forEach(r=>integrationInterfaces(r).forEach(x=>{if(!ifs.has(x))ifs.set(x,[]);ifs.get(x).push(r);}));
+ const ifRows=[...ifs.entries()].sort((a,b)=>INTEGRATION_INTERFACES.indexOf(a[0])-INTEGRATION_INTERFACES.indexOf(b[0]))
+  .filter(([x,list])=>!q||x.toLowerCase().includes(q)||list.some(r=>(r.manufacturer+" "+r.name).toLowerCase().includes(q)));
+ document.getElementById("ifaces").innerHTML=ifRows.length?`<h2 style="margin-top:26px">${t("io_ifaces_h")}</h2><p class="muted small">${t("io_ifaces_sub")}</p>`+ifRows.map(([x,list])=>
+  `<div class="panel"><h2>${esc(ifaceLabel(x))} <span class="muted small">${list.length} ${t("io_robots")}</span></h2><p class="small">${list.slice().sort((a,b)=>(a.manufacturer||"").localeCompare(b.manufacturer||"")).map(robotLine).join("<br>")}</p></div>`).join(""):"";
+ // records whose maker states no fleet protocol: listed apart, never marked "no"
+ const none=all.filter(r=>!fleetProtocols(r).length&&integrationInterfaces(r).length)
+  .sort((a,b)=>(a.manufacturer||"").localeCompare(b.manufacturer||"")||(a.name||"").localeCompare(b.name||""));
+ document.getElementById("none").innerHTML=(!q&&!cur&&none.length)?`<details class="miss"><summary>${t("io_none_h")} — ${none.length}</summary><p class="small muted">${t("io_none_sub")}</p><p class="small">${none.map(robotLine).join(" · ")}</p></details>`:"";
+ document.getElementById("n").textContent=t("n_of",{n:new Set(rows.flatMap(g=>g.list.map(r=>r.id))).size,m:all.length});
+}
+function writeURL(){const p=new URLSearchParams(location.search);const set=(k,v)=>{if(v)p.set(k,v);else p.delete(k);};
+ set("q",document.getElementById("q").value.trim());set("p",cur);history.replaceState(null,"",location.pathname+(p.toString()?"?"+p:"")+location.hash);}
+(async()=>{const d=await loadData();all=d.robots;document.getElementById("foot").innerHTML=footer(d.meta);
+ const withProto=all.filter(r=>fleetProtocols(r).length),withIf=all.filter(r=>integrationInterfaces(r).length);
+ const protos=new Set(all.flatMap(r=>fleetProtocols(r)));
+ document.getElementById("stats").innerHTML=`<div class="stat"><b>${withProto.length}</b>${t("io_stat_records")}</div><div class="stat"><b>${protos.size}</b>${t("io_stat_protocols")}</div><div class="stat"><b>${withIf.length}</b>${t("io_stat_ifaces")}</div>`;
+ if([...protos].includes(P0.get("p")))cur=P0.get("p");
+ document.getElementById("q").value=P0.get("q")||"";document.getElementById("q").oninput=()=>{writeURL();render();};
+ render();})();
+</script></body></html>

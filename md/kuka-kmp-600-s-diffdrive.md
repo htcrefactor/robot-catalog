@@ -27,9 +27,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Maker source: [kuka.com](https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive)
+- Maker wording: Maker product page: 'Since the platform is VDA 5050 compatible, it can be easily and quickly integrated into any existing production system.'
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-59 values from 3 documents, checked against maker sources on 2026-11-04.
+60 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -126,6 +134,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Interfaces | 48 VDC, 24 VDC, EtherCAT, I/O, STO |  | [kuka.com](https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf) |
 | EtherCAT | yes |  | [5.imimg.com](http://5.imimg.com/data5/SELLER/Doc/2024/7/432594759/YF/ZB/DY/111358936/kuka-agv-kmp-600-2.pdf) |
 | PROFINET | no |  | [5.imimg.com](http://5.imimg.com/data5/SELLER/Doc/2024/7/432594759/YF/ZB/DY/111358936/kuka-agv-kmp-600-2.pdf) |
+| Fleet protocols | VDA 5050 |  | [kuka.com](https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive) |
 
 ### Payload & Mounting
 
@@ -178,4 +187,4 @@ Checked 2026-11-19 against the KUKA AMR brochure: 1,000x750x353 mm, 246 kg, 600 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*

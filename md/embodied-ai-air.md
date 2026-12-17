@@ -67,4 +67,4 @@ Unveiled 6 Nov 2026 at Humanoid Europe in Munich; the maker's launch release des
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*

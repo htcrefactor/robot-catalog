@@ -8,8 +8,9 @@ Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots b
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-17.
+- Data last merged: 2026-12-18.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
+- Fleet interoperability: 35 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
 - To cite a spec, link the robot's page and the maker document printed next to the value in its Markdown file.
 - Attribution: some humanoid prices and sales status come from HumanoidStore open data (CC BY 4.0, humanoidstore.co); the records that use it say so in their Markdown file.
 
@@ -18,6 +19,7 @@ Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots b
 - [All robots](https://htcrefactor.github.io/robot-catalog/index.html): every robot as a card, filterable by category and searchable by name or maker.
 - [Korean market](https://htcrefactor.github.io/robot-catalog/korea.html): the robots from South Korean makers, with a Korean sales channel or with a Korean name, with counts and a link to each maker's page.
 - [Mega table](https://htcrefactor.github.io/robot-catalog/table.html): every robot and every field in one sortable table, with CSV download.
+- [Fleet interoperability](https://htcrefactor.github.io/robot-catalog/interop.html): the AMR, AGV, delivery and platform records grouped by the fleet interface their maker states (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) with the integration interfaces the maker publishes, and what counts as supported. A robot whose maker states nothing is listed apart, never assumed.
 - [Will it fit?](https://htcrefactor.github.io/robot-catalog/sitefit.html): the catalog filtered by a site's door width, aisle width, lift car size, payload and ramp limits, with the clearance left as a plain number and robots whose maker publishes no value listed separately as cannot check.
 - [Pipeline](https://htcrefactor.github.io/robot-catalog/pipeline.html): the robots the catalog records as announced, in prototype or on pre-order, grouped by the release year the record states, with maker, category, the price only where the maker states one, and the source. A record that states no year is grouped as unspecified, never guessed.
 - [Dashboard](https://htcrefactor.github.io/robot-catalog/dashboard.html): speed, payload, wheel diameter, IP rating and feature coverage across the catalog.

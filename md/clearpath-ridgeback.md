@@ -37,9 +37,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [clearpathrobotics.com](https://clearpathrobotics.com/ridgeback-indoor-robot-platform/) · [archived copy](https://web.archive.org/web/20261117031034/https://clearpathrobotics.com/ridgeback-indoor-robot-platform/)
+- Maker wording: Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-51 values from 3 documents, checked against maker sources on 2026-11-04.
+52 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -129,6 +137,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Communication | Ethernet, USB 3.0, RS232 |  | [storage.pardot.com](https://storage.pardot.com/92812/1748526548LF9RMqfY/RIDGEBACK_DATA_SHEET_May2025.pdf) |
 | USB | USB3 ports in User Bay (to onboard computer) |  | [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback) · User Bay |
 | Ethernet | Ethernet ports in User Bay to onboard switch; subnet 192.168.131.x/24 |  | [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback) · User Bay |
+| Integration interfaces | ROS 2 |  | [clearpathrobotics.com](https://clearpathrobotics.com/ridgeback-indoor-robot-platform/) |
 
 ### Payload & Mounting
 
@@ -187,4 +196,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*

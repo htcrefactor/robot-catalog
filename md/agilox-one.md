@@ -25,6 +25,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050 v2
+- Maker source: [agilox.net](https://www.agilox.net/en/products/)
+- Maker wording: AGILOX FAQ: 'AGILOX offers a solution in the form of a software connector that enables the integration of AGILOX vehicles into the visualization and traffic management of central control systems via VDA 5050. This VDA 5050 connector is based on version 2.1 of the VDA 5050 standard.'
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -38,6 +46,7 @@ AGILOX product page + datasheet (single scissor: 1,000 kg to 500 mm; double scis
 - Official page: [agilox.net](https://www.agilox.net/en/product/agilox-one) · [archived copy](https://web.archive.org/web/20261112043917/https://www.agilox.net/en/product/agilox-one)
 - [agilox.net](https://www.agilox.net/media/data_sheet_one_a4_en.pdf) · [archived copy](https://web.archive.org/web/20220709134126/https://www.agilox.net/media/data_sheet_one_a4_en.pdf)
 - [agilox.net](https://www.agilox.net/media/agilox_products-3.pdf)
+- [agilox.net](https://www.agilox.net/en/products/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +54,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
