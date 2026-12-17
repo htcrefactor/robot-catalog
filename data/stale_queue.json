@@ -1,18 +1,18 @@
 {
  "meta": {
-  "generated": "2026-12-16",
-  "reference_date": "2026-12-16",
-  "total": 1009,
+  "generated": "2026-12-17",
+  "reference_date": "2026-12-17",
+  "total": 1011,
   "buckets": {
-   "lt30": 4,
+   "lt30": 6,
    "d30_90": 0,
    "gt90": 0,
    "never": 1005
   },
   "never_checked": 1005,
-  "dated": 4,
+  "dated": 6,
   "oldest_verified": "2026-12-14",
-  "newest_verified": "2026-12-16",
+  "newest_verified": "2026-12-17",
   "by_category": {
    "AGV": {
     "lt30": 0,
@@ -29,11 +29,11 @@
     "total": 97
    },
    "Humanoid": {
-    "lt30": 3,
+    "lt30": 4,
     "d30_90": 0,
     "gt90": 0,
     "never": 564,
-    "total": 567
+    "total": 568
    },
    "Indoor delivery": {
     "lt30": 0,
@@ -71,14 +71,14 @@
     "total": 161
    },
    "Wheel-legged": {
-    "lt30": 1,
+    "lt30": 2,
     "d30_90": 0,
     "gt90": 0,
     "never": 32,
-    "total": 33
+    "total": 34
    }
   },
-  "queue_length": 1009,
+  "queue_length": 1011,
   "dead_source": 0,
   "dead_after": 2,
   "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
@@ -9131,12 +9131,30 @@
    "source": "https://www.zoomlion.com/content/details20_34088.html"
   },
   {
+   "id": "deep-robotics-lynx-p50",
+   "name": "LYNX P50",
+   "manufacturer": "DEEP Robotics",
+   "category": "Wheel-legged",
+   "last_verified": "2026-12-17",
+   "age_days": 0,
+   "source": "https://www.deeprobotics.cn/robot/index/deeproboticslynx.html"
+  },
+  {
+   "id": "inovance-inobot-w1",
+   "name": "InoBot W1",
+   "manufacturer": "Inovance Technology",
+   "category": "Humanoid",
+   "last_verified": "2026-12-17",
+   "age_days": 0,
+   "source": "https://ciif.yixunsmart.com/news/2109957381768278017"
+  },
+  {
    "id": "unitree-h2-x",
    "name": "H2-X",
    "manufacturer": "Unitree Robotics",
    "category": "Humanoid",
    "last_verified": "2026-12-16",
-   "age_days": 0,
+   "age_days": 1,
    "source": "https://www.unitree.com/H2-X/"
   },
   {
@@ -9145,7 +9163,7 @@
    "manufacturer": "Istituto Italiano di Tecnologia (IIT)",
    "category": "Wheel-legged",
    "last_verified": "2026-12-15",
-   "age_days": 1,
+   "age_days": 2,
    "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
   },
   {
@@ -9154,7 +9172,7 @@
    "manufacturer": "Multiway Robotics",
    "category": "Humanoid",
    "last_verified": "2026-12-15",
-   "age_days": 1,
+   "age_days": 2,
    "source": "https://www.mw-r.com/wheeledhumanoidrobot/45"
   },
   {
@@ -9163,7 +9181,7 @@
    "manufacturer": "WIRobotics",
    "category": "Humanoid",
    "last_verified": "2026-12-14",
-   "age_days": 2,
+   "age_days": 3,
    "source": "https://corp.wirobotics.com/en/product/allex"
   }
  ]

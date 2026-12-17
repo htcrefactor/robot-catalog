@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1009) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1011) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-16. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-17. No scoring, no ranking.
 
 ## AMR (97)
 
@@ -1132,7 +1132,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (567)
+## Humanoid (568)
 
 ### 1X Technologies EVE
 
@@ -3489,6 +3489,16 @@
 - Summary: INFIFORCE's small biped YUANZI (小原子), a 95 cm companion and education humanoid with 275 TOPS on board.
 - Specs: Height 950 mm; Weight 20 kg; Degrees of freedom 25; Runtime 1.5 h; SDK yes; SDK name open SDK (C++/Python); ROS ROS; Compute 275 TOPS; Sensors Dual-camera perception array
 - Sources: https://www.infiforce.cn/yuanzi, https://www.infiforce.cn/robot
+
+### Inovance Technology InoBot W1
+
+- id: `inovance-inobot-w1`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=inovance-inobot-w1
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/inovance-inobot-w1.md
+- Humanoid · Wheeled · Pilot · China · released 2026
+- Summary: Inovance's liquid-cooled wheeled humanoid (omnidirectional steering chassis under 0.6 x 0.6 m, 7-DoF arms, EtherCAT whole-body bus) for industrial lines.
+- Specs: Runtime 10 h; Battery 3,600 Wh; IP rating IP54; Released 2026; Status Pilot; SDK yes; Compute NVIDIA Thor (liquid-cooled), 2070 TOPS
+- Sources: https://ciif.yixunsmart.com/news/2109957381768278017
 
 ### IONO Robotics WORKMATE
 
@@ -8349,7 +8359,7 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (33)
+## Wheel-legged (34)
 
 ### Ascento Ascento Guard
 
@@ -8390,6 +8400,16 @@
 - Summary: Industrial wheel-legged quadruped for power inspection, emergency response and field work; 5 m/s lab-tested max (2 m/s operating), 80 cm single step, hot-swap batteries; M20 Pro manual lists 35 kg.
 - Specs: Length 820 mm; Width 430 mm; Height 570 mm; Weight 33 kg; Payload 15 kg; Max speed 5 m/s (18.0 km/h); Wheel diameter 178 mm; Wheels 4; Degrees of freedom 16; Max slope 45 °; Max step height 800 mm; Stairs yes; Max stair riser 250 mm; Runtime 3 h; IP rating IP66; Status Commercial; Price Price on request; Compute Dual octa-core 64-bit industrial processors (16GB+128GB) ×2 (M20 Pro: ×3); Sensors 96-line LiDAR ×2, Wide-angle camera ×2
 - Sources: https://www.deeprobotics.cn/en/index/lynx.html, https://www.deeprobotics.us/products/lynx-m20, https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd
+
+### DEEP Robotics LYNX P50
+
+- id: `deep-robotics-lynx-p50`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=deep-robotics-lynx-p50
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/deep-robotics-lynx-p50.md
+- Wheel-legged · Wheel-legged · Commercial · China · released 2026
+- Summary: Large heavy-duty wheel-legged robot from DEEP Robotics for logistics, industrial transport and emergency/fire work: 70 kg all-terrain payload, 40 km unloaded range, 10 m/s+.
+- Specs: Payload 70 kg; Max speed 10 m/s (36.0 km/h); Max step height 1,000 mm; Runtime 6 h; IP rating IP67; Released 2026; Status Commercial
+- Sources: https://www.deeprobotics.cn/robot/index/deeproboticslynx.html, https://www.xinbaomu.com/info/140483.shtml, https://www.ithome.com/1/043/078.htm, https://www.stcn.com/article/detail/4384102.html
 
 ### DEEP Robotics Lynx S10
 

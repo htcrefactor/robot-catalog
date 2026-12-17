@@ -1,14 +1,14 @@
 # Robot Catalog
 
-> Open catalog of 1009 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1011 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
-Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 456 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
+Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 457 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1009. 882 records are verified against a maker source, 214 carry a full spec sheet.
+- Robots: 1011. 882 records are verified against a maker source, 216 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-16.
+- Data last merged: 2026-12-17.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - To cite a spec, link the robot's page and the maker document printed next to the value in its Markdown file.
 - Attribution: some humanoid prices and sales status come from HumanoidStore open data (CC BY 4.0, humanoidstore.co); the records that use it say so in their Markdown file.
@@ -75,7 +75,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Clearpath Robotics (Rockwell Automation)](https://htcrefactor.github.io/robot-catalog/maker/clearpath-robotics-rockwell-automation.html): 5 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/clearpath-robotics-rockwell-automation.ko.html
 - [Corenetic](https://htcrefactor.github.io/robot-catalog/maker/corenetic.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/corenetic.ko.html
 - [Cyborg Robotics](https://htcrefactor.github.io/robot-catalog/maker/cyborg-robotics.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/cyborg-robotics.ko.html
-- [DEEP Robotics](https://htcrefactor.github.io/robot-catalog/maker/deep-robotics.html): 13 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/deep-robotics.ko.html
+- [DEEP Robotics](https://htcrefactor.github.io/robot-catalog/maker/deep-robotics.html): 14 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/deep-robotics.ko.html
 - [DFKI](https://htcrefactor.github.io/robot-catalog/maker/dfki.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/dfki.ko.html
 - [DOGU](https://htcrefactor.github.io/robot-catalog/maker/dogu.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/dogu.ko.html
 - [DaxAI Robotics](https://htcrefactor.github.io/robot-catalog/maker/daxai-robotics.html): 3 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/daxai-robotics.ko.html
@@ -358,7 +358,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [VisionNav Robotics VNR 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnr-20.md): Autonomous reach-truck forklift rated for 2,000 kg with a 7 m standard lift (up to 11.4 m optional).
 - [VisionNav Robotics VNST 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnst-20.md): Slim autonomous pallet mover carrying 2,000 kg at up to 1.8 m/s for ground-to-ground pallet moves.
 
-### Humanoid (567)
+### Humanoid (568)
 
 - [1X Technologies EVE](https://htcrefactor.github.io/robot-catalog/md/1x-technologies-eve.md): Wheeled (bimanual torso on a wheeled base) humanoid from 1X Technologies; b2b only, sold to businesses.
 - [1X Technologies NEO](https://htcrefactor.github.io/robot-catalog/md/1x-neo.md): Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands…
@@ -599,6 +599,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [iHub Robotics TARA Gen 1](https://htcrefactor.github.io/robot-catalog/md/ihub-robotics-tara-gen-1.md): iHub Robotics' TARA Gen 1, an Indian semi-humanoid service robot for reception, education and public-space…
 - [INFIFORCE AstroDroid AD-01](https://htcrefactor.github.io/robot-catalog/md/infiforce-astrodroid-ad-01.md): INFIFORCE's full-size wheeled AstroDroid AD-01, driven by the company's Hyper-VLA model for warehouse order…
 - [INFIFORCE YUANZI](https://htcrefactor.github.io/robot-catalog/md/infiforce-yuanzi.md): INFIFORCE's small biped YUANZI (小原子), a 95 cm companion and education humanoid with 275 TOPS on board.
+- [Inovance Technology InoBot W1](https://htcrefactor.github.io/robot-catalog/md/inovance-inobot-w1.md): Inovance's liquid-cooled wheeled humanoid (omnidirectional steering chassis under 0.6 x 0.6 m, 7-DoF arms…
 - [IONO Robotics WORKMATE](https://htcrefactor.github.io/robot-catalog/md/iono-workmate.md): IONO Robotics' Austrian humanoid work robot WORKMATE, which carries a drone inside its head for aerial…
 - [isento pib.Pro](https://htcrefactor.github.io/robot-catalog/md/isento-pib-pro.md): Humanoid
 - [iSoftStone Tianqing A2](https://htcrefactor.github.io/robot-catalog/md/isoftstone-tianqing-a2.md): iSoftStone Tianqing's A2 wheeled service and industrial humanoid, offered in an interaction version and a…
@@ -1092,12 +1093,13 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Yufan Intelligent Lingmao Cyvet](https://htcrefactor.github.io/robot-catalog/md/yufan-lingmao-cyvet.md): Uniubi AI's (宇泛智能) 15 kg quadruped developer platform with optional NVIDIA Jetson Orin compute, sold for…
 - [Zen Technologies Prahasta](https://htcrefactor.github.io/robot-catalog/md/zen-technologies-prahasta.md): Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and…
 
-### Wheel-legged (33)
+### Wheel-legged (34)
 
 - [Ascento Ascento Guard](https://htcrefactor.github.io/robot-catalog/md/ascento-guard.md): Two-wheeled, legged self-balancing autonomous outdoor security patrol robot sold as RaaS, with autonomous…
 - [DaxAI Robotics Qiji XS](https://htcrefactor.github.io/robot-catalog/md/daxai-qiji-xs.md): Rideable 320 kg wheel-legged robot horse that cruises on wheels at over 40 km/h and switches to legs for…
 - [DEEP Robotics DEEP Robotics Lynx (first generation)](https://htcrefactor.github.io/robot-catalog/md/deep-robotics-lynx.md): DEEP Robotics' original 30 kg wheel-legged all-terrain robot that climbs 80 cm platforms and reaches 5 m/s.
 - [DEEP Robotics LYNX M20](https://htcrefactor.github.io/robot-catalog/md/deep-robotics-lynx-m20.md): Industrial wheel-legged quadruped for power inspection, emergency response and field work; 5 m/s lab-tested…
+- [DEEP Robotics LYNX P50](https://htcrefactor.github.io/robot-catalog/md/deep-robotics-lynx-p50.md): Large heavy-duty wheel-legged robot from DEEP Robotics for logistics, industrial transport and emergency/fire…
 - [DEEP Robotics Lynx S10](https://htcrefactor.github.io/robot-catalog/md/deep-robotics-lynx-s10.md): Compact 21 kg all-terrain wheel-legged robot for inspection, patrol, search-and-rescue and research…
 - [Direct Drive Tech DIABLO](https://htcrefactor.github.io/robot-catalog/md/direct-drive-tech-diablo.md): Self-balancing two-wheel-legged open development platform with six direct-drive joints; 4 kg payload…
 - [Faraday Future FX Aegis Mega](https://htcrefactor.github.io/robot-catalog/md/faraday-future-fx-aegis-mega.md): Mid-size IP67 wheel-legged industrial robot dog with dual 96-line LiDAR, from $74,990 (Mega A / Mega D).

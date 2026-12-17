@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16",
- "robots_with_specs": 214,
+ "updated": "2026-12-17",
+ "robots_with_specs": 216,
  "keys": [
   {
    "key": "max_joint_torque",
@@ -21,8 +21,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 21,
-   "numeric": 20
+   "robots": 22,
+   "numeric": 21
   },
   {
    "key": "dof_per_leg",
@@ -1770,7 +1770,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 27,
+   "robots": 28,
    "numeric": 0
   },
   {
@@ -1880,8 +1880,8 @@
    "dim": "",
    "base": "TOPS",
    "f2b": 1,
-   "robots": 11,
-   "numeric": 12
+   "robots": 12,
+   "numeric": 13
   },
   {
    "key": "compute_module",
@@ -1891,7 +1891,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 11,
+   "robots": 12,
    "numeric": 0
   },
   {
@@ -2588,6 +2588,17 @@
    "numeric": 0
   },
   {
+   "key": "ethercat",
+   "group": "Connectivity & Interfaces",
+   "label": "EtherCAT",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
    "key": "video_output",
    "group": "Connectivity & Interfaces",
    "label": "Video output",
@@ -2701,17 +2712,6 @@
    "key": "default_ip_wifi",
    "group": "Connectivity & Interfaces",
    "label": "Default robot IP (Wi-Fi)",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
-   "key": "ethercat",
-   "group": "Connectivity & Interfaces",
-   "label": "EtherCAT",
    "unit": "",
    "dim": "",
    "base": "",
@@ -3842,6 +3842,17 @@
    "numeric": 7
   },
   {
+   "key": "footprint",
+   "group": "Dimensions & Mass",
+   "label": "Footprint (L x W)",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 5,
+   "numeric": 0
+  },
+  {
    "key": "weight_without_battery",
    "group": "Dimensions & Mass",
    "label": "Weight (no battery or accessories)",
@@ -3851,17 +3862,6 @@
    "f2b": 1,
    "robots": 5,
    "numeric": 5
-  },
-  {
-   "key": "footprint",
-   "group": "Dimensions & Mass",
-   "label": "Footprint (L x W)",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 4,
-   "numeric": 0
   },
   {
    "key": "height_max",
@@ -4190,8 +4190,8 @@
    "dim": "temp",
    "base": "°C",
    "f2b": 1,
-   "robots": 54,
-   "numeric": 44
+   "robots": 55,
+   "numeric": 45
   },
   {
    "key": "ip_rating",
@@ -4201,7 +4201,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 44,
+   "robots": 46,
    "numeric": 0
   },
   {
@@ -4920,6 +4920,28 @@
    "numeric": 1
   },
   {
+   "key": "end_effector_options",
+   "group": "Manipulation",
+   "label": "End effector options",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
+   "key": "force_control_accuracy",
+   "group": "Manipulation",
+   "label": "End force control accuracy",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
    "key": "end_effector_speed",
    "group": "Manipulation",
    "label": "End-effector speed",
@@ -5136,7 +5158,7 @@
    "dim": "speed",
    "base": "m/s",
    "f2b": 1,
-   "robots": 152,
+   "robots": 153,
    "numeric": 178
   },
   {
@@ -5272,6 +5294,17 @@
    "numeric": 8
   },
   {
+   "key": "steering_method",
+   "group": "Mobility & Performance",
+   "label": "Steering",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 8,
+   "numeric": 0
+  },
+  {
    "key": "tire_type",
    "group": "Mobility & Performance",
    "label": "Tires",
@@ -5314,17 +5347,6 @@
    "f2b": 1,
    "robots": 7,
    "numeric": 7
-  },
-  {
-   "key": "steering_method",
-   "group": "Mobility & Performance",
-   "label": "Steering",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 7,
-   "numeric": 0
   },
   {
    "key": "drive_motor_encoder",
@@ -5459,6 +5481,17 @@
    "numeric": 0
   },
   {
+   "key": "all_terrain_payload",
+   "group": "Mobility & Performance",
+   "label": "All-terrain payload",
+   "unit": "kg",
+   "dim": "mass",
+   "base": "kg",
+   "f2b": 1,
+   "robots": 3,
+   "numeric": 6
+  },
+  {
    "key": "max_speed_lateral",
    "group": "Mobility & Performance",
    "label": "Lateral speed command range",
@@ -5501,17 +5534,6 @@
    "f2b": 1,
    "robots": 3,
    "numeric": 3
-  },
-  {
-   "key": "all_terrain_payload",
-   "group": "Mobility & Performance",
-   "label": "All-terrain payload",
-   "unit": "kg",
-   "dim": "mass",
-   "base": "kg",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 5
   },
   {
    "key": "balance_controller",
@@ -5853,17 +5875,6 @@
    "f2b": 1000,
    "robots": 2,
    "numeric": 2
-  },
-  {
-   "key": "noise_level",
-   "group": "Other",
-   "label": "Driver ear noise",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 0
   },
   {
    "key": "lift_motor_power",
@@ -6819,8 +6830,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 0.0166666667,
-   "robots": 158,
-   "numeric": 172
+   "robots": 160,
+   "numeric": 174
   },
   {
    "key": "battery_voltage",
@@ -6841,8 +6852,8 @@
    "dim": "energy",
    "base": "Wh",
    "f2b": 1,
-   "robots": 44,
-   "numeric": 35
+   "robots": 45,
+   "numeric": 36
   },
   {
    "key": "battery_chemistry",
@@ -6885,8 +6896,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1000000.0,
-   "robots": 21,
-   "numeric": 30
+   "robots": 22,
+   "numeric": 32
   },
   {
    "key": "runtime_with_payload",
@@ -6896,8 +6907,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 1,
-   "robots": 18,
-   "numeric": 13
+   "robots": 19,
+   "numeric": 14
   },
   {
    "key": "battery_cycle_life",
@@ -7010,6 +7021,17 @@
    "numeric": 0
   },
   {
+   "key": "battery_hot_swap",
+   "group": "Power & Battery",
+   "label": "Hot-swap battery",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 3,
+   "numeric": 0
+  },
+  {
    "key": "low_battery_behavior",
    "group": "Power & Battery",
    "label": "Low battery",
@@ -7041,17 +7063,6 @@
    "f2b": 1,
    "robots": 3,
    "numeric": 3
-  },
-  {
-   "key": "battery_hot_swap",
-   "group": "Power & Battery",
-   "label": "Hot-swap battery",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 0
   },
   {
    "key": "battery_idle_damage_time",
@@ -7546,6 +7557,17 @@
    "base": "",
    "f2b": 1,
    "robots": 4,
+   "numeric": 0
+  },
+  {
+   "key": "noise_level",
+   "group": "Safety & Compliance",
+   "label": "Driver ear noise",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 3,
    "numeric": 0
   },
   {
@@ -9437,8 +9459,8 @@
    "dim": "angle",
    "base": "°",
    "f2b": 1,
-   "robots": 53,
-   "numeric": 39
+   "robots": 54,
+   "numeric": 40
   },
   {
    "key": "max_obstacle_height",
@@ -9448,8 +9470,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 32,
-   "numeric": 30
+   "robots": 33,
+   "numeric": 31
   },
   {
    "key": "navigation_method",
@@ -9518,6 +9540,17 @@
    "numeric": 16
   },
   {
+   "key": "max_stair_step_height",
+   "group": "Terrain & Navigation Limits",
+   "label": "Recommended max stair height",
+   "unit": "cm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 10,
+   "robots": 15,
+   "numeric": 15
+  },
+  {
    "key": "floor_flatness_requirement",
    "group": "Terrain & Navigation Limits",
    "label": "Floor conditions",
@@ -9538,17 +9571,6 @@
    "f2b": 1,
    "robots": 14,
    "numeric": 0
-  },
-  {
-   "key": "max_stair_step_height",
-   "group": "Terrain & Navigation Limits",
-   "label": "Recommended max stair height",
-   "unit": "cm",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 10,
-   "robots": 14,
-   "numeric": 14
   },
   {
    "key": "floor_friction_coefficient",
