@@ -805,6 +805,16 @@
         "qualifier": "어느 리치·파지 조건에서 정격한 값인지."
       }
     },
+    "arm_payload_dual": {
+      "en": {
+        "definition": "Payload the maker states for both arms together.",
+        "qualifier": "Whether the figure is per arm or combined, and the arm pose."
+      },
+      "ko": {
+        "definition": "두 팔을 합쳐 제조사가 명시한 가반하중.",
+        "qualifier": "팔 하나 기준인지 합산인지, 그리고 팔 자세."
+      }
+    },
     "arm_payload_peak": {
       "en": {
         "definition": "The heaviest weight an arm lifts briefly, as distinct from a rated payload."
@@ -1319,6 +1329,14 @@
         "definition": "전원을 켠 뒤 로봇이 운용 가능 상태가 되기까지 걸리는 시간."
       }
     },
+    "brake_mode": {
+      "en": {
+        "definition": "The braking method the maker states, for example electronic deceleration or a mechanical brake."
+      },
+      "ko": {
+        "definition": "제조사가 밝힌 제동 방식(예: 전자식 감속, 기계식 브레이크)."
+      }
+    },
     "braking": {
       "en": {
         "definition": "How the robot brakes, as the maker states it."
@@ -1813,6 +1831,16 @@
       },
       "ko": {
         "definition": "다른 충전기나 조건에 대해 제조사가 별도로 표기한 충전 시간."
+      }
+    },
+    "chassis_height": {
+      "en": {
+        "definition": "Height of the chassis body above the floor, without the top module or arm.",
+        "qualifier": "With or without the top module."
+      },
+      "ko": {
+        "definition": "상부 모듈이나 팔을 제외한 섀시 본체의 바닥 기준 높이.",
+        "qualifier": "상부 모듈 포함 여부."
       }
     },
     "circuit_breaker_rating": {
@@ -2681,6 +2709,16 @@
         "definition": "구동 모터의 피드백 방식. 홀 센서, 엔코더 또는 두 가지 모두."
       }
     },
+    "drive_motor_power": {
+      "en": {
+        "definition": "Rated power of the drive motors that move the robot.",
+        "qualifier": "Per motor or total, and rated or peak."
+      },
+      "ko": {
+        "definition": "로봇을 주행시키는 구동 모터의 정격 출력.",
+        "qualifier": "모터 1개 기준인지 합계인지, 정격인지 최대인지."
+      }
+    },
     "drive_motor_reduction_ratio": {
       "en": {
         "definition": "The gear ratio between the drive motor and the wheel, as stated."
@@ -2735,6 +2773,16 @@
       },
       "ko": {
         "definition": "구동 바퀴의 재질과 트레드. 제조사 표기를 그대로 기록한다."
+      }
+    },
+    "driving_mode": {
+      "en": {
+        "definition": "The drive and steering layout the maker states, such as differential, omnidirectional or Ackermann.",
+        "qualifier": "The maker's own term for the layout."
+      },
+      "ko": {
+        "definition": "제조사가 명시한 구동·조향 방식(차동, 전방향, 애커만 등).",
+        "qualifier": "제조사가 쓰는 방식 명칭."
       }
     },
     "dual_battery": {
@@ -2849,6 +2897,14 @@
       },
       "ko": {
         "definition": "엔코더 분해능(회전당 펄스 수)."
+      }
+    },
+    "end_effector_options": {
+      "en": {
+        "definition": "End effectors the maker offers or supports for the robot's arm."
+      },
+      "ko": {
+        "definition": "제조사가 제공하거나 지원하는 로봇 팔 말단 장치 종류."
       }
     },
     "end_effector_speed": {
@@ -3231,6 +3287,14 @@
         "qualifier": "몸체만의 면적인지 회전에 필요한 면적인지."
       }
     },
+    "force_control_accuracy": {
+      "en": {
+        "definition": "Accuracy of the end-effector force control the maker states, as a force band."
+      },
+      "ko": {
+        "definition": "제조사가 밝힌 말단 장치 힘 제어 정확도(힘 범위)."
+      }
+    },
     "force_torque_sensor": {
       "en": {
         "definition": "The model of a force/torque sensor the maker fits."
@@ -3341,6 +3405,16 @@
       },
       "ko": {
         "definition": "로봇에 탑재된 GPU와 그 사양."
+      }
+    },
+    "gradeability": {
+      "en": {
+        "definition": "The steepest slope the maker states the robot can climb.",
+        "qualifier": "Degrees or percent, with or without load."
+      },
+      "ko": {
+        "definition": "제조사가 명시한 로봇의 최대 등판 경사.",
+        "qualifier": "각도인지 퍼센트인지, 하중 유무."
       }
     },
     "graphical_programming": {
@@ -4157,6 +4231,16 @@
         "definition": "제조사가 안내하는 손으로 드는 방법."
       }
     },
+    "lift_motor_power": {
+      "en": {
+        "definition": "Rated power of the motor that raises the lift or fork.",
+        "qualifier": "Rated or peak power."
+      },
+      "ko": {
+        "definition": "리프트나 포크를 올리는 모터의 정격 출력.",
+        "qualifier": "정격인지 최대인지."
+      }
+    },
     "lift_persons": {
       "en": {
         "definition": "How many people the maker says are needed to lift the robot."
@@ -4439,6 +4523,16 @@
       },
       "ko": {
         "definition": "제조사가 설명하는 현장 지도 작성 방식."
+      }
+    },
+    "mapping_area": {
+      "en": {
+        "definition": "The largest area the maker states the robot can map.",
+        "qualifier": "Area in m², and whether it is for one map or many."
+      },
+      "ko": {
+        "definition": "제조사가 명시한 로봇이 지도화할 수 있는 최대 면적.",
+        "qualifier": "면적(m²)과 단일 지도 기준 여부."
       }
     },
     "marker_space_requirements": {
@@ -4769,12 +4863,32 @@
         "definition": "측면 이동이 가능한 구동에서 로봇이 받아들이는 횡방향 속도 범위."
       }
     },
+    "max_speed_loaded": {
+      "en": {
+        "definition": "The highest travel speed the maker states with the rated payload on board.",
+        "qualifier": "The payload and the surface used."
+      },
+      "ko": {
+        "definition": "정격 하중을 적재했을 때 제조사가 명시한 최고 주행 속도.",
+        "qualifier": "적재 하중과 노면 조건."
+      }
+    },
     "max_speed_reverse": {
       "en": {
         "definition": "The highest speed the robot travels backwards, which is often lower than forward speed."
       },
       "ko": {
         "definition": "로봇이 후진할 때의 최고 속도. 전진보다 낮은 경우가 많다."
+      }
+    },
+    "max_speed_wheels": {
+      "en": {
+        "definition": "The highest speed the maker states in wheeled mode, for robots that also walk or change shape.",
+        "qualifier": "The surface and whether wheel mode is the default."
+      },
+      "ko": {
+        "definition": "다리 보행도 하는 로봇의 휠 주행 모드 최고 속도.",
+        "qualifier": "노면 조건과 휠 모드가 기본 모드인지."
       }
     },
     "max_stair_slope": {
@@ -4893,6 +5007,16 @@
         "definition": "제조사가 장착한 마이크 또는 마이크 어레이. 수량·모델명이 있으면 함께 기록한다."
       }
     },
+    "min_aisle_width": {
+      "en": {
+        "definition": "The narrowest aisle the maker states the robot can work in.",
+        "qualifier": "With or without load, and with or without the turning clearance."
+      },
+      "ko": {
+        "definition": "제조사가 명시한 로봇이 작업 가능한 최소 통로 폭.",
+        "qualifier": "하중 유무와 회전 여유 포함 여부."
+      }
+    },
     "min_ceiling_height": {
       "en": {
         "definition": "The lowest clearance the maker says the robot passes under."
@@ -4959,6 +5083,14 @@
       },
       "ko": {
         "definition": "제조사가 로봇이 통과할 수 있다고 밝힌 최소 출입문 폭."
+      }
+    },
+    "min_fork_height": {
+      "en": {
+        "definition": "Height of the fork tines above the floor when fully lowered, in millimetres."
+      },
+      "ko": {
+        "definition": "포크를 완전히 내렸을 때 바닥에서 포크 상단까지의 높이(mm)."
       }
     },
     "min_power_on_temperature": {
@@ -5339,6 +5471,16 @@
       },
       "ko": {
         "definition": "도크나 로봇에 필요한 가스 공급과, 제조사가 요구하는 순도."
+      }
+    },
+    "noise_level": {
+      "en": {
+        "definition": "Sound level the maker states during operation, in dB.",
+        "qualifier": "Distance and mode (moving or idle)."
+      },
+      "ko": {
+        "definition": "제조사가 명시한 작동 중 소음 수준(dB).",
+        "qualifier": "측정 거리와 상태(주행·대기)."
       }
     },
     "nominal_power_draw": {
@@ -5889,6 +6031,16 @@
         "definition": "조명에 적용한 광생물학적 안전 기준."
       }
     },
+    "pick_height_max": {
+      "en": {
+        "definition": "The highest height the maker states the robot can pick from.",
+        "qualifier": "Measured from the floor or from the robot base."
+      },
+      "ko": {
+        "definition": "제조사가 명시한 로봇이 집을 수 있는 최대 높이.",
+        "qualifier": "바닥 기준인지 로봇 베이스 기준인지."
+      }
+    },
     "pinch_point_hip_depth": {
       "en": {
         "definition": "How deep a gap the hip joint's pinch point presents."
@@ -6296,6 +6448,16 @@
       },
       "ko": {
         "definition": "문서에 나타난 로봇 후면 패널의 조작부·포트."
+      }
+    },
+    "reconfigurable_legs": {
+      "en": {
+        "definition": "Whether the maker states the legs can change configuration, such as fold into wheels or switch stance.",
+        "qualifier": "The modes the maker names."
+      },
+      "ko": {
+        "definition": "다리가 구성을 바꿀 수 있는지(휠로 접기, 자세 전환 등).",
+        "qualifier": "제조사가 명시한 모드."
       }
     },
     "record": {
@@ -7892,6 +8054,14 @@
         "definition": "바퀴 피드백 구성(엔코더, 홀 센서, IMU 융합 등)."
       }
     },
+    "wheel_size": {
+      "en": {
+        "definition": "Wheel dimensions as the maker states them (diameter x width, mm); the note says which wheel (front, rear, auxiliary)."
+      },
+      "ko": {
+        "definition": "제조사가 밝힌 바퀴 크기(지름 x 폭, mm). 어느 바퀴인지(전륜, 후륜, 보조륜)는 비고에 적는다."
+      }
+    },
     "wheelbase": {
       "en": {
         "definition": "The distance between the front and rear axles, in millimetres."
@@ -7956,6 +8126,16 @@
       },
       "ko": {
         "definition": "기록한 데이터를 무선으로 빼낼 때의 속도."
+      }
+    },
+    "work_envelope": {
+      "en": {
+        "definition": "The reach volume the maker states for the arm or manipulator.",
+        "qualifier": "Radius or volume, and the arm pose."
+      },
+      "ko": {
+        "definition": "제조사가 명시한 팔·매니퓰레이터의 작업 범위.",
+        "qualifier": "반경인지 체적인지, 팔 자세."
       }
     },
     "workflow_integrations": {
@@ -8068,170 +8248,6 @@
       },
       "ko": {
         "definition": "줌·PTZ 카메라의 해상도."
-      }
-    },
-    "arm_payload_dual": {
-      "en": {
-        "definition": "Payload the maker states for both arms together.",
-        "qualifier": "Whether the figure is per arm or combined, and the arm pose."
-      },
-      "ko": {
-        "definition": "두 팔을 합쳐 제조사가 명시한 가반하중.",
-        "qualifier": "팔 하나 기준인지 합산인지, 그리고 팔 자세."
-      }
-    },
-    "chassis_height": {
-      "en": {
-        "definition": "Height of the chassis body above the floor, without the top module or arm.",
-        "qualifier": "With or without the top module."
-      },
-      "ko": {
-        "definition": "상부 모듈이나 팔을 제외한 섀시 본체의 바닥 기준 높이.",
-        "qualifier": "상부 모듈 포함 여부."
-      }
-    },
-    "drive_motor_power": {
-      "en": {
-        "definition": "Rated power of the drive motors that move the robot.",
-        "qualifier": "Per motor or total, and rated or peak."
-      },
-      "ko": {
-        "definition": "로봇을 주행시키는 구동 모터의 정격 출력.",
-        "qualifier": "모터 1개 기준인지 합계인지, 정격인지 최대인지."
-      }
-    },
-    "driving_mode": {
-      "en": {
-        "definition": "The drive and steering layout the maker states, such as differential, omnidirectional or Ackermann.",
-        "qualifier": "The maker's own term for the layout."
-      },
-      "ko": {
-        "definition": "제조사가 명시한 구동·조향 방식(차동, 전방향, 애커만 등).",
-        "qualifier": "제조사가 쓰는 방식 명칭."
-      }
-    },
-    "gradeability": {
-      "en": {
-        "definition": "The steepest slope the maker states the robot can climb.",
-        "qualifier": "Degrees or percent, with or without load."
-      },
-      "ko": {
-        "definition": "제조사가 명시한 로봇의 최대 등판 경사.",
-        "qualifier": "각도인지 퍼센트인지, 하중 유무."
-      }
-    },
-    "lift_motor_power": {
-      "en": {
-        "definition": "Rated power of the motor that raises the lift or fork.",
-        "qualifier": "Rated or peak power."
-      },
-      "ko": {
-        "definition": "리프트나 포크를 올리는 모터의 정격 출력.",
-        "qualifier": "정격인지 최대인지."
-      }
-    },
-    "mapping_area": {
-      "en": {
-        "definition": "The largest area the maker states the robot can map.",
-        "qualifier": "Area in m², and whether it is for one map or many."
-      },
-      "ko": {
-        "definition": "제조사가 명시한 로봇이 지도화할 수 있는 최대 면적.",
-        "qualifier": "면적(m²)과 단일 지도 기준 여부."
-      }
-    },
-    "max_speed_loaded": {
-      "en": {
-        "definition": "The highest travel speed the maker states with the rated payload on board.",
-        "qualifier": "The payload and the surface used."
-      },
-      "ko": {
-        "definition": "정격 하중을 적재했을 때 제조사가 명시한 최고 주행 속도.",
-        "qualifier": "적재 하중과 노면 조건."
-      }
-    },
-    "max_speed_wheels": {
-      "en": {
-        "definition": "The highest speed the maker states in wheeled mode, for robots that also walk or change shape.",
-        "qualifier": "The surface and whether wheel mode is the default."
-      },
-      "ko": {
-        "definition": "다리 보행도 하는 로봇의 휠 주행 모드 최고 속도.",
-        "qualifier": "노면 조건과 휠 모드가 기본 모드인지."
-      }
-    },
-    "min_aisle_width": {
-      "en": {
-        "definition": "The narrowest aisle the maker states the robot can work in.",
-        "qualifier": "With or without load, and with or without the turning clearance."
-      },
-      "ko": {
-        "definition": "제조사가 명시한 로봇이 작업 가능한 최소 통로 폭.",
-        "qualifier": "하중 유무와 회전 여유 포함 여부."
-      }
-    },
-    "noise_level": {
-      "en": {
-        "definition": "Sound level the maker states during operation, in dB.",
-        "qualifier": "Distance and mode (moving or idle)."
-      },
-      "ko": {
-        "definition": "제조사가 명시한 작동 중 소음 수준(dB).",
-        "qualifier": "측정 거리와 상태(주행·대기)."
-      }
-    },
-    "pick_height_max": {
-      "en": {
-        "definition": "The highest height the maker states the robot can pick from.",
-        "qualifier": "Measured from the floor or from the robot base."
-      },
-      "ko": {
-        "definition": "제조사가 명시한 로봇이 집을 수 있는 최대 높이.",
-        "qualifier": "바닥 기준인지 로봇 베이스 기준인지."
-      }
-    },
-    "reconfigurable_legs": {
-      "en": {
-        "definition": "Whether the maker states the legs can change configuration, such as fold into wheels or switch stance.",
-        "qualifier": "The modes the maker names."
-      },
-      "ko": {
-        "definition": "다리가 구성을 바꿀 수 있는지(휠로 접기, 자세 전환 등).",
-        "qualifier": "제조사가 명시한 모드."
-      }
-    },
-    "work_envelope": {
-      "en": {
-        "definition": "The reach volume the maker states for the arm or manipulator.",
-        "qualifier": "Radius or volume, and the arm pose."
-      },
-      "ko": {
-        "definition": "제조사가 명시한 팔·매니퓰레이터의 작업 범위.",
-        "qualifier": "반경인지 체적인지, 팔 자세."
-      }
-    },
-    "brake_mode": {
-      "en": {
-        "definition": "The braking method the maker states, for example electronic deceleration or a mechanical brake."
-      },
-      "ko": {
-        "definition": "제조사가 밝힌 제동 방식(예: 전자식 감속, 기계식 브레이크)."
-      }
-    },
-    "min_fork_height": {
-      "en": {
-        "definition": "Height of the fork tines above the floor when fully lowered, in millimetres."
-      },
-      "ko": {
-        "definition": "포크를 완전히 내렸을 때 바닥에서 포크 상단까지의 높이(mm)."
-      }
-    },
-    "wheel_size": {
-      "en": {
-        "definition": "Wheel dimensions as the maker states them (diameter x width, mm); the note says which wheel (front, rear, auxiliary)."
-      },
-      "ko": {
-        "definition": "제조사가 밝힌 바퀴 크기(지름 x 폭, mm). 어느 바퀴인지(전륜, 후륜, 보조륜)는 비고에 적는다."
       }
     }
   }
