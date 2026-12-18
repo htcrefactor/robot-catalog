@@ -38,6 +38,16 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Battery and charging
+
+- Battery capacity (maker-stated): 26 Wh
+- Battery chemistry: Li-ion
+- Full charge time: 150 min
+- Auto-dock: yes
+- Dock type: charging dock
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 52 values from 6 documents, checked against maker sources on 2026-11-04.
@@ -169,7 +179,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - [github.com](https://github.com/turtlebot/turtlebot4) · [archived copy](https://web.archive.org/web/20260328210723/https://github.com/turtlebot/turtlebot4)
 - [github.com](https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro)
 - [github.com](https://github.com/turtlebot/turtlebot4_simulator) · [archived copy](https://web.archive.org/web/20260422200830/https://github.com/turtlebot/turtlebot4_simulator)
+- [iroboteducation.github.io](https://iroboteducation.github.io/create3_docs/hw/overview/) · [archived copy](https://web.archive.org/web/20261203213919/https://iroboteducation.github.io/create3_docs/hw/overview/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

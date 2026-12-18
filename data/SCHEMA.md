@@ -316,6 +316,63 @@ note above and the interfaces the makers state. `data/robots.csv` holds `fleet_p
 `glossary.html` and `glossary.ko.html` (`fleet_protocols`, `integration_interfaces`, and the standards
 list).
 
+## Battery and charging (`battery_capacity_wh`, `battery_chemistry`, issue #192)
+
+Runtime alone does not tell a buyer how a robot is powered or recharged. Each record may carry these
+optional, maker-sourced fields; a value the maker does not state is omitted, never filled in by guess,
+and nothing here is scored or ranked.
+
+```json
+"battery_capacity_wh": 564,          // maker-stated nominal battery energy in Wh (kWh × 1000); number
+"battery_chemistry": "Li-ion",       // maker-stated chemistry: Li-ion, LiFePO4, Li-ion polymer, lead acid ...
+"battery_swappable": true,           // true/false: maker says the pack can be removed or swapped
+"charge_time_full_min": 210,         // minutes to a full charge the maker states (hours × 60); number
+"auto_dock": true,                   // true/false: maker states autonomous/automatic docking or charging
+"dock_type": "charging dock",        // charging dock | battery swap station | wireless charging | cable | contact plate
+"opportunity_charging": true,        // true/false: maker states charging between missions / during work
+"battery_certs": ["UN 38.3", "IEC 62133"]   // battery safety/transport standards the maker names
+```
+
+- **Official maker sources only.** Every value comes from the maker's own page, datasheet, manual or
+  press release, and the URL is listed in the record's `sources`. When two maker documents disagree,
+  keep the official value (and the other value in `note`/`notes`). A distributor, competitor catalogue,
+  reseller listing or news article is never a source.
+- **`battery_capacity_wh`** is the maker-stated nominal energy in watt-hours. A figure stated in kWh
+  is converted by ×1000. Ampere-hours at a voltage, a "larger than previous model" statement or a
+  computed V × Ah figure is not copied here: where a derived figure is stored in the older headline
+  `battery_wh`, that field stays separate and its derivation is noted. When a maker states several
+  pack options, the record carries the base / headline figure the maker publishes for the model; the
+  options stay in the spec sheet.
+- **`battery_chemistry`** is the chemistry the maker names. Common normalised values are `Li-ion`,
+  `Li-ion (ternary)`, `LiFePO4`, `Li-ion polymer` and `lead acid`; a maker's alternative or unclear
+  battery description is left out rather than guessed. Cell-format marketing names (for example
+  "Blade Battery") are not a chemistry and are not stored here.
+- **`battery_swappable`**, **`auto_dock`** and **`opportunity_charging`** are booleans. Only the maker's
+  statement fills them: `false` is recorded only where the maker explicitly says no, not where the
+  field is merely unstated. Swapping by hand, quick-release packs and hot-swap all count as
+  `battery_swappable: true`.
+- **`charge_time_full_min`** is minutes to a full charge. Ranges use the upper bound (the longest
+  stated full charge), and `≤` / `about` keep the stated bound. A 10–90 % or 20–80 % opportunity-charge
+  figure is **not** a full-charge time and is left out; the start/end state of charge stays in the spec
+  sheet. One charger or the base charger is used when the maker distinguishes options; charger-specific
+  figures remain in the spec sheet.
+- **`dock_type`** is one of `charging dock` (a station, stand or pile the robot docks onto),
+  `battery swap station`, `wireless charging`, `cable` (a manual cable or plug-in charger) or
+  `contact plate` (floor charging contacts). It describes the charging hardware the maker states, not
+  a navigation marker or a docking precision figure.
+- **`battery_certs`** is the list of battery safety and transport standards the maker names, normalised
+  to `UN 38.3`, `IEC 62133`, `IEC 62619`, `UL 2271`, `UL 2054` and `GB 31241-2014`, in that order.
+  A generic product certification (CE, FCC) is not a battery certification and stays in `certifications`.
+- `scripts/validate.py` checks the types, units and sane ranges, the dock-type vocabulary, the
+  certification vocabulary and order, and that a record with any battery field has `sources`.
+
+**Where it shows.** `robot.html` adds the Power-group rows with glossary links; `table.html` has
+`Battery capacity`, `Battery chemistry`, `Swappable battery`, `Full charge time`, `Auto-dock`, `Dock type`,
+`Opportunity charging` and `Battery certs` columns plus shareable `?swappable=1|0` and `?auto-dock=1|0`
+filters; `index.html` has filter chips for swappable and auto-dock in the address; `data/robots.csv`,
+`md/<id>.md`, `llms.txt`, `llms-full.txt` and `jsonld/<id>.json` carry the fields; `glossary.html` /
+`glossary.ko.html` define them and cite the battery standards.
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what
