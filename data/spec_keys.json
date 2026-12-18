@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-17",
- "robots_with_specs": 216,
+ "updated": "2026-12-18",
+ "robots_with_specs": 218,
  "keys": [
+  {
+   "key": "dof_per_arm",
+   "group": "Actuation & Joints",
+   "label": "DoF per arm",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 25,
+   "numeric": 24
+  },
   {
    "key": "max_joint_torque",
    "group": "Actuation & Joints",
@@ -14,17 +25,6 @@
    "numeric": 47
   },
   {
-   "key": "dof_per_arm",
-   "group": "Actuation & Joints",
-   "label": "DoF per arm",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 22,
-   "numeric": 21
-  },
-  {
    "key": "dof_per_leg",
    "group": "Actuation & Joints",
    "label": "DoF per leg",
@@ -32,8 +32,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 21,
-   "numeric": 20
+   "robots": 22,
+   "numeric": 21
   },
   {
    "key": "actuator_type",
@@ -65,8 +65,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 13,
-   "numeric": 13
+   "robots": 15,
+   "numeric": 15
   },
   {
    "key": "dof_head",
@@ -76,8 +76,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 12,
-   "numeric": 12
+   "robots": 14,
+   "numeric": 14
   },
   {
    "key": "joint_count",
@@ -1829,6 +1829,17 @@
    "numeric": 5
   },
   {
+   "key": "compute_module",
+   "group": "Compute & Software",
+   "label": "Chipset",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 14,
+   "numeric": 0
+  },
+  {
    "key": "api",
    "group": "Compute & Software",
    "label": "API",
@@ -1882,17 +1893,6 @@
    "f2b": 1,
    "robots": 12,
    "numeric": 13
-  },
-  {
-   "key": "compute_module",
-   "group": "Compute & Software",
-   "label": "Chipset",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 12,
-   "numeric": 0
   },
   {
    "key": "gpu",
@@ -2027,6 +2027,17 @@
    "numeric": 0
   },
   {
+   "key": "ai_compute",
+   "group": "Compute & Software",
+   "label": "AI compute",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
    "key": "ai_partner",
    "group": "Compute & Software",
    "label": "AI models",
@@ -2071,6 +2082,17 @@
    "numeric": 3
   },
   {
+   "key": "urdf_cad",
+   "group": "Compute & Software",
+   "label": "URDF & CAD",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
    "key": "low_level_api_licenses",
    "group": "Compute & Software",
    "label": "Additional API licenses",
@@ -2107,17 +2129,6 @@
    "key": "ai_architecture",
    "group": "Compute & Software",
    "label": "AI architecture",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
-   "key": "ai_compute",
-   "group": "Compute & Software",
-   "label": "AI compute",
    "unit": "",
    "dim": "",
    "base": "",
@@ -2371,17 +2382,6 @@
    "key": "app_platform",
    "group": "Compute & Software",
    "label": "UniStore platform",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
-   "key": "urdf_cad",
-   "group": "Compute & Software",
-   "label": "URDF & CAD",
    "unit": "",
    "dim": "",
    "base": "",
@@ -3684,8 +3684,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 171,
-   "numeric": 190
+   "robots": 173,
+   "numeric": 192
   },
   {
    "key": "height_standing",
@@ -3695,8 +3695,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 10,
-   "robots": 133,
-   "numeric": 145
+   "robots": 134,
+   "numeric": 146
   },
   {
    "key": "width",
@@ -3886,6 +3886,17 @@
    "numeric": 0
   },
   {
+   "key": "height_adjustment_range",
+   "group": "Dimensions & Mass",
+   "label": "Head height adjustment",
+   "unit": "cm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 10,
+   "robots": 3,
+   "numeric": 2
+  },
+  {
    "key": "swing_radius",
    "group": "Dimensions & Mass",
    "label": "Swing radius",
@@ -3950,17 +3961,6 @@
    "f2b": 1,
    "robots": 2,
    "numeric": 0
-  },
-  {
-   "key": "height_adjustment_range",
-   "group": "Dimensions & Mass",
-   "label": "Head height adjustment",
-   "unit": "cm",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 10,
-   "robots": 2,
-   "numeric": 1
   },
   {
    "key": "hip_spacing",
@@ -4817,8 +4817,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 8,
-   "numeric": 8
+   "robots": 10,
+   "numeric": 9
   },
   {
    "key": "gripper_type",
@@ -4854,6 +4854,17 @@
    "numeric": 3
   },
   {
+   "key": "arm_type",
+   "group": "Manipulation",
+   "label": "Manipulator type",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 3,
+   "numeric": 0
+  },
+  {
    "key": "hand_force_sensing_range",
    "group": "Manipulation",
    "label": "Dex3-1 hand perception range",
@@ -4885,17 +4896,6 @@
    "f2b": 1,
    "robots": 2,
    "numeric": 3
-  },
-  {
-   "key": "arm_type",
-   "group": "Manipulation",
-   "label": "Manipulator type",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 0
   },
   {
    "key": "hand_operating_voltage",
@@ -5169,8 +5169,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 134,
-   "numeric": 148
+   "robots": 136,
+   "numeric": 150
   },
   {
    "key": "rated_payload",
@@ -5250,6 +5250,17 @@
    "numeric": 0
   },
   {
+   "key": "drive_type",
+   "group": "Mobility & Performance",
+   "label": "Drive",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 11,
+   "numeric": 0
+  },
+  {
    "key": "drive_train",
    "group": "Mobility & Performance",
    "label": "Drive configuration",
@@ -5258,17 +5269,6 @@
    "base": "",
    "f2b": 1,
    "robots": 10,
-   "numeric": 0
-  },
-  {
-   "key": "drive_type",
-   "group": "Mobility & Performance",
-   "label": "Drive",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 9,
    "numeric": 0
   },
   {
@@ -8414,7 +8414,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 39,
+   "robots": 40,
    "numeric": 1
   },
   {
@@ -8425,7 +8425,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 33,
+   "robots": 34,
    "numeric": 1
   },
   {
@@ -8440,6 +8440,17 @@
    "numeric": 0
   },
   {
+   "key": "imu",
+   "group": "Sensors & Perception",
+   "label": "IMU",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 22,
+   "numeric": 0
+  },
+  {
    "key": "depth_camera_count",
    "group": "Sensors & Perception",
    "label": "Depth cameras",
@@ -8449,17 +8460,6 @@
    "f2b": 1,
    "robots": 20,
    "numeric": 16
-  },
-  {
-   "key": "imu",
-   "group": "Sensors & Perception",
-   "label": "IMU",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 20,
-   "numeric": 0
   },
   {
    "key": "camera_count",
@@ -8524,7 +8524,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 9,
+   "robots": 10,
    "numeric": 0
   },
   {
@@ -8594,20 +8594,20 @@
    "numeric": 3
   },
   {
-   "key": "camera_resolution",
+   "key": "wheel_encoders",
    "group": "Sensors & Perception",
-   "label": "Camera resolution",
+   "label": "Feedback",
    "unit": "",
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 6,
+   "robots": 7,
    "numeric": 0
   },
   {
-   "key": "wheel_encoders",
+   "key": "camera_resolution",
    "group": "Sensors & Perception",
-   "label": "Feedback",
+   "label": "Camera resolution",
    "unit": "",
    "dim": "",
    "base": "",
@@ -8627,6 +8627,17 @@
    "numeric": 0
   },
   {
+   "key": "tof_sensor",
+   "group": "Sensors & Perception",
+   "label": "ToF sensor",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 6,
+   "numeric": 0
+  },
+  {
    "key": "depth_camera_range",
    "group": "Sensors & Perception",
    "label": "Depth camera range",
@@ -8636,17 +8647,6 @@
    "f2b": 1000,
    "robots": 5,
    "numeric": 4
-  },
-  {
-   "key": "tof_sensor",
-   "group": "Sensors & Perception",
-   "label": "ToF sensor",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 5,
-   "numeric": 0
   },
   {
    "key": "radar",
@@ -8792,6 +8792,17 @@
    "numeric": 0
   },
   {
+   "key": "force_torque_sensors",
+   "group": "Sensors & Perception",
+   "label": "6-axis force sensors",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
    "key": "calibration",
    "group": "Sensors & Perception",
    "label": "Calibration",
@@ -8905,17 +8916,6 @@
    "key": "obstacle_detection_3d",
    "group": "Sensors & Perception",
    "label": "3D obstacle detection",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
-   "key": "force_torque_sensors",
-   "group": "Sensors & Perception",
-   "label": "6-axis force sensors",
    "unit": "",
    "dim": "",
    "base": "",

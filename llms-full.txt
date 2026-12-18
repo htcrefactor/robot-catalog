@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1011) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1014) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-17. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-18. No scoring, no ranking.
 
 ## AMR (97)
 
@@ -1132,7 +1132,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (568)
+## Humanoid (570)
 
 ### 1X Technologies EVE
 
@@ -1214,6 +1214,16 @@
 - Specs: Height 1,600 mm; Weight 45 kg; Max speed 1 m/s (3.6 km/h); Degrees of freedom 41; Status Research
 - Sources: http://humanoid.robocup.org/wp-content/uploads/HERoEHS-specs-67938e21e04fd.pdf, https://hsl.robocup.org/wp-content/uploads/2026/03/large_HERoEHS-specs-697d5d67a1742.pdf, https://humanoidstore.co/robots/aeirobot-alice-4, http://www.arobot4all.com/
 
+### AeiROBOT ALICE 5
+
+- id: `aeirobot-alice-5`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aeirobot-alice-5
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/aeirobot-alice-5.md
+- Humanoid · Legged · South Korea · released 2026
+- Summary: Full-size bipedal humanoid from AeiROBOT with in-house linear actuators; 170 cm, about 50 kg, 43 DoF, URDF download published.
+- Specs: Height 1,700 mm; Weight 50 kg; Degrees of freedom 43; Released 2026; On-board compute yes; Compute NVIDIA Jetson Thor; Sensors ZED 2i stereo camera, IMU, Load cells (8)
+- Sources: http://www.arobot4all.com/51, http://www.arobot4all.com/
+
 ### AeiROBOT ALICE M1
 
 - id: `aeirobot-alice-m1`
@@ -1223,6 +1233,16 @@
 - Summary: Wheeled mobile humanoid with 7-DoF arms and adjustable waist for precise manufacturing tasks in confined spaces.
 - Specs: Height 1,800 mm; Weight 97 kg; Degrees of freedom 31; Released 2025; Status Pre-order; On-board compute yes; Compute Advantech AFE-R360 / NVIDIA Jetson AGX Orin; Sensors Stereo camera, IMU, 3D LiDAR, Laser sensor
 - Sources: http://eng.arobot4all.com/2069803258, http://eng.arobot4all.com/42, https://www.arobot4all.com/history, https://www.advantech.com/en-us/resources/news/arobot-advantech, http://www.arobot4all.com/
+
+### AeiROBOT ALICE M2
+
+- id: `aeirobot-alice-m2`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aeirobot-alice-m2
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/aeirobot-alice-m2.md
+- Humanoid · Wheeled · South Korea · released 2026
+- Summary: Wheeled mobile humanoid for factories: height-adjustable 130-180 cm, 170 kg, 27 DoF with 7-DoF arms and grippers, 2 drive + 2 steering wheels and a caster.
+- Specs: Height 1,800 mm; Weight 170 kg; Degrees of freedom 27; Released 2026; On-board compute yes; Compute NVIDIA Jetson Thor; Sensors 2x IR depth camera, 2x 2D LiDAR, 2x 3D LiDAR, 4x ToF distance sensor, IMU, Mobile-base encoders (5), Speaker, Microphone
+- Sources: http://www.arobot4all.com/50, http://www.arobot4all.com/
 
 ### Aeolus Robotics Aeo
 
@@ -8359,7 +8379,17 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (34)
+## Wheel-legged (35)
+
+### AIROB (Seres) Brio
+
+- id: `airob-brio`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=airob-brio
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/airob-brio.md
+- Wheel-legged · Wheel-legged · Announced · China · released 2026
+- Summary: Consumer 'physical AI assistant' quadruped with wheels at the end of its legs, unveiled by Seres' AIROB brand on 17 Dec 2026; built with ByteDance Volcano Engine (Doubao model).
+- Specs: Released 2026; Status Announced
+- Sources: https://www.seres.cn/company-news/1529.html, https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/
 
 ### Ascento Ascento Guard
 

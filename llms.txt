@@ -1,14 +1,14 @@
 # Robot Catalog
 
-> Open catalog of 1011 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1014 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
-Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 457 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
+Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 458 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1011. 882 records are verified against a maker source, 216 carry a full spec sheet.
+- Robots: 1014. 885 records are verified against a maker source, 218 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-17.
+- Data last merged: 2026-12-18.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - To cite a spec, link the robot's page and the maker document printed next to the value in its Markdown file.
 - Attribution: some humanoid prices and sales status come from HumanoidStore open data (CC BY 4.0, humanoidstore.co); the records that use it say so in their Markdown file.
@@ -38,7 +38,7 @@ Static landing pages for the task a visitor arrives with. Each page lists every 
 - [Warehouse AMRs](https://htcrefactor.github.io/robot-catalog/use/warehouse-amr.html): 68 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/warehouse-amr.ko.html
 - [Humanoids for research](https://htcrefactor.github.io/robot-catalog/use/research-humanoids.html): 50 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/research-humanoids.ko.html
 - [Education and low-cost robots](https://htcrefactor.github.io/robot-catalog/use/education-low-cost.html): 16 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/education-low-cost.ko.html
-- [Robots from Korean makers](https://htcrefactor.github.io/robot-catalog/use/korean-makers.html): 49 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/korean-makers.ko.html
+- [Robots from Korean makers](https://htcrefactor.github.io/robot-catalog/use/korean-makers.html): 51 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/korean-makers.ko.html
 
 ## Makers
 
@@ -52,7 +52,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [ANYbotics](https://htcrefactor.github.io/robot-catalog/maker/anybotics.html): 4 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/anybotics.ko.html
 - [ATOMROBOT](https://htcrefactor.github.io/robot-catalog/maker/atomrobot.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/atomrobot.ko.html
 - [Addverb Technologies](https://htcrefactor.github.io/robot-catalog/maker/addverb-technologies.html): 6 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/addverb-technologies.ko.html
-- [AeiROBOT](https://htcrefactor.github.io/robot-catalog/maker/aeirobot.html): 4 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/aeirobot.ko.html
+- [AeiROBOT](https://htcrefactor.github.io/robot-catalog/maker/aeirobot.html): 6 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/aeirobot.ko.html
 - [Aethon (ST Engineering)](https://htcrefactor.github.io/robot-catalog/maker/aethon-st-engineering.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/aethon-st-engineering.ko.html
 - [AgiBot](https://htcrefactor.github.io/robot-catalog/maker/agibot.html): 17 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/agibot.ko.html
 - [Agile Robots](https://htcrefactor.github.io/robot-catalog/maker/agile-robots.html): 4 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/agile-robots.ko.html
@@ -358,7 +358,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [VisionNav Robotics VNR 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnr-20.md): Autonomous reach-truck forklift rated for 2,000 kg with a 7 m standard lift (up to 11.4 m optional).
 - [VisionNav Robotics VNST 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnst-20.md): Slim autonomous pallet mover carrying 2,000 kg at up to 1.8 m/s for ground-to-ground pallet moves.
 
-### Humanoid (568)
+### Humanoid (570)
 
 - [1X Technologies EVE](https://htcrefactor.github.io/robot-catalog/md/1x-technologies-eve.md): Wheeled (bimanual torso on a wheeled base) humanoid from 1X Technologies; b2b only, sold to businesses.
 - [1X Technologies NEO](https://htcrefactor.github.io/robot-catalog/md/1x-neo.md): Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands…
@@ -368,7 +368,9 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [AeiROBOT AIMY](https://htcrefactor.github.io/robot-catalog/md/aeirobot-aimy.md): Autonomous welcome robot that greets visitors and provides information using eye contact, gestures and…
 - [AeiROBOT ALICE 3](https://htcrefactor.github.io/robot-catalog/md/aeirobot-alice-3.md): Korean research humanoid with human-like proportions: 144 cm, 27.5 kg, 27 DoF.
 - [AeiROBOT ALICE 4](https://htcrefactor.github.io/robot-catalog/md/aeirobot-alice-4.md): Full-size humanoid from AeiROBOT; research only, sold to businesses.
+- [AeiROBOT ALICE 5](https://htcrefactor.github.io/robot-catalog/md/aeirobot-alice-5.md): Full-size bipedal humanoid from AeiROBOT with in-house linear actuators; 170 cm, about 50 kg, 43 DoF, URDF…
 - [AeiROBOT ALICE M1](https://htcrefactor.github.io/robot-catalog/md/aeirobot-alice-m1.md): Wheeled mobile humanoid with 7-DoF arms and adjustable waist for precise manufacturing tasks in confined…
+- [AeiROBOT ALICE M2](https://htcrefactor.github.io/robot-catalog/md/aeirobot-alice-m2.md): Wheeled mobile humanoid for factories: height-adjustable 130-180 cm, 170 kg, 27 DoF with 7-DoF arms and…
 - [Aeolus Robotics Aeo](https://htcrefactor.github.io/robot-catalog/md/aeolus-aeo.md): Wheeled (bimanual torso on a wheeled base) humanoid from Aeolus Robotics; b2b only, sold to businesses.
 - [AgiBot A2](https://htcrefactor.github.io/robot-catalog/md/agibot-a2.md): Full-size humanoid from AgiBot; shipping now, anyone can order.
 - [AgiBot A2 Ultra](https://htcrefactor.github.io/robot-catalog/md/agibot-a2-ultra.md): Full-size interactive service humanoid for reception, guiding and performances, deployed at 1,000+ units…
@@ -1093,8 +1095,9 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Yufan Intelligent Lingmao Cyvet](https://htcrefactor.github.io/robot-catalog/md/yufan-lingmao-cyvet.md): Uniubi AI's (宇泛智能) 15 kg quadruped developer platform with optional NVIDIA Jetson Orin compute, sold for…
 - [Zen Technologies Prahasta](https://htcrefactor.github.io/robot-catalog/md/zen-technologies-prahasta.md): Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and…
 
-### Wheel-legged (34)
+### Wheel-legged (35)
 
+- [AIROB (Seres) Brio](https://htcrefactor.github.io/robot-catalog/md/airob-brio.md): Consumer 'physical AI assistant' quadruped with wheels at the end of its legs, unveiled by Seres' AIROB brand…
 - [Ascento Ascento Guard](https://htcrefactor.github.io/robot-catalog/md/ascento-guard.md): Two-wheeled, legged self-balancing autonomous outdoor security patrol robot sold as RaaS, with autonomous…
 - [DaxAI Robotics Qiji XS](https://htcrefactor.github.io/robot-catalog/md/daxai-qiji-xs.md): Rideable 320 kg wheel-legged robot horse that cruises on wheels at over 40 km/h and switches to legs for…
 - [DEEP Robotics DEEP Robotics Lynx (first generation)](https://htcrefactor.github.io/robot-catalog/md/deep-robotics-lynx.md): DEEP Robotics' original 30 kg wheel-legged all-terrain robot that climbs 80 cm platforms and reaches 5 m/s.

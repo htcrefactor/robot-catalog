@@ -121,4 +121,4 @@ First shown 14 Dec 2026 for CES 2027 (6-9 Jan, LVCC South Hall 3, booth 40708). 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*

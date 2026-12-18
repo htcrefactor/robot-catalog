@@ -1,10 +1,14 @@
 {
  "id": "lg-cloid",
- "checked": "2026-11-13",
+ "checked": "2026-12-18",
  "documents": [
   {
    "title": "HumanoidStore datasheet – LG Electronics CLOiD (CC BY 4.0)",
    "url": "https://humanoidstore.co/robots/lg-cloid"
+  },
+  {
+   "title": "LG newsroom: LG CLOiD at CES 2026 (maker press release, 2026-01-04)",
+   "url": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/"
   }
  ],
  "specs": [
@@ -79,6 +83,51 @@
    "unit": "cm",
    "note": "HumanoidStore open data (CC BY 4.0), checked 2026-09",
    "source": "https://humanoidstore.co/robots/lg-cloid"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
+   "unit": "",
+   "note": "Each arm has seven degrees of freedom (shoulder, elbow, wrist)",
+   "source": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/"
+  },
+  {
+   "group": "Manipulation",
+   "key": "hand_dof",
+   "label": "Hand DoF",
+   "value": "5 independently actuated fingers per hand",
+   "unit": "",
+   "note": "Finger-level DoF not stated",
+   "source": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "drive_type",
+   "label": "Drive",
+   "value": "Wheeled base with autonomous navigation",
+   "unit": "",
+   "note": "Driving tech derived from LG robot vacuums and Q9; torso tilts to adjust height, picking from knee level and above",
+   "source": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/"
+  },
+  {
+   "group": "Manipulation",
+   "key": "arm_type",
+   "label": "Manipulator type",
+   "value": "Two articulated arms on a torso",
+   "unit": "",
+   "note": "",
+   "source": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "ai_compute",
+   "label": "AI compute",
+   "value": "Chipset in head unit (model not stated); VLM + VLA physical-AI models",
+   "unit": "",
+   "note": "",
+   "source": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/"
   }
  ]
 }

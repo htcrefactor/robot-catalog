@@ -21,7 +21,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Full spec sheet
 
-8 values from 1 document, checked against maker sources on 2026-11-13.
+13 values from 2 documents, checked against maker sources on 2026-12-18.
 
 ### Identity
 
@@ -35,11 +35,31 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | Height (standing) | 143 cm | HumanoidStore open data (CC BY 4.0), checked 2026-09 | [humanoidstore.co](https://humanoidstore.co/robots/lg-cloid) |
 
+### Mobility & Performance
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Drive | Wheeled base with autonomous navigation | Driving tech derived from LG robot vacuums and Q9; torso tilts to adjust height, picking from knee level and above | [lg.com](https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/) |
+
+### Compute & Software
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| AI compute | Chipset in head unit (model not stated); VLM + VLA physical-AI models |  | [lg.com](https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/) |
+
 ### Manipulation
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Hands | included | HumanoidStore open data (CC BY 4.0), checked 2026-09 | [humanoidstore.co](https://humanoidstore.co/robots/lg-cloid) |
+| Hand DoF | 5 independently actuated fingers per hand | Finger-level DoF not stated | [lg.com](https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/) |
+| Manipulator type | Two articulated arms on a torso |  | [lg.com](https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/) |
+
+### Actuation & Joints
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| DoF per arm | 7 | Each arm has seven degrees of freedom (shoulder, elbow, wrist) | [lg.com](https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/) |
 
 ### Commercial
 
@@ -54,6 +74,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [HumanoidStore datasheet – LG Electronics CLOiD (CC BY 4.0)](https://humanoidstore.co/robots/lg-cloid)
+- [LG newsroom: LG CLOiD at CES 2026 (maker press release, 2026-01-04)](https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-presents-lg-cloid-home-robot-to-demonstrate-zero-labor-home-at-ces-2026/)
 
 ## Notes
 
@@ -69,4 +90,4 @@ Media (2026-11-17): press photo of CLOiD folding laundry from LG's own CES 2026 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*

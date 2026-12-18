@@ -91,4 +91,4 @@ Maker site: 170 cm resting at about 4 ft with arms reaching 7 ft (about 210 cm),
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*

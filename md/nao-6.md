@@ -95,4 +95,4 @@ Aldebaran's NAO V6 datasheet (model H25600, checked 2026-11-17): 574 x 311 x 275
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*

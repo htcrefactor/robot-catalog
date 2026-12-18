@@ -109,4 +109,4 @@ Maker figures: about 178 cm, about 70 kg, (1503+285) x 510 x 287 mm, 27 DoF tota
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-17). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
