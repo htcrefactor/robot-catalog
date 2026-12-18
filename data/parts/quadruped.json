@@ -40,7 +40,8 @@
    "https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
    "https://spot.clobot.co.kr/",
    "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
-   "https://bostondynamics.com/partners/"
+   "https://bostondynamics.com/partners/",
+   "https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf"
   ],
   "summary": "Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.",
   "verification": "official",
@@ -82,7 +83,18 @@
   "max_slope_deg": 30,
   "stairs_max_riser_mm": 220,
   "api_access": "open",
-  "api_source": "https://github.com/boston-dynamics/spot-sdk"
+  "api_source": "https://github.com/boston-dynamics/spot-sdk",
+  "assembly_country": "US",
+  "offline_operation": true,
+  "cloud_required": false,
+  "secure_boot": true,
+  "signed_ota_updates": true,
+  "security_sources": [
+   "https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf",
+   "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Boston Dynamics' Spot and Site Hub security white paper (Spot 4.0 / Orbit 4.0): secure boot verifies Boston Dynamics-signed software at every boot stage, updates are signed and verified on the device before installation, and Spot and the Site Hub can operate in a fully isolated environment without access to external networks. Assembly country from the Spot user manual: designed in Massachusetts, made in USA."
  },
  {
   "id": "anybotics-anymal-d",
@@ -127,7 +139,9 @@
   "sources": [
    "https://www.anybotics.com/robotics/anymal/",
    "https://www.anybotics.com/anymal-technical-specifications.pdf",
-   "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf"
+   "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+   "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+   "https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/"
   ],
   "summary": "Autonomous IP67 legged robot for routine visual, thermal and acoustic inspection in industrial plants.",
   "verification": "official",
@@ -146,7 +160,18 @@
   "max_step_height_mm": 250,
   "stairs": "yes",
   "max_slope_deg": 30,
-  "stairs_max_riser_mm": 230
+  "stairs_max_riser_mm": 230,
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "assembly_country": "CH",
+  "security_sources": [
+   "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+   "https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/",
+   "https://www.anybotics.com/anymal-technical-specifications.pdf"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself. ANYbotics states that its production partner Zollner manufactures ANYmal in Hombrechtikon, Switzerland ('All manufactured in Switzerland')."
  },
  {
   "id": "anybotics-anymal-x",
@@ -188,7 +213,9 @@
   "official_url": "https://www.anybotics.com/robotics/anymal-x/",
   "sources": [
    "https://www.anybotics.com/robotics/anymal-x/",
-   "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+   "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
+   "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+   "https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/"
   ],
   "summary": "ATEX Zone 1/2 explosion-protected version of ANYmal for autonomous inspection in oil, gas and chemical plants.",
   "verification": "official",
@@ -197,7 +224,20 @@
   "terrain_source": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
   "max_step_height_mm": 250,
   "stairs_max_riser_mm": 230,
-  "stairs": "yes"
+  "stairs": "yes",
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "assembly_country": "CH",
+  "security_sources": [
+   "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+   "https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/",
+   "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself. ANYbotics states that its production partner Zollner manufactures ANYmal in Hombrechtikon, Switzerland ('All manufactured in Switzerland'). The ANYmal X brochure lists offline operation (stored missions continue offline with data buffered on board) and hosting as managed cloud, customer-hosted cloud or on-premises.",
+  "offline_operation": true,
+  "cloud_required": false
  },
  {
   "id": "unitree-go2-air",
@@ -2503,7 +2543,8 @@
   "official_url": "https://www.pudurobotics.com/en/products/d5",
   "sources": [
    "https://www.pudurobotics.com/en/products/d5",
-   "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+   "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+   "https://www.pudurobotics.com/en/news/906"
   ],
   "summary": "Industry-grade IP67 autonomous quadruped for delivery, inspection and security with 275 TOPS compute and 360° LiDAR perception.",
   "image_url": null,
@@ -2533,7 +2574,14 @@
     "US"
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-  }
+  },
+  "security_certs": [
+   "ISO/IEC 27001",
+   "ISO/IEC 27701"
+  ],
+  "security_source": "https://www.pudurobotics.com/en/news/906",
+  "security_checked": "2026-12-19",
+  "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
  },
  {
   "id": "weilan-babyalpha",
@@ -2989,7 +3037,8 @@
    "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
    "https://www.anybotics.com/news/advancing-legged-robotics-research",
    "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
-   "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf"
+   "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+   "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/"
   ],
   "summary": "ANYbotics' IP67 autonomous inspection quadruped with LiDAR and depth cameras, 10 kg payload and self-docking charging.",
   "image_url": null,
@@ -3010,7 +3059,13 @@
   "compute_memory_gb": null,
   "compute_source": "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
   "compute_tops": null,
-  "compute_soc": "Intel Core i7"
+  "compute_soc": "Intel Core i7",
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "security_source": "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+  "security_checked": "2026-12-19",
+  "security_note": "ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself."
  },
  {
   "id": "magiclab-magicdog-t1",
@@ -3717,7 +3772,9 @@
   "sources": [
    "https://addverb.ai/quadruped-robot-trakr",
    "https://addverb.ai/blog/how-physical-ai-works-robot-stack",
-   "https://addverb.com/contact-us/"
+   "https://addverb.com/contact-us/",
+   "https://addverb.com/quality-assurance/",
+   "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
   ],
   "summary": "Heavy-duty industrial quadruped for inspection and security patrol carrying up to 20 kg.",
   "image_url": null,
@@ -3738,7 +3795,16 @@
     "US"
    ],
    "source": "https://addverb.com/contact-us/"
-  }
+  },
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "security_sources": [
+   "https://addverb.com/quality-assurance/",
+   "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
  },
  {
   "id": "addverb-trakr-5",
@@ -3778,7 +3844,9 @@
    "https://addverb.ai/quadruped-robot-trakr",
    "https://addverb.ai/trakr",
    "https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped",
-   "https://addverb.com/contact-us/"
+   "https://addverb.com/contact-us/",
+   "https://addverb.com/quality-assurance/",
+   "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
   ],
   "summary": "Compact 18 kg quadruped for remote inspection, data collection and security patrol, climbing steps up to 170 mm.",
   "image_url": null,
@@ -3799,7 +3867,16 @@
     "US"
    ],
    "source": "https://addverb.com/contact-us/"
-  }
+  },
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "security_sources": [
+   "https://addverb.com/quality-assurance/",
+   "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
  },
  {
   "id": "aeroarc-mule",
@@ -4124,7 +4201,8 @@
   "sources": [
    "https://www.anybotics.com/hazardex_december_2018.pdf",
    "https://github.com/ANYbotics/anymal_b_simple_description",
-   "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf"
+   "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
+   "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/"
   ],
   "summary": "First-generation (Gen B) ANYmal research quadruped with torque-controlled ANYdrive joints, sold to research groups and early industrial pilots.",
   "image_url": null,
@@ -4140,7 +4218,13 @@
     "url": "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
     "license": "BSD-3-Clause"
    }
-  }
+  },
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "security_source": "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+  "security_checked": "2026-12-19",
+  "security_note": "ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself."
  },
  {
   "id": "arl-llama",

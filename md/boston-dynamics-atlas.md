@@ -20,6 +20,7 @@
 | Runtime | 4 h |
 | IP rating | IP67 |
 | Status | Pilot |
+| Assembly country | US |
 | Sensors | Tactile fingers and palm, 360-degree camera view |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -31,6 +32,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Maker source: [bostondynamics.com](https://bostondynamics.com/partners/)
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
+## Security and provenance
+
+- Assembly country (ISO 3166-1 alpha-2): US
+- Maker source: [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf) · [archived copy](https://web.archive.org/web/20261112043736/https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf)
+- Checked: 2026-12-19
+- Maker wording: The Boston Dynamics Atlas spec sheet states the robot is made in USA. No other security or provenance value is published for this record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -177,4 +187,4 @@ Maker Atlas spec sheet (Rev 10/15/2026, bostondynamics.com/wp-content/uploads/20
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

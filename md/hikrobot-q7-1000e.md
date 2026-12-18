@@ -21,6 +21,7 @@
 | Max speed | 2 m/s (7.2 km/h) |
 | Runtime | 8 h |
 | Status | Commercial |
+| Security certifications | IEC 62443-4-1 |
 | Sensors | Front laser obstacle avoidance (20 m), Side ultrasonic sensors, Pneumatic bumper strip, Downward vision for 2D-code navigation |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -34,6 +35,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Maker wording: Hikrobot's own 'Mobile robot device access specification' (document dated 2026-11-06) states that its protocol is based on VDA 5050 version 2.0.0 over MQTT 3.1.1 (topic VDA/V2.0.0/HikRobot/<serial>/…). The software page states that RCS-2000 docks with WMS, MES and ERP systems.
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
+## Security and provenance
+
+- Security certifications: IEC 62443-4-1
+- Maker source: [hikrobotics.com](https://www.hikrobotics.com/en/news/newsdetail/?id=71)
+- Checked: 2026-12-19
+- Maker wording: Hikrobot achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 28 May 2025); Hikrobot also announced that its iWMS and RCS software are certified to IEC 62443-4-2 SL3 — company-level certificates recorded on each Hikrobot record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -165,7 +175,8 @@ Checked 2026-11-19: record values come from the maker datasheet and Hikrobot LMR
 - [pdf.directindustry.com](https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html)
 - [media.rms.hikrobotics.com](https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf)
 - [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/software/)
+- [hikrobotics.com](https://www.hikrobotics.com/en/news/newsdetail/?id=71)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

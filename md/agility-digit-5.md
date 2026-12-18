@@ -18,8 +18,18 @@
 | Payload | 23 kg |
 | Runtime | 1.5 h |
 | Status | Pilot |
+| Assembly country | US |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Assembly country (ISO 3166-1 alpha-2): US
+- Maker source: [agilityrobotics.com](https://www.agilityrobotics.com/)
+- Checked: 2026-12-19
+- Maker wording: Agility Robotics states on its site: 'Humanoids assembled in the USA — Digit is assembled by the Agility team in Salem, OR.' No other security or provenance value is published for this record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -136,7 +146,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 - Official page: [agilityrobotics.com](https://www.agilityrobotics.com/solutions/digit-5) · [archived copy](https://web.archive.org/web/20261209011433/https://www.agilityrobotics.com/solutions/digit-5)
 - [agilityrobotics.com](https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale) · [archived copy](https://web.archive.org/web/20261209210833/https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale)
+- [agilityrobotics.com](https://www.agilityrobotics.com/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

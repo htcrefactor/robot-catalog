@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "2026.12.18",
-  "updated": "2026-12-18",
+  "version": "2026.12.19",
+  "updated": "2026-12-19",
   "count": 1014,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -46,13 +46,20 @@
    "price_note": null,
    "official_url": "https://www.geekplus.com/technology-detail-page/p-series",
    "sources": [
-    "https://www.geekplus.com/hubfs/P-series.pdf"
+    "https://www.geekplus.com/hubfs/P-series.pdf",
+    "https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en"
    ],
    "summary": "Shelf-to-person lifting robot that drives under racks on a floor QR-code grid and brings them to pickers (2.0 m/s loaded).",
    "verification": "official",
    "note": "Checked 2026-11-19 against the maker P-series datasheet: 1095x830x195 mm (regular), 142 kg, 1,000 kg, 2.3 m/s no-load / 2.0 m/s loaded, DC51.1V 27.9Ah battery (1,426 Wh derived from V x Ah) all match.",
    "terrain_source": "https://www.geekplus.com/hubfs/P-series.pdf",
-   "max_step_height_mm": 2
+   "max_step_height_mm": 2,
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_source": "https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en",
+   "security_checked": "2026-12-19",
+   "security_note": "Geekplus operates an Information Security Management System certified to ISO/IEC 27001:2022 by BSI (certificate IS 829404, effective 23 June 2025 to 22 June 2028) — a company-level certificate recorded on each Geekplus record."
   },
   {
    "id": "hikrobot-q3-600d",
@@ -95,7 +102,8 @@
     "http://www.hikrobotics.com/en/mobilerobot/LMR",
     "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q3/Product-Introduction/Quick-Start/Introduction-to-the-Product/Q3-600D-parameters",
     "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
-    "https://www.hikrobotics.com/en/mobilerobot/software/"
+    "https://www.hikrobotics.com/en/mobilerobot/software/",
+    "https://www.hikrobotics.com/en/news/newsdetail/?id=71"
    ],
    "summary": "Hikrobot latent mobile robot that drives under racks or carts, lifts 600 kg by 60 mm and transports them in factories and warehouses.",
    "image_url": null,
@@ -119,7 +127,13 @@
      "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
      "https://www.hikrobotics.com/en/mobilerobot/software/"
     ]
-   }
+   },
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.hikrobotics.com/en/news/newsdetail/?id=71",
+   "security_checked": "2026-12-19",
+   "security_note": "Hikrobot achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 28 May 2025); Hikrobot also announced that its iWMS and RCS software are certified to IEC 62443-4-2 SL3 — company-level certificates recorded on each Hikrobot record."
   },
   {
    "id": "hikrobot-q7-1000e",
@@ -162,7 +176,8 @@
     "https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html",
     "https://www.hikrobotics.com/en/mobilerobot/LMR/",
     "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
-    "https://www.hikrobotics.com/en/mobilerobot/software/"
+    "https://www.hikrobotics.com/en/mobilerobot/software/",
+    "https://www.hikrobotics.com/en/news/newsdetail/?id=71"
    ],
    "summary": "Latent (under-ride) lifting robot that carries racks up to 1,000 kg on a 2D-code floor grid (1.8 m/s at rated load).",
    "verification": "official",
@@ -180,7 +195,13 @@
      "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
      "https://www.hikrobotics.com/en/mobilerobot/software/"
     ]
-   }
+   },
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.hikrobotics.com/en/news/newsdetail/?id=71",
+   "security_checked": "2026-12-19",
+   "security_note": "Hikrobot achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 28 May 2025); Hikrobot also announced that its iWMS and RCS software are certified to IEC 62443-4-2 SL3 — company-level certificates recorded on each Hikrobot record."
   },
   {
    "id": "hikrobot-q8-2000a",
@@ -218,7 +239,8 @@
     "http://www.hikrobotics.com/en/mobilerobot/LMR",
     "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q8/Q8-2000-content",
     "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
-    "https://www.hikrobotics.com/en/mobilerobot/software/"
+    "https://www.hikrobotics.com/en/mobilerobot/software/",
+    "https://www.hikrobotics.com/en/news/newsdetail/?id=71"
    ],
    "summary": "Hikrobot's heavy-duty latent mobile robot that lifts and carries loads up to 2 t, e.g. pallets and fixtures in automotive plants.",
    "image_url": null,
@@ -242,7 +264,13 @@
      "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
      "https://www.hikrobotics.com/en/mobilerobot/software/"
     ]
-   }
+   },
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.hikrobotics.com/en/news/newsdetail/?id=71",
+   "security_checked": "2026-12-19",
+   "security_note": "Hikrobot achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 28 May 2025); Hikrobot also announced that its iWMS and RCS software are certified to IEC 62443-4-2 SL3 — company-level certificates recorded on each Hikrobot record."
   },
   {
    "id": "jungheinrich-eks-215a",
@@ -343,7 +371,8 @@
    "sources": [
     "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
     "https://www.kuka.com/ko-kr/",
-    "https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive"
+    "https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive",
+    "https://www.kuka.com/en-us/services/cybersecurity"
    ],
    "summary": "IP54 differential-drive lifting platform KUKA markets as an AGV for 600 kg production intralogistics on laser-mapped routes.",
    "kr_distributors": [
@@ -361,7 +390,13 @@
     ],
     "note": "Maker product page: 'Since the platform is VDA 5050 compatible, it can be easily and quickly integrated into any existing production system.'",
     "source": "https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive"
-   }
+   },
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.kuka.com/en-us/services/cybersecurity",
+   "security_checked": "2026-12-19",
+   "security_note": "KUKA states that its Product Development Process has been certified by TÜV SÜD in accordance with IEC 62443-4-1 — a company-level process certificate recorded on each KUKA record."
   },
   {
    "id": "linde-i-matic-core",
@@ -1095,7 +1130,9 @@
    "sources": [
     "https://addverb.com/automated-warehouse-robots/mobile-robots/autonomous-mobile-robot",
     "https://addverb.com/wp-content/uploads/2023/10/Dynamo-100-Datasheet.pdf",
-    "https://addverb.com/contact-us/"
+    "https://addverb.com/contact-us/",
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
    ],
    "summary": "Addverb's natural-navigation AMR family for warehouse material movement, picking and tugging, from 100 kg to 2,500 kg payloads.",
    "image_url": null,
@@ -1128,7 +1165,16 @@
      "US"
     ],
     "source": "https://addverb.com/contact-us/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_sources": [
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
   },
   {
    "id": "addverb-zippy",
@@ -1167,7 +1213,9 @@
    "official_url": "https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/",
    "sources": [
     "https://addverb.com/automated-warehouse-robots/sorting-robots/robotic-sorter/",
-    "https://addverb.com/contact-us/"
+    "https://addverb.com/contact-us/",
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
    ],
    "summary": "Addverb's fleet-based robotic parcel/SKU sorter that drops items into destination chutes at up to 30,000 sorts/hour.",
    "image_url": "https://addverb.com/wp-content/uploads/2023/05/zippy-6-robotic-sorter-addverb-iso.webp",
@@ -1188,7 +1236,16 @@
      "US"
     ],
     "source": "https://addverb.com/contact-us/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_sources": [
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
   },
   {
    "id": "aethon-t3",
@@ -2141,7 +2198,8 @@
     "https://www.greyorange.com/solutions/by-technology/intralogistic-amr-il",
     "https://www.greyorange.com/ril/",
     "https://www.greyorange.com/press-release/greyorange-enhances-automated-fulfillment-capabilities-to-move-heavy-inventory/",
-    "https://www.greyorange.com/greymatter/case-picking-automation/"
+    "https://www.greyorange.com/greymatter/case-picking-automation/",
+    "https://www.greyorange.com/datasecurity/"
    ],
    "summary": "GreyOrange low-lift pallet-moving AMR orchestrated by GreyMatter, carrying pallets, racks and trolleys up to 1,000 kg.",
    "image_url": null,
@@ -2151,7 +2209,14 @@
     "https://data.robo2u.com/robots/greyorange-ranger-intralogistics-ril-l"
    ],
    "verification": "official",
-   "note": "Official Intralogistics (IL) page now lists this trim as 'Ranger Uplift - L (RU-L)': 1280 x 920 x 350 mm, 1,000 kg payload, 2 m/s - the same robot earlier listed as 'Ranger Intralogistics (RIL-L)' on greyorange.com/ril/. Launched March 2021 (GreyOrange press release). Max lift height 410 mm."
+   "note": "Official Intralogistics (IL) page now lists this trim as 'Ranger Uplift - L (RU-L)': 1280 x 920 x 350 mm, 1,000 kg payload, 2 m/s - the same robot earlier listed as 'Ranger Intralogistics (RIL-L)' on greyorange.com/ril/. Launched March 2021 (GreyOrange press release). Max lift height 410 mm.",
+   "security_certs": [
+    "ISO/IEC 27001",
+    "SOC 2 Type II"
+   ],
+   "security_source": "https://www.greyorange.com/datasecurity/",
+   "security_checked": "2026-12-19",
+   "security_note": "GreyOrange's Data Security and Privacy document states that for standard services the measures are subject to periodic certification of compliance with ISO 27001:2022 and that GreyOrange is SOC 2 Type 2 certified — company-level attestations recorded on the record."
   },
   {
    "id": "hai-robotics-haiclimber",
@@ -2186,7 +2251,8 @@
    "price_note": null,
    "official_url": "https://www.hairobotics.com/robots/haiclimber",
    "sources": [
-    "https://www.hairobotics.com/robots/haiclimber"
+    "https://www.hairobotics.com/robots/haiclimber",
+    "https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations"
    ],
    "summary": "Hai Robotics' rack-climbing tote robot that drives under and climbs storage racks to deliver totes to picking stations in the HaiPick Climb goods-to-person system.",
    "image_url": "https://www.hairobotics.com/sites/default/files/2026-03/haiclimber-robot_1000x800_1.jpg",
@@ -2196,7 +2262,13 @@
     "https://data.robo2u.com/robots/haiclimber-haipick-climb"
    ],
    "verification": "official",
-   "note": "Maker names the robot 'HaiClimber'; 'HaiPick Climb' is the whole ASRS system it powers (rename suggested: HaiClimber). Wheeled floor robot that also climbs rack guide rails with two climbing arms. Maker states ground speed up to 4 m/s, climbing 1 m/s, fleets up to 3,000 robots, self-charging 24/7. Unveiled Feb 2025 (maker press release); system upgraded Mar 2026 with double-deep picking. No dimensions/payload published."
+   "note": "Maker names the robot 'HaiClimber'; 'HaiPick Climb' is the whole ASRS system it powers (rename suggested: HaiClimber). Wheeled floor robot that also climbs rack guide rails with two climbing arms. Maker states ground speed up to 4 m/s, climbing 1 m/s, fleets up to 3,000 robots, self-charging 24/7. Unveiled Feb 2025 (maker press release); system upgraded Mar 2026 with double-deep picking. No dimensions/payload published.",
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations",
+   "security_checked": "2026-12-19",
+   "security_note": "Hai Robotics achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 2 April 2026) — a company-level certificate recorded on each Hai Robotics record."
   },
   {
    "id": "hai-robotics-haipick-a42",
@@ -2231,7 +2303,8 @@
    "price_note": null,
    "official_url": "https://www.hairobotics.com/robots/haipick-a42",
    "sources": [
-    "https://www.hairobotics.com/robots/haipick-a42"
+    "https://www.hairobotics.com/robots/haipick-a42",
+    "https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations"
    ],
    "summary": "Autonomous case-handling robot (ACR) that climbs its mast to pick totes and cartons from racks up to 6 m and carries several cases at once for goods-to-person picking.",
    "image_url": "https://www.hairobotics.com/sites/default/files/2024-11/a42-g-e4s_2_670x900_0.png",
@@ -2241,7 +2314,13 @@
     "https://data.robo2u.com/robots/haipick-a42"
    ],
    "verification": "official",
-   "note": "Maker page (EN) confirms the HaiPick A42 multi-layer ACR series (four models, e.g. A42-G/M/L, fork variants A42-E4S/E6S): picks/stores cases up to 6 m (older material: 5.2 m), handles up to 9 cases at once (CN page: 6+1 trays), LiFePO4 battery, CE+NRTL. Per-model dimensions/weights (e.g. A42-G L1600 x W1000 x H4330 mm, 480 kg, 1.8 m/s; A42-L 550 kg, 1.7 m/s) come from a distributor (MMK Vietnam) - not filled because the series has no single value. Runtime >=6.5 h per full charge is from Hai's own Chinese product page (search excerpt, not opened). First commercial project March 2018 per a 2021 Hai product manual excerpt. Per-case load <=30 kg; total per trip up to 300 kg per Hai CN listing excerpt - not filled."
+   "note": "Maker page (EN) confirms the HaiPick A42 multi-layer ACR series (four models, e.g. A42-G/M/L, fork variants A42-E4S/E6S): picks/stores cases up to 6 m (older material: 5.2 m), handles up to 9 cases at once (CN page: 6+1 trays), LiFePO4 battery, CE+NRTL. Per-model dimensions/weights (e.g. A42-G L1600 x W1000 x H4330 mm, 480 kg, 1.8 m/s; A42-L 550 kg, 1.7 m/s) come from a distributor (MMK Vietnam) - not filled because the series has no single value. Runtime >=6.5 h per full charge is from Hai's own Chinese product page (search excerpt, not opened). First commercial project March 2018 per a 2021 Hai product manual excerpt. Per-case load <=30 kg; total per trip up to 300 kg per Hai CN listing excerpt - not filled.",
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations",
+   "security_checked": "2026-12-19",
+   "security_note": "Hai Robotics achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 2 April 2026) — a company-level certificate recorded on each Hai Robotics record."
   },
   {
    "id": "hai-robotics-haipick-a42t",
@@ -2277,7 +2356,8 @@
    "official_url": "https://www.hairobotics.com/robots/haipick-a42t",
    "sources": [
     "https://www.hairobotics.com/robots/haipick-a42t",
-    "https://www.hairobotics.com/node/190"
+    "https://www.hairobotics.com/node/190",
+    "https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations"
    ],
    "summary": "Telescopic-lift warehouse robot that autonomously picks and stores totes and cartons on racks up to 10-12 m high, carrying up to 9 cases per trip.",
    "image_url": "https://www.hairobotics.com/sites/default/files/styles/convert_to_webp/public/2022-09/haipick-a42t-warehouse-robots.jpg.webp?itok=sPxdWctu",
@@ -2287,7 +2367,13 @@
     "https://data.robo2u.com/robots/haipick-a42t"
    ],
    "verification": "official",
-   "note": "Telescopic-lift autonomous case-handling robot (ACR). Max picking height has grown across versions: 6.5 m at 2020 launch, 10 m (2022), up to 12 m on current product page. Values filled from maker A42T-L spec page (10 m version): 1850 x 1030 x 5730 mm, 950 kg net (8 m version: 4,890 mm tall, 900 kg). Payload: robot max load <=270 kg total, <=30 kg per case, 8 back trays (+1 on fork = 9 cases). Runtime >=6.5 h (100->20%), full charge <=1.4 h."
+   "note": "Telescopic-lift autonomous case-handling robot (ACR). Max picking height has grown across versions: 6.5 m at 2020 launch, 10 m (2022), up to 12 m on current product page. Values filled from maker A42T-L spec page (10 m version): 1850 x 1030 x 5730 mm, 950 kg net (8 m version: 4,890 mm tall, 900 kg). Payload: robot max load <=270 kg total, <=30 kg per case, 8 back trays (+1 on fork = 9 cases). Runtime >=6.5 h (100->20%), full charge <=1.4 h.",
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations",
+   "security_checked": "2026-12-19",
+   "security_note": "Hai Robotics achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 2 April 2026) — a company-level certificate recorded on each Hai Robotics record."
   },
   {
    "id": "hikrobot-f4-1000c",
@@ -2327,7 +2413,8 @@
    "official_url": "https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification",
    "sources": [
     "https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification",
-    "https://www.hikrobotics.com/en/mobilerobot/FMR"
+    "https://www.hikrobotics.com/en/mobilerobot/FMR",
+    "https://www.hikrobotics.com/en/news/newsdetail/?id=71"
    ],
    "summary": "Hikrobot's F4 stacking-series forklift AMR rated for 1,000 kg with 1.3-3 m lift heights, for pallet transfer in factories and warehouses.",
    "image_url": null,
@@ -2337,7 +2424,13 @@
     "https://data.robo2u.com/robots/hikrobot-f4-1000c"
    ],
    "verification": "official",
-   "note": "Maker writes the model F4-1000-C (F4 stacker series, FMR line). Hikrobot's spec wiki lists five variants; values are the 1.3 m lift / 2D variant (H 1,984 mm, 616 kg); 2 m and 3 m lift variants weigh 704/750 kg."
+   "note": "Maker writes the model F4-1000-C (F4 stacker series, FMR line). Hikrobot's spec wiki lists five variants; values are the 1.3 m lift / 2D variant (H 1,984 mm, 616 kg); 2 m and 3 m lift variants weigh 704/750 kg.",
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.hikrobotics.com/en/news/newsdetail/?id=71",
+   "security_checked": "2026-12-19",
+   "security_note": "Hikrobot achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 28 May 2025); Hikrobot also announced that its iWMS and RCS software are certified to IEC 62443-4-2 SL3 — company-level certificates recorded on each Hikrobot record."
   },
   {
    "id": "hikrobot-tp6-50sch",
@@ -2372,7 +2465,8 @@
    "price_note": null,
    "official_url": "https://www.hikrobotics.com/cn/mobilerobot/CTU",
    "sources": [
-    "https://www.hikrobotics.com/cn/mobilerobot/CTU"
+    "https://www.hikrobotics.com/cn/mobilerobot/CTU",
+    "https://www.hikrobotics.com/en/news/newsdetail/?id=71"
    ],
    "summary": "Hikrobot TP6-series high-bay tote (CTU) robot for dense storage.",
    "image_url": null,
@@ -2382,7 +2476,13 @@
     "https://data.robo2u.com/robots/hikrobot-tp6-50sch"
    ],
    "verification": "unconfirmed",
-   "note": "Hikrobot's CTU page confirms the TP6 high-density tote series but its spec tabs don't render the TP6-50SCH model; 50 kg load, 3 m/s and 12 m reach appear only on resellers, so left out. Re-checked 2026-11-17: Hikrobot's CTU page still renders no TP6-50SCH tab and no maker datasheet for this model was found; 50 kg / 3 m/s / 12 m remain reseller-only, so the record stays unconfirmed."
+   "note": "Hikrobot's CTU page confirms the TP6 high-density tote series but its spec tabs don't render the TP6-50SCH model; 50 kg load, 3 m/s and 12 m reach appear only on resellers, so left out. Re-checked 2026-11-17: Hikrobot's CTU page still renders no TP6-50SCH tab and no maker datasheet for this model was found; 50 kg / 3 m/s / 12 m remain reseller-only, so the record stays unconfirmed.",
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.hikrobotics.com/en/news/newsdetail/?id=71",
+   "security_checked": "2026-12-19",
+   "security_note": "Hikrobot achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 28 May 2025); Hikrobot also announced that its iWMS and RCS software are certified to IEC 62443-4-2 SL3 — company-level certificates recorded on each Hikrobot record."
   },
   {
    "id": "jaka-s3",
@@ -2586,7 +2686,8 @@
    "official_url": "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US",
    "sources": [
     "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
-    "https://www.kuka.com/ko-kr/"
+    "https://www.kuka.com/ko-kr/",
+    "https://www.kuka.com/en-us/services/cybersecurity"
    ],
    "summary": "Omnidirectional (Mecanum omniMove) 1.5 t platform that navigates freely to move products through flexible production.",
    "kr_distributors": [
@@ -2597,7 +2698,13 @@
     }
    ],
    "verification": "official",
-   "note": "Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values match. official_url now points to the KUKA product page instead of the home page."
+   "note": "Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values match. official_url now points to the KUKA product page instead of the home page.",
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.kuka.com/en-us/services/cybersecurity",
+   "security_checked": "2026-12-19",
+   "security_note": "KUKA states that its Product Development Process has been certified by TÜV SÜD in accordance with IEC 62443-4-1 — a company-level process certificate recorded on each KUKA record."
   },
   {
    "id": "locus-robotics-locus-array",
@@ -2634,7 +2741,9 @@
    "price_note": null,
    "official_url": "https://locusrobotics.com/platform/locus-array/",
    "sources": [
-    "https://locusrobotics.com/wp-content/uploads/2026/05/Locus_Array_Datasheet.pdf"
+    "https://locusrobotics.com/wp-content/uploads/2026/05/Locus_Array_Datasheet.pdf",
+    "https://locusrobotics.com/platform/security-compliance/",
+    "https://trust.locusrobotics.com/"
    ],
    "summary": "Autonomous mobile picking robot with an AI-driven soft gripper that picks, puts away and consolidates orders directly in warehouse aisles.",
    "image_url": null,
@@ -2644,7 +2753,17 @@
     "https://data.robo2u.com/robots/locus-array"
    ],
    "verification": "official",
-   "note": "Locus datasheet confirms Locus Array: fully autonomous robots-to-goods mobile picking robot with NeuraGrasp gripper, 6 active order totes, reaches storage up to 10 ft / 3 m, totes 600x400 mm, 29.9 kg (66 lb) max per tote, runs on LocusONE. Locomotion not stated in text (wheeled AMR base visually) - left out. Launch 13 Apr 2026 with first customer deployment, sold via RaaS (maker news, search excerpt). Arm handles items up to 5 lb (maker 'How it works' page excerpt only). No robot dimensions, weight, speed or runtime published. Category AMR is fine but it is a mobile manipulator."
+   "note": "Locus datasheet confirms Locus Array: fully autonomous robots-to-goods mobile picking robot with NeuraGrasp gripper, 6 active order totes, reaches storage up to 10 ft / 3 m, totes 600x400 mm, 29.9 kg (66 lb) max per tote, runs on LocusONE. Locomotion not stated in text (wheeled AMR base visually) - left out. Launch 13 Apr 2026 with first customer deployment, sold via RaaS (maker news, search excerpt). Arm handles items up to 5 lb (maker 'How it works' page excerpt only). No robot dimensions, weight, speed or runtime published. Category AMR is fine but it is a mobile manipulator.",
+   "security_certs": [
+    "SOC 2 Type II",
+    "SOC 3"
+   ],
+   "security_sources": [
+    "https://locusrobotics.com/platform/security-compliance/",
+    "https://trust.locusrobotics.com/"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Locus Robotics states it maintains SOC 2 compliance and undergoes independent third-party audits; its trust center lists SOC 2 Type 2 and SOC 3 for the Locus autonomous mobile robot solution — company-level attestations recorded on each Locus record."
   },
   {
    "id": "locus-robotics-locus-origin",
@@ -2681,7 +2800,9 @@
    "price_note": null,
    "official_url": "https://locusrobotics.com/platform/locus-origin/",
    "sources": [
-    "https://locusrobotics.com/platform/locus-origin/"
+    "https://locusrobotics.com/platform/locus-origin/",
+    "https://locusrobotics.com/platform/security-compliance/",
+    "https://trust.locusrobotics.com/"
    ],
    "summary": "Collaborative picking AMR with tote shelving that carries orders for warehouse associates in fulfillment centers.",
    "safety_note": "Maker: “Locus Origin is CE Certified for European operations”.",
@@ -2692,7 +2813,17 @@
     "CE"
    ],
    "verification": "official",
-   "note": "Checked 2026-11-19 on the maker page: 20.4x22.8x62 in (518x579x1575 mm), 36 kg payload, up to 14 h runtime, ~50 min charge, CE-certified all match. Maker publishes no weight or speed."
+   "note": "Checked 2026-11-19 on the maker page: 20.4x22.8x62 in (518x579x1575 mm), 36 kg payload, up to 14 h runtime, ~50 min charge, CE-certified all match. Maker publishes no weight or speed.",
+   "security_certs": [
+    "SOC 2 Type II",
+    "SOC 3"
+   ],
+   "security_sources": [
+    "https://locusrobotics.com/platform/security-compliance/",
+    "https://trust.locusrobotics.com/"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Locus Robotics states it maintains SOC 2 compliance and undergoes independent third-party audits; its trust center lists SOC 2 Type 2 and SOC 3 for the Locus autonomous mobile robot solution — company-level attestations recorded on each Locus record."
   },
   {
    "id": "locus-robotics-locus-vector",
@@ -2727,7 +2858,9 @@
    "price_note": null,
    "official_url": "https://locusrobotics.com/platform/locus-vector/",
    "sources": [
-    "https://locusrobotics.com/wp-content/uploads/2026/04/Locus-Vector-Datasheet-2026.pdf"
+    "https://locusrobotics.com/wp-content/uploads/2026/04/Locus-Vector-Datasheet-2026.pdf",
+    "https://locusrobotics.com/platform/security-compliance/",
+    "https://trust.locusrobotics.com/"
    ],
    "summary": "Heavy-payload omnidirectional warehouse AMR in lift or shelf configurations, orchestrated by LocusONE alongside Locus Origin.",
    "image_url": null,
@@ -2737,7 +2870,17 @@
     "https://data.robo2u.com/robots/locus-vector"
    ],
    "verification": "official",
-   "note": "Maker 2026 datasheet gives 272 kg payload and 30 x 22.25 x 20 in (762 x 565 x 508 mm); omnidirectional (mecanum) drive. Reseller/older sheets give other dimensions (78 x 59.4 x 39.7 cm) and runtime 8-10 h; aggregators claim 1.5 m/s / 12-14 h - none maker-confirmed on pages opened, left out. CE certified Jan 2025."
+   "note": "Maker 2026 datasheet gives 272 kg payload and 30 x 22.25 x 20 in (762 x 565 x 508 mm); omnidirectional (mecanum) drive. Reseller/older sheets give other dimensions (78 x 59.4 x 39.7 cm) and runtime 8-10 h; aggregators claim 1.5 m/s / 12-14 h - none maker-confirmed on pages opened, left out. CE certified Jan 2025.",
+   "security_certs": [
+    "SOC 2 Type II",
+    "SOC 3"
+   ],
+   "security_sources": [
+    "https://locusrobotics.com/platform/security-compliance/",
+    "https://trust.locusrobotics.com/"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Locus Robotics states it maintains SOC 2 compliance and undergoes independent third-party audits; its trust center lists SOC 2 Type 2 and SOC 3 for the Locus autonomous mobile robot solution — company-level attestations recorded on each Locus record."
   },
   {
    "id": "mir-mir1200-pallet-jack",
@@ -2782,7 +2925,10 @@
     "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications",
     "https://mobile-industrial-robots.com/ko/contacts",
     "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
-    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050",
+    "https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation",
+    "https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity",
+    "https://mobile-industrial-robots.com/product-security-program"
    ],
    "summary": "Autonomous pallet jack that detects, lifts and delivers EU pallets up to 1,200 kg using AI-based perception.",
    "safety_note": null,
@@ -2837,7 +2983,18 @@
     ],
     "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
     "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-   }
+   },
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "secure_boot": true,
+   "security_sources": [
+    "https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation",
+    "https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity",
+    "https://mobile-industrial-robots.com/product-security-program"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "MiR (Teradyne Robotics) announced IEC 62443-4-1 ML3 certification of its secure product development process across Universal Robots and MiR (24 September 2026). MiR's Product Security Program follows the IEC 62443 standard family, and MiR states its AMRs use encrypted communication, access control and secure boot mechanisms — company-wide statements recorded on each MiR record."
   },
   {
    "id": "mir-mir1350",
@@ -2880,7 +3037,10 @@
     "https://mobile-industrial-robots.com/products/robots/mir1350/specifications",
     "https://mobile-industrial-robots.com/ko/contacts",
     "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
-    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050",
+    "https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation",
+    "https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity",
+    "https://mobile-industrial-robots.com/product-security-program"
    ],
    "summary": "MiR's heaviest-duty AMR for autonomous pallet and heavy-load transport up to 1,350 kg.",
    "image_url": "https://a.storyblok.com/f/230581/2000x1248/c78fdbb2b7/mir1350-transparent.png",
@@ -2945,7 +3105,18 @@
     ],
     "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
     "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-   }
+   },
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "secure_boot": true,
+   "security_sources": [
+    "https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation",
+    "https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity",
+    "https://mobile-industrial-robots.com/product-security-program"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "MiR (Teradyne Robotics) announced IEC 62443-4-1 ML3 certification of its secure product development process across Universal Robots and MiR (24 September 2026). MiR's Product Security Program follows the IEC 62443 standard family, and MiR states its AMRs use encrypted communication, access control and secure boot mechanisms — company-wide statements recorded on each MiR record."
   },
   {
    "id": "mir-mir250",
@@ -2989,7 +3160,10 @@
     "https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf",
     "https://mobile-industrial-robots.com/ko/contacts",
     "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
-    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050",
+    "https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation",
+    "https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity",
+    "https://mobile-industrial-robots.com/product-security-program"
    ],
    "summary": "Compact 250 kg indoor AMR for moving small and medium loads, carts and shelves around factories and warehouses.",
    "safety_note": "ISO 3691-4 except Clause 4.4, 4.9.4, 5.1, 6 and Annex A. 12 safety functions per ISO 13849-1.",
@@ -3049,7 +3223,18 @@
     ],
     "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
     "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-   }
+   },
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "secure_boot": true,
+   "security_sources": [
+    "https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation",
+    "https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity",
+    "https://mobile-industrial-robots.com/product-security-program"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "MiR (Teradyne Robotics) announced IEC 62443-4-1 ML3 certification of its secure product development process across Universal Robots and MiR (24 September 2026). MiR's Product Security Program follows the IEC 62443 standard family, and MiR states its AMRs use encrypted communication, access control and secure boot mechanisms — company-wide statements recorded on each MiR record."
   },
   {
    "id": "mir-mir600",
@@ -3093,7 +3278,10 @@
     "https://ai.motion.com/wp-content/uploads/2025/10/MiR600-Specifications-2.99.pdf",
     "https://mobile-industrial-robots.com/ko/contacts",
     "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
-    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050",
+    "https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation",
+    "https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity",
+    "https://mobile-industrial-robots.com/product-security-program"
    ],
    "summary": "IP52-rated 600 kg AMR that picks up and moves pallets and heavy loads as a forklift alternative.",
    "safety_note": "ISO 3691-4 except Clause 4.4, 4.9.4, 5.1, 5.2, 6 and Annex A. 13 safety functions per ISO 13849-1, certified by TÜV Rheinland.",
@@ -3152,7 +3340,18 @@
     ],
     "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
     "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-   }
+   },
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "secure_boot": true,
+   "security_sources": [
+    "https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation",
+    "https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity",
+    "https://mobile-industrial-robots.com/product-security-program"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "MiR (Teradyne Robotics) announced IEC 62443-4-1 ML3 certification of its secure product development process across Universal Robots and MiR (24 September 2026). MiR's Product Security Program follows the IEC 62443 standard family, and MiR states its AMRs use encrypted communication, access control and secure boot mechanisms — company-wide statements recorded on each MiR record."
   },
   {
    "id": "mushiny-f15x2",
@@ -4457,7 +4656,8 @@
     "https://www.pudurobotics.com/en/products/mp2000",
     "https://www.pudurobotics.com/kr/products/mp2000",
     "https://www.pudurobotics.com/en/news/pudu-mp2000-autonomous-pallet-handling",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Pudu's AI-native autonomous pallet mover carrying 2,000 kg with 3D LiDAR + VSLAM navigation and 20-second fork insertion.",
    "image_url": null,
@@ -4482,7 +4682,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-t150",
@@ -4522,7 +4729,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/puduT150",
    "sources": [
     "https://www.pudurobotics.com/en/products/puduT150",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Light-payload (150 kg) industrial delivery AMR for factory and warehouse material runs, deployable in about an hour without site changes.",
    "image_url": "https://cdn.pudutech.com/T150_7bf3c39e90.webp",
@@ -4554,7 +4762,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-t300",
@@ -4595,7 +4810,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/pudut300",
    "sources": [
     "https://www.pudurobotics.com/en/products/pudut300",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Industrial AMR that autonomously hauls up to 300 kg of materials in factories and commercial venues with elevator and gate integration.",
    "image_url": "https://cdn.pudutech.com/official-website/pudut300/tab_PUDUT300Standard.png",
@@ -4628,7 +4844,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-t600",
@@ -4667,7 +4890,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/pudut600",
    "sources": [
     "https://www.pudurobotics.com/en/products/pudut600",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Industrial delivery robot carrying up to 600 kg with VSLAM+LiDAR navigation, elevator/e-gate IoT control and 12 h runtime.",
    "image_url": null,
@@ -4691,7 +4915,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "quicktron-c56",
@@ -5638,7 +5869,8 @@
    "official_url": "https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr",
    "sources": [
     "https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr",
-    "https://seegrid.com/vda-5050/"
+    "https://seegrid.com/vda-5050/",
+    "https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/"
    ],
    "summary": "Autonomous lift truck that moves and stacks pallets up to 4,000 lb to 15 ft without floor infrastructure.",
    "verification": "official",
@@ -5649,7 +5881,13 @@
     ],
     "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.",
     "source": "https://seegrid.com/vda-5050/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_source": "https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/",
+   "security_checked": "2026-12-19",
+   "security_note": "Seegrid's Information Security Management System is certified to ISO/IEC 27001:2022 (announced 11 November 2025) — a company-level certificate recorded on each Seegrid record."
   },
   {
    "id": "seegrid-lift-rs1",
@@ -5688,7 +5926,8 @@
    "official_url": "https://seegrid.com/autonomous-mobile-robots/lift-rs1-amr/",
    "sources": [
     "https://seegrid.com/autonomous-mobile-robots/lift-rs1-amr",
-    "https://seegrid.com/vda-5050/"
+    "https://seegrid.com/vda-5050/",
+    "https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/"
    ],
    "summary": "Seegrid's autonomous lift truck for low-lift pallet staging, buffer management and parts-to-line up to 6 ft.",
    "image_url": "https://seegrid.com/wp-content/uploads/2024/02/LiftTruckMarketingRender_B_22-0118-1.png",
@@ -5705,7 +5944,13 @@
     ],
     "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.",
     "source": "https://seegrid.com/vda-5050/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_source": "https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/",
+   "security_checked": "2026-12-19",
+   "security_note": "Seegrid's Information Security Management System is certified to ISO/IEC 27001:2022 (announced 11 November 2025) — a company-level certificate recorded on each Seegrid record."
   },
   {
    "id": "seegrid-tow-tractor-s7",
@@ -5745,7 +5990,8 @@
    "official_url": "https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr/",
    "sources": [
     "https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr",
-    "https://seegrid.com/vda-5050/"
+    "https://seegrid.com/vda-5050/",
+    "https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/"
    ],
    "summary": "Seegrid's infrastructure-free autonomous tugger that tows cart trains up to 10,000 lb on long-haul routes.",
    "image_url": "https://seegrid.com/wp-content/uploads/2024/03/Seegrid_GT10_S7_left-1-1-747x1024.png",
@@ -5772,7 +6018,13 @@
     ],
     "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.",
     "source": "https://seegrid.com/vda-5050/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_source": "https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/",
+   "security_checked": "2026-12-19",
+   "security_note": "Seegrid's Information Security Management System is certified to ISO/IEC 27001:2022 (announced 11 November 2025) — a company-level certificate recorded on each Seegrid record."
   },
   {
    "id": "simbe-tally-4",
@@ -7271,7 +7523,9 @@
     "https://addverb.ai/humanoid-robot-elixis",
     "https://addverb.ai/elixis",
     "https://addverb.ai/blog/how-physical-ai-works-robot-stack",
-    "https://addverb.com/contact-us/"
+    "https://addverb.com/contact-us/",
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
    ],
    "summary": "General-purpose biped humanoid with dexterous five-finger hands for industrial assistance in logistics, warehousing, healthcare and retail.",
    "image_url": null,
@@ -7293,7 +7547,16 @@
      "US"
     ],
     "source": "https://addverb.com/contact-us/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_sources": [
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
   },
   {
    "id": "addverb-elixis-w",
@@ -7333,7 +7596,9 @@
    "sources": [
     "https://addverb.ai/humanoid-robot-elixis",
     "https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb",
-    "https://addverb.com/contact-us/"
+    "https://addverb.com/contact-us/",
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
    ],
    "summary": "Made-in-India wheeled dual-arm humanoid for warehouse and factory tasks, entering supervised proof-of-concept deployments.",
    "image_url": null,
@@ -7356,7 +7621,16 @@
      "US"
     ],
     "source": "https://addverb.com/contact-us/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_sources": [
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
   },
   {
    "id": "aeirobot-aimy",
@@ -8368,11 +8642,25 @@
    "official_url": null,
    "sources": [
     "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
-    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj"
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj",
+    "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+    "https://www.agile-robots.com/en/about-us/"
    ],
    "summary": "Full-size humanoid from Agile Robots; b2b only, sold to businesses.",
    "verification": "official",
-   "notes": "Issue #17 (2026-11-17): 174 cm, 69 kg, 20 kg payload, 2.0 m/s on Agile Robots' product page; 71 DoF (21 per hand) and up to 8 h from Agile Robots' own LinkedIn post. HumanoidStore rows dropped."
+   "notes": "Issue #17 (2026-11-17): 174 cm, 69 kg, 20 kg payload, 2.0 m/s on Agile Robots' product page; 71 DoF (21 per hand) and up to 8 h from Agile Robots' own LinkedIn post. HumanoidStore rows dropped.",
+   "security_certs": [
+    "IEC 62443-4-1",
+    "TISAX"
+   ],
+   "security_sources": [
+    "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+    "https://www.agile-robots.com/en/about-us/"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Agile Robots publishes a TISAX assessment declaration (Scope S5R0X1, issued 10 March 2026, valid to 24 February 2029) and announced on 6 October 2026 that TÜV SÜD certified its secure product development lifecycle to IEC 62443-4-1 — company-level certificates recorded on each Agile Robots record."
   },
   {
    "id": "agile-robots-agile-one-s",
@@ -8417,12 +8705,26 @@
     "Back RGB-D camera"
    ],
    "sources": [
-    "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/"
+    "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/",
+    "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+    "https://www.agile-robots.com/en/about-us/"
    ],
    "videos": [],
    "seen_on": [
     "https://botupyourlife.com/en/robots/agile-one-s/"
-   ]
+   ],
+   "security_certs": [
+    "IEC 62443-4-1",
+    "TISAX"
+   ],
+   "security_sources": [
+    "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+    "https://www.agile-robots.com/en/about-us/"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Agile Robots publishes a TISAX assessment declaration (Scope S5R0X1, issued 10 March 2026, valid to 24 February 2029) and announced on 6 October 2026 that TÜV SÜD certified its secure product development lifecycle to IEC 62443-4-1 — company-level certificates recorded on each Agile Robots record."
   },
   {
    "id": "agile-robots-agile-one-sn",
@@ -8457,11 +8759,25 @@
    "price_note": null,
    "official_url": null,
    "sources": [
-    "https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/"
+    "https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/",
+    "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+    "https://www.agile-robots.com/en/about-us/"
    ],
    "summary": "Mid-size humanoid from Agile Robots; announced, sold to research buyers.",
    "verification": "official",
-   "notes": "Issue #17 (2026-11-17): Agile ONE SN - 1.4 m, 43 kg (NVIDIA lists 40 kg), 31 body DoF + 20 per hand = 71, 3 kg per arm, Jetson Thor, from Agile Robots' launch release. No speed, runtime or price published."
+   "notes": "Issue #17 (2026-11-17): Agile ONE SN - 1.4 m, 43 kg (NVIDIA lists 40 kg), 31 body DoF + 20 per hand = 71, 3 kg per arm, Jetson Thor, from Agile Robots' launch release. No speed, runtime or price published.",
+   "security_certs": [
+    "IEC 62443-4-1",
+    "TISAX"
+   ],
+   "security_sources": [
+    "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+    "https://www.agile-robots.com/en/about-us/"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Agile Robots publishes a TISAX assessment declaration (Scope S5R0X1, issued 10 March 2026, valid to 24 February 2029) and announced on 6 October 2026 that TÜV SÜD certified its secure product development lifecycle to IEC 62443-4-1 — company-level certificates recorded on each Agile Robots record."
   },
   {
    "id": "agile-robots-h10-w",
@@ -8503,7 +8819,10 @@
    "official_url": "https://www.agile-robots.cn/en/product/29",
    "sources": [
     "https://www.agile-robots.cn/en/product/29",
-    "https://www.agile-robots.cn/product/29"
+    "https://www.agile-robots.cn/product/29",
+    "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+    "https://www.agile-robots.com/en/about-us/"
    ],
    "summary": "Voice-controlled wheeled dual-arm assistant robot that grasps, carries and places objects for research, education and commercial use.",
    "image_url": null,
@@ -8513,7 +8832,18 @@
     "https://embodied.guide/robots/agile-robots-h10-w/"
    ],
    "verification": "official",
-   "note": "Wheeled dual-arm assistant robot (differential base + lifting torso + two 7-DoF Diana 3 arms). Single-arm payload 3 kg rated / 7 kg max. Fast DDS and gRPC interfaces."
+   "note": "Wheeled dual-arm assistant robot (differential base + lifting torso + two 7-DoF Diana 3 arms). Single-arm payload 3 kg rated / 7 kg max. Fast DDS and gRPC interfaces.",
+   "security_certs": [
+    "IEC 62443-4-1",
+    "TISAX"
+   ],
+   "security_sources": [
+    "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+    "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+    "https://www.agile-robots.com/en/about-us/"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Agile Robots publishes a TISAX assessment declaration (Scope S5R0X1, issued 10 March 2026, valid to 24 February 2029) and announced on 6 October 2026 that TÜV SÜD certified its secure product development lifecycle to IEC 62443-4-1 — company-level certificates recorded on each Agile Robots record."
   },
   {
    "id": "agility-robotics-digit-v4",
@@ -8550,7 +8880,8 @@
    "sources": [
     "https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot",
     "http://agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work",
-    "https://www.agilityrobotics.com/solutions/digit-5"
+    "https://www.agilityrobotics.com/solutions/digit-5",
+    "https://www.agilityrobotics.com/"
    ],
    "summary": "Bipedal humanoid for warehouse tote handling, commercially deployed under robots-as-a-service with logistics customers such as GXO.",
    "image_url": null,
@@ -8560,7 +8891,11 @@
     "https://botupyourlife.com/en/robots/agility-digit/"
    ],
    "verification": "official",
-   "note": "Maker figures: 5'9\" tall, 140 lb, lifts up to 35 lb (Agility GXO release, Dec 2023); next-gen Digit launched 20 Mar 2023 (ProMat). Agility's site now features Digit 5 (in development; preliminary 23 kg payload) and no longer hosts a v4 spec page, so speed/DoF/runtime/battery not confirmed from maker. Bipedal (legged)."
+   "note": "Maker figures: 5'9\" tall, 140 lb, lifts up to 35 lb (Agility GXO release, Dec 2023); next-gen Digit launched 20 Mar 2023 (ProMat). Agility's site now features Digit 5 (in development; preliminary 23 kg payload) and no longer hosts a v4 spec page, so speed/DoF/runtime/battery not confirmed from maker. Bipedal (legged).",
+   "assembly_country": "US",
+   "security_source": "https://www.agilityrobotics.com/",
+   "security_checked": "2026-12-19",
+   "security_note": "Agility Robotics states on its site: 'Humanoids assembled in the USA — Digit is assembled by the Agility team in Salem, OR.' No other security or provenance value is published for this record."
   },
   {
    "id": "agility-digit-5",
@@ -8596,11 +8931,16 @@
    "official_url": "https://www.agilityrobotics.com/solutions/digit-5",
    "sources": [
     "https://www.agilityrobotics.com/solutions/digit-5",
-    "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+    "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+    "https://www.agilityrobotics.com/"
    ],
    "summary": "Fifth-gen logistics humanoid for tote handling, palletizing and machine tending; specs (23 kg payload, 2.2 m reach, 10:1 run-to-charge) are preliminary and the product is in development.",
    "verification": "official",
-   "notes": "Issue #17 (2026-11-17): height 1.81 m, weight 129 kg, 90 min runtime added from Agility's Digit 5 launch material; payload 23 kg is Agility's max figure (22.7 kg rated, preliminary on pre-production hardware). agilityrobotics.com timed out on re-check, so figures are the maker pages recorded in data/specs/agility-digit-5.json [replaced height_mm: None -> 1810; weight_kg: None -> 129; runtime_h: None -> 1.5]"
+   "notes": "Issue #17 (2026-11-17): height 1.81 m, weight 129 kg, 90 min runtime added from Agility's Digit 5 launch material; payload 23 kg is Agility's max figure (22.7 kg rated, preliminary on pre-production hardware). agilityrobotics.com timed out on re-check, so figures are the maker pages recorded in data/specs/agility-digit-5.json [replaced height_mm: None -> 1810; weight_kg: None -> 129; runtime_h: None -> 1.5]",
+   "assembly_country": "US",
+   "security_source": "https://www.agilityrobotics.com/",
+   "security_checked": "2026-12-19",
+   "security_note": "Agility Robotics states on its site: 'Humanoids assembled in the USA — Digit is assembled by the Agility team in Salem, OR.' No other security or provenance value is published for this record."
   },
   {
    "id": "aimoga-intelligent-police-r001",
@@ -10461,7 +10801,11 @@
      }
     ],
     "source": "https://bostondynamics.com/partners/"
-   }
+   },
+   "assembly_country": "US",
+   "security_source": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+   "security_checked": "2026-12-19",
+   "security_note": "The Boston Dynamics Atlas spec sheet states the robot is made in USA. No other security or provenance value is published for this record."
   },
   {
    "id": "boston-dynamics-atlas-hydraulic",
@@ -15581,7 +15925,8 @@
    "price_note": null,
    "official_url": "https://www.geekplus.com/resources/news/geekplus-brings-pioneering-geekplus-brain-embodied-intelligence-and-integrated-robotics-platform-to-logimat-2026",
    "sources": [
-    "https://www.geekplus.com/resources/news/geekplus-brings-pioneering-geekplus-brain-embodied-intelligence-and-integrated-robotics-platform-to-logimat-2026"
+    "https://www.geekplus.com/resources/news/geekplus-brings-pioneering-geekplus-brain-embodied-intelligence-and-integrated-robotics-platform-to-logimat-2026",
+    "https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en"
    ],
    "summary": "Geekplus humanoid robot built for warehousing, shown by video demo at LogiMAT 2026.",
    "image_url": null,
@@ -15592,7 +15937,13 @@
     "https://humanoid.guide/product/gino-1/"
    ],
    "verification": "official",
-   "note": "Confirmed only by a Geekplus press release (LogiMAT 2026) calling Gino 1 'the world's first humanoid robot built for warehousing'; no specs published there."
+   "note": "Confirmed only by a Geekplus press release (LogiMAT 2026) calling Gino 1 'the world's first humanoid robot built for warehousing'; no specs published there.",
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_source": "https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en",
+   "security_checked": "2026-12-19",
+   "security_note": "Geekplus operates an Information Security Management System certified to ISO/IEC 27001:2022 by BSI (certificate IS 829404, effective 23 June 2025 to 22 June 2028) — a company-level certificate recorded on each Geekplus record."
   },
   {
    "id": "gelanruo-c1",
@@ -23459,7 +23810,8 @@
     "https://pal-robotics.com/wp-content/uploads/2025/02/ARI-Datasheet.pdf",
     "https://docs.pal-robotics.com/25.01/hardware/ari/hardware-overview.html",
     "https://pal-robotics.com/wp-content/uploads/2024/05/Brochure-ARI.pdf",
-    "https://pal-robotics.com/contact/"
+    "https://pal-robotics.com/contact/",
+    "https://docs.pal-robotics.com/edge/management/data-management"
    ],
    "summary": "ROS-based wheeled social humanoid with touchscreen, expressive LCD eyes and arms for human-robot interaction research and front-desk service.",
    "image_url": "https://pal-robotics.com/wp-content/uploads/2024/04/ARI-Robot.webp",
@@ -23493,7 +23845,12 @@
     ],
     "ordering": "quote-only",
     "source": "https://pal-robotics.com/contact/"
-   }
+   },
+   "offline_operation": true,
+   "cloud_required": false,
+   "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+   "security_checked": "2026-12-19",
+   "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
   },
   {
    "id": "pal-kangaroo",
@@ -23591,7 +23948,8 @@
    "sources": [
     "https://pal-robotics.com/robot/reem-c/",
     "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-REEMC.pdf",
-    "https://pal-robotics.com/contact/"
+    "https://pal-robotics.com/contact/",
+    "https://docs.pal-robotics.com/edge/management/data-management"
    ],
    "summary": "PAL's research biped REEM-C: 1.65 m, 80 kg, 68 DoF, walking up to 2.5 km/h and 3 h of autonomy, fully ROS based with 19-DoF underactuated hands.",
    "verification": "official",
@@ -23606,7 +23964,12 @@
     ],
     "ordering": "quote-only",
     "source": "https://pal-robotics.com/contact/"
-   }
+   },
+   "offline_operation": true,
+   "cloud_required": false,
+   "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+   "security_checked": "2026-12-19",
+   "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
   },
   {
    "id": "pal-talos",
@@ -23651,7 +24014,8 @@
     "https://pal-robotics.com/contact/",
     "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_v2.urdf.xacro",
     "https://github.com/pal-robotics/talos_simulation",
-    "https://github.com/pal-robotics/talos_robot"
+    "https://github.com/pal-robotics/talos_robot",
+    "https://docs.pal-robotics.com/edge/management/data-management"
    ],
    "summary": "PAL's torque-controlled industrial research humanoid: 1.75 m, 95 kg, 32 DoF, 6 kg per arm and 1.5 h of walking, with EtherCAT control at 2 kHz.",
    "verification": "official",
@@ -23678,7 +24042,12 @@
     }
    },
    "ros2_url": "https://github.com/pal-robotics/talos_robot",
-   "ros2_support": true
+   "ros2_support": true,
+   "offline_operation": true,
+   "cloud_required": false,
+   "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+   "security_checked": "2026-12-19",
+   "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
   },
   {
    "id": "pal-tiago-pro",
@@ -23724,7 +24093,8 @@
     "https://github.com/pal-robotics/tiago_pro_robot",
     "https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro",
     "https://github.com/pal-robotics/tiago_pro_simulation",
-    "https://pal-robotics.com/contact/"
+    "https://pal-robotics.com/contact/",
+    "https://docs.pal-robotics.com/edge/management/data-management"
    ],
    "summary": "Open-source ROS 2 dual-arm mobile manipulator with an omnidirectional base and expressive head for embodied-AI and HRI research and applied development.",
    "image_url": "https://pal-robotics.com/wp-content/uploads/2025/01/TIAGoPro_Sided1_Mobile-Manipulator_PAL-Robotics-921x1024.webp",
@@ -23774,7 +24144,12 @@
     ],
     "ordering": "quote-only",
     "source": "https://pal-robotics.com/contact/"
-   }
+   },
+   "offline_operation": true,
+   "cloud_required": false,
+   "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+   "security_checked": "2026-12-19",
+   "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
   },
   {
    "id": "phybot-c1",
@@ -24881,7 +25256,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/d7",
    "sources": [
     "https://www.pudurobotics.com/en/products/d7",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Semi-humanoid service robot on a 360° omni chassis with dual arms for retail, logistics and commercial service tasks.",
    "image_url": "https://cdn.pudutech.com/S1_banner_D7_h5_e4401e6302.webp",
@@ -24910,7 +25286,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-d9",
@@ -24953,7 +25336,8 @@
     "https://www.pudurobotics.com/en/products/d9",
     "https://cdn.pudutech.com/PUDU_D9_Product_Flyer_20250103_EN_0021e78f68.pdf",
     "https://www.pudurobotics.com/about/news/6763cce40767a20044b4a69a",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Pudu Robotics' first full-size bipedal humanoid, built by Pudu X-Lab with 42 DoF, PUDU DH11 dexterous hands and a 20 kg payload for service and manipulation work.",
    "verification": "official",
@@ -24970,7 +25354,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "qihan-sanbot-max",
@@ -35576,7 +35967,9 @@
    "price_usd": null,
    "price_note": null,
    "official_url": null,
-   "sources": [],
+   "sources": [
+    "https://www.bearrobotics.ai/faq"
+   ],
    "summary": "",
    "image_url": null,
    "image_source": null,
@@ -35584,7 +35977,12 @@
    "seen_on": [
     "https://botupyourlife.com/en/robots/bear-robotics-servi/"
    ],
-   "verification": null
+   "verification": null,
+   "cloud_required": true,
+   "offline_operation": false,
+   "security_source": "https://www.bearrobotics.ai/faq",
+   "security_checked": "2026-12-19",
+   "security_note": "Bear Robotics FAQ: 'Do I need an internet connection to operate Servi? To provide mapping, analytics, and instant feedback, Servi requires a high-speed internet connection.'"
   },
   {
    "id": "bear-robotics-servi-plus",
@@ -35960,7 +36358,8 @@
    "price_note": null,
    "official_url": "https://gausium.com/specs/delivery-x1/",
    "sources": [
-    "https://gausium.com/specs/delivery-x1/"
+    "https://gausium.com/specs/delivery-x1/",
+    "https://gausium.com/news/gausium-receives-first-ukas-accredited-iso-iec-277012019-certification-issued-by-sgs-china/"
    ],
    "summary": "Three-tray restaurant delivery robot (10 kg per tray) with LiDAR and 3D camera, 1.2 m/s and 14–20 h uptime.",
    "image_url": null,
@@ -35970,7 +36369,14 @@
     "https://botupyourlife.com/en/robots/gausium-delivery-x1/"
    ],
    "verification": "official",
-   "note": "Delivery X1 and X1 Pro share one spec page; values are X1 (Pro: 531 mm wide, 1310 mm tall, 38 kg, 10-in screen, adds weight sensor). Uptime 14–20 h (lower bound used)."
+   "note": "Delivery X1 and X1 Pro share one spec page; values are X1 (Pro: 531 mm wide, 1310 mm tall, 38 kg, 10-in screen, adds weight sensor). Uptime 14–20 h (lower bound used).",
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://gausium.com/news/gausium-receives-first-ukas-accredited-iso-iec-277012019-certification-issued-by-sgs-china/",
+   "security_checked": "2026-12-19",
+   "security_note": "Gausium received ISO/IEC 27001 certification from SGS in 2022 and ISO/IEC 27701:2019 in June 2024 — company-level certificates recorded on the Gausium record."
   },
   {
    "id": "ipsum-tek-onyro",
@@ -36888,7 +37294,8 @@
     "https://www.pudurobotics.com/products/bellabot",
     "https://www.pudurobotics.com/en/products/bellabot",
     "https://academy.pudutech.com/en/docs/chan-pin-jie-shao",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Cat-faced restaurant and retail tray-delivery robot with four trays (10 kg each), dual LiDAR/visual SLAM and swappable battery.",
    "verification": "official",
@@ -36907,7 +37314,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-bellabot-pro",
@@ -36942,7 +37356,8 @@
    "price_note": null,
    "official_url": null,
    "sources": [
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "",
    "image_url": null,
@@ -36963,7 +37378,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-flashbot",
@@ -37005,7 +37427,8 @@
     "https://cdn.pudutech.com/Flash_Bot_Max_Product_Flyer_20250218_EN_08ff8d7af7.pdf",
     "https://www.pudurobotics.com/en/products/flashbot-new",
     "https://academy.pudutech.com/en/docs/chan-pin-jian-jie-D00k",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Pudu's multi-compartment building-delivery robot that rides elevators to deliver to hotel rooms and offices.",
    "image_url": null,
@@ -37027,7 +37450,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-flashbot-arm",
@@ -37070,7 +37500,8 @@
     "https://www.pudurobotics.com/en/products/flashbot-arm",
     "https://cdn.pudutech.com/Flash_Bot_Arm_Product_Flyer_20250416_EN_317ffcb373.pdf",
     "https://www.pudurobotics.com/about/news/67e91a635ecba100435c836d",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Semi-humanoid delivery robot with two 7-DOF arms and PUDU DH11 hands that presses lift buttons, swipes cards and opens doors.",
    "image_url": null,
@@ -37095,7 +37526,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-flashbot-max",
@@ -37135,7 +37573,8 @@
    "sources": [
     "https://pudurobotics.com/de/products/flashbot-new",
     "https://www.pudurobotics.com/en/products/flashbot-new",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "",
    "image_url": null,
@@ -37159,7 +37598,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-holabot",
@@ -37201,7 +37647,8 @@
     "https://www.pudurobotics.com/product/detail/holabot",
     "https://academy.pudutech.com/en/docs/chan-pin-jian-jie-bAmR",
     "https://academy.pudutech.com/en/docs/FAQ-Egsn",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "High-capacity indoor delivery and dish-collection robot with pager calling and voice control for restaurants and hospitals.",
    "image_url": null,
@@ -37223,7 +37670,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-kettybot",
@@ -37265,7 +37719,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/kettybot",
    "sources": [
     "https://academy.pudutech.com/en/docs/chan-pin-jian-jie",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Compact restaurant delivery and reception robot with two 10 kg trays, a dish-return box and an 18.5-inch advertising screen.",
    "verification": "official",
@@ -37284,7 +37739,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-kettybot-pro",
@@ -37328,7 +37790,8 @@
    ],
    "sources": [
     "https://www.pudurobotics.com/en/products/kettybot_pro",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "videos": [],
    "seen_on": [
@@ -37345,7 +37808,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-pudubot-2",
@@ -37383,7 +37853,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/pudubot2",
    "sources": [
     "https://www.pudurobotics.com/en/products/pudubot2",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Versatile restaurant/service delivery robot with dual LiDAR, up to 7 trays and 40 kg load, 0.5–1.2 m/s cruise.",
    "image_url": null,
@@ -37406,7 +37877,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "pudu-swiftbot",
@@ -37450,7 +37928,8 @@
     "https://www.pudurobotics.com/product/detail/swiftbot",
     "https://academy.pudutech.com/en/docs/chan-pin-jian-jie-mGSQ",
     "https://www.pudurobotics.com/about/news/628c782cc832b9003940b31c",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Pudu indoor delivery robot with enclosed compartments, laser path projection and pedestrian make-way behaviour for restaurants and hotels.",
    "image_url": null,
@@ -37476,7 +37955,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "robotis-gaemi-indoor",
@@ -38150,7 +38636,8 @@
    "price_note": null,
    "official_url": "https://www.geekplus.com/resources/news/geekplus-launches-next-gen-roboshuttle-v5-setting-a-new-industry-standard-for-autonomous-picking-and-fulfillment",
    "sources": [
-    "https://www.geekplus.com/resources/news/geekplus-launches-next-gen-roboshuttle-v5-setting-a-new-industry-standard-for-autonomous-picking-and-fulfillment"
+    "https://www.geekplus.com/resources/news/geekplus-launches-next-gen-roboshuttle-v5-setting-a-new-industry-standard-for-autonomous-picking-and-fulfillment",
+    "https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en"
    ],
    "summary": "Geek+ tote-to-person warehouse system pairing rail and mobile case-handling robots with an AI robot-arm picking station for unmanned fulfillment.",
    "image_url": "https://www.geekplus.com/hubfs/a90eeb686d6c8e9f02c4d813255a0027_compress.jpg",
@@ -38162,7 +38649,13 @@
    "verification": "official",
    "note": "Scope flag: RoboShuttle V5 is a tote-to-person SYSTEM, not a single robot - it combines rail-mounted RS Air robots (up to 4 m/s, i.e. not free-roaming), mobile RS case-handling robots (ACRs), P40 transport AMRs and a Robot Arm Picking Station (RAPS, up to 700 UPH, 99.99% accuracy). Launched at LogiMAT, 24 Mar 2026. Storage up to 12 m; totes 350x270x120 to 850x650x500 mm; >5,000 robots per deployment. No per-robot dimensions/payload/speed in the release, so robot specs left out; consider cataloguing the RS-series ACR or P40 instead. Geek+ (Geekplus Technology Co., Beijing; HKEX 2590).",
    "original_category": "AMR",
-   "misc_reason": "Warehouse system combining several robot types; no single-robot specs."
+   "misc_reason": "Warehouse system combining several robot types; no single-robot specs.",
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_source": "https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en",
+   "security_checked": "2026-12-19",
+   "security_note": "Geekplus operates an Information Security Management System certified to ISO/IEC 27001:2022 by BSI (certificate IS 829404, effective 23 June 2025 to 22 June 2028) — a company-level certificate recorded on each Geekplus record."
   },
   {
    "id": "iit-ironcub3",
@@ -40098,7 +40591,8 @@
     "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot",
     "https://www.kuka.com/en-gb/company/press/news/2023/06/kmr-iisy-and-kmp-1500p",
     "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
-    "https://www.kuka.com/ko-kr/"
+    "https://www.kuka.com/ko-kr/",
+    "https://www.kuka.com/en-us/services/cybersecurity"
    ],
    "summary": "KUKA autonomous mobile cobot combining a SLAM-navigating platform (up to 200 kg) with an LBR iisy arm for machine tending, pick-and-place and cleanroom logistics.",
    "image_url": "https://www.kuka.com/-/media/kuka-corporate/images/products/mobility/kmr-iisy-mobile-cobot/kuka-kmr-iisy-mobile-cobot.jpg?rev=5a7824ca3d4743d688d471595472a703&w=767&hash=F431C8BCCFECAFC2D250451611FF4CBA",
@@ -40127,7 +40621,13 @@
      "kind": "direct",
      "url": "https://www.kuka.com/ko-kr/"
     }
-   ]
+   ],
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.kuka.com/en-us/services/cybersecurity",
+   "security_checked": "2026-12-19",
+   "security_note": "KUKA states that its Product Development Process has been certified by TÜV SÜD in accordance with IEC 62443-4-1 — a company-level process certificate recorded on each KUKA record."
   },
   {
    "id": "kuka-kmr-iiwa",
@@ -40168,7 +40668,8 @@
     "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iiwa",
     "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf",
     "https://my.kuka.com/s/product/kmr-iiwa-omnimove-c/01t1i000000AQtGAAW?language=en_US",
-    "https://www.kuka.com/ko-kr/"
+    "https://www.kuka.com/ko-kr/",
+    "https://www.kuka.com/en-us/services/cybersecurity"
    ],
    "summary": "Autonomous HRC-capable mobile robot combining KUKA's LBR iiwa 7-axis cobot with an omnidirectional Mecanum-wheel platform.",
    "image_url": null,
@@ -40185,7 +40686,13 @@
      "kind": "direct",
      "url": "https://www.kuka.com/ko-kr/"
     }
-   ]
+   ],
+   "security_certs": [
+    "IEC 62443-4-1"
+   ],
+   "security_source": "https://www.kuka.com/en-us/services/cybersecurity",
+   "security_checked": "2026-12-19",
+   "security_note": "KUKA states that its Product Development Process has been certified by TÜV SÜD in accordance with IEC 62443-4-1 — a company-level process certificate recorded on each KUKA record."
   },
   {
    "id": "knightscope-k5",
@@ -40507,7 +41014,8 @@
     "https://github.com/pal-robotics/tiago_robot",
     "https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro",
     "https://github.com/pal-robotics/tiago_simulation",
-    "https://pal-robotics.com/contact/"
+    "https://pal-robotics.com/contact/",
+    "https://docs.pal-robotics.com/edge/management/data-management"
    ],
    "summary": "Modular ROS-based mobile manipulator with lifting torso and 7-DoF arm, widely used for research and service robotics.",
    "image_url": null,
@@ -40552,7 +41060,12 @@
     ],
     "ordering": "quote-only",
     "source": "https://pal-robotics.com/contact/"
-   }
+   },
+   "offline_operation": true,
+   "cloud_required": false,
+   "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+   "security_checked": "2026-12-19",
+   "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
   },
   {
    "id": "pal-tiago-base",
@@ -42757,7 +43270,9 @@
    "sources": [
     "https://www.anybotics.com/robotics/anymal/",
     "https://www.anybotics.com/anymal-technical-specifications.pdf",
-    "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf"
+    "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+    "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+    "https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/"
    ],
    "summary": "Autonomous IP67 legged robot for routine visual, thermal and acoustic inspection in industrial plants.",
    "verification": "official",
@@ -42776,7 +43291,18 @@
    "max_step_height_mm": 250,
    "stairs": "yes",
    "max_slope_deg": 30,
-   "stairs_max_riser_mm": 230
+   "stairs_max_riser_mm": 230,
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "assembly_country": "CH",
+   "security_sources": [
+    "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+    "https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/",
+    "https://www.anybotics.com/anymal-technical-specifications.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself. ANYbotics states that its production partner Zollner manufactures ANYmal in Hombrechtikon, Switzerland ('All manufactured in Switzerland')."
   },
   {
    "id": "anybotics-anymal-b",
@@ -42819,7 +43345,8 @@
    "sources": [
     "https://www.anybotics.com/hazardex_december_2018.pdf",
     "https://github.com/ANYbotics/anymal_b_simple_description",
-    "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf"
+    "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
+    "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/"
    ],
    "summary": "First-generation (Gen B) ANYmal research quadruped with torque-controlled ANYdrive joints, sold to research groups and early industrial pilots.",
    "image_url": null,
@@ -42835,7 +43362,13 @@
      "url": "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
      "license": "BSD-3-Clause"
     }
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_source": "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+   "security_checked": "2026-12-19",
+   "security_note": "ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself."
   },
   {
    "id": "anybotics-anymal-c",
@@ -42878,7 +43411,8 @@
     "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
     "https://www.anybotics.com/news/advancing-legged-robotics-research",
     "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
-    "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf"
+    "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+    "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/"
    ],
    "summary": "ANYbotics' IP67 autonomous inspection quadruped with LiDAR and depth cameras, 10 kg payload and self-docking charging.",
    "image_url": null,
@@ -42899,7 +43433,13 @@
    "compute_memory_gb": null,
    "compute_source": "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
    "compute_tops": null,
-   "compute_soc": "Intel Core i7"
+   "compute_soc": "Intel Core i7",
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_source": "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+   "security_checked": "2026-12-19",
+   "security_note": "ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself."
   },
   {
    "id": "anybotics-anymal-x",
@@ -42941,7 +43481,9 @@
    "official_url": "https://www.anybotics.com/robotics/anymal-x/",
    "sources": [
     "https://www.anybotics.com/robotics/anymal-x/",
-    "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+    "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
+    "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+    "https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/"
    ],
    "summary": "ATEX Zone 1/2 explosion-protected version of ANYmal for autonomous inspection in oil, gas and chemical plants.",
    "verification": "official",
@@ -42950,7 +43492,20 @@
    "terrain_source": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
    "max_step_height_mm": 250,
    "stairs_max_riser_mm": 230,
-   "stairs": "yes"
+   "stairs": "yes",
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "assembly_country": "CH",
+   "security_sources": [
+    "https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/",
+    "https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/",
+    "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself. ANYbotics states that its production partner Zollner manufactures ANYmal in Hombrechtikon, Switzerland ('All manufactured in Switzerland'). The ANYmal X brochure lists offline operation (stored missions continue offline with data buffered on board) and hosting as managed cloud, customer-hosted cloud or on-premises.",
+   "offline_operation": true,
+   "cloud_required": false
   },
   {
    "id": "addverb-trakr-20",
@@ -42989,7 +43544,9 @@
    "sources": [
     "https://addverb.ai/quadruped-robot-trakr",
     "https://addverb.ai/blog/how-physical-ai-works-robot-stack",
-    "https://addverb.com/contact-us/"
+    "https://addverb.com/contact-us/",
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
    ],
    "summary": "Heavy-duty industrial quadruped for inspection and security patrol carrying up to 20 kg.",
    "image_url": null,
@@ -43010,7 +43567,16 @@
      "US"
     ],
     "source": "https://addverb.com/contact-us/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_sources": [
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
   },
   {
    "id": "addverb-trakr-5",
@@ -43050,7 +43616,9 @@
     "https://addverb.ai/quadruped-robot-trakr",
     "https://addverb.ai/trakr",
     "https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped",
-    "https://addverb.com/contact-us/"
+    "https://addverb.com/contact-us/",
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
    ],
    "summary": "Compact 18 kg quadruped for remote inspection, data collection and security patrol, climbing steps up to 170 mm.",
    "image_url": null,
@@ -43071,7 +43639,16 @@
      "US"
     ],
     "source": "https://addverb.com/contact-us/"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001"
+   ],
+   "security_sources": [
+    "https://addverb.com/quality-assurance/",
+    "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
   },
   {
    "id": "aeroarc-mule",
@@ -43923,7 +44500,8 @@
     "https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
     "https://spot.clobot.co.kr/",
     "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
-    "https://bostondynamics.com/partners/"
+    "https://bostondynamics.com/partners/",
+    "https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf"
    ],
    "summary": "Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.",
    "verification": "official",
@@ -43965,7 +44543,18 @@
    "max_slope_deg": 30,
    "stairs_max_riser_mm": 220,
    "api_access": "open",
-   "api_source": "https://github.com/boston-dynamics/spot-sdk"
+   "api_source": "https://github.com/boston-dynamics/spot-sdk",
+   "assembly_country": "US",
+   "offline_operation": true,
+   "cloud_required": false,
+   "secure_boot": true,
+   "signed_ota_updates": true,
+   "security_sources": [
+    "https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf",
+    "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf"
+   ],
+   "security_checked": "2026-12-19",
+   "security_note": "Boston Dynamics' Spot and Site Hub security white paper (Spot 4.0 / Orbit 4.0): secure boot verifies Boston Dynamics-signed software at every boot stage, updates are signed and verified on the device before installation, and Spot and the Site Hub can operate in a fully isolated environment without access to external networks. Assembly country from the Spot user manual: designed in Massachusetts, made in USA."
   },
   {
    "id": "boston-dynamics-wildcat",
@@ -48534,7 +49123,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/d5",
    "sources": [
     "https://www.pudurobotics.com/en/products/d5",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Industry-grade IP67 autonomous quadruped for delivery, inspection and security with 275 TOPS compute and 360° LiDAR perception.",
    "image_url": null,
@@ -48564,7 +49154,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "rt-corporation-mujina",
@@ -52786,7 +53383,8 @@
    "official_url": "https://www.pudurobotics.com/en/products/d5",
    "sources": [
     "https://www.pudurobotics.com/en/products/d5",
-    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+    "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+    "https://www.pudurobotics.com/en/news/906"
    ],
    "summary": "Wheeled-leg variant of PUDU D5 for fast all-terrain delivery and inspection, IP67, up to 5 m/s.",
    "image_url": "https://cdn.pudutech.com/D5w_1b091e884c.png",
@@ -52810,7 +53408,14 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "security_certs": [
+    "ISO/IEC 27001",
+    "ISO/IEC 27701"
+   ],
+   "security_source": "https://www.pudurobotics.com/en/news/906",
+   "security_checked": "2026-12-19",
+   "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
   },
   {
    "id": "rivr-one",

@@ -132,6 +132,90 @@
         "ko": "ISO 3691-4에 대응하는 북미 표준. 제조사가 직접 밝힌 경우에만 기록한다."
       },
       "url": "https://www.automate.org/standards/robotic-safety-standards"
+    },
+    {
+      "name": "IEC 62443-4-1",
+      "title": {
+        "en": "Security for industrial automation and control systems — Part 4-1: Secure product development lifecycle requirements",
+        "ko": "산업 자동화 및 제어 시스템 보안 — 4-1부: 안전한 제품 개발 수명주기 요구사항"
+      },
+      "note": {
+        "en": "The process standard a maker is certified against for secure development; a company-level certificate, not a certificate of one robot.",
+        "ko": "제조사가 안전한 개발을 위해 인증받는 프로세스 표준. 회사 차원의 인증이며 특정 로봇의 인증이 아니다."
+      },
+      "url": "https://webstore.iec.ch/en/publication/33615"
+    },
+    {
+      "name": "IEC 62443-4-2",
+      "title": {
+        "en": "Security for industrial automation and control systems — Part 4-2: Technical security requirements for IACS components",
+        "ko": "산업 자동화 및 제어 시스템 보안 — 4-2부: IACS 구성요소의 기술 보안 요구사항"
+      },
+      "note": {
+        "en": "The technical requirements for a product or component, with security levels (SL). Recorded only when the maker states it for the robot, or names it in the note as a software component.",
+        "ko": "제품·구성요소의 기술 요구사항과 보안 수준(SL). 제조사가 로봇에 대해 밝히거나 소프트웨어 구성요소로 비고에 이름을 댄 경우에만 기록한다."
+      },
+      "url": "https://webstore.iec.ch/en/publication/34421"
+    },
+    {
+      "name": "ISO/IEC 27001",
+      "title": {
+        "en": "Information security management systems — Requirements",
+        "ko": "정보보호 관리체계 — 요구사항"
+      },
+      "note": {
+        "en": "A company-level information security management system certification; it does not certify a robot, and the catalog records it as a company certificate in the note.",
+        "ko": "회사 차원의 정보보호 관리체계 인증. 로봇 자체를 인증하는 것은 아니며 카탈로그는 비고에 회사 인증으로 적는다."
+      },
+      "url": "https://www.iso.org/standard/27001"
+    },
+    {
+      "name": "ISO/IEC 27701",
+      "title": {
+        "en": "Privacy information management systems — Requirements (2019 edition)",
+        "ko": "프라이버시 정보 관리체계 — 요구사항(2019년판)"
+      },
+      "note": {
+        "en": "Privacy controls built on an ISO/IEC 27001 management system, also a company-level certificate.",
+        "ko": "ISO/IEC 27001 관리체계 위에 얹는 개인정보 보호 통제. 역시 회사 차원의 인증이다."
+      },
+      "url": "https://www.iso.org/standard/71670.html"
+    },
+    {
+      "name": "SOC 2 (AICPA Trust Services Criteria)",
+      "title": {
+        "en": "2017 Trust Services Criteria for Security, Availability, Processing Integrity, Confidentiality and Privacy (with revised points of focus, 2022)",
+        "ko": "보안·가용성·처리 무결성·기밀성·프라이버시를 위한 2017 신뢰 서비스 기준(2022년 개정 초점 포함)"
+      },
+      "note": {
+        "en": "An independent auditor's report on a service organisation's controls. SOC 2 Type II covers a period; a public SOC 3 report is the general-use summary.",
+        "ko": "서비스 조직의 통제에 대한 독립 감사인의 보고서. SOC 2 Type II는 일정 기간을 다루고, 공개용 SOC 3 보고서는 그 요약본이다."
+      },
+      "url": "https://www.aicpa-cima.com/resources/article/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+    },
+    {
+      "name": "TISAX",
+      "title": {
+        "en": "Trusted Information Security Assessment Exchange (ENX Association)",
+        "ko": "신뢰할 수 있는 정보보안 평가 교환(TISAX, ENX 협회)"
+      },
+      "note": {
+        "en": "An information security assessment and exchange mechanism for the automotive supply chain, based on the VDA ISA catalogue.",
+        "ko": "VDA ISA 카탈로그를 바탕으로 한 자동차 공급망용 정보보안 평가·교환 제도."
+      },
+      "url": "https://www.enx.com/en-us/tisax/"
+    },
+    {
+      "name": "ETSI EN 303 645",
+      "title": {
+        "en": "Cyber security for consumer Internet of Things: Baseline requirements",
+        "ko": "소비자용 사물인터넷 사이버 보안: 기본 요구사항"
+      },
+      "note": {
+        "en": "Cyber security provisions for internet-connected consumer devices, including connected consumer robots.",
+        "ko": "인터넷에 연결되는 소비자 기기(연결형 소비자 로봇 포함)를 위한 사이버 보안 요구사항."
+      },
+      "url": "https://www.etsi.org/deliver/etsi_en/303600_303699/303645/02.01.01_60/en_303645v020101p.pdf"
     }
   ],
   "groups": {
@@ -627,6 +711,102 @@
         "definition": "개발자가 SDK나 API를 얻는 방식. open(누구나 내려받거나 복제할 수 있게 공개), gated(등록·승인·라이선스 계약 뒤 제공), none(제조사가 공개 API·SDK를 제공하지 않는다고 밝힘).",
         "ambiguity": "공개 접근은 오픈소스 라이선스와 다르다. 비공개 라이선스 SDK도 누구나 내려받을 수 있다. 내려받기 전에 이메일만 받는 개발자 포털도 gated이며, 내려받기 없는 문서 페이지만으로는 어느 쪽도 아니다.",
         "qualifier": "SDK가 공개인지, gated라면 무엇을 요구하는지, 그리고 어느 에디션·지역에 제공되는지."
+      }
+    },
+    "assembly_country": {
+      "en": {
+        "definition": "The ISO 3166-1 alpha-2 country code the maker states the robot is assembled or manufactured in. Absent when the maker does not state it.",
+        "ambiguity": "A maker's headquarters country, a subsidiary's location or the country in a press quote is not an assembly country. Some makers state 'made in', 'assembled in' or 'manufactured in' for one factory or one model only, and a product can be assembled from components made elsewhere.",
+        "qualifier": "The maker's own wording (assembled, manufactured, made) and the scope — one model, one production line or the whole range. The assembly country is never inferred from where the maker is headquartered."
+      },
+      "ko": {
+        "definition": "제조사가 해당 로봇의 조립·제조 국가로 밝힌 ISO 3166-1 alpha-2 국가 코드. 제조사가 밝히지 않으면 비어 있습니다.",
+        "ambiguity": "제조사 본사 국가, 자회사 소재지나 보도자료 속 발언만으로는 조립 국가가 되지 않습니다. 제조사가 특정 공장·특정 모델에만 'made in', 'assembled in', 'manufactured in'을 적기도 하며, 부품은 다른 나라에서 만들어 조립만 한 경우도 있습니다.",
+        "qualifier": "제조사의 표현(조립·제조·생산)과 적용 범위(한 모델, 한 생산 라인, 전 제품군). 조립 국가는 제조사 본사 국가로부터 추론하지 않습니다."
+      }
+    },
+    "offline_operation": {
+      "en": {
+        "definition": "true when the maker states the robot works without a cloud or internet connection; false when the maker states it needs one. Absent when the maker states neither.",
+        "ambiguity": "'Works offline' can mean the robot keeps driving, or only that logging continues while a feature stops. A maker may state it for autonomous navigation but still require the network for fleet management, updates or voice features.",
+        "qualifier": "Which functions the maker says keep working offline and which need a connection, and whether the statement covers the whole line or one mode."
+      },
+      "ko": {
+        "definition": "제조사가 로봇이 클라우드나 인터넷 연결 없이 동작한다고 밝히면 true, 연결이 필요하다고 밝히면 false. 어느 쪽도 밝히지 않으면 비어 있습니다.",
+        "ambiguity": "'오프라인 동작'이 로봇 주행이 계속된다는 뜻일 수도 있고, 로그만 남기고 기능은 멈춘다는 뜻일 수도 있습니다. 자율 주행은 오프라인이라도 플릿 관리·업데이트·음성 기능에는 연결이 필요할 수 있습니다.",
+        "qualifier": "제조사가 연결 없이 계속 된다고 밝힌 기능과 연결이 필요한 기능, 그리고 그 진술이 제품군 전체에 해당하는지 특정 모드에 해당하는지."
+      }
+    },
+    "cloud_required": {
+      "en": {
+        "definition": "true when the maker states a cloud connection is required to operate the robot; false when the maker states it is not. Absent when the maker states neither.",
+        "ambiguity": "A cloud dashboard, analytics or updates do not by themselves make a cloud connection required for operation, and a maker offering cloud or on-premises hosting states an option, not a requirement.",
+        "qualifier": "Which function is said to require the cloud, and whether the maker states it for the robot or only for a companion service."
+      },
+      "ko": {
+        "definition": "제조사가 로봇 운영에 클라우드 연결이 필요하다고 밝히면 true, 필요 없음을 밝히면 false. 어느 쪽도 밝히지 않으면 비어 있습니다.",
+        "ambiguity": "클라우드 대시보드·분석·업데이트가 있다는 사실만으로 운영에 클라우드가 필수라고 볼 수 없고, 클라우드와 온프레미스 호스팅을 함께 제공하는 것은 선택지이지 요구사항이 아닙니다.",
+        "qualifier": "어떤 기능이 클라우드를 요구한다고 밝혔는지, 그리고 그 진술이 로봇에 대한 것인지 부가 서비스에 대한 것인지."
+      }
+    },
+    "data_residency_options": {
+      "en": {
+        "definition": "The places the maker states robot data can be stored or processed in: ISO 3166-1 alpha-2 country codes and the region codes EU and EEA, sorted. Absent when the maker states none.",
+        "ambiguity": "A cloud provider's global list of regions is not the maker's offered residency options, and a privacy policy's service-provider locations are not necessarily where robot data is kept. A maker may state one option as the default and others on request.",
+        "qualifier": "Which data the option covers (robot telemetry, maps, video or account data), whether it is the default or on request, and whether the option is a chosen region or a hosting mode."
+      },
+      "ko": {
+        "definition": "제조사가 로봇 데이터를 저장·처리할 수 있다고 밝힌 지역: ISO 3166-1 alpha-2 국가 코드와 지역 코드 EU, EEA를 정렬한 목록. 제조사가 밝히지 않으면 비어 있습니다.",
+        "ambiguity": "클라우드 사업자의 전 세계 리전 목록은 제조사가 제공하는 거주지 선택지가 아니며, 개인정보 처리방침에 적힌 서비스 제공자 소재지가 로봇 데이터 저장 위치라는 뜻도 아닙니다. 기본값으로 한 곳을 밝히고 요청 시 다른 곳을 제공하기도 합니다.",
+        "qualifier": "선택지가 적용되는 데이터(로봇 텔레메트리, 지도, 영상, 계정 데이터), 기본인지 요청 시인지, 선택한 리전인지 호스팅 방식인지."
+      }
+    },
+    "security_certs": {
+      "en": {
+        "definition": "The security certifications or standards the maker states it holds or follows, from the catalog's vocabulary and in its order (for example IEC 62443-4-1, ISO/IEC 27001, SOC 2 Type II, TISAX). Absent when the maker states none.",
+        "ambiguity": "A company-level certificate (an information security management system) is not a certificate of the robot or its firmware, and a maker saying it 'follows' or is 'aligned with' a standard has not said it is certified. A product certificate for one controller, operating system or cloud service may not cover the mobile robot record it is listed beside.",
+        "qualifier": "The maker's own wording (certified, aligned with, following), the certifying body where stated, what is certified (the company, a process, a product, a cloud service) and the scope the maker gives. The note on the record carries this."
+      },
+      "ko": {
+        "definition": "제조사가 보유하거나 따른다고 밝힌 보안 인증·표준을 카탈로그 어휘와 순서대로 적은 목록(예: IEC 62443-4-1, ISO/IEC 27001, SOC 2 Type II, TISAX). 제조사가 밝히지 않으면 비어 있습니다.",
+        "ambiguity": "회사 차원의 인증(정보보호 관리체계)은 로봇이나 펌웨어 자체의 인증이 아니며, 제조사가 표준을 '따른다'거나 '정렬돼 있다'고 한 것은 인증받았다는 뜻이 아닙니다. 특정 컨트롤러·운영체제·클라우드 서비스의 제품 인증이 그 옆에 적힌 모바일 로봇까지 포괄하지 않을 수 있습니다.",
+        "qualifier": "제조사의 표현(인증, 정렬, 준수), 명시된 경우 인증 기관, 인증 대상(회사·프로세스·제품·클라우드 서비스), 제조사가 밝힌 적용 범위. 레코드의 비고에 적습니다."
+      }
+    },
+    "secure_boot": {
+      "en": {
+        "definition": "true when the maker states the robot verifies the integrity and signature of its boot software before running it; false when the maker states it does not. Absent when the maker states neither.",
+        "ambiguity": "A secure boot chain can cover only part of the boot stages, or rely on a hardware root of trust such as a TPM. A platform that mentions disk encryption does not necessarily state secure boot.",
+        "qualifier": "What the maker says is verified (boot loader, kernel, application software, updates) and the hardware root of trust it names."
+      },
+      "ko": {
+        "definition": "제조사가 로봇이 부팅 소프트웨어의 무결성과 서명을 확인한 뒤 실행한다고 밝히면 true, 그렇지 않다고 밝히면 false. 어느 쪽도 밝히지 않으면 비어 있습니다.",
+        "ambiguity": "보안 부팅 체인이 부팅 단계 일부만 덮거나 TPM 같은 하드웨어 신뢰 루트에 의존할 수 있습니다. 디스크 암호화를 언급한 플랫폼이 보안 부팅까지 밝혔다고 볼 수는 없습니다.",
+        "qualifier": "제조사가 무엇을 검증한다고 밝혔는지(부트로더, 커널, 응용 소프트웨어, 업데이트)와 명시한 하드웨어 신뢰 루트."
+      }
+    },
+    "signed_ota_updates": {
+      "en": {
+        "definition": "true when the maker states over-the-air updates are cryptographically signed and verified on the device before installation; false when the maker states they are not. Absent when the maker states neither.",
+        "ambiguity": "An encrypted update channel (TLS) protects an update in transit but is not a signature verified on the device. A maker may sign firmware updates while a cloud or app component is updated separately.",
+        "qualifier": "What is signed and verified, the key owner where stated, and whether this covers the robot firmware, the fleet software or both."
+      },
+      "ko": {
+        "definition": "제조사가 무선(OTA) 업데이트가 암호학적으로 서명되어 설치 전 기기에서 검증된다고 밝히면 true, 그렇지 않다고 밝히면 false. 어느 쪽도 밝히지 않으면 비어 있습니다.",
+        "ambiguity": "암호화된 업데이트 채널(TLS)은 전송 중 보호일 뿐 기기에서 검증하는 서명이 아닙니다. 펌웨어 업데이트는 서명하면서 클라우드나 앱 구성요소는 따로 업데이트할 수 있습니다.",
+        "qualifier": "무엇이 서명·검증되는지, 명시된 경우 키 소유자, 그리고 로봇 펌웨어·플릿 소프트웨어 중 어디까지인지."
+      }
+    },
+    "sbom_available": {
+      "en": {
+        "definition": "true when the maker states a software bill of materials (SBOM) for the robot or its software is available to customers; false when the maker states it is not. Absent when the maker states neither.",
+        "ambiguity": "An advisory recommending that customers keep an SBOM, or a tool that can generate one, is not the maker publishing an SBOM for this robot. A maker may offer an SBOM to customers under NDA only.",
+        "qualifier": "How the maker says the SBOM is available (public download, on request, under NDA), its format where stated, and which product it covers."
+      },
+      "ko": {
+        "definition": "제조사가 로봇 또는 그 소프트웨어의 소프트웨어 자재명세서(SBOM)를 고객에게 제공한다고 밝히면 true, 제공하지 않는다고 밝히면 false. 어느 쪽도 밝히지 않으면 비어 있습니다.",
+        "ambiguity": "고객에게 SBOM을 권장하는 보안 권고문이나 SBOM을 생성할 수 있는 도구가 있다는 사실은 제조사가 이 로봇의 SBOM을 공개한다는 뜻이 아닙니다. 고객에게만 비밀유지계약(NDA) 아래 제공할 수도 있습니다.",
+        "qualifier": "제조사가 밝힌 제공 방식(공개 다운로드, 요청 시, NDA 아래), 명시된 경우 형식, 그 SBOM이 덮는 제품 범위."
       }
     }
   },

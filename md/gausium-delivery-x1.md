@@ -21,9 +21,19 @@
 | Max speed | 1.2 m/s (4.3 km/h) |
 | Runtime | 14 h |
 | Status | Commercial |
+| Security certifications | ISO/IEC 27001, ISO/IEC 27701 |
 | Sensors | LiDAR, 3D camera |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: ISO/IEC 27001, ISO/IEC 27701
+- Maker source: [gausium.com](https://gausium.com/news/gausium-receives-first-ukas-accredited-iso-iec-277012019-certification-issued-by-sgs-china/)
+- Checked: 2026-12-19
+- Maker wording: Gausium received ISO/IEC 27001 certification from SGS in 2022 and ISO/IEC 27701:2019 in June 2024 — company-level certificates recorded on the Gausium record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -36,6 +46,7 @@ Delivery X1 and X1 Pro share one spec page; values are X1 (Pro: 531 mm wide, 131
 ## Sources
 
 - Official page: [gausium.com](https://gausium.com/specs/delivery-x1/)
+- [gausium.com](https://gausium.com/news/gausium-receives-first-ukas-accredited-iso-iec-277012019-certification-issued-by-sgs-china/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -43,4 +54,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

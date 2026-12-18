@@ -64,6 +64,10 @@ FIELDS = [
     ("onboard_compute", "onboard", ""),
     ("compute_detail", "compute", ""), ("compute_soc", "compute_soc", ""),
     ("compute_tops", "compute_tops", "TOPS"), ("compute_memory_gb", "compute_memory", "GB"),
+    ("assembly_country", "sec_assembly", ""), ("offline_operation", "sec_offline", ""),
+    ("cloud_required", "sec_cloud", ""), ("data_residency_options", "sec_residency", ""),
+    ("security_certs", "sec_certs", ""), ("secure_boot", "sec_secure_boot", ""),
+    ("signed_ota_updates", "sec_signed_ota", ""), ("sbom_available", "sec_sbom", ""),
 ]
 FIELD_UNIT = {f: u for f, _, u in FIELDS}
 

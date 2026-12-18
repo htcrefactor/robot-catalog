@@ -16,6 +16,7 @@
 | Payload | 1,814 kg |
 | Max speed | 2.24 m/s (8.1 km/h) |
 | Status | Commercial |
+| Security certifications | ISO/IEC 27001 |
 | Sensors | 5x 2D and 3D LiDAR sensors (layered safety), 3D computer vision payload detection |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -27,6 +28,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Maker wording: Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
+## Security and provenance
+
+- Security certifications: ISO/IEC 27001
+- Maker source: [seegrid.com](https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/)
+- Checked: 2026-12-19
+- Maker wording: Seegrid's Information Security Management System is certified to ISO/IEC 27001:2022 (announced 11 November 2025) — a company-level certificate recorded on each Seegrid record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -151,7 +161,8 @@ Checked 2026-11-22 against the Seegrid Lift CR1 page: 15 ft lift, 4,000 lb (1,81
 
 - Official page: [seegrid.com](https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr)
 - [seegrid.com](https://seegrid.com/vda-5050/)
+- [seegrid.com](https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

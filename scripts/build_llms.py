@@ -94,6 +94,41 @@ def interop_rows(r, archive=None):
     return rows
 
 
+def security_rows(r, archive=None):
+    """The record's security and provenance values (issue #193) as Markdown lines. Only stored values
+    are printed — a field the maker does not publish never appears — and a record with none prints
+    nothing. Absence means not published, not insecure."""
+    if not any(r.get(k) is not None for k in ("assembly_country", "offline_operation", "cloud_required",
+                                             "data_residency_options", "security_certs", "secure_boot",
+                                             "signed_ota_updates", "sbom_available")):
+        return []
+    rows = []
+    yn = lambda v: "yes" if v is True else "no"
+    if r.get("assembly_country"):
+        rows.append("Assembly country (ISO 3166-1 alpha-2): " + r["assembly_country"])
+    if r.get("offline_operation") is not None:
+        rows.append("Works offline: " + yn(r["offline_operation"]))
+    if r.get("cloud_required") is not None:
+        rows.append("Cloud required: " + yn(r["cloud_required"]))
+    if r.get("data_residency_options"):
+        rows.append("Data residency options: " + ", ".join(r["data_residency_options"]))
+    if r.get("security_certs"):
+        rows.append("Security certifications: " + ", ".join(r["security_certs"]))
+    if r.get("secure_boot") is not None:
+        rows.append("Secure boot: " + yn(r["secure_boot"]))
+    if r.get("signed_ota_updates") is not None:
+        rows.append("Signed OTA updates: " + yn(r["signed_ota_updates"]))
+    if r.get("sbom_available") is not None:
+        rows.append("SBOM available: " + yn(r["sbom_available"]))
+    for u in ([r["security_source"]] if r.get("security_source") else list(r.get("security_sources") or [])):
+        rows.append("Maker source: %s%s" % (link(u), archived(u, archive)))
+    if r.get("security_checked"):
+        rows.append("Checked: %s" % r["security_checked"])
+    if r.get("security_note"):
+        rows.append("Maker wording: " + plain(r["security_note"]))
+    return rows
+
+
 def load():
     data = json.load(open(os.path.join(ROOT, "data", "robots.json"), encoding="utf-8"))
     specs = {}
@@ -218,6 +253,14 @@ def core_rows(r):
     put("API access", r.get("api_access"))
     put("On-board compute", r.get("onboard_compute"))
     put("Compute", r.get("compute_detail"))
+    put("Assembly country", r.get("assembly_country"))
+    put("Works offline", r.get("offline_operation"))
+    put("Cloud required", r.get("cloud_required"))
+    put("Data residency options", ", ".join(r.get("data_residency_options") or []))
+    put("Security certifications", ", ".join(r.get("security_certs") or []))
+    put("Secure boot", r.get("secure_boot"))
+    put("Signed OTA updates", r.get("signed_ota_updates"))
+    put("SBOM available", r.get("sbom_available"))
     put("Sensors", ", ".join(r.get("sensors") or []))
     return rows
 
@@ -318,6 +361,18 @@ def robot_md(r, meta, spec, archive=None):
         a("Only a fleet interface standard or an integration interface the maker states is recorded here. "
           "Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states "
           "nothing keeps no block.")
+        a("")
+
+    sec_rows = security_rows(r, archive)
+    if sec_rows:
+        a("## Security and provenance")
+        a("")
+        for line in sec_rows:
+            a("- " + line)
+        a("")
+        a("Only what the maker's own security or compliance page states. An empty value means the maker "
+          "does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and "
+          "the assembly country is never inferred from where the maker is headquartered.")
         a("")
 
     if spec and spec.get("specs"):
@@ -429,6 +484,7 @@ def build_llms(data, specs):
     with_specs = sum(1 for r in robots if specs.get(r["id"], {}).get("specs"))
     with_availability = sum(1 for r in robots if r.get("availability"))
     with_interop = sum(1 for r in robots if r.get("interop"))
+    with_security = sum(1 for r in robots if any(r.get(k) is not None for k in ("assembly_country", "offline_operation", "cloud_required", "data_residency_options", "security_certs", "secure_boot", "signed_ota_updates", "sbom_available")))
 
     out = []
     a = out.append
@@ -462,6 +518,11 @@ def build_llms(data, specs):
       "(REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table "
       "filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose "
       "maker states nothing keeps no block." % with_interop)
+    a("- Security and provenance: %d records state an assembly country, offline operation, cloud "
+      "requirement, data residency, security certification, secure boot, signed OTA updates or SBOM "
+      "availability, each taken from a maker page; index.html filters on it with ?sec=offline and "
+      "?sec=certified. A record whose maker states nothing keeps no value — absence means not "
+      "published, not insecure." % with_security)
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -619,6 +680,25 @@ def build_llms_full(data, specs):
             if av_bits:
                 srcs = [av["source"]] if av.get("source") else list(av.get("sources") or [])
                 a("- Availability: " + "; ".join(av_bits) + (" — " + ", ".join(srcs) if srcs else ""))
+            sec_bits = []
+            if r.get("assembly_country"):
+                sec_bits.append("assembly country " + r["assembly_country"])
+            if r.get("offline_operation") is not None:
+                sec_bits.append("works offline " + ("yes" if r["offline_operation"] else "no"))
+            if r.get("cloud_required") is not None:
+                sec_bits.append("cloud required " + ("yes" if r["cloud_required"] else "no"))
+            if r.get("data_residency_options"):
+                sec_bits.append("data residency " + ", ".join(r["data_residency_options"]))
+            if r.get("security_certs"):
+                sec_bits.append("security certifications " + ", ".join(r["security_certs"]))
+            if r.get("secure_boot") is not None:
+                sec_bits.append("secure boot " + ("yes" if r["secure_boot"] else "no"))
+            if r.get("signed_ota_updates") is not None:
+                sec_bits.append("signed OTA updates " + ("yes" if r["signed_ota_updates"] else "no"))
+            if r.get("sbom_available") is not None:
+                sec_bits.append("SBOM available " + ("yes" if r["sbom_available"] else "no"))
+            if sec_bits:
+                a("- Security: " + "; ".join(sec_bits))
             sources = []
             if r.get("official_url"):
                 sources.append(r["official_url"])
