@@ -22,8 +22,18 @@
 | Runtime | 6.5 h |
 | Released | 2020 |
 | Status | Commercial |
+| Security certifications | IEC 62443-4-1 |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: IEC 62443-4-1
+- Maker source: [hairobotics.com](https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations)
+- Checked: 2026-12-19
+- Maker wording: Hai Robotics achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 2 April 2026) — a company-level certificate recorded on each Hai Robotics record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -37,6 +47,7 @@ Telescopic-lift autonomous case-handling robot (ACR). Max picking height has gro
 
 - Official page: [hairobotics.com](https://www.hairobotics.com/robots/haipick-a42t)
 - [hairobotics.com](https://www.hairobotics.com/node/190)
+- [hairobotics.com](https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -44,4 +55,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

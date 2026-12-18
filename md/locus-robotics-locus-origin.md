@@ -19,9 +19,20 @@
 | Payload | 36 kg |
 | Runtime | 14 h |
 | Status | Commercial |
+| Security certifications | SOC 2 Type II, SOC 3 |
 | Sensors | Multi-sensor and camera-based navigation (details not published) |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: SOC 2 Type II, SOC 3
+- Maker source: [locusrobotics.com](https://locusrobotics.com/platform/security-compliance/)
+- Maker source: [trust.locusrobotics.com](https://trust.locusrobotics.com/)
+- Checked: 2026-12-19
+- Maker wording: Locus Robotics states it maintains SOC 2 compliance and undergoes independent third-party audits; its trust center lists SOC 2 Type 2 and SOC 3 for the Locus autonomous mobile robot solution — company-level attestations recorded on each Locus record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -136,7 +147,9 @@ Checked 2026-11-19 on the maker page: 20.4x22.8x62 in (518x579x1575 mm), 36 kg p
 ## Sources
 
 - Official page: [locusrobotics.com](https://locusrobotics.com/platform/locus-origin/)
+- [locusrobotics.com](https://locusrobotics.com/platform/security-compliance/)
+- [trust.locusrobotics.com](https://trust.locusrobotics.com/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

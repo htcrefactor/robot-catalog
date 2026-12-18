@@ -23,6 +23,7 @@
 | IP rating | IP54 |
 | Status | Commercial |
 | API | yes |
+| Security certifications | IEC 62443-4-1 |
 | Sensors | Front and rear safety laser scanners, Optional 3D obstacle detection camera |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -34,6 +35,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Maker wording: Maker product page: 'Since the platform is VDA 5050 compatible, it can be easily and quickly integrated into any existing production system.'
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
+## Security and provenance
+
+- Security certifications: IEC 62443-4-1
+- Maker source: [kuka.com](https://www.kuka.com/en-us/services/cybersecurity)
+- Checked: 2026-12-19
+- Maker wording: KUKA states that its Product Development Process has been certified by TÜV SÜD in accordance with IEC 62443-4-1 — a company-level process certificate recorded on each KUKA record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -184,7 +194,8 @@ Checked 2026-11-19 against the KUKA AMR brochure: 1,000x750x353 mm, 246 kg, 600 
 - Official page: [kuka.com](https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive)
 - [kuka.com](https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf)
 - [kuka.com](https://www.kuka.com/ko-kr/)
+- [kuka.com](https://www.kuka.com/en-us/services/cybersecurity)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
