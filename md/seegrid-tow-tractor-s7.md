@@ -20,6 +20,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Maker source: [seegrid.com](https://seegrid.com/vda-5050/)
+- Maker wording: Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -32,6 +40,7 @@ Formerly 'Palion Tow Tractor'. Autonomous tugger: 10,000 lb (4,536 kg) is TOWING
 
 - Official page: [seegrid.com](https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr/)
 - [seegrid.com](https://seegrid.com/autonomous-mobile-robots/tow-tractor-s7-amr)
+- [seegrid.com](https://seegrid.com/vda-5050/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

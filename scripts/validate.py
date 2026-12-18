@@ -16,6 +16,13 @@ KR_KINDS = {"direct", "distributor", "reseller"}
 ORDER_MODES = {"direct", "distributor-only", "quote-only", "pre-order", "research-program"}
 AVAIL_KEYS = {"sold_in", "ordering", "distributors", "support_regions", "source", "sources"}
 DIST_KEYS = {"name", "country", "url", "source"}
+# Fleet interoperability (issue #187): the standard fleet interfaces and the integration interfaces the
+# catalog records, in the order they are listed, the keys one interop block may carry, and the categories
+# the block applies to (AMR/AGV, delivery and mobile-platform records).
+FLEET_PROTOCOLS = ["VDA 5050 v1", "VDA 5050 v2", "VDA 5050 v3", "VDA 5050", "MassRobotics", "OPC UA", "Open-RMF", "vendor-only"]
+INTERFACES = ["REST API", "MQTT", "ROS 2", "PLC I/O", "WMS connector"]
+INTEROP_KEYS = {"fleet_protocols", "integration_interfaces", "source", "sources", "note"}
+INTEROP_CATS = {"AMR", "AGV", "Indoor delivery", "Outdoor delivery", "Mobile platform"}
 ISO_COUNTRY = set("""AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS
 BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET
 FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO
@@ -204,6 +211,60 @@ def check_availability(r, rid):
         err.append(f"{rid}: availability states sold_in/ordering/support_regions without a source URL")
 
 
+def check_interop(r, rid):
+    """One record's `interop` block (issue #187): a fleet protocol list and an integration interface list
+    from the schema's vocabularies, each value in the schema's order, and a maker source URL for them that
+    is also in the record's `sources`. A block with no value, an unknown value or a value without a maker
+    page behind it fails — the catalog never infers a protocol from marketing wording such as 'open'."""
+    it = r.get("interop")
+    if it is None:
+        return
+    if not isinstance(it, dict):
+        err.append(f"{rid}: interop must be an object")
+        return
+    if r.get("category") not in INTEROP_CATS:
+        err.append(f"{rid}: interop is only recorded for {sorted(INTEROP_CATS)} records, not {r.get('category')!r}")
+    for k in sorted(set(it) - INTEROP_KEYS):
+        err.append(f"{rid}: unknown interop key {k}")
+    for key, vocab in (("fleet_protocols", FLEET_PROTOCOLS), ("integration_interfaces", INTERFACES)):
+        v = it.get(key)
+        if v is None:
+            continue
+        if not isinstance(v, list) or not v:
+            err.append(f"{rid}: interop.{key} must be a non-empty list")
+            continue
+        if len(set(v)) != len(v):
+            err.append(f"{rid}: interop.{key} lists the same value more than once")
+        for x in v:
+            if x not in vocab:
+                err.append(f"{rid}: interop.{key} value {x!r} is not one of {vocab}")
+        order = [vocab.index(x) for x in v if x in vocab]
+        if order != sorted(order):
+            err.append(f"{rid}: interop.{key} must be listed in the schema's order {vocab}")
+    if not any(it.get(k) for k in ("fleet_protocols", "integration_interfaces")):
+        err.append(f"{rid}: interop carries no value — omit the field instead")
+    note = it.get("note")
+    if note is not None and (not isinstance(note, str) or not note.strip()):
+        err.append(f"{rid}: interop.note must be a non-empty string or omitted")
+    src = it.get("source")
+    srcs = it.get("sources")
+    if src is not None and srcs is not None:
+        err.append(f"{rid}: interop has both source and sources — keep one")
+    if srcs is not None and (not isinstance(srcs, list) or not srcs):
+        err.append(f"{rid}: interop.sources must be a non-empty list of URLs")
+        srcs = []
+    listed = [src] if src is not None else (srcs or [])
+    for u in listed:
+        if not (isinstance(u, str) and u.startswith("https://")):
+            err.append(f"{rid}: interop source must be an https URL, got {u!r}")
+        elif u not in (r.get("sources") or []):
+            err.append(f"{rid}: interop source {u} is not listed in the record's sources")
+    if len(set(listed)) != len(listed):
+        err.append(f"{rid}: interop source lists the same URL more than once")
+    if not listed and any(it.get(k) for k in ("fleet_protocols", "integration_interfaces")):
+        err.append(f"{rid}: interop states a protocol or an interface without a source URL")
+
+
 def load_fx():
     p = os.path.join(root, "data/fx.json")
     try:
@@ -268,6 +329,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         if ou is not None and not is_url(ou): err.append(f"{i}: official_url must be an http(s) URL or null")
         check_dev(r, i)
         check_availability(r, i)
+        check_interop(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
             v = r.get(k)

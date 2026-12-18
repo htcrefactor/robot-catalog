@@ -15,6 +15,7 @@ CSV_COLUMNS = [
     "max_slope_deg", "max_step_height_mm", "stairs", "stairs_max_riser_mm",
     "min_turning_radius_mm", "ground_clearance_mm", "min_door_width_mm", "terrain_source",
     "sold_in", "ordering", "distributors", "support_regions", "availability_source",
+    "fleet_protocols", "integration_interfaces", "interop_source",
     "api_support", "sdk_available", "sdk_name", "onboard_compute",
     "compute_detail", "ros_support", "ros2_support", "ros_distros", "ros_source",
     "sdk_languages", "sdk_url", "sim_models", "api_access", "api_source", "sensors",
@@ -85,12 +86,27 @@ def software_cells(record):
     }
 
 
+def interop_cells(record):
+    """The `interop` block (issue #187) flattened into CSV columns: the fleet protocols and the
+    integration interfaces the maker states, and the maker page behind them."""
+    it = record.get("interop") or {}
+    src = it.get("source") or "; ".join(it.get("sources") or [])
+    return {
+        "fleet_protocols": csv_cell(it.get("fleet_protocols")),
+        "integration_interfaces": csv_cell(it.get("integration_interfaces")),
+        "interop_source": csv_cell(src or None),
+    }
+
+
 def csv_row(record, archive_count=None):
     """One record as a CSV row, in CSV_COLUMNS order. `archive_count` fills the last column, the
     number of archived copies the record has in data/archive.json (0 when none or unknown)."""
     avail = availability_cells(record)
     soft = software_cells(record)
-    row = [avail[k] if k in avail else soft[k] if k in soft else csv_cell(record.get(k))
-           for k in CSV_COLUMNS if k != "archive_url_count"]
+    interop = interop_cells(record)
+    cells = dict(avail)
+    cells.update(soft)
+    cells.update(interop)
+    row = [cells[k] if k in cells else csv_cell(record.get(k)) for k in CSV_COLUMNS if k != "archive_url_count"]
     row.append(csv_cell(archive_count or 0))
     return row

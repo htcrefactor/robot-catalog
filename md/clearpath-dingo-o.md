@@ -33,9 +33,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [clearpathrobotics.com](https://clearpathrobotics.com/dingo-indoor-mobile-robot/) · [archived copy](https://web.archive.org/web/20261030233704/https://clearpathrobotics.com/dingo-indoor-mobile-robot/)
+- Maker wording: Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-52 values from 3 documents, checked against maker sources on 2026-11-04.
+53 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -126,6 +134,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Communication | Ethernet, USB 3.0 |  | [storage.pardot.com](https://storage.pardot.com/92812/1784208851BERynha7/DINGO_Datasheet_07162026.pdf) |
+| Integration interfaces | ROS 2 |  | [clearpathrobotics.com](https://clearpathrobotics.com/dingo-indoor-mobile-robot/) |
 
 ### Payload & Mounting
 

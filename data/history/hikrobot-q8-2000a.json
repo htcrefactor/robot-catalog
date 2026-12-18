@@ -1,0 +1,84 @@
+{
+ "id": "hikrobot-q8-2000a",
+ "name": "Q8-2000A",
+ "manufacturer": "Hikrobot",
+ "updated": "2026-12-18",
+ "events": [
+  {
+   "date": "2026-12-17",
+   "type": "updated",
+   "source": "https://www.hikrobotics.com/en/mobilerobot/LMR",
+   "changes": [
+    {
+     "field": "interop",
+     "from": null,
+     "to": {
+      "fleet_protocols": [
+       "VDA 5050 v2"
+      ],
+      "integration_interfaces": [
+       "MQTT",
+       "WMS connector"
+      ],
+      "sources": [
+       "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+       "https://www.hikrobotics.com/en/mobilerobot/software/"
+      ],
+      "note": "Hikrobot's own 'Mobile robot device access specification' (document dated 2026-11-06) states that its protocol is based on VDA 5050 version 2.0.0 over MQTT 3.1.1 (topic VDA/V2.0.0/HikRobot/<serial>/…). The software page states that RCS-2000 docks with WMS, MES and ERP systems."
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "http://www.hikrobotics.com/en/mobilerobot/LMR",
+      "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q8/Q8-2000-content"
+     ],
+     "to": [
+      "http://www.hikrobotics.com/en/mobilerobot/LMR",
+      "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q8/Q8-2000-content",
+      "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+      "https://www.hikrobotics.com/en/mobilerobot/software/"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "source": "https://www.hikrobotics.com/en/mobilerobot/LMR",
+   "changes": [
+    {
+     "field": "interop",
+     "from": null,
+     "to": {
+      "fleet_protocols": [
+       "VDA 5050 v2"
+      ],
+      "integration_interfaces": [
+       "MQTT",
+       "WMS connector"
+      ],
+      "note": "Hikrobot's own 'Mobile robot device access specification' (document dated 2026-11-06) states that its protocol is based on VDA 5050 version 2.0.0 over MQTT 3.1.1 (topic VDA/V2.0.0/HikRobot/<serial>/…). The software page states that RCS-2000 docks with WMS, MES and ERP systems.",
+      "sources": [
+       "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+       "https://www.hikrobotics.com/en/mobilerobot/software/"
+      ]
+     }
+    },
+    {
+     "field": "sources",
+     "from": [
+      "http://www.hikrobotics.com/en/mobilerobot/LMR",
+      "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q8/Q8-2000-content"
+     ],
+     "to": [
+      "http://www.hikrobotics.com/en/mobilerobot/LMR",
+      "https://wiki-lmr.rms.hikrobotics.com/zh/AMR/LMR/Q8/Q8-2000-content",
+      "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
+      "https://www.hikrobotics.com/en/mobilerobot/software/"
+     ]
+    }
+   ]
+  }
+ ]
+}

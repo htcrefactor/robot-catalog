@@ -20,9 +20,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Maker source: [seegrid.com](https://seegrid.com/vda-5050/)
+- Maker wording: Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-39 values from 3 documents, checked against maker sources on 2026-11-22.
+40 values from 3 documents, checked against maker sources on 2026-11-22.
 
 ### Identity
 
@@ -86,6 +94,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | Interoperability | VDA5050 supported (Seegrid announcement linked from CR1 page) | company-wide statement | [seegrid.com](https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr) |
 | Information security | Seegrid ISMS certified ISO/IEC 27001:2022 | company-level certification | [seegrid.com](https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr) |
+| Fleet protocols | VDA 5050 |  | [seegrid.com](https://seegrid.com/vda-5050/) |
 
 ### Payload & Mounting
 
@@ -141,6 +150,7 @@ Checked 2026-11-22 against the Seegrid Lift CR1 page: 15 ft lift, 4,000 lb (1,81
 ## Sources
 
 - Official page: [seegrid.com](https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr)
+- [seegrid.com](https://seegrid.com/vda-5050/)
 
 ---
 

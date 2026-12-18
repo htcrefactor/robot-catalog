@@ -38,9 +38,18 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Integration interfaces: REST API
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
+- Maker wording: Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-102 values from 2 documents, checked against maker sources on 2026-11-04.
+104 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -168,6 +177,8 @@ Only what the maker's own site states: the countries it names a sales or support
 | Safety I/O connections | 6 digital inputs, 6 digital outputs |  | [ai.motion.com](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf) |
 | Ethernet (top module) | M12 4-pin, 10/100 Mbit Ethernet with Modbus protocol; adapter for external antenna |  | [ai.motion.com](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf) |
 | Ethernet (personnel access) | RJ45 Ethernet port in rear compartment |  | [ai.motion.com](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf) |
+| Fleet protocols | VDA 5050 |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050) |
+| Integration interfaces | REST API |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050) |
 
 ### Payload & Mounting
 
@@ -225,6 +236,7 @@ Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 25
 - [ai.motion.com](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
 
 ---
 

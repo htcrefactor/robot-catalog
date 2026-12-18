@@ -25,9 +25,19 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050 v2
+- Integration interfaces: MQTT, WMS connector
+- Maker source: [media.rms.hikrobotics.com](https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf)
+- Maker source: [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/software/)
+- Maker wording: Hikrobot's own 'Mobile robot device access specification' (document dated 2026-11-06) states that its protocol is based on VDA 5050 version 2.0.0 over MQTT 3.1.1 (topic VDA/V2.0.0/HikRobot/<serial>/…). The software page states that RCS-2000 docks with WMS, MES and ERP systems.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-47 values from 4 documents, checked against maker sources on 2026-11-04.
+49 values from 4 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -104,6 +114,8 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Wireless communication | Wi-Fi with seamless roaming |  | [dev-images.bluestarinc-emea.com](https://dev-images.bluestarinc-emea.com/pdf/4753-datasheet.pdf) |
+| Fleet protocols | VDA 5050 v2 |  | [media.rms.hikrobotics.com](https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf) |
+| Integration interfaces | MQTT; WMS connector |  | [media.rms.hikrobotics.com](https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf) |
 
 ### Payload & Mounting
 
@@ -151,6 +163,8 @@ Checked 2026-11-19: record values come from the maker datasheet and Hikrobot LMR
 
 - Official page: [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/LMR/)
 - [pdf.directindustry.com](https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html)
+- [media.rms.hikrobotics.com](https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf)
+- [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/software/)
 
 ---
 

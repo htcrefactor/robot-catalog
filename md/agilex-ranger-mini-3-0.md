@@ -38,9 +38,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [global.agilex.ai](https://global.agilex.ai/products/ranger-mini-3) · [archived copy](https://web.archive.org/web/20260917212411/https://global.agilex.ai/products/ranger-mini-3)
+- Maker wording: Maker product page FAQ: 'Does it support ROS 2? Yes. It supports the AgileX UGV SDK, CAN-based control, and ROS 1 / ROS 2 development resources.'
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-60 values from 2 documents, checked against maker sources on 2026-11-04.
+61 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -136,6 +144,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | Communication interface | CAN (USB-to-CAN module included) |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/RANGER_MINI_3.0_USER_MANUAL_56669f58-ac26-4984-8aed-4ab40f7b6c74.pdf?v=1792566920) · 1.2 |
 | Rear expansion connector | Circular 4-pin connector: power (42-54.6 V, ≤15 A) + CAN |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/RANGER_MINI_3.0_USER_MANUAL_56669f58-ac26-4984-8aed-4ab40f7b6c74.pdf?v=1792566920) · 2.2 |
+| Integration interfaces | ROS 2 |  | [global.agilex.ai](https://global.agilex.ai/products/ranger-mini-3) |
 
 ### Payload & Mounting
 

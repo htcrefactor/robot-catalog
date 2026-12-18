@@ -34,9 +34,18 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Integration interfaces: REST API
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
+- Maker wording: Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-74 values from 3 documents, checked against maker sources on 2026-11-04.
+76 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -141,6 +150,13 @@ Only what the maker's own site states: the countries it names a sales or support
 | Pallet detection model training data | 1.2 million+ real and synthetic images |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling) |
 | Fleet software | MiR Fleet; MiR Insights |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling) |
 
+### Connectivity & Interfaces
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Fleet protocols | VDA 5050 |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050) |
+| Integration interfaces | REST API |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050) |
+
 ### Payload & Mounting
 
 | Spec | Value | Note | Source |
@@ -188,6 +204,7 @@ Checked 2026-11-19 against the MiR specification page: 1934x820x2120 mm, 750 kg,
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
 
 ---
 

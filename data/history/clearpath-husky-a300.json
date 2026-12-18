@@ -2,7 +2,7 @@
  "id": "clearpath-husky-a300",
  "name": "Husky A300",
  "manufacturer": "Clearpath Robotics (Rockwell Automation)",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
   {
    "date": "2026-12-12",
@@ -50,6 +50,24 @@
      "field": "api_source",
      "from": null,
      "to": "https://github.com/clearpathrobotics/clearpath_robot"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "source": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/",
+   "changes": [
+    {
+     "field": "interop",
+     "from": null,
+     "to": {
+      "integration_interfaces": [
+       "ROS 2"
+      ],
+      "note": "Maker product page: 'It ships with ROS 2'; the spec table lists ROS 2 Jazzy under ROS compatibility.",
+      "source": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/"
+     }
     }
    ]
   }

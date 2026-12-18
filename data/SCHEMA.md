@@ -268,6 +268,54 @@ values omits the object rather than carrying empty lists.
   worth buying. `scripts/validate.py` enforces the code set, the five ordering values, https URLs, the
   source-in-`sources` rule and that a distributor's country appears in `sold_in`.
 
+## Fleet interoperability (`interop`, issue #187)
+
+Buyers mixing AMRs and AGVs from several makers need to know whether a vehicle speaks a standard fleet
+interface or only its own cloud, because that decides the integration cost. One optional object per
+record, on AMR, AGV, Indoor delivery, Outdoor delivery and Mobile platform records; a record whose
+maker states nothing omits the object entirely.
+
+```json
+"interop": {
+  "fleet_protocols": ["VDA 5050 v2"],              // the standard fleet interfaces the maker names
+  "integration_interfaces": ["MQTT", "WMS connector"],  // the interfaces the maker publishes
+  "source": "https://www.agilox.net/en/products/", // or "sources": ["https://…", "https://…"]
+  "note": "AGILOX FAQ: a VDA 5050 connector based on version 2.1 …"   // the maker's own wording
+}
+```
+
+- **`fleet_protocols`** — one value per standard, from this vocabulary only: `VDA 5050 v1`,
+  `VDA 5050 v2`, `VDA 5050 v3`, `VDA 5050` (the maker names the standard but no version), `MassRobotics`,
+  `OPC UA`, `Open-RMF`, `vendor-only` (the maker states the robot works only with its own fleet
+  software). Listed in that order. The version is recorded only when the maker gives it.
+- **`integration_interfaces`** — from this vocabulary only: `REST API`, `MQTT`, `ROS 2`, `PLC I/O`,
+  `WMS connector`. Listed in that order.
+- **What counts as supported.** Only the maker's own documentation — the product page, datasheet,
+  manual, SDK documentation or press release — or the standards body's own conformance list, and only
+  where it names the standard or the interface. Marketing wording such as "open", "open platform",
+  "interoperable" or "works with any WMS" is **not** a statement of VDA 5050 or of any named interface,
+  and the catalog does not infer one from it. A statement about the maker's whole range is recorded on
+  each model it covers with the note saying so; a version the maker does not give is not filled in; an
+  adapter or connector sold separately is described in `note`. An interface that belongs to the fleet
+  software rather than to the vehicle is recorded too, with the component named in `note`.
+- `note` is optional and carries the maker's own wording or the scope of the claim (a version, an
+  adapter, a company-wide statement). It never adds a protocol the maker does not name.
+- `source` (one URL) or `sources` (a list, when the values come from more than one maker page) is the
+  maker page behind the values and every URL in it is also in the record's `sources`.
+- `safety_standards` is not repeated here: a standard such as ISO 3691-4 or ANSI/RIA R15.08 stays in the
+  safety fields and is filled only where the maker states it (issue #30).
+- No score, ranking or recommendation. `scripts/validate.py` enforces the vocabulary, the list order, the
+  category restriction, the https URLs and the source-in-`sources` rule.
+
+**Where it shows.** `robot.html` prints the block as "Fleet interoperability" with a link per protocol to
+`table.html?interop=<value>`; `table.html` filters on it and shows `Fleet protocols` and
+`Integration interfaces` columns; `interop.html` groups the records by protocol with the methodology
+note above and the interfaces the makers state. `data/robots.csv` holds `fleet_protocols`,
+`integration_interfaces` and `interop_source`; `jsonld/<id>.json` carries both lists as
+`additionalProperty`; `md/<id>.md` and `llms.txt` print them. The glossary entry of every value is on
+`glossary.html` and `glossary.ko.html` (`fleet_protocols`, `integration_interfaces`, and the standards
+list).
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what

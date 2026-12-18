@@ -2,7 +2,7 @@
  "id": "clearpath-jackal",
  "name": "Jackal",
  "manufacturer": "Clearpath Robotics (Rockwell Automation)",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
   {
    "date": "2026-12-12",
@@ -35,6 +35,24 @@
      "field": "api_source",
      "from": null,
      "to": "https://github.com/clearpathrobotics/clearpath_robot"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "source": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/",
+   "changes": [
+    {
+     "field": "interop",
+     "from": null,
+     "to": {
+      "integration_interfaces": [
+       "ROS 2"
+      ],
+      "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
+      "source": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/"
+     }
     }
    ]
   }

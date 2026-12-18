@@ -39,9 +39,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [clearpathrobotics.com](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) · [archived copy](https://web.archive.org/web/20261126131213/https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/)
+- Maker wording: Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-63 values from 3 documents, checked against maker sources on 2026-11-04.
+64 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -142,6 +150,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Wi-Fi | Wi-Fi adapter included |  | [storage.pardot.com](https://storage.pardot.com/92812/1748526832JH1SIJ41/JACKAL_DATA_SHEET_May2025.pdf) |
 | Bluetooth | yes |  | [clearpathrobotics.com](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) · Features |
 | Cable passthrough | Compressed-foam cable management port |  | [clearpathrobotics.com](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) · Features |
+| Integration interfaces | ROS 2 |  | [clearpathrobotics.com](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) |
 
 ### Payload & Mounting
 

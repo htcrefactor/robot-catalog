@@ -37,9 +37,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Integration interfaces: ROS 2
+- Maker source: [global.agilex.ai](https://global.agilex.ai/products/bunker-pro) · [archived copy](https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/bunker-pro)
+- Maker wording: Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-55 values from 2 documents, checked against maker sources on 2026-11-04.
+56 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -128,6 +136,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | System interface | CAN (USB-to-CAN module included); RS232 also mentioned for customization |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826) · 1.2 / 1.3 |
 | Rear panel | Q1 aviation connector (CAN + 60-80 V power), power switch, charging port, antenna, E-stop, status light |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826) · 2.1 |
 | Motion feedback cycle | 20 ms | frame 0x221; system status 0x211 at 200 ms | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826) · 3.3 |
+| Integration interfaces | ROS 2 |  | [global.agilex.ai](https://global.agilex.ai/products/bunker-pro) |
 
 ### Payload & Mounting
 

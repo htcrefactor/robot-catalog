@@ -30,9 +30,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Fleet interoperability
+
+- Fleet protocols: VDA 5050
+- Maker source: [ottomotors.com](https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/)
+- Maker wording: Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.
+
+Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
 ## Full spec sheet
 
-51 values from 3 documents, checked against maker sources on 2026-11-22.
+52 values from 3 documents, checked against maker sources on 2026-11-22.
 
 ### Identity
 
@@ -121,6 +129,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Signal interface | 1× Ethernet, 1× USB 3.0, 1× serial RS-232 |  | [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=) |
 | Safety interface | 2× E-stop extension, 8× digital IO, 2× dry-contact relays, 1× auxiliary monitor contact |  | [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=) |
 | Wi-Fi | 2.4 / 5 GHz (802.11 a/b/g/n/ac) |  | [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=) |
+| Fleet protocols | VDA 5050 |  | [ottomotors.com](https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/) |
 
 ### Payload & Mounting
 
@@ -165,6 +174,7 @@ Checked 2026-11-22 against ottomotors.com/100 and its data sheet: 150 kg payload
 - Official page: [ottomotors.com](https://ottomotors.com/100/)
 - [rockwellautomation.com](https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf)
 - [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=)
+- [ottomotors.com](https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/)
 
 ---
 
