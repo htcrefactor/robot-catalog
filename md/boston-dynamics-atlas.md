@@ -32,6 +32,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Battery and charging
+
+- Swappable battery: yes
+- Full charge time: 90 min
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 43 values from 6 documents, checked against maker sources on 2026-11-04.
@@ -174,7 +181,8 @@ Maker Atlas spec sheet (Rev 10/15/2026, bostondynamics.com/wp-content/uploads/20
 - [bostondynamics.com](https://bostondynamics.com/news/introducing-electric-atlas/) · [archived copy](https://web.archive.org/web/20261107095356/https://bostondynamics.com/news/introducing-electric-atlas/)
 - [humanoidstore.co](https://humanoidstore.co/robots/bostondynamics-atlas)
 - [bostondynamics.com](https://bostondynamics.com/partners/)
+- [bostondynamics.com](https://bostondynamics.com/blog/enterprise-robotics-redefined/) · [archived copy](https://web.archive.org/web/20261027194440/https://bostondynamics.com/blog/enterprise-robotics-redefined/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -40,6 +40,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Battery and charging
+
+- Auto-dock: yes
+- Dock type: charging dock
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 71 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -224,4 +231,4 @@ Unitree Go2 page comparison table (EDU column, checked 2026-11-17): 70 x 31 x 40
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

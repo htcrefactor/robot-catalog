@@ -32,6 +32,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Battery and charging
+
+- Swappable battery: yes
+- Full charge time: 120 min
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 66 values from 5 documents, checked against maker sources on 2026-11-04.
@@ -204,7 +211,8 @@ Maker T1 manual (docs.booster.tech > T1 > Specifications): height 1.18 m, ~30 kg
 - [github.com](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml)
 - [github.com](https://github.com/BoosterRobotics/booster_assets)
 - [github.com](https://github.com/BoosterRobotics/booster_robotics_sdk_ros2)
+- [docs.booster.tech](https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/) · [archived copy](https://web.archive.org/web/20261205124746/https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-18). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*

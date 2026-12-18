@@ -132,6 +132,54 @@
         "ko": "ISO 3691-4에 대응하는 북미 표준. 제조사가 직접 밝힌 경우에만 기록한다."
       },
       "url": "https://www.automate.org/standards/robotic-safety-standards"
+    },
+    {
+      "name": "UN 38.3",
+      "title": {
+        "en": "UN Manual of Tests and Criteria, Part III, subsection 38.3 — lithium batteries",
+        "ko": "UN 시험 및 기준 편람 제3부 38.3절 — 리튬 배터리"
+      },
+      "note": {
+        "en": "The transport-test requirements makers cite for shipping a lithium battery pack; cited only when the maker names it.",
+        "ko": "리튬 배터리 팩 운송을 위해 제조사가 인용하는 운송 시험 요구사항. 제조사가 직접 밝힌 경우에만 기록합니다."
+      },
+      "url": "https://unece.org/transport/dangerous-goods/manual-tests-and-criteria"
+    },
+    {
+      "name": "IEC 62133",
+      "title": {
+        "en": "Secondary cells and batteries containing alkaline or other non-acid electrolytes — Safety requirements for portable sealed secondary cells",
+        "ko": "알칼리 또는 비산성 전해질을 포함한 이차 전지 — 휴대용 밀폐형 이차 전지 안전 요구사항"
+      },
+      "note": {
+        "en": "A common cell/pack safety standard for portable lithium-ion batteries.",
+        "ko": "휴대용 리튬이온 전지에 널리 쓰이는 셀·팩 안전 기준."
+      },
+      "url": "https://webstore.iec.ch/en/publication/4550"
+    },
+    {
+      "name": "IEC 62619",
+      "title": {
+        "en": "Secondary cells and batteries containing alkaline or other non-acid electrolytes — Safety requirements for secondary lithium cells and batteries, for use in industrial applications",
+        "ko": "알칼리 또는 비산성 전해질을 포함한 이차 전지 — 산업용 이차 리튬 전지 및 전지의 안전 요구사항"
+      },
+      "note": {
+        "en": "The industrial lithium-cell and battery safety standard several AMR makers cite.",
+        "ko": "여러 AMR 제조사가 인용하는 산업용 리튬 셀·배터리 안전 기준."
+      },
+      "url": "https://webstore.iec.ch/en/publication/65120"
+    },
+    {
+      "name": "UL 2271",
+      "title": {
+        "en": "Batteries for Use in Light Electric Vehicle Applications",
+        "ko": "경량 전기차용 배터리"
+      },
+      "note": {
+        "en": "A North American safety standard for light electric-vehicle batteries, often cited for AMR packs.",
+        "ko": "경량 전기차 배터리용 북미 안전 기준으로, AMR 배터리 팩에 자주 인용됩니다."
+      },
+      "url": "https://www.ul.com/services/batteries-use-light-electric-vehicle-applications-ul-2271"
     }
   ],
   "groups": {
@@ -627,6 +675,102 @@
         "definition": "개발자가 SDK나 API를 얻는 방식. open(누구나 내려받거나 복제할 수 있게 공개), gated(등록·승인·라이선스 계약 뒤 제공), none(제조사가 공개 API·SDK를 제공하지 않는다고 밝힘).",
         "ambiguity": "공개 접근은 오픈소스 라이선스와 다르다. 비공개 라이선스 SDK도 누구나 내려받을 수 있다. 내려받기 전에 이메일만 받는 개발자 포털도 gated이며, 내려받기 없는 문서 페이지만으로는 어느 쪽도 아니다.",
         "qualifier": "SDK가 공개인지, gated라면 무엇을 요구하는지, 그리고 어느 에디션·지역에 제공되는지."
+      }
+    },
+    "battery_capacity_wh": {
+      "en": {
+        "definition": "The nominal energy of the robot's battery pack in watt-hours, as the maker states it (a kWh figure is shown converted to Wh).",
+        "ambiguity": "Some makers give amp-hours at a voltage, a figure for one pack among several, or a 'usable' rather than nominal capacity; those figures are not comparable without the voltage and conditions.",
+        "qualifier": "Whether the figure is for the base pack or an option, nominal or usable energy, and at what conditions."
+      },
+      "ko": {
+        "definition": "제조사가 밝힌 로봇 배터리 팩의 공칭 에너지량(Wh). 제조사가 kWh로 표기하면 Wh로 환산해 표시합니다.",
+        "ambiguity": "제조사에 따라 전압과 함께 Ah로 표기하거나, 여러 팩 중 한 팩의 값 또는 공칭이 아닌 사용 가능 용량을 밝히기도 합니다. 이런 값은 전압·조건 없이는 비교할 수 없습니다.",
+        "qualifier": "기본 팩인지 옵션인지, 공칭인지 사용 가능 용량인지, 어떤 조건의 값인지."
+      }
+    },
+    "battery_chemistry": {
+      "en": {
+        "definition": "The cell chemistry the maker names for the battery pack, normalised to terms such as Li-ion, LiFePO4, Li-ion polymer and lead acid.",
+        "ambiguity": "A maker may give only 'lithium battery', offer two chemistries as options, or use a cell-format marketing name that does not state the chemistry.",
+        "qualifier": "Which pack option the chemistry applies to and whether the maker names a variant."
+      },
+      "ko": {
+        "definition": "제조사가 밝힌 배터리 팩의 셀 화학 계열. Li-ion, LiFePO4, Li-ion polymer, 납축전지 같은 표현으로 정리합니다.",
+        "ambiguity": "'리튬 배터리'처럼 종류를 밝히지 않거나, 두 화학 계열을 옵션으로 제시하거나, 화학 계열이 아닌 셀 형태 마케팅 명칭만 쓰기도 합니다.",
+        "qualifier": "어떤 배터리 옵션에 해당하는지, 제조사가 별도 명칭을 붙였는지."
+      }
+    },
+    "battery_swappable": {
+      "en": {
+        "definition": "True when the maker states the battery pack can be removed or replaced, including hot-swap and quick-release packs; false only when the maker explicitly says it cannot be swapped.",
+        "ambiguity": "A pack a technician can remove with tools and a pack a user can hot-swap between missions are both swappable, and a manual battery swap can be stated as a charging method rather than a battery feature.",
+        "qualifier": "Whether the swap is tool-free or hot-swap and whether the maker states it as a standard feature."
+      },
+      "ko": {
+        "definition": "제조사가 배터리 팩을 분리·교체할 수 있다고 밝힌 경우 true(핫스왑·퀵릴리스 포함). false는 제조사가 교체할 수 없다고 명시한 경우에만 기록합니다.",
+        "ambiguity": "공구로 분리하는 팩과 임무 사이에 핫스왑하는 팩을 모두 교체 가능으로 보며, 수동 배터리 교체가 배터리 기능이 아니라 충전 방식으로 적혀 있을 수도 있습니다.",
+        "qualifier": "무공구·핫스왑 여부와 기본 사양인지."
+      }
+    },
+    "charge_time_full_min": {
+      "en": {
+        "definition": "Minutes to a full charge as the maker states it; an hour figure is converted to minutes and a stated range uses its upper bound.",
+        "ambiguity": "Many makers quote 10–90 % or 20–80 % opportunity-charge times rather than a full charge; those are not recorded here. A docking station may charge more slowly than a cable, and ambient temperature changes the time.",
+        "qualifier": "The charger or dock used, start and end state of charge, and ambient conditions."
+      },
+      "ko": {
+        "definition": "제조사가 밝힌 완충 소요 시간(분). 시간 단위로 밝히면 분으로 환산하고, 범위면 상한을 기록합니다.",
+        "ambiguity": "제조사가 완충이 아니라 10–90%·20–80% 틈새 충전 시간을 밝히는 경우가 많으며, 그런 값은 여기에 넣지 않습니다. 도킹 충전은 케이블보다 느릴 수 있고 주변 온도에 따라 달라집니다.",
+        "qualifier": "사용한 충전기·도크, 시작·종료 잔량, 주변 조건."
+      }
+    },
+    "auto_dock": {
+      "en": {
+        "definition": "True when the maker states the robot can dock or connect to charge autonomously or automatically; false only when the maker explicitly says manual charging only.",
+        "ambiguity": "A dock may be optional or work only with a paid software package, and 'charging station compatible' does not always say whether docking is automatic.",
+        "qualifier": "Whether the dock is included or optional and whether autonomy needs an additional navigation option."
+      },
+      "ko": {
+        "definition": "제조사가 로봇이 스스로 도킹하거나 자동으로 충전할 수 있다고 밝힌 경우 true. false는 제조사가 수동 충전만 가능하다고 명시한 경우에만 기록합니다.",
+        "ambiguity": "도크가 옵션이거나 별도 소프트웨어와 함께일 때만 동작할 수 있고, '충전 스테이션 호환'이 자동 도킹까지 뜻하지는 않습니다.",
+        "qualifier": "도크가 기본 포함인지 옵션인지, 자율 도킹에 별도 주행 옵션이 필요한지."
+      }
+    },
+    "dock_type": {
+      "en": {
+        "definition": "The charging hardware the maker states: charging dock, battery swap station, wireless charging, cable or contact plate.",
+        "ambiguity": "A robot may support both a dock and a manual cable or battery swap, and a charging station can be included or sold separately.",
+        "qualifier": "Which hardware is the primary or automatic option and whether it is included."
+      },
+      "ko": {
+        "definition": "제조사가 밝힌 충전 장치 유형: 충전 도크, 배터리 교체 스테이션, 무선 충전, 케이블, 접촉식 충전판.",
+        "ambiguity": "한 로봇이 도크와 수동 케이블·배터리 교체를 모두 지원할 수 있고, 충전 스테이션이 기본 포함인지 별도 판매인지 다를 수 있습니다.",
+        "qualifier": "주된 또는 자동 충전 수단이 무엇인지, 기본 포함인지."
+      }
+    },
+    "opportunity_charging": {
+      "en": {
+        "definition": "True when the maker states the robot can take short charges between missions or during work, with or without a dedicated charging station.",
+        "ambiguity": "The maker may call a scheduled automatic recharge 'opportunity charging', and the phrase does not by itself say how long a charge takes or whether the robot returns to a dock.",
+        "qualifier": "Whether charging happens at a dock, on a wireless pad or during a natural stop, and whether it is the default."
+      },
+      "ko": {
+        "definition": "제조사가 로봇이 임무 사이거나 작업 중 짧게 충전할 수 있다고 밝힌 경우 true. 전용 스테이션 유무는 따로 봅니다.",
+        "ambiguity": "예약된 자동 재충전을 '틈새 충전'이라 부를 수도 있고, 그 표현만으로 충전 시간이나 도크 복귀 여부가 정해지지는 않습니다.",
+        "qualifier": "도크·무선 패드·작업 중 정지 시 충전인지, 기본 동작인지."
+      }
+    },
+    "battery_certs": {
+      "en": {
+        "definition": "The battery safety and transport standards the maker names for the pack, such as UN 38.3, IEC 62133, IEC 62619, UL 2271 or GB 31241-2014.",
+        "ambiguity": "A maker may say the pack was tested, certified or designed to a standard, and a certificate may cover one pack option rather than the whole robot.",
+        "qualifier": "Whether the standard is a certification or a test, and which pack option it covers."
+      },
+      "ko": {
+        "definition": "제조사가 배터리 팩에 대해 밝힌 안전·운송 기준. UN 38.3, IEC 62133, IEC 62619, UL 2271, GB 31241-2014 등입니다.",
+        "ambiguity": "시험했다는 뜻인지 인증받았다는 뜻인지, 인증이 전체 로봇이 아니라 특정 배터리 옵션에 대한 것일 수 있습니다.",
+        "qualifier": "인증인지 시험인지, 어떤 배터리 옵션에 대한 것인지."
       }
     }
   },

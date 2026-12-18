@@ -2,7 +2,7 @@
  "id": "omron-hd-1500",
  "name": "HD-1500",
  "manufacturer": "OMRON",
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "events": [
   {
    "date": "2026-11-19",
@@ -45,6 +45,41 @@
      "field": "terrain_source",
      "from": null,
      "to": "https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "type": "updated",
+   "source": "https://robotics.omron.com/products/mobile-robots/hd-series/hd-1500",
+   "changes": [
+    {
+     "field": "auto_dock",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "battery_certs",
+     "from": null,
+     "to": [
+      "UN 38.3",
+      "UL 2271"
+     ]
+    },
+    {
+     "field": "battery_chemistry",
+     "from": null,
+     "to": "LiFePO4"
+    },
+    {
+     "field": "battery_swappable",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "dock_type",
+     "from": null,
+     "to": "charging dock"
     }
    ]
   }
