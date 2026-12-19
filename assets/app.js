@@ -140,6 +140,15 @@ const SEC_FIELDS=["assembly_country","offline_operation","cloud_required","data_
 const SEC_FILTERS=[["offline",r=>r.offline_operation===true],["certified",r=>(r.security_certs||[]).length>0]];
 const hasSecurity=r=>SEC_FIELDS.some(k=>hasVal(r[k]));
 const securitySource=r=>r.security_source||(r.security_sources||[])[0]||"";
+// ---- battery and charging (issue #192) ----
+// A record carries only the battery and charging values its maker states: a maker-stated capacity in
+// Wh, the chemistry, whether the pack is swappable, the full-charge time in minutes, autonomous
+// docking, the dock type, opportunity charging and the battery safety certifications. Empty is not
+// "no": a boolean is read only where the maker states true or false, and nothing is scored or ranked.
+const DOCK_TYPES=["charging dock","battery swap station","wireless charging","cable","contact plate"];
+const dockKey=v=>"dock_"+String(v||"").toLowerCase().replace(/[^a-z0-9]+/g,"_");
+const dockLabel=v=>t(dockKey(v));
+const hasBatteryInfo=r=>["battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs"].some(k=>hasVal(r&&r[k]));
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

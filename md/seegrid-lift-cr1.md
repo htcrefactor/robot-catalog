@@ -38,6 +38,14 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
+## Battery and charging
+
+- Auto-dock: yes
+- Dock type: charging dock
+- Opportunity charging: yes
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 40 values from 3 documents, checked against maker sources on 2026-11-22.
@@ -165,4 +173,4 @@ Checked 2026-11-22 against the Seegrid Lift CR1 page: 15 ft lift, 4,000 lb (1,81
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

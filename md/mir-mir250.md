@@ -61,6 +61,15 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
+## Battery and charging
+
+- Battery capacity (maker-stated): 1,630 Wh
+- Battery chemistry: Li-ion
+- Auto-dock: yes
+- Dock type: charging dock
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 104 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -257,4 +266,4 @@ Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 25
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

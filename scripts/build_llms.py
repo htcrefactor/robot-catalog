@@ -129,6 +129,40 @@ def security_rows(r, archive=None):
     return rows
 
 
+DOCK_TYPES = {"charging dock": "charging dock", "battery swap station": "battery swap station",
+              "wireless charging": "wireless charging", "cable": "charging cable",
+              "contact plate": "charging contact plate"}
+
+
+def battery_rows(r):
+    """The record's battery and charging fields (issue #192) as Markdown lines. Only stored values
+    are printed; a value the maker does not state never appears, and nothing is inferred."""
+    rows = []
+
+    def put(label, value, unit=""):
+        if value is None or value == "" or value == []:
+            return
+        if isinstance(value, bool):
+            text = "yes" if value else "no"
+        elif isinstance(value, (int, float)):
+            text = number(value) + (" " + unit if unit else "")
+        else:
+            text = str(value)
+        rows.append("%s: %s" % (label, text))
+
+    put("Battery capacity (maker-stated)", r.get("battery_capacity_wh"), "Wh")
+    put("Battery chemistry", r.get("battery_chemistry"))
+    put("Swappable battery", r.get("battery_swappable"))
+    put("Full charge time", r.get("charge_time_full_min"), "min")
+    put("Auto-dock", r.get("auto_dock"))
+    if r.get("dock_type"):
+        rows.append("Dock type: " + DOCK_TYPES.get(r["dock_type"], r["dock_type"]))
+    put("Opportunity charging", r.get("opportunity_charging"))
+    if r.get("battery_certs"):
+        rows.append("Battery certifications: " + ", ".join(r["battery_certs"]))
+    return rows
+
+
 def load():
     data = json.load(open(os.path.join(ROOT, "data", "robots.json"), encoding="utf-8"))
     specs = {}
@@ -374,6 +408,17 @@ def robot_md(r, meta, spec, archive=None):
           "does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and "
           "the assembly country is never inferred from where the maker is headquartered.")
         a("")
+    b_rows = battery_rows(r)
+    if b_rows:
+        a("## Battery and charging")
+        a("")
+        for line in b_rows:
+            a("- " + line)
+        a("")
+        a("Only battery and charging values the maker states are recorded here. Capacity is in Wh, full "
+          "charge time in minutes (upper bound of a stated range), and a value the maker does not state is "
+          "left out rather than estimated. Nothing is scored or ranked.")
+        a("")
 
     if spec and spec.get("specs"):
         docs = spec.get("documents") or []
@@ -485,6 +530,7 @@ def build_llms(data, specs):
     with_availability = sum(1 for r in robots if r.get("availability"))
     with_interop = sum(1 for r in robots if r.get("interop"))
     with_security = sum(1 for r in robots if any(r.get(k) is not None for k in ("assembly_country", "offline_operation", "cloud_required", "data_residency_options", "security_certs", "secure_boot", "signed_ota_updates", "sbom_available")))
+    with_battery = sum(1 for r in robots if battery_rows(r))
 
     out = []
     a = out.append
@@ -523,6 +569,11 @@ def build_llms(data, specs):
       "availability, each taken from a maker page; index.html filters on it with ?sec=offline and "
       "?sec=certified. A record whose maker states nothing keeps no value — absence means not "
       "published, not insecure." % with_security)
+    a("- Battery and charging: %d records state at least one maker-sourced battery or charging value "
+      "(maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, "
+      "opportunity charging, battery certifications); the mega table filters on swappable with "
+      "?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none."
+      % with_battery)
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -665,6 +716,9 @@ def build_llms_full(data, specs):
             rows = core_rows(r)
             if rows:
                 a("- Specs: " + "; ".join("%s %s" % (label, value) for label, value in rows))
+            bring = battery_rows(r)
+            if bring:
+                a("- Battery and charging: " + "; ".join(bring))
             av = r.get("availability") or {}
             av_bits = []
             if av.get("sold_in"):

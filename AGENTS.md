@@ -402,8 +402,48 @@ python3 scripts/build_makers.py
 python3 scripts/validate.py
 ```
 
+## 13. Battery and charging (`battery_capacity_wh`, issue #192)
 
-## 13. Security and provenance (`security_certs`, `assembly_country`, issue #193)
+Runtime is already a core field; buyers also need to know how a robot is powered and recharged. A
+record may carry any of these optional, maker-sourced fields (full rules in `data/SCHEMA.md`):
+
+```json
+"battery_capacity_wh": 564,
+"battery_chemistry": "Li-ion",
+"battery_swappable": true,
+"charge_time_full_min": 210,
+"auto_dock": true,
+"dock_type": "charging dock",
+"opportunity_charging": true,
+"battery_certs": ["UN 38.3", "IEC 62133"]
+```
+
+- **Official maker sources only**, listed in the record's `sources`. If no official value exists, omit the
+  key; never fill it from a competitor, reseller, news article or a calculation. Empty is not "no".
+- `battery_capacity_wh` is maker-stated Wh (kWh × 1000); `battery_chemistry` is the maker's chemistry as
+  normalised in the schema; `charge_time_full_min` is minutes to full charge (upper bound of a stated
+  range; never a 10–90 % or 20–80 % opportunity-charge figure); `dock_type` is one of `charging dock`,
+  `battery swap station`, `wireless charging`, `cable`, `contact plate`; `battery_certs` uses the
+  schema's cert vocabulary. No score, no ranking.
+- **Where it shows.** `robot.html` Power group; `table.html` columns, shareable `?swappable=1|0` and
+  `?auto-dock=1|0` filters; `index.html` filter chips; glossary fields and battery standards; CSV,
+  `md/<id>.md`, `llms.txt`, `llms-full.txt` and JSON-LD `additionalProperty`. Every string is in
+  `assets/i18n.js` in both EN and KO.
+
+**To change a battery value:** edit the record in `data/parts/` by id, add the URL to its `sources`, then
+
+```
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_glossary.py
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/build_jsonld.py
+python3 scripts/build_makers.py
+python3 scripts/validate.py
+python3 scripts/test_battery.py
+```
+
+## 14. Security and provenance (`security_certs`, `assembly_country`, issue #193)
 
 Buyers ask where a robot is assembled, whether it works offline, where its data goes and which
 security certifications the maker holds. The option fields are on the record (see `data/SCHEMA.md`,
@@ -433,3 +473,4 @@ python3 scripts/build_jsonld.py && python3 scripts/build_makers.py
 python3 scripts/validate.py
 python3 scripts/test_security.py       # data invariants, page helpers, EN/KO parity
 ```
+

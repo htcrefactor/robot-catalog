@@ -61,6 +61,8 @@
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
   },
+  "charge_time_full_min": 270,
+  "battery_swappable": true,
   "security_certs": [
    "ISO/IEC 27001",
    "ISO/IEC 27701"
@@ -130,6 +132,9 @@
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
   },
+  "dock_type": "charging dock",
+  "charge_time_full_min": 240,
+  "auto_dock": true,
   "security_certs": [
    "ISO/IEC 27001",
    "ISO/IEC 27701"
@@ -299,7 +304,11 @@
   ],
   "terrain_source": "https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf",
   "max_step_height_mm": 12,
-  "max_slope_deg": 7
+  "max_slope_deg": 7,
+  "dock_type": "charging dock",
+  "charge_time_full_min": 360,
+  "auto_dock": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "lg-cloi-servebot",
@@ -355,7 +364,13 @@
    }
   ],
   "kr_note": "국내에서는 구매 외에 로봇 구독(RaaS) 방식으로도 공급합니다.",
-  "manufacturer_ko": "LG전자"
+  "manufacturer_ko": "LG전자",
+  "battery_certs": [
+   "UL 2271"
+  ],
+  "dock_type": "charging dock",
+  "charge_time_full_min": 210,
+  "auto_dock": true
  },
  {
   "id": "woowa-dilly-tower",
@@ -453,7 +468,9 @@
   ],
   "summary": "Six-wheeled insulated sidewalk robot delivering groceries and food within about 2 miles, the most deployed fleet worldwide.",
   "verification": "official",
-  "note": "Maker pages: our-robots lists 12 cameras including time-of-flight, radar, ultrasonic sensors, six wheels with a bogie system, 18 h battery and up to three shopping bags; the FAQ states approx. 38 kg without cargo and ~4 mph (6.4 km/h). Battery capacity and dimensions are not published."
+  "note": "Maker pages: our-robots lists 12 cameras including time-of-flight, radar, ultrasonic sensors, six wheels with a bogie system, 18 h battery and up to three shopping bags; the FAQ states approx. 38 kg without cargo and ~4 mph (6.4 km/h). Battery capacity and dimensions are not published.",
+  "auto_dock": true,
+  "dock_type": "wireless charging"
  },
  {
   "id": "serve-robotics-gen3",
@@ -586,7 +603,8 @@
   "verification": "official",
   "notes": "Maker page gives 21 km/h (5.83 m/s, converted) top speed and 32 km range, with onboard cameras, LiDAR and GPS for pavement, bike-lane and road operation. Height, weight, payload and battery capacity are not published on that page.",
   "terrain_source": "https://www.cocodelivery.com/coco2",
-  "min_turning_radius_mm": 0
+  "min_turning_radius_mm": 0,
+  "battery_swappable": true
  },
  {
   "id": "neubility-neubie",
@@ -651,7 +669,9 @@
   "kr_note": "국내에서는 자율주행 배달·순찰 서비스로 운영합니다.",
   "manufacturer_ko": "뉴빌리티",
   "terrain_source": "https://www.neubility.ai/en/product",
-  "max_slope_deg": 15
+  "max_slope_deg": 15,
+  "battery_capacity_wh": 1500,
+  "dock_type": "charging dock"
  },
  {
   "id": "woowa-dilly-x3",
@@ -751,7 +771,9 @@
   ],
   "summary": "Four-wheeled sidewalk courier robot with swappable battery and wireless charging, delivering Uber Eats orders in US cities.",
   "verification": "official",
-  "notes": "Maker page: 915 x 659 x 851 mm (1298 mm with flag), 25 kg maximum cargo, cargo bay 520 x 464 x 300 mm, 8 km/h (2.22 m/s), 50 km per charge and up to 12 h on one battery, IP66, four wheels, swappable battery and wireless charging, LiDAR with 60 m detection plus cameras and ultrasonic sensors."
+  "notes": "Maker page: 915 x 659 x 851 mm (1298 mm with flag), 25 kg maximum cargo, cargo bay 520 x 464 x 300 mm, 8 km/h (2.22 m/s), 50 km per charge and up to 12 h on one battery, IP66, four wheels, swappable battery and wireless charging, LiDAR with 60 m detection plus cameras and ultrasonic sensors.",
+  "battery_swappable": true,
+  "dock_type": "wireless charging"
  },
  {
   "id": "nuro-r3",
@@ -796,7 +818,8 @@
   ],
   "summary": "Passengerless electric on-road autonomous delivery vehicle with heated/cooled compartments and an external pedestrian airbag.",
   "verification": "official",
-  "note": "Maker spec sheet 'Nuro R3 - Third-generation vehicle' (2022, nuro.ai): 45 mph, 52 kWh battery, gross weight 1,610 kg, payload 225 kg, 0.917 m3 cargo, AC 6.6 kW / DC CCS charging; sensors camera/radar/lidar/thermal; external pedestrian airbag and collapsible front end. Dimensions are not in the specification list - they are the labels on the drawing (3.2 m, 1.44 m, 2.1 m). nuro.ai itself now markets the Nuro Driver rather than this vehicle, so the spec sheet is the only maker document for the R3."
+  "note": "Maker spec sheet 'Nuro R3 - Third-generation vehicle' (2022, nuro.ai): 45 mph, 52 kWh battery, gross weight 1,610 kg, payload 225 kg, 0.917 m3 cargo, AC 6.6 kW / DC CCS charging; sensors camera/radar/lidar/thermal; external pedestrian airbag and collapsible front end. Dimensions are not in the specification list - they are the labels on the drawing (3.2 m, 1.44 m, 2.1 m). nuro.ai itself now markets the Nuro Driver rather than this vehicle, so the spec sheet is the only maker document for the R3.",
+  "battery_capacity_wh": 52000
  },
  {
   "id": "pudu-holabot",
@@ -3972,6 +3995,7 @@
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
   },
+  "charge_time_full_min": 210,
   "security_certs": [
    "ISO/IEC 27001",
    "ISO/IEC 27701"
@@ -4026,6 +4050,7 @@
   "videos": [],
   "seen_on": [],
   "verification": "official",
-  "note": "Maker states 25 mph / 40 km/h (max_speed_mps 11.1 derived from 40 km/h). Battery 1.25 kWh (1 kWh usable). Locomotion stated as two wheels; DoF = Angry Owl 6-DoF actuation. First city pilot to be announced in 2027."
+  "note": "Maker states 25 mph / 40 km/h (max_speed_mps 11.1 derived from 40 km/h). Battery 1.25 kWh (1 kWh usable). Locomotion stated as two wheels; DoF = Angry Owl 6-DoF actuation. First city pilot to be announced in 2027.",
+  "battery_capacity_wh": 1250
  }
 ]

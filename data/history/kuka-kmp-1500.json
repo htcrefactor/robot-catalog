@@ -2,7 +2,7 @@
  "id": "kuka-kmp-1500",
  "name": "KMP 1500",
  "manufacturer": "KUKA",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "events": [
   {
    "date": "2026-11-19",
@@ -32,6 +32,35 @@
    "source": "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US",
    "changes": [
     {
+     "field": "charge_time_full_min",
+     "from": null,
+     "to": 60
+    },
+    {
+     "field": "dock_type",
+     "from": null,
+     "to": "contact plate"
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
+      "https://www.kuka.com/ko-kr/"
+     ],
+     "to": [
+      "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
+      "https://www.kuka.com/ko-kr/",
+      "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "type": "updated",
+   "source": "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US",
+   "changes": [
+    {
      "field": "security_certs",
      "from": null,
      "to": [
@@ -57,11 +86,13 @@
      "field": "sources",
      "from": [
       "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
-      "https://www.kuka.com/ko-kr/"
+      "https://www.kuka.com/ko-kr/",
+      "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf"
      ],
      "to": [
       "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
       "https://www.kuka.com/ko-kr/",
+      "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf",
       "https://www.kuka.com/en-us/services/cybersecurity"
      ]
     }

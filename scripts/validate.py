@@ -36,6 +36,13 @@ SECURITY_BOOLS = ("offline_operation", "cloud_required", "secure_boot", "signed_
 SECURITY_VALUES = ("assembly_country", "offline_operation", "cloud_required", "data_residency_options",
                    "security_certs", "secure_boot", "signed_ota_updates", "sbom_available", "security_note")
 SECURITY_KEYS = set(SECURITY_VALUES) | {"security_source", "security_sources", "security_checked"}
+# Battery and charging (issue #192): optional record fields, the dock-type and certification
+# vocabularies, and sane ranges for the two numeric fields. A record with any of these fields must
+# also list a maker source in `sources`.
+BATTERY_KEYS = ("battery_capacity_wh", "battery_chemistry", "battery_swappable", "charge_time_full_min",
+                "auto_dock", "dock_type", "opportunity_charging", "battery_certs")
+DOCK_TYPES = ["charging dock", "battery swap station", "wireless charging", "cable", "contact plate"]
+BATTERY_CERTS = ["UN 38.3", "IEC 62133", "IEC 62619", "UL 2271", "UL 2054", "GB 31241-2014"]
 ISO_COUNTRY = set("""AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS
 BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET
 FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO
@@ -360,6 +367,48 @@ def check_security(r, rid):
             err.append(f"{rid}: security values set but security_checked is missing (the day the page was read)")
 
 
+def check_battery(r, rid):
+    """A record's battery and charging fields (issue #192): types, units (Wh, min), sane ranges,
+    the dock-type and certification vocabularies, and a maker source behind any value. Empty is not
+    'no' — false is accepted only as an explicit maker statement, and nothing is inferred here."""
+    present = [k for k in BATTERY_KEYS if k in r and r.get(k) is not None]
+    if not present:
+        return
+    if not (r.get("sources") or []):
+        err.append(f"{rid}: battery fields are set but the record has no source URL")
+    cap = r.get("battery_capacity_wh")
+    if cap is not None:
+        if isinstance(cap, bool) or not isinstance(cap, (int, float)) or not (0 < cap <= 1000000):
+            err.append(f"{rid}: battery_capacity_wh must be a positive number of Wh, got {cap!r}")
+    chem = r.get("battery_chemistry")
+    if chem is not None and (not isinstance(chem, str) or not chem.strip() or len(chem) > 80):
+        err.append(f"{rid}: battery_chemistry must be a non-empty string")
+    for k in ("battery_swappable", "auto_dock", "opportunity_charging"):
+        v = r.get(k)
+        if v is not None and not isinstance(v, bool):
+            err.append(f"{rid}: {k} must be true or false, got {v!r}")
+    ct = r.get("charge_time_full_min")
+    if ct is not None:
+        if isinstance(ct, bool) or not isinstance(ct, (int, float)) or not (0 < ct <= 10000):
+            err.append(f"{rid}: charge_time_full_min must be a positive number of minutes, got {ct!r}")
+    dt = r.get("dock_type")
+    if dt is not None and dt not in DOCK_TYPES:
+        err.append(f"{rid}: dock_type must be one of {DOCK_TYPES}, got {dt!r}")
+    certs = r.get("battery_certs")
+    if certs is not None:
+        if not isinstance(certs, list) or not certs or not all(isinstance(x, str) and x for x in certs):
+            err.append(f"{rid}: battery_certs must be a non-empty list of strings")
+        else:
+            if len(set(certs)) != len(certs):
+                err.append(f"{rid}: battery_certs lists the same value more than once")
+            for x in certs:
+                if x not in BATTERY_CERTS:
+                    err.append(f"{rid}: battery_certs value {x!r} is not one of {BATTERY_CERTS}")
+            order = [BATTERY_CERTS.index(x) for x in certs if x in BATTERY_CERTS]
+            if order != sorted(order):
+                err.append(f"{rid}: battery_certs must be listed in the schema's order {BATTERY_CERTS}")
+
+
 def load_fx():
     p = os.path.join(root, "data/fx.json")
     try:
@@ -426,6 +475,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         check_availability(r, i)
         check_interop(r, i)
         check_security(r, i)
+        check_battery(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
             v = r.get(k)

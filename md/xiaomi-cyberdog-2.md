@@ -32,6 +32,18 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Battery and charging
+
+- Battery capacity (maker-stated): 97.2 Wh
+- Battery chemistry: Li-ion polymer
+- Swappable battery: no
+- Full charge time: 90 min
+- Auto-dock: no
+- Dock type: charging cable
+- Battery certifications: UN 38.3, GB 31241-2014
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 110 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -248,4 +260,4 @@ Xiaomi CyberDog 2 specification page (mi.com/cyberdog2/specs, read 2026-11-17): 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

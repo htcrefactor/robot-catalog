@@ -37,6 +37,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Battery and charging
+
+- Battery capacity (maker-stated): 907 Wh
+- Swappable battery: yes
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 151 values from 22 documents, checked against maker sources on 2026-11-04.
@@ -313,7 +320,8 @@ Maker page: 98 x 43 x 62 cm, 42 kg, 15 kg payload, walking 6 km/h and running 14
 - [hani.co.kr](https://www.hani.co.kr/arti/economy/marketing/1285758.html)
 - [rainbow-robotics.com](https://rainbow-robotics.com/)
 - [rainbow-robotics.com](https://rainbow-robotics.com/en/company/contact-location/)
+- [rainbowrobotics.github.io](https://rainbowrobotics.github.io/RBQ/manual/related-products/battery.html)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

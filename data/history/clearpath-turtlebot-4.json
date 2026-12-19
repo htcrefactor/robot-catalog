@@ -2,7 +2,7 @@
  "id": "clearpath-turtlebot-4",
  "name": "TurtleBot 4",
  "manufacturer": "Clearpath Robotics (Rockwell Automation)",
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "events": [
   {
    "date": "2026-12-12",
@@ -35,6 +35,54 @@
      "field": "api_source",
      "from": null,
      "to": "https://github.com/turtlebot/turtlebot4"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "type": "updated",
+   "source": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+   "changes": [
+    {
+     "field": "auto_dock",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "battery_capacity_wh",
+     "from": null,
+     "to": 26
+    },
+    {
+     "field": "battery_chemistry",
+     "from": null,
+     "to": "Li-ion"
+    },
+    {
+     "field": "charge_time_full_min",
+     "from": null,
+     "to": 150
+    },
+    {
+     "field": "dock_type",
+     "from": null,
+     "to": "charging dock"
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+      "https://github.com/turtlebot/turtlebot4",
+      "https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro",
+      "https://github.com/turtlebot/turtlebot4_simulator"
+     ],
+     "to": [
+      "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+      "https://github.com/turtlebot/turtlebot4",
+      "https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro",
+      "https://github.com/turtlebot/turtlebot4_simulator",
+      "https://iroboteducation.github.io/create3_docs/hw/overview/"
+     ]
     }
    ]
   }

@@ -120,7 +120,9 @@
   "compute_tops": null,
   "compute_soc": "NVIDIA Jetson Orin NX",
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "unitree-h1",
@@ -252,7 +254,9 @@
   ],
   "api_access": "open",
   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
-  "ros_source": "https://github.com/unitreerobotics/unitree_ros2"
+  "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+  "battery_capacity_wh": 864,
+  "battery_swappable": true
  },
  {
   "id": "unitree-h2",
@@ -368,7 +372,10 @@
   "compute_tops": null,
   "compute_soc": "Intel Core i5",
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "battery_capacity_wh": 972,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "agility-digit-5",
@@ -410,6 +417,9 @@
   "summary": "Fifth-gen logistics humanoid for tote handling, palletizing and machine tending; specs (23 kg payload, 2.2 m reach, 10:1 run-to-charge) are preliminary and the product is in development.",
   "verification": "official",
   "notes": "Issue #17 (2026-11-17): height 1.81 m, weight 129 kg, 90 min runtime added from Agility's Digit 5 launch material; payload 23 kg is Agility's max figure (22.7 kg rated, preliminary on pre-production hardware). agilityrobotics.com timed out on re-check, so figures are the maker pages recorded in data/specs/agility-digit-5.json [replaced height_mm: None -> 1810; weight_kg: None -> 129; runtime_h: None -> 1.5]",
+  "charge_time_full_min": 9,
+  "auto_dock": true,
+  "dock_type": "charging dock",
   "assembly_country": "US",
   "security_source": "https://www.agilityrobotics.com/",
   "security_checked": "2026-12-19",
@@ -460,7 +470,12 @@
   "summary": "Figure's third-generation electric humanoid for household work, with tactile hands, palm cameras, inductive foot charging and a 5 h runtime.",
   "verification": "official",
   "notes": "Issue #17 (2026-11-17): 5'8\" (1727 mm), 61 kg, 20 kg payload, 1.2 m/s, 5 h runtime confirmed on figure.ai. HumanoidStore rows dropped.",
-  "note": "Maker page figure.ai/figure (checked 2026-11-17): 5 ft 8 in (1727 mm), 61 kg, 20 kg payload, 5 h runtime, 1.2 m/s, electric. The 'Introducing Figure 03' release adds 2 kW wireless inductive charging through coils in the feet, 10 Gbps mmWave data offload, fingertip tactile sensors that resolve about 3 g, palm cameras, cameras with twice the frame rate, a quarter of the latency and 60% wider field of view than Figure 02, 9% less mass than Figure 02 and a UN 38.3 battery. DoF is not published by the maker, so it stays empty; no price is published."
+  "note": "Maker page figure.ai/figure (checked 2026-11-17): 5 ft 8 in (1727 mm), 61 kg, 20 kg payload, 5 h runtime, 1.2 m/s, electric. The 'Introducing Figure 03' release adds 2 kW wireless inductive charging through coils in the feet, 10 Gbps mmWave data offload, fingertip tactile sensors that resolve about 3 g, palm cameras, cameras with twice the frame rate, a quarter of the latency and 60% wider field of view than Figure 02, 9% less mass than Figure 02 and a UN 38.3 battery. DoF is not published by the maker, so it stays empty; no price is published.",
+  "auto_dock": true,
+  "battery_certs": [
+   "UN 38.3"
+  ],
+  "dock_type": "wireless charging"
  },
  {
   "id": "tesla-optimus",
@@ -548,7 +563,8 @@
    "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
    "https://bostondynamics.com/news/introducing-electric-atlas/",
    "https://humanoidstore.co/robots/bostondynamics-atlas",
-   "https://bostondynamics.com/partners/"
+   "https://bostondynamics.com/partners/",
+   "https://bostondynamics.com/blog/enterprise-robotics-redefined/"
   ],
   "summary": "Boston Dynamics' electric Atlas: a 1.9 m, 56-DoF humanoid built for factory part sequencing, machine tending and order fulfilment, with autonomous battery swap.",
   "verification": "official",
@@ -569,6 +585,8 @@
    ],
    "source": "https://bostondynamics.com/partners/"
   },
+  "charge_time_full_min": 90,
+  "battery_swappable": true,
   "assembly_country": "US",
   "security_source": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
   "security_checked": "2026-12-19",
@@ -611,7 +629,9 @@
   ],
   "summary": "Modular general-purpose humanoid (bipedal or wheeled base) for logistics and manufacturing, with swappable batteries; no numeric specs published on its site.",
   "verification": "unconfirmed",
-  "notes": "Issue #17 (2026-11-17): Apptronik's Apollo 2 page publishes no numeric specifications; record kept with spec fields empty. HumanoidStore row dropped."
+  "notes": "Issue #17 (2026-11-17): Apptronik's Apollo 2 page publishes no numeric specifications; record kept with spec fields empty. HumanoidStore row dropped.",
+  "battery_swappable": true,
+  "opportunity_charging": true
  },
  {
   "id": "ubtech-walker-s2",
@@ -665,7 +685,11 @@
   "compute_memory_gb": null,
   "compute_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
   "compute_tops": null,
-  "compute_soc": "NVIDIA Jetson Orin"
+  "compute_soc": "NVIDIA Jetson Orin",
+  "dock_type": "battery swap station",
+  "auto_dock": true,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "fourier-gr-3",
@@ -771,7 +795,10 @@
     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml",
     "license": "GPL-3.0"
    }
-  }
+  },
+  "charge_time_full_min": 90,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "agibot-a2-ultra",
@@ -829,7 +856,9 @@
   "safety_source": "https://www.agibot.com/products/A2_Ultra",
   "note": "Checked 2026-11-22 against agibot.com/products/A2_Ultra: 169 cm, ~69 kg, 40 DoF, 1.2 m/s, ~2 kg arm load, 1.5 h+ walking / 3 h standing all match. The page also lists A2 Lite (23 DoF, ~64 kg, 0.8 m/s).",
   "terrain_source": "https://www.agibot.com/products/A2_Ultra",
-  "max_slope_deg": 10
+  "max_slope_deg": 10,
+  "charge_time_full_min": 120,
+  "battery_swappable": true
  },
  {
   "id": "1x-neo",
@@ -876,7 +905,8 @@
   "compute_memory_gb": null,
   "compute_source": "https://www.1x.tech/neo",
   "compute_tops": null,
-  "compute_soc": "NVIDIA Jetson Thor"
+  "compute_soc": "NVIDIA Jetson Thor",
+  "battery_capacity_wh": 842
  },
  {
   "id": "booster-t1",
@@ -922,7 +952,8 @@
    "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf",
    "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml",
    "https://github.com/BoosterRobotics/booster_assets",
-   "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
+   "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+   "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/"
   ],
   "summary": "Booster Robotics' 1.18 m developer humanoid that won the RoboCup AdultSize 2025 title and is now superseded by T2 and K1.",
   "verification": "official",
@@ -965,7 +996,9 @@
   "api_access": "open",
   "api_source": "https://github.com/BoosterRobotics/booster_robotics_sdk",
   "ros2_url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
-  "ros2_support": true
+  "ros2_support": true,
+  "charge_time_full_min": 120,
+  "battery_swappable": true
  },
  {
   "id": "engineai-pm01",
@@ -1015,7 +1048,9 @@
   "compute_memory_gb": 16,
   "compute_source": "https://en.engineai.com.cn/product-pm01.html",
   "compute_tops": null,
-  "compute_soc": "NVIDIA Jetson Orin NX 16GB"
+  "compute_soc": "NVIDIA Jetson Orin NX 16GB",
+  "charge_time_full_min": 120,
+  "battery_swappable": true
  },
  {
   "id": "embodied-ai-air",
@@ -1241,7 +1276,9 @@
     "source": "https://store.agibot.com/products/a2-lite",
     "note": "store lists the A2 Lite at this price"
    }
-  ]
+  ],
+  "charge_time_full_min": 120,
+  "battery_swappable": true
  },
  {
   "id": "agibot-a3",
@@ -1412,7 +1449,10 @@
     "source": "https://store.agibot.com/products/x2",
     "note": "store lists the X2 Neo"
    }
-  ]
+  ],
+  "charge_time_full_min": 90,
+  "battery_swappable": true,
+  "battery_capacity_wh": 500
  },
  {
   "id": "agile-robots-agile-one",
@@ -28726,7 +28766,8 @@
   "note": "Shown by Multiway Robotics from mid-Nov 2026 (5 Ways to Automate, 17 Nov; maker news 3 Dec). Maker datasheet: 720x720x1708 mm (max 777x777x1734), 440 kg, 2.7 m/s unloaded / 2 m/s loaded, 48 V/50 Ah, 6-8 h. English page lists 15 kg per arm; Japanese page lists 30 kg dual-arm. Release status and price not stated by the maker.",
   "name_ko": null,
   "manufacturer_ko": null,
-  "last_verified": "2026-12-15"
+  "last_verified": "2026-12-15",
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "unitree-h2-x",
@@ -28800,7 +28841,10 @@
    "url": "https://github.com/unitreerobotics/unitree_sdk2"
   },
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "battery_capacity_wh": 1152,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "inovance-inobot-w1",
@@ -28977,5 +29021,56 @@
     "url": "http://www.arobot4all.com/"
    }
   ]
+ },
+ {
+  "id": "ardia-robotics-w1",
+  "name": "W1",
+  "manufacturer": "ARDIA Robotics (formerly Datamentors)",
+  "country": "Portugal",
+  "category": "Humanoid",
+  "locomotion": "Wheeled",
+  "release_year": 2026,
+  "status": "Pilot",
+  "length_mm": null,
+  "width_mm": null,
+  "height_mm": null,
+  "weight_kg": null,
+  "payload_kg": null,
+  "max_speed_mps": null,
+  "min_speed_mps": null,
+  "wheel_diameter_mm": null,
+  "wheel_count": null,
+  "dof": null,
+  "runtime_h": null,
+  "battery_wh": null,
+  "ip_rating": null,
+  "api_support": true,
+  "sdk_available": true,
+  "sdk_name": null,
+  "onboard_compute": true,
+  "compute_detail": null,
+  "ros_support": null,
+  "sensors": [],
+  "price_usd": null,
+  "price_note": null,
+  "official_url": "https://ardiarobotics.com/en",
+  "sources": [
+   "https://ardiarobotics.com/en",
+   "https://tek.sapo.pt/noticias/computadores/artigos/primeiro-robo-humanoide-portugues-foi-apresentado-na-madeira-aluga-se-a-partir-de-2-250-euros-por-mes/",
+   "https://jornaleconomico.sapo.pt/noticias/tecnologica-portuguesa-apresenta-robo-humanoide-para-combater-falta-de-mao-de-obra/",
+   "https://www.dnoticias.pt/2026/12/17/516666-madeira-lanca-primeiro-robot-humanoide-desenvolvido-e-montado-em-portugal"
+  ],
+  "summary": "Wheeled humanoid for repetitive tasks in hotels, laundries, hospitals and logistics, first demonstrated in Madeira on 17 Dec 2026; runs ARDIA OS and the ARDIA Orbit task model, with remote operator assistance. No hardware specs published yet.",
+  "image_url": null,
+  "image_source": null,
+  "videos": [],
+  "seen_on": [],
+  "verification": "unconfirmed",
+  "note": "First public demo 2026-12-17 (Santa Cruz, Madeira). Maker site lists status 'In development' and publishes no datasheet; press reports Portuguese sales from January 2027 as a monthly rental (about EUR 2,200-2,250 a month incl. AI platform, maintenance, insurance; press figures differ and are not from the maker's own page, so no price observation recorded). Hardware specs left empty until the maker publishes them.",
+  "name_ko": null,
+  "manufacturer_ko": null,
+  "last_verified": null,
+  "api_access": null,
+  "api_source": null
  }
 ]

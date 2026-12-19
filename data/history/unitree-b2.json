@@ -2,7 +2,7 @@
  "id": "unitree-b2",
  "name": "B2",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "events": [
   {
    "date": "2026-12-12",
@@ -132,6 +132,33 @@
       "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
       "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd"
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "type": "updated",
+   "source": "https://www.unitree.com/b2",
+   "changes": [
+    {
+     "field": "auto_dock",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "battery_capacity_wh",
+     "from": null,
+     "to": 2250
+    },
+    {
+     "field": "battery_swappable",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "dock_type",
+     "from": null,
+     "to": "charging dock"
     }
    ]
   }

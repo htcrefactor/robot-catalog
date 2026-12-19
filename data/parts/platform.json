@@ -263,7 +263,10 @@
    ],
    "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
    "source": "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/"
-  }
+  },
+  "dock_type": "cable",
+  "charge_time_full_min": 480,
+  "battery_chemistry": "lead acid"
  },
  {
   "id": "clearpath-dingo-o",
@@ -425,7 +428,10 @@
    ],
    "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
    "source": "https://global.agilex.ai/products/scout-2-0"
-  }
+  },
+  "charge_time_full_min": 180,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion (ternary)"
  },
  {
   "id": "agilex-scout-mini",
@@ -497,7 +503,9 @@
    ],
    "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
    "source": "https://global.agilex.ai/products/scout-mini"
-  }
+  },
+  "charge_time_full_min": 120,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "agilex-bunker-pro-2-0",
@@ -577,7 +585,9 @@
    ],
    "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
    "source": "https://global.agilex.ai/products/bunker-pro"
-  }
+  },
+  "charge_time_full_min": 150,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "agilex-ranger-mini-3-0",
@@ -657,7 +667,10 @@
    ],
    "note": "Maker product page FAQ: 'Does it support ROS 2? Yes. It supports the AgileX UGV SDK, CAN-based control, and ROS 1 / ROS 2 development resources.'",
    "source": "https://global.agilex.ai/products/ranger-mini-3"
-  }
+  },
+  "charge_time_full_min": 90,
+  "battery_swappable": true,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "agilex-tracer-2-0",
@@ -736,7 +749,9 @@
    ],
    "note": "Maker product page FAQ: 'TRACER 2.0 provides C++ SDK resources and ROS 1 / ROS 2 packages.'",
    "source": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot"
-  }
+  },
+  "charge_time_full_min": 180,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "clearpath-turtlebot-4",
@@ -777,7 +792,8 @@
    "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
    "https://github.com/turtlebot/turtlebot4",
    "https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro",
-   "https://github.com/turtlebot/turtlebot4_simulator"
+   "https://github.com/turtlebot/turtlebot4_simulator",
+   "https://iroboteducation.github.io/create3_docs/hw/overview/"
   ],
   "summary": "Low-cost ROS 2 education and research robot built on the iRobot Create 3 base with lidar, stereo-depth camera and Raspberry Pi.",
   "verification": "official",
@@ -822,7 +838,12 @@
   "ground_clearance_mm": 4.5,
   "terrain_source": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
   "api_access": "open",
-  "api_source": "https://github.com/turtlebot/turtlebot4"
+  "api_source": "https://github.com/turtlebot/turtlebot4",
+  "battery_capacity_wh": 26,
+  "dock_type": "charging dock",
+  "charge_time_full_min": 150,
+  "auto_dock": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "hello-robot-stretch-3",
@@ -920,7 +941,8 @@
   "compute_tops": null,
   "compute_soc": "Intel NUC 12",
   "api_access": "open",
-  "api_source": "https://github.com/hello-robot/stretch_body"
+  "api_source": "https://github.com/hello-robot/stretch_body",
+  "dock_type": "charging dock"
  },
  {
   "id": "segway-rmp-lite-220",
@@ -968,7 +990,9 @@
   "ground_clearance_mm": 69,
   "terrain_source": "https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf",
   "min_turning_radius_mm": 0,
-  "max_step_height_mm": 50
+  "max_step_height_mm": 50,
+  "battery_capacity_wh": 1152,
+  "battery_swappable": true
  },
  {
   "id": "kuwa-x1",
@@ -1007,7 +1031,8 @@
   ],
   "summary": "Compact three-wheel autonomous street sweeper for sidewalks, kerbs and narrow service roads.",
   "verification": "official",
-  "notes": "Maker (COOWA, formerly Cowarobot) gives kerb weight 640 kg and gross 766 kg, 1804 x 850 x 1375 mm excluding a 1100 mm top section, a 10 kWh battery, 158 L hopper and 46 L clean-water tank, 1260 mm sweeping width, 1-5 km/h working speed and 10 km/h maximum (2.78 m/s, converted), 2320 mm turning diameter, 26% climb and 70 dB working noise. Three-wheel steer-by-wire chassis with independent suspension."
+  "notes": "Maker (COOWA, formerly Cowarobot) gives kerb weight 640 kg and gross 766 kg, 1804 x 850 x 1375 mm excluding a 1100 mm top section, a 10 kWh battery, 158 L hopper and 46 L clean-water tank, 1260 mm sweeping width, 1-5 km/h working speed and 10 km/h maximum (2.78 m/s, converted), 2320 mm turning diameter, 26% climb and 70 dB working noise. Three-wheel steer-by-wire chassis with independent suspension.",
+  "battery_capacity_wh": 10000
  },
  {
   "id": "kompai-uha",

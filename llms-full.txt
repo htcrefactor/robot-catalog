@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1014) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1015) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-19. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-20. No scoring, no ranking.
 
 ## AMR (97)
 
@@ -357,8 +357,9 @@
 - AMR · Wheeled · Commercial · Germany
 - Summary: Omnidirectional (Mecanum omniMove) 1.5 t platform that navigates freely to move products through flexible production.
 - Specs: Length 2,000 mm; Width 800 mm; Height 470 mm; Weight 711 kg; Payload 1,500 kg; Max speed 1 m/s (3.6 km/h); Wheel diameter 310 mm; Runtime 4 h; Battery 4,992 Wh; Status Commercial; Security certifications IEC 62443-4-1; Sensors Integrated safety laser scanners
+- Battery and charging: Full charge time: 60 min; Dock type: charging contact plate
 - Security: security certifications IEC 62443-4-1
-- Sources: https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US, https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf, https://www.kuka.com/ko-kr/, https://www.kuka.com/en-us/services/cybersecurity
+- Sources: https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US, https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf, https://www.kuka.com/ko-kr/, https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf, https://www.kuka.com/en-us/services/cybersecurity
 
 ### Locus Robotics Locus Array
 
@@ -379,6 +380,7 @@
 - AMR · Wheeled · Commercial · United States
 - Summary: Collaborative picking AMR with tote shelving that carries orders for warehouse associates in fulfillment centers.
 - Specs: Length 518 mm; Width 579 mm; Height 1,575 mm; Payload 36 kg; Runtime 14 h; Status Commercial; Security certifications SOC 2 Type II, SOC 3; Sensors Multi-sensor and camera-based navigation (details not published)
+- Battery and charging: Full charge time: 50 min
 - Security: security certifications SOC 2 Type II, SOC 3
 - Sources: https://locusrobotics.com/platform/locus-origin/, https://locusrobotics.com/platform/security-compliance/, https://trust.locusrobotics.com/
 
@@ -401,9 +403,10 @@
 - AMR · Wheeled · Commercial · Denmark
 - Summary: Autonomous pallet jack that detects, lifts and delivers EU pallets up to 1,200 kg using AI-based perception.
 - Specs: Length 1,934 mm; Width 820 mm; Height 2,120 mm; Weight 750 kg; Payload 1,200 kg; Max speed 1.5 m/s (5.4 km/h); Runtime 10 h; IP rating IP52; Status Commercial; Security certifications IEC 62443-4-1; Secure boot yes; Sensors 3x SICK safety laser scanners (360°), 5x 3D cameras, 1x 3D LiDAR, 1x ultrasonic sensor (pallet-on-fork check), AI-based pallet detection
+- Battery and charging: Battery chemistry: Li-ion; Auto-dock: yes; Dock type: charging dock; Opportunity charging: yes
 - Availability: sold in BR, CA, ES, FI, FR, GB, IE, IT, KR, LV, NL, RO, US — https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/ko/contacts
 - Security: security certifications IEC 62443-4-1; secure boot yes
-- Sources: https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack, https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications, https://mobile-industrial-robots.com/ko/contacts, https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050, https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation, https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity, https://mobile-industrial-robots.com/product-security-program
+- Sources: https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack, https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications, https://mobile-industrial-robots.com/ko/contacts, https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050, https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling, https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation, https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity, https://mobile-industrial-robots.com/product-security-program
 
 ### Mobile Industrial Robots (MiR) MiR1350
 
@@ -425,6 +428,7 @@
 - AMR · Wheeled · Commercial · Denmark
 - Summary: Compact 250 kg indoor AMR for moving small and medium loads, carts and shelves around factories and warehouses.
 - Specs: Length 800 mm; Width 580 mm; Height 300 mm; Weight 94 kg; Payload 250 kg; Max speed 2 m/s (7.2 km/h); Wheel diameter 200 mm; Max slope 2.86 °; Ground clearance 25 mm; Runtime 13 h; Battery 1,630 Wh; IP rating IP21; Status Commercial; Security certifications IEC 62443-4-1; Secure boot yes; Sensors 2x SICK nanoScan3 safety laser scanners (360°), 2x 3D cameras, 8x proximity sensors
+- Battery and charging: Battery capacity (maker-stated): 1,630 Wh; Battery chemistry: Li-ion; Auto-dock: yes; Dock type: charging dock
 - Availability: sold in BR, CA, ES, FI, FR, GB, IE, IT, KR, LV, NL, RO, US — https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/ko/contacts
 - Security: security certifications IEC 62443-4-1; secure boot yes
 - Sources: https://mobile-industrial-robots.com/products/robots/mir250, https://mobile-industrial-robots.com/products/robots/mir250/specifications, https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf, https://mobile-industrial-robots.com/ko/contacts, https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050, https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation, https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity, https://mobile-industrial-robots.com/product-security-program
@@ -437,6 +441,7 @@
 - AMR · Wheeled · Commercial · Denmark
 - Summary: IP52-rated 600 kg AMR that picks up and moves pallets and heavy loads as a forklift alternative.
 - Specs: Length 1,350 mm; Width 910 mm; Height 322 mm; Weight 240 kg; Payload 600 kg; Max speed 2 m/s (7.2 km/h); Wheel diameter 200 mm; Ground clearance 25 mm; Runtime 8.5 h; Battery 1,631 Wh; IP rating IP52; Status Commercial; API yes; Security certifications IEC 62443-4-1; Secure boot yes; Sensors 2x SICK microScan3 safety laser scanners (360°), 2x 3D cameras, 8x proximity sensors
+- Battery and charging: Battery chemistry: Li-ion; Auto-dock: yes; Dock type: charging dock
 - Availability: sold in BR, CA, ES, FI, FR, GB, IE, IT, KR, LV, NL, RO, US — https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/ko/contacts
 - Security: security certifications IEC 62443-4-1; secure boot yes
 - Sources: https://mobile-industrial-robots.com/products/robots/mir600, https://mobile-industrial-robots.com/products/robots/mir600/specifications, https://ai.motion.com/wp-content/uploads/2025/10/MiR600-Specifications-2.99.pdf, https://mobile-industrial-robots.com/ko/contacts, https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050, https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation, https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity, https://mobile-industrial-robots.com/product-security-program
@@ -499,6 +504,7 @@
 - AMR · Wheeled · Commercial · Germany · released 2026
 - Summary: Narrow (405 mm wide) indoor AMR that picks up floor dollies carrying small load carriers with an integrated 260 kg lifting platform; laser natural-landmark navigation, VDA 5050 fleet support.
 - Specs: Length 1,046 mm; Width 405 mm; Height 912 mm; Weight 88 kg; Payload 260 kg; Max speed 1 m/s (3.6 km/h); Runtime 5.5 h; Battery 1,502 Wh; Released 2026; Status Commercial; Sensors Safety laser scanner (front and rear), 2 stereo cameras (3D obstacle detection), Inductive dolly-detection sensor
+- Battery and charging: Battery capacity (maker-stated): 1,502 Wh; Battery chemistry: Li-ion; Full charge time: 77 min
 - Sources: https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/, https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf, https://www.pressebox.de/pressemitteilung/neura-mobile-robots-gmbh/TROLLEY-MOVE-automatisiert-die-Montageversorgung/boxid/1324438
 
 ### NEURA Robotics MAV (MAV 1500)
@@ -519,6 +525,7 @@
 - AMR · Wheeled · Commercial · Japan
 - Summary: Heavy-duty AMR for pallets and large assemblies up to 1,500 kg with 360° safety coverage.
 - Specs: Weight 506 kg; Payload 1,500 kg; Max speed 1.8 m/s (6.5 km/h); Max slope 5 °; Max step height 10 mm; Min turning radius 0 mm; Runtime 9 h; Battery 3,590 Wh; IP rating IP20; Status Commercial; API yes; Compute Internally mounted OMRON NX102 controller (Ethernet access); Sensors 2x safety laser scanners (360°), 2x low lasers, Optional supplementary laser scanners
+- Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock; Battery certifications: UN 38.3, UL 2271
 - Sources: https://robotics.omron.com/products/mobile-robots/hd-series/hd-1500, https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf, https://www.omron.co.kr/, https://robotics.omron.com/ko/products/mobile-robots/ld-series/ld-250/
 
 ### OMRON LD-150
@@ -529,6 +536,7 @@
 - AMR · Wheeled · Pre-order · Japan · released 2026
 - Summary: Compact 150 kg AMR in a 500 mm-wide footprint for narrow aisles, with wireless charging and OMRON FLOW Core fleet management.
 - Specs: Length 700 mm; Width 500 mm; Height 320 mm; Weight 91 kg; Payload 150 kg; Max speed 2.1 m/s (7.6 km/h); Max slope 5 °; Max step height 15 mm; Min turning radius 0 mm; Runtime 7 h; Battery 1,074 Wh; IP rating IP22; Released 2026; Status Pre-order; Sensors Safety laser scanner (240° front field of view), Rear low LiDAR (front low laser optional)
+- Battery and charging: Battery capacity (maker-stated): 1,074 Wh; Battery chemistry: LiFePO4; Auto-dock: yes; Dock type: wireless charging; Battery certifications: UN 38.3, IEC 62619, UL 2271
 - Sources: https://robotics.omron.com/new-ld-series/, https://robotics.omron.com/news/new-ld-series-amr-launch/, https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
 
 ### OMRON LD-250
@@ -539,6 +547,7 @@
 - AMR · Wheeled · Commercial · Japan
 - Summary: 250 kg natural-feature-navigation AMR for transport between workstations, lines and storage.
 - Specs: Length 969 mm; Height 383 mm; Weight 148 kg; Payload 250 kg; Max speed 1.2 m/s (4.3 km/h); Max slope 1.7 °; Max step height 10 mm; Runtime 10 h; Battery 1,843 Wh; IP rating IP20; Status Commercial; API yes; Sensors Front safety laser scanner (240°, PLd), Low front laser (126°), Rear ToF sensors, Optional side lasers (270°)
+- Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Full charge time: 130 min; Auto-dock: yes; Dock type: charging dock; Battery certifications: UN 38.3, UL 2271
 - Sources: https://robotics.omron.com/products/mobile-robots/ld-series/ld-250/, https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf, https://www.omron.co.kr/, https://robotics.omron.com/ko/products/mobile-robots/ld-series/ld-250/
 
 ### OMRON LD-300
@@ -549,6 +558,7 @@
 - AMR · Wheeled · Pre-order · Japan · released 2026
 - Summary: Compact 300 kg AMR in a 580 mm-wide footprint with dual safety scanners, wireless charging and OMRON FLOW Core fleet management.
 - Specs: Length 800 mm; Width 580 mm; Height 320 mm; Weight 117 kg; Payload 300 kg; Max speed 2.1 m/s (7.6 km/h); Max slope 5 °; Max step height 10 mm; Min turning radius 0 mm; Runtime 6.5 h; Battery 1,074 Wh; IP rating IP22; Released 2026; Status Pre-order; Sensors Two safety laser scanners (360° coverage), Rear low LiDAR (front low laser optional)
+- Battery and charging: Battery capacity (maker-stated): 1,074 Wh; Battery chemistry: LiFePO4; Auto-dock: yes; Dock type: wireless charging; Battery certifications: UN 38.3, IEC 62619, UL 2271
 - Sources: https://robotics.omron.com/new-ld-series/, https://robotics.omron.com/news/new-ld-series-amr-launch/, https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
 
 ### OrionStar CarryBot
@@ -627,6 +637,7 @@
 - AMR · Wheeled · Commercial · United States
 - Summary: Compact all-metal AMR with an integrated lift for moving boxes, bins and carts up to 150 kg in manufacturing.
 - Specs: Length 740 mm; Width 550 mm; Height 308 mm; Weight 107 kg; Payload 150 kg; Max speed 2 m/s (7.2 km/h); Max step height 13 mm; Min turning radius 0 mm; Ground clearance 6 mm; Runtime 6 h; Battery 924 Wh; IP rating IP20; Status Commercial; Sensors Hokuyo safety laser scanner, 3D camera (90° front), ToF rear sensor (90°), Inductive cart-detect sensor
+- Battery and charging: Auto-dock: yes; Dock type: charging dock; Opportunity charging: yes
 - Sources: https://ottomotors.com/100/, https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf, https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=, https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/
 
 ### OTTO by Rockwell Automation (formerly OTTO Motors / Clearpath) OTTO 1500
@@ -637,6 +648,7 @@
 - AMR · Wheeled · Commercial · United States
 - Summary: Heavy-duty AMR for pallet-sized loads up to 1,900 kg (capacity includes attachment) in demanding plants.
 - Specs: Length 1,837 mm; Width 1,283 mm; Height 351 mm; Weight 627 kg; Payload 1,900 kg; Max speed 2 m/s (7.2 km/h); Min turning radius 0 mm; Ground clearance 16 mm; Runtime 10 h; Battery 4,224 Wh; IP rating IP20; Status Commercial; Compute Solid-state military-spec computer with dedicated GPU; Sensors 4x Intel RealSense cameras, 2x SICK microScan3 safety laser scanners (360°), 6-axis IMU
+- Battery and charging: Battery chemistry: Li-ion; Auto-dock: yes; Dock type: charging dock; Opportunity charging: yes
 - Sources: https://ottomotors.com/1500, https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-1500-data-sheet.pdf, https://s3.amazonaws.com/assets.ottomotors.com/pdf/OTTO1500-v2-Datasheet-210406_eng.pdf, https://cdn.sanity.io/files/armc7p5y/production/65f37f30ec55c632329ba48e31cb7013ca96c80d.pdf?dl=, https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/
 
 ### PAL Robotics StockBot
@@ -778,7 +790,8 @@
 - AMR · Wheeled · Commercial · China
 - Summary: Counterbalanced autonomous pallet forklift with 3D pallet recognition, quick-change battery and automatic charging.
 - Specs: Payload 1,200 kg; Min turning radius 1,130 mm; Status Commercial
-- Sources: https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html
+- Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock
+- Sources: https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html, https://reemanbot.com/products/hammer-2-autonomous-forklift
 
 ### Reeman Hussar Pro
 
@@ -838,7 +851,8 @@
 - AMR · Wheeled · Commercial · China
 - Summary: Compact autonomous forklift with 2-ton capacity, laser SLAM navigation and elevator capability for confined spaces.
 - Specs: Payload 2,000 kg; Min turning radius 1,448 mm; Status Commercial; Sensors 360° stereo vision, 50 m single-line LiDAR, 3D obstacle-avoidance camera, Industrial pallet detection
-- Sources: https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html
+- Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock
+- Sources: https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html, https://reemanbot.com/products/x-ant-autonomous-forklift
 
 ### Robotnik RB-WATCHER
 
@@ -866,6 +880,7 @@
 - AMR · Wheeled · Commercial · South Korea
 - Summary: Heavy-duty indoor/outdoor autonomous mobile robot carrying up to 3 t between and inside factories; 5.7 km/h standard, 20 km/h high-power option.
 - Specs: Payload 3,000 kg; Max speed 1.58 m/s (5.7 km/h); Max slope 7 °; IP rating IP67; Status Commercial; Sensors LiDAR, Camera, Ultrasonic sensors, Bumper sensor
+- Battery and charging: Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.samhyun.co.kr/our-up/robot-industry/view?category_code=1210&code=164&tpf=product%2Fview, https://www.samhyun.co.kr/news?board_code=1&code=6868&tpf=board%2Fview
 
 ### Seegrid Lift CR1
@@ -876,6 +891,7 @@
 - AMR · Wheeled · Commercial · United States
 - Summary: Autonomous lift truck that moves and stacks pallets up to 4,000 lb to 15 ft without floor infrastructure.
 - Specs: Payload 1,814 kg; Max speed 2.24 m/s (8.1 km/h); Status Commercial; Security certifications ISO/IEC 27001; Sensors 5x 2D and 3D LiDAR sensors (layered safety), 3D computer vision payload detection
+- Battery and charging: Auto-dock: yes; Dock type: charging dock; Opportunity charging: yes
 - Security: security certifications ISO/IEC 27001
 - Sources: https://seegrid.com/autonomous-mobile-robots/lift-cr1-amr, https://seegrid.com/vda-5050/, https://seegrid.com/news/seegrid-earns-certification-to-iso-iec-270012022/
 
@@ -1003,6 +1019,7 @@
 - AGV · Wheeled · Commercial · China
 - Summary: Shelf-to-person lifting robot that drives under racks on a floor QR-code grid and brings them to pickers (2.0 m/s loaded).
 - Specs: Length 1,095 mm; Width 830 mm; Height 195 mm; Weight 142 kg; Payload 1,000 kg; Max speed 2.3 m/s (8.3 km/h); Max step height 2 mm; Battery 1,426 Wh; Status Commercial; Security certifications ISO/IEC 27001; Sensors Downward vision for QR-code grid navigation, Inertial navigation, LiDAR obstacle detection, Optional visual obstacle detection
+- Battery and charging: Battery chemistry: Li-ion; Opportunity charging: yes
 - Security: security certifications ISO/IEC 27001
 - Sources: https://www.geekplus.com/technology-detail-page/p-series, https://www.geekplus.com/hubfs/P-series.pdf, https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en
 
@@ -1025,8 +1042,9 @@
 - AGV · Wheeled · Commercial · China
 - Summary: Latent (under-ride) lifting robot that carries racks up to 1,000 kg on a 2D-code floor grid (1.8 m/s at rated load).
 - Specs: Length 1,150 mm; Width 820 mm; Height 254 mm; Weight 178 kg; Payload 1,000 kg; Max speed 2 m/s (7.2 km/h); Runtime 8 h; Status Commercial; Security certifications IEC 62443-4-1; Sensors Front laser obstacle avoidance (20 m), Side ultrasonic sensors, Pneumatic bumper strip, Downward vision for 2D-code navigation
+- Battery and charging: Battery chemistry: LiFePO4; Full charge time: 90 min; Auto-dock: yes; Dock type: charging dock; Opportunity charging: yes
 - Security: security certifications IEC 62443-4-1
-- Sources: https://www.hikrobotics.com/en/mobilerobot/LMR/, https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html, https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf, https://www.hikrobotics.com/en/mobilerobot/software/, https://www.hikrobotics.com/en/news/newsdetail/?id=71
+- Sources: https://www.hikrobotics.com/en/mobilerobot/LMR/, https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html, https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf, https://www.hikrobotics.com/en/mobilerobot/software/, https://dev-images.bluestarinc-emea.com/pdf/4753-datasheet.pdf, https://wiki-lmr.rms.hikrobotics.com/AMR/LMR/Q7/Q7-1000E/Quick-Start/Q7-1000E-parameters, https://www.hikrobotics.com/en/news/newsdetail/?id=71
 
 ### Hikrobot Q8-2000A
 
@@ -1160,7 +1178,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (570)
+## Humanoid (571)
 
 ### 1X Technologies EVE
 
@@ -1180,6 +1198,7 @@
 - Humanoid · Legged · Pre-order · Norway
 - Summary: Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands IP68, body IP44; imperial specs converted (5'6", 66 lb, 55 lb carry).
 - Specs: Height 1,676 mm; Weight 29.9 kg; Payload 24.9 kg; Max speed 6.2 m/s (22.3 km/h); Degrees of freedom 75; Runtime 4 h; Battery 842 Wh; IP rating IP44; Status Pre-order; Price US$20,000 (Early Access US$20,000 per 1X's order page; a US$499/month subscription option is also listed); On-board compute yes; Compute 1X NEO Cortex (NVIDIA Jetson Thor), up to 2070 FP4 TFLOPS; Sensors Dual 8.85MP 90Hz stereo fisheye cameras, 4 beamforming microphones
+- Battery and charging: Battery capacity (maker-stated): 842 Wh
 - Sources: https://www.1x.tech/neo, https://www.1x.tech/order
 
 ### A-SET Training & Research Institutes Manav
@@ -1292,6 +1311,7 @@
 - Humanoid · Legged · Commercial · China
 - Summary: Full-size humanoid from AgiBot; shipping now, anyone can order.
 - Specs: Length 300 mm; Width 750 mm; Height 1,690 mm; Weight 64 kg; Payload 2 kg; Max speed 0.8 m/s (2.9 km/h); Degrees of freedom 23; Runtime 1.5 h; Status Commercial
+- Battery and charging: Swappable battery: yes; Full charge time: 120 min
 - Sources: https://www.agibot.com.cn/products/A2_Ultra, https://humanoidstore.co/robots/agibot-a2, https://store.agibot.com/products/a2-lite
 
 ### AgiBot A2 Ultra
@@ -1302,6 +1322,7 @@
 - Humanoid · Legged · Commercial · China
 - Summary: Full-size interactive service humanoid for reception, guiding and performances, deployed at 1,000+ units; runtime 1.5 h+ walking / 3 h standing, 14.4 Ah hot-swap battery.
 - Specs: Length 300 mm; Width 750 mm; Height 1,690 mm; Weight 69 kg; Payload 2 kg; Max speed 1.2 m/s (4.3 km/h); Degrees of freedom 40; Max slope 10 °; Runtime 1.5 h; Status Commercial; On-board compute yes; Compute 16-core CPU + NVIDIA Jetson Orin 64GB; Sensors 3D LiDAR, RGB-D camera, RGB camera, Fisheye camera, Array microphone
+- Battery and charging: Swappable battery: yes; Full charge time: 120 min
 - Sources: https://www.agibot.com/products/A2_Ultra
 
 ### AgiBot AGIBOT G1
@@ -1398,6 +1419,7 @@
 - Humanoid · Legged · Commercial · China
 - Summary: Mid-size humanoid from AgiBot; shipping now, anyone can order.
 - Specs: Length 1,310 mm; Width 460 mm; Height 1,310 mm; Weight 35 kg; Payload 3 kg; Max speed 2 m/s (7.2 km/h); Degrees of freedom 30; Runtime 2 h; Battery 500 Wh; Status Commercial
+- Battery and charging: Battery capacity (maker-stated): 500 Wh; Swappable battery: yes; Full charge time: 90 min
 - Sources: https://www.agibot.com.cn/products/X2, https://humanoidstore.co/robots/agibot-x2, https://store.agibot.com/products/x2
 
 ### Agile Robots Agile ONE
@@ -1463,6 +1485,7 @@
 - Humanoid · Legged · Pilot · United States
 - Summary: Fifth-gen logistics humanoid for tote handling, palletizing and machine tending; specs (23 kg payload, 2.2 m reach, 10:1 run-to-charge) are preliminary and the product is in development.
 - Specs: Height 1,810 mm; Weight 129 kg; Payload 23 kg; Runtime 1.5 h; Status Pilot; Assembly country US
+- Battery and charging: Full charge time: 9 min; Auto-dock: yes; Dock type: charging dock
 - Security: assembly country US
 - Sources: https://www.agilityrobotics.com/solutions/digit-5, https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale, https://www.agilityrobotics.com/
 
@@ -1701,6 +1724,7 @@
 - Humanoid · Legged · Pilot · United States
 - Summary: Modular general-purpose humanoid (bipedal or wheeled base) for logistics and manufacturing, with swappable batteries; no numeric specs published on its site.
 - Specs: Status Pilot
+- Battery and charging: Swappable battery: yes; Opportunity charging: yes
 - Sources: https://apptronik.com/apollo/apollo-2
 
 ### Apptronik QDH
@@ -1712,6 +1736,16 @@
 - Summary: Apptronik's Quick Development Humanoid, an early upper-body humanoid platform that preceded Apollo.
 - Specs: Status Research
 - Sources: https://apptronik.com/our-work/qdh
+
+### ARDIA Robotics (formerly Datamentors) W1
+
+- id: `ardia-robotics-w1`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ardia-robotics-w1
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/ardia-robotics-w1.md
+- Humanoid · Wheeled · Pilot · Portugal · released 2026
+- Summary: Wheeled humanoid for repetitive tasks in hotels, laundries, hospitals and logistics, first demonstrated in Madeira on 17 Dec 2026; runs ARDIA OS and the ARDIA Orbit task model, with remote operator assistance. No hardware specs published yet.
+- Specs: Released 2026; Status Pilot; API yes; SDK yes; On-board compute yes
+- Sources: https://ardiarobotics.com/en, https://tek.sapo.pt/noticias/computadores/artigos/primeiro-robo-humanoide-portugues-foi-apresentado-na-madeira-aluga-se-a-partir-de-2-250-euros-por-mes/, https://jornaleconomico.sapo.pt/noticias/tecnologica-portuguesa-apresenta-robo-humanoide-para-combater-falta-de-mao-de-obra/, https://www.dnoticias.pt/2026/12/17/516666-madeira-lanca-primeiro-robot-humanoide-desenvolvido-e-montado-em-portugal
 
 ### Arkshel Robotics MX01
 
@@ -1941,7 +1975,8 @@
 - Humanoid · Legged · Discontinued · China
 - Summary: Booster Robotics' 1.18 m developer humanoid that won the RoboCup AdultSize 2025 title and is now superseded by T2 and K1.
 - Specs: Height 1,180 mm; Weight 30 kg; Max speed 1 m/s (3.6 km/h); Degrees of freedom 23; Runtime 2 h; Status Discontinued; API yes; SDK yes; ROS yes; ROS 2 yes; SDK languages C++; Simulation models URDF, MJCF; API access open; On-board compute yes; Compute NVIDIA Jetson AGX Orin (200 TOPS) in Basic; Standard and Customized add an Intel i7 board; Sensors Depth camera, Microphone array, Speaker
-- Sources: https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/, https://www.booster.tech/booster-t1/, https://humanoidstore.co/robots/booster-t1, https://github.com/BoosterRobotics/booster_robotics_sdk, https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf, https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml, https://github.com/BoosterRobotics/booster_assets, https://github.com/BoosterRobotics/booster_robotics_sdk_ros2
+- Battery and charging: Swappable battery: yes; Full charge time: 120 min
+- Sources: https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/, https://www.booster.tech/booster-t1/, https://humanoidstore.co/robots/booster-t1, https://github.com/BoosterRobotics/booster_robotics_sdk, https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf, https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml, https://github.com/BoosterRobotics/booster_assets, https://github.com/BoosterRobotics/booster_robotics_sdk_ros2, https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/
 
 ### Booster Robotics T2
 
@@ -1970,9 +2005,10 @@
 - Humanoid · Legged · Pilot · United States
 - Summary: Boston Dynamics' electric Atlas: a 1.9 m, 56-DoF humanoid built for factory part sequencing, machine tending and order fulfilment, with autonomous battery swap.
 - Specs: Height 1,900 mm; Weight 90 kg; Payload 30 kg; Degrees of freedom 56; Runtime 4 h; IP rating IP67; Status Pilot; Assembly country US; Sensors Tactile fingers and palm, 360-degree camera view
+- Battery and charging: Swappable battery: yes; Full charge time: 90 min
 - Availability: sold in JP, KR; distributors Clobot (KR) — https://bostondynamics.com/partners/
 - Security: assembly country US
-- Sources: https://bostondynamics.com/atlas/, https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf, https://bostondynamics.com/news/introducing-electric-atlas/, https://humanoidstore.co/robots/bostondynamics-atlas, https://bostondynamics.com/partners/
+- Sources: https://bostondynamics.com/atlas/, https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf, https://bostondynamics.com/news/introducing-electric-atlas/, https://humanoidstore.co/robots/bostondynamics-atlas, https://bostondynamics.com/partners/, https://bostondynamics.com/blog/enterprise-robotics-redefined/
 
 ### Boston Dynamics Atlas (hydraulic, 2013)
 
@@ -2573,6 +2609,7 @@
 - Humanoid · Legged · Commercial · China
 - Summary: Lightweight, open-source research/education humanoid (2026 Education Edition specs); speed listed as >2 m/s hardware-supported; 320° waist rotation.
 - Specs: Length 295 mm; Width 540 mm; Height 1,400 mm; Weight 44.5 kg; Max speed 2 m/s (7.2 km/h); Degrees of freedom 24; Runtime 2 h; Status Commercial; API yes; SDK yes; SDK name EngineAI ROS 2 deployment framework (open source); ROS yes; On-board compute yes; Compute NVIDIA Jetson Orin NX 16GB; Sensors Wide-FOV binocular camera (head), Wide-FOV binocular camera (waist), 3D LiDAR (Navigation Edition)
+- Battery and charging: Swappable battery: yes; Full charge time: 120 min
 - Sources: https://www.engineai.com.cn/product-pm01.html, https://en.engineai.com.cn/product-pm01.html, https://humanoidstore.co/robots/engineai-pm01
 
 ### EngineAI SA01
@@ -2713,6 +2750,7 @@
 - Humanoid · Legged · Pilot · United States · released 2025
 - Summary: Figure's third-generation electric humanoid for household work, with tactile hands, palm cameras, inductive foot charging and a 5 h runtime.
 - Specs: Height 1,727 mm; Weight 61 kg; Payload 20 kg; Max speed 1.2 m/s (4.3 km/h); Runtime 5 h; Released 2025; Status Pilot; Sensors Palm cameras, Fingertip tactile sensors, Cameras, Microphone, Speaker
+- Battery and charging: Auto-dock: yes; Dock type: wireless charging; Battery certifications: UN 38.3
 - Sources: https://www.figure.ai/figure, https://www.figure.ai/news/introducing-figure-03
 
 ### Flexiv AICO 2
@@ -2793,6 +2831,7 @@
 - Humanoid · Legged · Commercial · China
 - Summary: 'Care-bot' companion humanoid for public service and care settings; DoF is up to 55 with optional 12-DoF hands; 702+234 Wh hot-swap batteries; 6.1 km/h walk converted.
 - Specs: Length 292 mm; Width 552 mm; Height 1,642 mm; Weight 71 kg; Payload 3 kg; Max speed 1.69 m/s (6.1 km/h); Degrees of freedom 55; Max slope 15 °; Runtime 3 h; Battery 936 Wh; Status Commercial; API yes; SDK yes; SDK languages Python; Simulation models URDF, MJCF; API access open; On-board compute yes; Compute AMD Ryzen 7 8845HS, 32 GB RAM, 1 TB storage, Radeon 780M, Ubuntu 22.04; Sensors Monocular camera, 6-axis IMU, 360-degree microphone, Distributed tactile sensors (head, torso), 15 W speaker
+- Battery and charging: Battery chemistry: Li-ion; Swappable battery: yes; Full charge time: 90 min
 - Sources: https://support.fftai.com/en/gr3/getting-started/general-information, https://humanoidstore.co/robots/fourier-gr3, https://www.fftai.com/grx/gr3, https://github.com/FFTAI/fourier-grx-client, https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf, https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml
 
 ### Fourier N1
@@ -4359,6 +4398,7 @@
 - Humanoid · Wheeled · China · released 2026
 - Summary: Wheeled humanoid (mobile manipulator): laser/3D-SLAM mobile base with a 1,000 mm lift and two 7-DoF arms with biomimetic dexterous hands, 30 kg combined (15 kg per arm) payload, 900 mm arm reach.
 - Specs: Length 720 mm; Width 720 mm; Height 1,708 mm; Weight 440 kg; Max speed 2.7 m/s (9.7 km/h); Released 2026; Sensors Laser navigation (3D SLAM)
+- Battery and charging: Battery chemistry: Li-ion
 - Sources: https://www.mw-r.com/wheeledhumanoidrobot/45, https://www.mw-r.com/uploads/files/20261125/f6ba66fd5042a96065bf3e8b7668061c.pdf, https://www.mw-r.com/company-news/58, https://www.multiway.co.jp/rxjqr/43
 
 ### Namaste Humanoid-X
@@ -5923,6 +5963,7 @@
 - Humanoid · Legged · Commercial · China · released 2025
 - Summary: UBTECH's second-generation industrial humanoid, the first able to swap its own battery for 24/7 work, aimed at automotive and smart-factory tasks with a 15 kg dual-arm payload across a 0-1.8 m workspace.
 - Specs: Height 1,760 mm; Weight 70 kg; Payload 15 kg; Degrees of freedom 52; Runtime 2.5 h; Released 2025; Status Commercial; API yes; SDK yes; SDK name UBTECH Walker S2 ROS 2 SDK; ROS yes; On-board compute yes; Compute x86 (Intel i7 class) + NVIDIA Jetson Orin; Ubuntu + ROSA 2.0; Sensors Depth camera, Six-axis force/torque sensor, IMU, Fisheye camera, 4-microphone array and 4-inch circular display
+- Battery and charging: Battery chemistry: Li-ion; Swappable battery: yes; Auto-dock: yes; Dock type: battery swap station
 - Sources: https://www.ubtrobot.com/en/humanoid/products/walker-s2, https://a.storyblok.com/f/298593/x/1329253096/ubtech-walker-s2-sdk-secondary-development-document-external.pdf, https://www.ubtrobot.com/cn/humanoid/products/walker-s2, https://cdn.robotshop.com/media/U/Ubt/RB-Ubt-37/pdf/ubtech-walker-s2-product%20manual.pdf, https://humanoidstore.co/robots/ubtech-walker-s2
 
 ### UBTech Robotics Walker Tienkung
@@ -6013,6 +6054,7 @@
 - Humanoid · Legged · Commercial · China · released 2024
 - Summary: Unitree's small full-body humanoid for research and development, with 23 joints on the base model, expandable to 43 on the EDU version with dexterous hands.
 - Specs: Length 200 mm; Width 450 mm; Height 1,320 mm; Weight 35 kg; Payload 2 kg; Max speed 2 m/s (7.2 km/h); Degrees of freedom 23; Runtime 2 h; Released 2024; Status Commercial; API yes; SDK yes; SDK name unitree_sdk2; ROS yes; SDK languages C++, Python; Simulation models URDF, MJCF, USD, Isaac Sim; API access open; On-board compute yes; Compute 8-core high-performance CPU standard; EDU adds optional high-compute module (e.g. NVIDIA Orin); Sensors Depth camera, 3D LiDAR, 4-microphone array
+- Battery and charging: Battery chemistry: Li-ion; Swappable battery: yes
 - Sources: https://www.unitree.com/g1/, https://www.unitree.com/g1, https://support.unitree.com/home/en/G1_developer/about_G1, https://www.unitree.com/operate/g1/, https://github.com/unitreerobotics/unitree_sdk2, https://humanoidstore.co/robots/unitree-g1, https://humanoidstore.co/robots/unitree-g1-edu, https://humanoidstore.co/robots/unitree-g1-plus, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_mujoco, https://shop.unitree.com/products/unitree-g1, https://www.younginmobility.com/, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml, https://github.com/unitreerobotics/unitree_model/blob/main/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd, https://github.com/unitreerobotics/unitree_rl_lab
 
 ### Unitree Robotics G1-D
@@ -6033,6 +6075,7 @@
 - Humanoid · Legged · Commercial · China · released 2023
 - Summary: Unitree's first full-size humanoid, the H1, able to walk and run at up to 3.3 m/s on a 360-degree LiDAR and depth-camera perception stack.
 - Specs: Length 220 mm; Width 570 mm; Height 1,800 mm; Weight 47 kg; Payload 7 kg; Max speed 3.3 m/s (11.9 km/h); Degrees of freedom 19; Battery 864 Wh; Released 2023; Status Commercial; API yes; SDK yes; SDK name unitree_sdk2; ROS yes; ROS 2 yes; ROS distributions foxy, humble; SDK languages C++, Python; Simulation models URDF, MJCF, USD, Isaac Sim; API access open; On-board compute yes; Compute Intel Core i5 (platform) + Intel Core i7 (user development); optional Orin NX; Sensors 3D LiDAR, Depth camera
+- Battery and charging: Battery capacity (maker-stated): 864 Wh; Swappable battery: yes
 - Sources: https://www.unitree.com/h1/, https://www.unitree.com/h1, https://support.unitree.com/home/en/H1_developer/About_H1, https://humanoidstore.co/robots/unitree-h1, https://github.com/unitreerobotics/unitree_sdk2, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_description/urdf/h1.urdf, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_description/mjcf/h1.xml, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://github.com/unitreerobotics/unitree_mujoco, https://shop.unitree.com/products/unitree-h1, https://www.younginmobility.com/, https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h1/h1.xml, https://github.com/unitreerobotics/unitree_model/blob/main/H1/h1/usd/h1.usd, https://github.com/unitreerobotics/unitree_rl_lab
 
 ### Unitree Robotics H1-2
@@ -6053,6 +6096,7 @@
 - Humanoid · Legged · Commercial · China · released 2025
 - Summary: Unitree's 1.82 m humanoid with a bionic head and 31 DoF, built for heavier industrial and research work with 360 Nm leg joints.
 - Specs: Length 218 mm; Width 456 mm; Height 1,820 mm; Weight 70 kg; Payload 15 kg; Degrees of freedom 31; Released 2025; Status Commercial; API yes; SDK yes; SDK name unitree_sdk2; ROS yes; SDK languages C++, Python; Simulation models URDF, MJCF, USD; API access open; On-board compute yes; Compute PC1 Intel Core i5 (platform); EDU adds PC2 Intel Core i7 for custom development; optional module e.g. NVIDIA Thor; Sensors Bionic head with facial features
+- Battery and charging: Battery capacity (maker-stated): 972 Wh; Battery chemistry: Li-ion; Swappable battery: yes
 - Sources: https://www.unitree.com/H2/, https://www.unitree.com/H2, https://support.unitree.com/home/en/H2_developer/About_H2, https://www.unitree.com/cn/H2/, https://humanoidstore.co/robots/unitree-h2, https://humanoidstore.co/robots/unitree-h2-edu, https://humanoidstore.co/robots/unitree-h2-plus, https://github.com/unitreerobotics/unitree_sdk2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h2_description/H2.urdf, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_mujoco, https://shop.unitree.com/products/unitree-h2, https://www.younginmobility.com/, https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml, https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd
 
 ### Unitree Robotics H2-D
@@ -6073,6 +6117,7 @@
 - Humanoid · Legged · Commercial · China · released 2026
 - Summary: Unitree's next-generation full-size security humanoid (about 170 cm, 65+ kg, 31 DoF) with dual hot-swappable batteries and a head LED display.
 - Specs: Length 245 mm; Width 455 mm; Height 1,725 mm; Weight 65 kg; Payload 7 kg; Degrees of freedom 31; Runtime 4 h; Battery 1,152 Wh; Released 2026; Status Commercial; API yes; SDK yes; SDK languages C++, Python; API access open; On-board compute yes; Compute PC1 8-core CPU (platform functions); EDU: PC2 Intel Core i7 or Orin NX for user development; optional PC3 Thor T5000 or Orin AGX; Sensors Binocular depth camera (head), Wide-angle monocular camera (chest), Array microphone
+- Battery and charging: Battery capacity (maker-stated): 1,152 Wh; Battery chemistry: Li-ion; Swappable battery: yes
 - Sources: https://www.unitree.com/H2-X/, https://www.unitree.com/cn/H2-X, https://www.stdaily.com/web/English/2026-12/15/content_629613.html, https://github.com/unitreerobotics/unitree_sdk2
 
 ### Unitree Robotics R1
@@ -6956,6 +7001,7 @@
 - Quadruped · Legged · Commercial · Switzerland
 - Summary: Autonomous IP67 legged robot for routine visual, thermal and acoustic inspection in industrial plants.
 - Specs: Length 930 mm; Width 530 mm; Height 890 mm; Weight 50 kg; Payload 10 kg; Max speed 1.3 m/s (4.7 km/h); Max slope 30 °; Max step height 250 mm; Stairs yes; Max stair riser 230 mm; Runtime 1.5 h; Battery 932.4 Wh; IP rating IP67; Status Commercial; API yes; ROS yes; Simulation models URDF; On-board compute yes; Compute 2× 8th Gen Intel Core i7 (6-core), 2× 8 GB RAM, 2× 240 GB SSD, Ubuntu 20.04; Assembly country CH; Security certifications ISO/IEC 27001; Sensors LiDAR (16-channel), Depth cameras, Tele-operation cameras, Zoom camera (20× optical, payload), Thermal camera (payload), Ultrasonic microphone (payload), Spotlight
+- Battery and charging: Battery capacity (maker-stated): 932.4 Wh; Battery chemistry: Li-ion; Swappable battery: yes; Full charge time: 180 min; Auto-dock: yes; Dock type: charging dock; Opportunity charging: yes; Battery certifications: UN 38.3
 - Security: assembly country CH; security certifications ISO/IEC 27001
 - Sources: https://www.anybotics.com/robotics/anymal/, https://www.anybotics.com/anymal-technical-specifications.pdf, https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf, https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/, https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/
 
@@ -6989,6 +7035,7 @@
 - Quadruped · Legged · Pilot · Switzerland · released 2026
 - Summary: ATEX Zone 1/2 explosion-protected version of ANYmal for autonomous inspection in oil, gas and chemical plants.
 - Specs: Max slope 20 °; Max step height 250 mm; Stairs yes; Max stair riser 230 mm; Runtime 3 h; IP rating IP65; Released 2026; Status Pilot; API yes; Assembly country CH; Works offline yes; Cloud required no; Security certifications ISO/IEC 27001; Sensors Zoom camera, Thermal camera (640x512 radiometric), Acoustic imager, Microphone, Gas sensing module (optional)
+- Battery and charging: Battery capacity (maker-stated): 1,200 Wh; Battery chemistry: Li-ion; Auto-dock: yes; Dock type: charging dock
 - Security: assembly country CH; works offline yes; cloud required no; security certifications ISO/IEC 27001
 - Sources: https://www.anybotics.com/robotics/anymal-x/, https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf, https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/, https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/
 
@@ -7064,9 +7111,10 @@
 - Quadruped · Legged · Commercial · United States
 - Summary: Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.
 - Specs: Length 1,100 mm; Width 500 mm; Height 610 mm; Weight 33.8 kg; Max speed 1.6 m/s (5.8 km/h); Max slope 30 °; Max step height 300 mm; Stairs yes; Max stair riser 220 mm; Runtime 1.5 h; Battery 564 Wh; IP rating IP54; Status Commercial; API yes; SDK yes; SDK name Spot SDK (Python client + gRPC/protobuf API); SDK languages C++, Python; API access open; Assembly country US; Works offline yes; Cloud required no; Secure boot yes; Signed OTA updates yes; Sensors 360° terrain-sensing cameras (4 m range)
+- Battery and charging: Battery capacity (maker-stated): 564 Wh; Battery chemistry: Li-ion; Swappable battery: yes; Full charge time: 210 min; Auto-dock: yes; Dock type: charging dock; Opportunity charging: yes; Battery certifications: UN 38.3, IEC 62133
 - Availability: sold in JP, KR; distributors Clobot (KR) — https://bostondynamics.com/partners/
 - Security: assembly country US; works offline yes; cloud required no; secure boot yes; signed OTA updates yes
-- Sources: https://bostondynamics.com/products/spot/, https://dev.bostondynamics.com/, https://github.com/boston-dynamics/spot-sdk, https://bostondynamics.com/blog/expanding-our-reach-in-korea/, https://spot.clobot.co.kr/, https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf, https://bostondynamics.com/partners/, https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf
+- Sources: https://bostondynamics.com/products/spot/, https://dev.bostondynamics.com/, https://github.com/boston-dynamics/spot-sdk, https://bostondynamics.com/blog/expanding-our-reach-in-korea/, https://spot.clobot.co.kr/, https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf, https://bostondynamics.com/partners/, https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf, https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf
 
 ### Boston Dynamics WildCat
 
@@ -7207,6 +7255,7 @@
 - Quadruped · Legged · Commercial · China
 - Summary: Compact quadruped for robotics education, reinforcement-learning research and entertainment.
 - Specs: Length 610 mm; Width 370 mm; Height 406 mm; Weight 12 kg; Payload 5 kg; Max slope 40 °; Max step height 150 mm; Stairs yes; Runtime 1.5 h; Status Commercial; API yes; SDK yes; SDK name Lite3 Motion SDK; ROS yes; SDK languages C++; Simulation models URDF, MJCF, USD, Isaac Sim; API access open; On-board compute yes; Compute RK3588 motion host; NVIDIA Jetson Xavier NX perception host on Pro/LiDAR versions; Sensors Wide-angle camera, Depth camera (Intel RealSense D435i, Pro/LiDAR), LiDAR (LiDAR version)
+- Battery and charging: Swappable battery: yes; Full charge time: 60 min
 - Sources: https://www.deeprobotics.us/products/lite-3/, https://github.com/DeepRoboticsLab/Lite3_MotionSDK, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/mjcf/Lite3.xml, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/usd/Lite3.usd, https://github.com/DeepRoboticsLab/rl_training, https://github.com/DeepRoboticsLab/deep_robotics_model, https://github.com/DeepRoboticsLab/Lite3_ROS, https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/, https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf, https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf
 
 ### DEEP Robotics X30 Pro
@@ -7217,6 +7266,7 @@
 - Quadruped · Legged · Commercial · China
 - Summary: Flagship IP67 industrial quadruped for inspection, security and emergency response in extreme weather.
 - Specs: Length 1,000 mm; Width 470 mm; Height 715 mm; Weight 59 kg; Payload 20 kg; Max speed 2.5 m/s (9.0 km/h); Degrees of freedom 12; Max slope 30 °; Stairs yes; Max stair riser 200 mm; Runtime 2.5 h; Battery 1612.8 Wh; IP rating IP67; Status Commercial; API yes; Simulation models URDF, MJCF, USD; API access open; On-board compute yes; Compute Separate motion-control and perception hosts plus an Intelligent Controller host for navigation (SSH access); Sensors LiDAR ×4, Wide-angle camera, Bi-spectrum PTZ camera (optional)
+- Battery and charging: Battery chemistry: Li-ion (ternary); Swappable battery: yes; Full charge time: 180 min; Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.deeprobotics.cn/en/index/product3.html, https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd, https://github.com/DeepRoboticsLab/sdk_deploy
 
 ### DFKI Quad B12
@@ -7457,6 +7507,7 @@
 - Quadruped · Legged · Commercial · United States
 - Summary: Rugged all-weather quadruped UGV for defense, public safety and industrial inspection with modular payloads.
 - Specs: Length 950 mm; Width 570 mm; Height 685 mm; Weight 51 kg; Payload 10 kg; Max speed 2.4 m/s (8.6 km/h); Degrees of freedom 12; Stairs yes; Ground clearance 419 mm; Runtime 3.15 h; IP rating IP67; Status Commercial; API yes; ROS yes; On-board compute yes; Compute NVIDIA Xavier, 32 GB RAM, 2 TB NVMe SSD; Sensors RGB camera ×5 (1080p), Intel RealSense D435 depth ×4, Dual-antenna RTK GPS
+- Battery and charging: Swappable battery: yes; Full charge time: 180 min; Auto-dock: yes; Dock type: wireless charging
 - Sources: https://www.ghostrobotics.io/vision-60, https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf
 
 ### GreenTrans GT3X
@@ -7959,8 +8010,9 @@
 - Quadruped · Legged · Commercial · South Korea
 - Summary: Korean outdoor quadruped platform for patrol, inspection, observation and research with sensor expansion.
 - Specs: Length 980 mm; Width 430 mm; Height 620 mm; Weight 42 kg; Payload 15 kg; Max speed 3.89 m/s (14.0 km/h); Stairs yes; Max stair riser 250 mm; Runtime 2 h; IP rating IP54; Status Commercial; Price about KRW 75 million for the base model (Rainbow Robotics technical director to Hankyoreh, Nov 2026); SDK yes; Sensors IMU, RGB + depth camera ×2, Depth camera ×4, 3D LiDAR (optional), PTZ camera 32× zoom (optional), Thermal camera (optional)
+- Battery and charging: Battery capacity (maker-stated): 907 Wh; Swappable battery: yes
 - Availability: sold in KR, US — https://rainbow-robotics.com/en/company/contact-location/
-- Sources: https://rainbow-robotics.com/en/products/rbq-10, https://rainbowrobotics.github.io/RBQ/manual/product-descriptions/general-specification.html, https://www.hani.co.kr/arti/economy/marketing/1285758.html, https://rainbow-robotics.com/, https://rainbow-robotics.com/en/company/contact-location/
+- Sources: https://rainbow-robotics.com/en/products/rbq-10, https://rainbowrobotics.github.io/RBQ/manual/product-descriptions/general-specification.html, https://www.hani.co.kr/arti/economy/marketing/1285758.html, https://rainbow-robotics.com/, https://rainbow-robotics.com/en/company/contact-location/, https://rainbowrobotics.github.io/RBQ/manual/related-products/battery.html
 
 ### Raion Robotics RAIBO2
 
@@ -8158,6 +8210,7 @@
 - Quadruped · Legged · Commercial · China
 - Summary: Mid-size industrial quadruped with hot-swappable dual batteries for inspection, logistics and rescue.
 - Specs: Length 820 mm; Width 440 mm; Height 570 mm; Weight 42 kg; Payload 25 kg; Max speed 3.7 m/s (13.3 km/h); Degrees of freedom 12; Max slope 45 °; Max step height 300 mm; Stairs yes; Max stair riser 300 mm; Runtime 3 h; Battery 907.2 Wh; IP rating IP56; Status Commercial; Price contact sales; API yes; SDK yes; SDK languages C++, Python; Simulation models URDF, MJCF; API access open; On-board compute yes; Compute 8-core CPU (platform) + Intel Core i7 (user development); optional compute expansion dock; Sensors LiDAR, HD camera, Microphone array
+- Battery and charging: Battery capacity (maker-stated): 907.2 Wh; Swappable battery: yes
 - Sources: https://www.unitree.com/A2, https://github.com/unitreerobotics/unitree_sdk2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a2_description/urdf/a2.urdf, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a2_description/a2.xml, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_mujoco, https://www.younginmobility.com/
 
 ### Unitree Robotics AlienGo
@@ -8198,6 +8251,7 @@
 - Quadruped · Legged · Commercial · China
 - Summary: Heavy industrial quadruped for power inspection, emergency rescue and logistics with 40 kg walking load.
 - Specs: Length 1,098 mm; Width 450 mm; Height 645 mm; Weight 60 kg; Payload 40 kg; Max speed 6 m/s (21.6 km/h); Max slope 45 °; Max step height 400 mm; Stairs yes; Max stair riser 200 mm; Runtime 4 h; Battery 2,250 Wh; IP rating IP67; Status Commercial; API yes; ROS yes; ROS 2 yes; ROS distributions foxy, humble; SDK languages C++, Python; Simulation models URDF, MJCF, USD; API access open; On-board compute yes; Compute Intel Core i5 (platform) + Intel Core i7 (user development); optional i7 or Orin NX (up to 3 devices); Sensors 3D LiDAR, Depth camera ×2, Optical camera ×2
+- Battery and charging: Battery capacity (maker-stated): 2,250 Wh; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.unitree.com/b2, https://github.com/unitreerobotics/unitree_sdk2, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description_mujoco/xml/b2.xml, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://github.com/unitreerobotics/unitree_mujoco, https://www.younginmobility.com/, https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml, https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd
 
 ### Unitree Robotics Go1
@@ -8218,6 +8272,7 @@
 - Quadruped · Legged · Commercial · China
 - Summary: Entry consumer quadruped robot dog with 4D LiDAR for hobby and companionship use.
 - Specs: Length 700 mm; Width 310 mm; Height 400 mm; Weight 15 kg; Payload 7 kg; Max speed 2.5 m/s (9.0 km/h); Degrees of freedom 12; Max slope 30 °; Max step height 150 mm; Runtime 1 h; Status Commercial; SDK no; Simulation models URDF, MuJoCo; Sensors 4D LiDAR L2, HD wide-angle camera
+- Battery and charging: Auto-dock: no
 - Sources: https://www.unitree.com/go2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf, https://github.com/unitreerobotics/unitree_mujoco, https://github.com/unitreerobotics/unitree_ros, https://shop.unitree.com/products/unitree-go2, https://www.younginmobility.com/
 
 ### Unitree Robotics Go2 EDU
@@ -8228,6 +8283,7 @@
 - Quadruped · Legged · Commercial · China
 - Summary: Research and education version of Go2 with secondary-development access, foot force sensors and a long-endurance battery.
 - Specs: Length 700 mm; Width 310 mm; Height 400 mm; Weight 15 kg; Payload 8 kg; Max speed 3.7 m/s (13.3 km/h); Degrees of freedom 12; Max slope 40 °; Max step height 160 mm; Runtime 2 h; Status Commercial; Price contact sales; API yes; SDK yes; SDK name unitree_sdk2; ROS yes; ROS 2 yes; ROS distributions foxy, humble; SDK languages C++, Python; Simulation models URDF, MuJoCo, USD, Isaac Sim; API access open; On-board compute yes; Compute 8-core high-performance CPU; optional high-compute module (e.g. NVIDIA Orin, 40-100 TOPS); Sensors 4D LiDAR L2, HD wide-angle camera, Depth camera, Foot-end force sensors
+- Battery and charging: Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.unitree.com/go2, https://github.com/unitreerobotics/unitree_sdk2, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf, https://github.com/unitreerobotics/unitree_mujoco, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://www.younginmobility.com/, https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd, https://github.com/unitreerobotics/unitree_rl_lab
 
 ### Unitree Robotics Go2 Pro
@@ -8238,6 +8294,7 @@
 - Quadruped · Legged · Commercial · China
 - Summary: Consumer quadruped with 4G, voice and side-follow features for enthusiasts.
 - Specs: Length 700 mm; Width 310 mm; Height 400 mm; Weight 15 kg; Payload 8 kg; Max speed 3.5 m/s (12.6 km/h); Degrees of freedom 12; Max slope 40 °; Max step height 160 mm; Runtime 1 h; Status Commercial; SDK no; Simulation models URDF, MuJoCo; Compute 8-core high-performance CPU; Sensors 4D LiDAR L2, HD wide-angle camera, Wireless vector positioning module
+- Battery and charging: Auto-dock: no
 - Sources: https://www.unitree.com/go2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf, https://github.com/unitreerobotics/unitree_mujoco, https://github.com/unitreerobotics/unitree_ros, https://shop.unitree.com/products/unitree-go2, https://www.younginmobility.com/
 
 ### Unitree Robotics Laikago
@@ -8374,6 +8431,7 @@
 - Quadruped · Legged · Commercial · China · released 2023
 - Summary: Small open-source bionic robot dog for developers and enthusiasts, sold in mainland China.
 - Specs: Length 562 mm; Width 339 mm; Height 481 mm; Weight 8.9 kg; Payload 1 kg; Max speed 1.6 m/s (5.8 km/h); Degrees of freedom 12; Runtime 1.5 h; Battery 97.2 Wh; Released 2023; Status Commercial; Price CNY 12,999 at China launch (about US$1,785 per New Atlas); ROS yes; On-board compute yes; Compute NVIDIA Jetson NX chip with dual co-processors, 8 GB RAM, 16 GB storage; Ubuntu + ROS 2; Sensors Intel RealSense depth camera, AI interaction camera, RGB camera, Fisheye camera, ToF sensor, Laser (LiDAR) sensor, 4-mic array, Touch sensor
+- Battery and charging: Battery capacity (maker-stated): 97.2 Wh; Battery chemistry: Li-ion polymer; Swappable battery: no; Full charge time: 90 min; Auto-dock: no; Dock type: charging cable; Battery certifications: UN 38.3, GB 31241-2014
 - Sources: https://www.mi.com/cyberdog2/specs, https://agreement.cyberdog.xiaomi.com/guide.html
 
 ### xTerra Robotics Svan M2
@@ -8452,6 +8510,7 @@
 - Wheel-legged · Wheel-legged · Commercial · Switzerland · released 2023
 - Summary: Two-wheeled, legged self-balancing autonomous outdoor security patrol robot sold as RaaS, with autonomous charging and 8 h+ battery (2023 launch spec: <30 kg, 4.5 h).
 - Specs: Wheels 2; Runtime 8 h; Released 2023; Status Commercial; Price Robotics-as-a-Service (hired by the hour); no list price; Sensors Thermal camera, RGB camera, Infrared camera, Microphone & speaker, GPS
+- Battery and charging: Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.ascento.ai/, https://www.therobotreport.com/ascento-launches-nimble-guard-robot-following-a-new-4-3m-funding-round/
 
 ### DaxAI Robotics Qiji XS
@@ -8482,6 +8541,7 @@
 - Wheel-legged · Wheel-legged · Commercial · China
 - Summary: Industrial wheel-legged quadruped for power inspection, emergency response and field work; 5 m/s lab-tested max (2 m/s operating), 80 cm single step, hot-swap batteries; M20 Pro manual lists 35 kg.
 - Specs: Length 820 mm; Width 430 mm; Height 570 mm; Weight 33 kg; Payload 15 kg; Max speed 5 m/s (18.0 km/h); Wheel diameter 178 mm; Wheels 4; Degrees of freedom 16; Max slope 45 °; Max step height 800 mm; Stairs yes; Max stair riser 250 mm; Runtime 3 h; IP rating IP66; Status Commercial; Price Price on request; API yes; SDK languages C++; Simulation models URDF, MJCF, USD; API access open; Compute Dual octa-core 64-bit industrial processors (16GB+128GB) ×2 (M20 Pro: ×3); Sensors 96-line LiDAR ×2, Wide-angle camera ×2
+- Battery and charging: Swappable battery: yes; Full charge time: 90 min; Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.deeprobotics.cn/en/index/lynx.html, https://www.deeprobotics.us/products/lynx-m20, https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd, https://github.com/DeepRoboticsLab/sdk_deploy
 
 ### DEEP Robotics LYNX P50
@@ -8512,6 +8572,7 @@
 - Wheel-legged · Wheel-legged · Commercial · China
 - Summary: Self-balancing two-wheel-legged open development platform with six direct-drive joints; 4 kg payload standing, 80 kg in crouched mode, near-silent operation.
 - Specs: Length 540 mm; Width 371 mm; Height 491 mm; Weight 22.9 kg; Payload 4 kg; Max speed 2 m/s (7.2 km/h); Wheels 2; Degrees of freedom 6; Max step height 80 mm; Runtime 1.5 h; Battery 178 Wh; Status Commercial; SDK yes; On-board compute yes; Compute Raspberry Pi 4 Model B (Ubuntu 20.04)
+- Battery and charging: Battery capacity (maker-stated): 178 Wh; Full charge time: 60 min
 - Sources: https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306, https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform
 
 ### Faraday Future FX Aegis Mega
@@ -8532,6 +8593,7 @@
 - Wheel-legged · Wheel-legged · China · released 2026
 - Summary: Wheel-leg hybrid quadruped for industrial inspection, emergency response and security patrol, driving at up to 5 m/s on flat ground and walking over stairs and rubble.
 - Specs: Payload 12 kg; Max speed 5 m/s (18.0 km/h); Max slope 30 °; Max step height 200 mm; Runtime 3 h; IP rating IP67; Released 2026; Sensors 4D wide-angle LiDAR, High-definition cameras
+- Battery and charging: Swappable battery: yes; Auto-dock: yes
 - Sources: https://www.kellyrobot.com/news/kelly-c1-w-wheeled-legged-quadruped-robot/
 
 ### Galileo (Tianjin) C1-W
@@ -8602,6 +8664,7 @@
 - Wheel-legged · Wheel-legged · Pre-order · South Korea · released 2025
 - Summary: R&D version of MobED without pre-installed autonomy (manual drive, RS422 API) built on the eccentric Drive-and-Lift wheel modules; sales scheduled H1 2026.
 - Specs: Length 1,150 mm; Width 750 mm; Height 430 mm; Weight 78 kg; Payload 57 kg; Max speed 2.8 m/s (10.1 km/h); Wheels 4; Max slope 10 °; Max step height 100 mm; Runtime 4 h; Battery 1,470 Wh; IP rating IP54; Released 2025; Status Pre-order; API yes
+- Battery and charging: Battery capacity (maker-stated): 1,470 Wh; Auto-dock: no; Dock type: charging cable
 - Sources: https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082, https://robotics.hyundai.com/story/log/view.do?seq=181
 
 ### Hyundai Motor Group (Robotics LAB) MobED Pro
@@ -8612,6 +8675,7 @@
 - Wheel-legged · Wheel-legged · Pre-order · South Korea · released 2025
 - Summary: Production autonomous mobility platform using eccentric Drive-and-Lift wheel modules for posture control over curbs (100–200 mm) and slopes; Ethernet API, follow-me; unveiled iREX Dec 2025 with sales scheduled H1 2026.
 - Specs: Length 1,150 mm; Width 750 mm; Height 650 mm; Weight 88 kg; Payload 47 kg; Max speed 2.8 m/s (10.1 km/h); Wheels 4; Max slope 8 °; Max step height 100 mm; Runtime 4 h; Battery 1,470 Wh; IP rating IP54; Released 2025; Status Pre-order; API yes; Sensors LiDAR, Camera, Radar
+- Battery and charging: Battery capacity (maker-stated): 1,470 Wh; Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082, https://www.hyundaimotorgroup.com/en/story/mobed-next-gen-mobility-robot-platform, https://robotics.hyundai.com/story/log/view.do?seq=181, https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do
 
 ### Istituto Italiano di Tecnologia (IIT) KYON
@@ -8642,6 +8706,7 @@
 - Wheel-legged · Wheel-legged · Commercial · China · released 2024
 - Summary: Multi-modal biped research robot with swappable point-foot, sole and wheeled feet for RL and embodied-AI research; ≤3 m/s in wheeled mode, open SDK with Isaac/MuJoCo/Gazebo support.
 - Specs: Length 392 mm; Width 420 mm; Height 845 mm; Weight 20 kg; Payload 10 kg; Max speed 3 m/s (10.8 km/h); Wheels 2; Max slope 30 °; Max step height 200 mm; Runtime 2 h; Released 2024; Status Commercial; SDK yes; On-board compute yes; Compute 12th Gen Intel Core i3 / 16GB / 512GB; Sensors IMU, RGBD camera (optional)
+- Battery and charging: Battery chemistry: Li-ion (ternary); Swappable battery: yes; Full charge time: 90 min
 - Sources: https://www.limxdynamics.com/en/products/tron1/spec, https://www.limxdynamics.com/en/products/tron1, https://www.limxdynamics.com/en/tron1, https://shop.limxdynamics.com/products/point-foot-pipedal-robot-for-reserach, https://shop.limxdynamics.com/products/tron-1-edu
 
 ### LimX Dynamics W1
@@ -8692,6 +8757,7 @@
 - Wheel-legged · Wheel-legged · Pilot · Switzerland
 - Summary: Wheeled-legged doorstep-delivery robot (formerly Swiss-Mile) that rides sidewalks at up to 14 km/h and climbs stairs; carries >30 kg, >30 km range, can deploy from delivery vans.
 - Specs: Payload 30 kg; Max speed 3.89 m/s (14.0 km/h); Status Pilot
+- Battery and charging: Full charge time: 180 min
 - Sources: https://www.rivr.ai/product.html, https://www.rivr.ai/
 
 ### RIVR Technologies RIVR TWO
@@ -8742,6 +8808,7 @@
 - Wheel-legged · Wheel-legged · Commercial · China
 - Summary: Industrial wheel-legged quadruped for inspection, park logistics and rescue with hot-swappable dual batteries; 0–3 m/s normal, up to ~6 m/s; Pro variant adds a second LiDAR and IP56–IP67.
 - Specs: Length 900 mm; Width 440 mm; Height 625 mm; Weight 52 kg; Payload 25 kg; Max speed 6 m/s (21.6 km/h); Wheel diameter 190 mm; Wheels 4; Degrees of freedom 16; Max slope 45 °; Max step height 300 mm; Stairs yes; Max stair riser 300 mm; Runtime 3.5 h; Battery 907.2 Wh; IP rating IP56; Status Commercial; Price Contact sales; SDK yes; On-board compute yes; Compute 8-core CPU (platform) + Intel Core i7 (user development); optional high-compute expansion dock; Sensors LiDAR, HD camera, Microphone array
+- Battery and charging: Battery capacity (maker-stated): 907.2 Wh; Swappable battery: yes
 - Sources: https://www.unitree.com/A2-W, https://www.younginmobility.com/
 
 ### Unitree Robotics As2-W
@@ -8752,6 +8819,7 @@
 - Wheel-legged · Wheel-legged · Commercial · China
 - Summary: Compact wheel-legged quadruped with 7-inch wheels, side-follow mode and SDK/APIs for security, inspection and outdoor carrying; 0–3.7 m/s normal, ~6 m/s max.
 - Specs: Length 721 mm; Width 493 mm; Height 521 mm; Weight 25 kg; Payload 16 kg; Max speed 6 m/s (21.6 km/h); Wheel diameter 178 mm; Wheels 4; Degrees of freedom 16; Max slope 45 °; Max step height 400 mm; Stairs yes; Max stair riser 300 mm; Runtime 3 h; Battery 648 Wh; IP rating IP54; Status Commercial; Price Contact sales; API yes; SDK yes; Simulation models URDF; Compute 8-core high-performance CPU; optional high-compute expansion dock (e.g. Orin NX, 150 TOPS module); Sensors 64–128-line LiDAR, HD camera, GPS, Microphone
+- Battery and charging: Battery capacity (maker-stated): 648 Wh; Battery chemistry: Li-ion; Dock type: charging dock
 - Sources: https://www.unitree.com/As2-W, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2w_description/as2w.urdf, https://www.younginmobility.com/
 
 ### Unitree Robotics B2-W
@@ -8881,6 +8949,7 @@
 - Indoor delivery · Wheeled · Commercial · United States
 - Summary: High-capacity restaurant serving robot with 2-4 trays (10 kg each) and active suspension for soups and drinks.
 - Specs: Length 590 mm; Width 535 mm; Height 1,230 mm; Payload 40 kg; Max speed 1.2 m/s (4.3 km/h); Min speed 0.1 m/s; Max slope 7 °; Max step height 12 mm; Runtime 10 h; Status Commercial; Price battery life stated as 10-12 h; lower bound recorded
+- Battery and charging: Battery chemistry: Li-ion; Full charge time: 360 min; Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.bearrobotics.ai/servi-plus, https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf
 
 ### Bear Robotics Servi Q
@@ -9072,6 +9141,7 @@
 - Indoor delivery · Wheeled · Discontinued · South Korea
 - Summary: Restaurant and hospitality serving robot with four height-adjustable shelves, weight-sensing trays and six-wheel independent suspension.
 - Specs: Length 550 mm; Width 560 mm; Height 1,370 mm; Weight 51 kg; Payload 40 kg; Max speed 1.2 m/s (4.3 km/h); Runtime 11 h; Status Discontinued; Price runtime 11 h measured at 0.7 m/s; battery 25,000 mAh (voltage not stated); Sensors LiDAR, ToF sensor, RGBD camera, Load cell sensor
+- Battery and charging: Full charge time: 210 min; Auto-dock: yes; Dock type: charging dock; Battery certifications: UL 2271
 - Sources: https://solutions.lg.com/us/cloi-servebot/lg-ldltr30, https://media.us.lg.com/m/64dc60ed87812982/original/LDLTR30-Series-Spec-Sheet.pdf, https://www.lge.co.kr/story/newsroom/225625
 
 ### OrionStar GreetingBot AD
@@ -9122,6 +9192,7 @@
 - Indoor delivery · Wheeled · Commercial · China
 - Summary: Cat-faced restaurant and retail tray-delivery robot with four trays (10 kg each), dual LiDAR/visual SLAM and swappable battery.
 - Specs: Length 565 mm; Width 537 mm; Height 1,290 mm; Weight 55 kg; Payload 40 kg; Max speed 1.2 m/s (4.3 km/h); Min speed 0.5 m/s; Max slope 5 °; Max step height 10 mm; Runtime 13 h; Status Commercial; Security certifications ISO/IEC 27001, ISO/IEC 27701; Sensors LiDAR, 3x RGBD camera, Visual SLAM camera, Infrared tray sensors
+- Battery and charging: Swappable battery: yes; Full charge time: 270 min
 - Availability: sold in CN, HK, JP, KR, NL, SG, US — https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf
 - Security: security certifications ISO/IEC 27001, ISO/IEC 27701
 - Sources: https://www.pudurobotics.com/en/products/bellabot, https://www.pudurobotics.com/products/bellabot, https://academy.pudutech.com/en/docs/chan-pin-jie-shao, https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf, https://www.pudurobotics.com/en/news/906
@@ -9192,6 +9263,7 @@
 - Indoor delivery · Wheeled · Commercial · China
 - Summary: Compact restaurant delivery and reception robot with two 10 kg trays, a dish-return box and an 18.5-inch advertising screen.
 - Specs: Length 435 mm; Width 450 mm; Height 1,120 mm; Weight 38 kg; Max speed 1.2 m/s (4.3 km/h); Min speed 0.2 m/s; Max slope 5 °; Max step height 5 mm; Runtime 8 h; Battery 512 Wh; IP rating IP20; Status Commercial; Price battery_wh computed from stated 25.6 V x 20 Ah; Security certifications ISO/IEC 27001, ISO/IEC 27701; Sensors LiDAR, Depth vision sensors, Front positioning camera, Vision sensor, 6-mic circular array
+- Battery and charging: Full charge time: 240 min; Auto-dock: yes; Dock type: charging dock
 - Availability: sold in CN, HK, JP, KR, NL, SG, US — https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf
 - Security: security certifications ISO/IEC 27001, ISO/IEC 27701
 - Sources: https://www.pudurobotics.com/en/products/kettybot, https://academy.pudutech.com/en/docs/chan-pin-jian-jie, https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf, https://www.pudurobotics.com/en/news/906
@@ -9204,6 +9276,7 @@
 - Indoor delivery · Wheeled · Commercial · China
 - Summary: Restaurant and retail delivery and reception robot with an 18.5-inch advertising display and tray-load detection.
 - Specs: Weight 38 kg; Max speed 1.2 m/s (4.3 km/h); Runtime 9 h; Status Commercial; Security certifications ISO/IEC 27001, ISO/IEC 27701; Sensors 360° fisheye lenses, Smart tray detection
+- Battery and charging: Full charge time: 210 min
 - Availability: sold in CN, HK, JP, KR, NL, SG, US — https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf
 - Security: security certifications ISO/IEC 27001, ISO/IEC 27701
 - Sources: https://www.pudurobotics.com/en/products/kettybot_pro, https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf, https://www.pudurobotics.com/en/news/906
@@ -9370,6 +9443,7 @@
 - Outdoor delivery · Wheeled · Commercial · United States
 - Summary: Four-wheeled sidewalk courier robot with swappable battery and wireless charging, delivering Uber Eats orders in US cities.
 - Specs: Length 915 mm; Width 659 mm; Height 851 mm; Payload 25 kg; Max speed 2.22 m/s (8.0 km/h); Wheels 4; Runtime 12 h; IP rating IP66; Status Commercial; Price range 50 km; height with flag 1298 mm; Sensors LiDAR, Cameras, Ultrasonic sensors
+- Battery and charging: Swappable battery: yes; Dock type: wireless charging
 - Sources: https://www.avride.ai/robot
 
 ### Cartken Cartken Courier
@@ -9390,6 +9464,7 @@
 - Outdoor delivery · Wheeled · Commercial · United States · released 2026
 - Summary: Urban delivery robot for sidewalks, bike lanes and permitted roads, with swappable battery and room for four 18-inch pizzas.
 - Specs: Max speed 5.83 m/s (21.0 km/h); Min turning radius 0 mm; Released 2026; Status Commercial; Price 21 km/h top speed (bike lanes/roads where permitted), 32 km range, 30% max grade; Sensors Solid-state LiDAR, Cameras, GPS
+- Battery and charging: Swappable battery: yes
 - Sources: https://www.cocodelivery.com/coco2
 
 ### CSJBot (Alpha Robotics) Renwoxing Unmanned Retail Vehicle
@@ -9420,6 +9495,7 @@
 - Outdoor delivery · Wheeled · Pilot · United States · released 2026
 - Summary: Two-wheeled 'Robo Courier' that drives on roads (up to 40 km/h), sidewalks and indoors, with a folding compact mode; unveiled 9 Dec 2026 in San Francisco and already making paid deliveries at SHACK15.
 - Specs: Weight 32 kg; Payload 10 kg; Max speed 11.1 m/s (40.0 km/h); Wheels 2; Degrees of freedom 6; Runtime 10 h; Battery 1,250 Wh; Released 2026; Status Pilot; Sensors Cameras, Microphone array
+- Battery and charging: Battery capacity (maker-stated): 1,250 Wh
 - Sources: https://hypr.co/robot, https://hypr.co/robot/specs, https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier., https://hyprlabs.ai
 
 ### Neubility Neubie
@@ -9430,6 +9506,7 @@
 - Outdoor delivery · Wheeled · Commercial · South Korea
 - Summary: LiDAR-free, camera-based 4WD sidewalk delivery robot certified for outdoor operation in Korea, used for app and campus deliveries.
 - Specs: Length 704 mm; Width 553 mm; Height 693 mm; Weight 61.5 kg; Payload 20 kg; Max speed 1.6 m/s (5.8 km/h); Wheel diameter 206 mm; Wheels 4; Max slope 15 °; Runtime 8 h; Battery 1,500 Wh; Status Commercial; Price dimensions without flagpole (1303 mm tall with flag, 617 mm wide); Sensors Multi camera, Depth camera, Ultrasonic sensor, GPS
+- Battery and charging: Battery capacity (maker-stated): 1,500 Wh; Dock type: charging dock
 - Sources: https://www.neubility.ai/en/product, https://www.kiria.org/portal/cert/portalCertEstiStats.do, https://www.neubility.ai/ko/
 
 ### Nuro Nuro R2
@@ -9450,6 +9527,7 @@
 - Outdoor delivery · Wheeled · Pilot · United States · released 2022
 - Summary: Passengerless electric on-road autonomous delivery vehicle with heated/cooled compartments and an external pedestrian airbag.
 - Specs: Length 3,200 mm; Width 1,440 mm; Height 2,100 mm; Payload 225 kg; Max speed 20.1 m/s (72.4 km/h); Battery 52,000 Wh; Released 2022; Status Pilot; Price road-going vehicle, not a sidewalk robot; gross weight 1,610 kg; 3.2 m long x 1.44 m wide x 2.1 m tall read from the dimensioned drawing on the maker spec sheet (axis assignment inferred); Sensors Cameras, Radar, LiDAR, Thermal cameras
+- Battery and charging: Battery capacity (maker-stated): 52,000 Wh
 - Sources: https://nuro.ai, https://nuro.sfo3.digitaloceanspaces.com/Nuro-R3-Spec-Sheet-Letter.pdf
 
 ### Otsaw Camello
@@ -9530,6 +9608,7 @@
 - Outdoor delivery · Wheeled · Commercial · United States
 - Summary: Six-wheeled insulated sidewalk robot delivering groceries and food within about 2 miles, the most deployed fleet worldwide.
 - Specs: Weight 38 kg; Max speed 1.78 m/s (6.4 km/h); Wheels 6; Runtime 18 h; Status Commercial; Price weight ~38 kg without cargo and speed ~6.4 km/h are approximate per FAQ; carries up to three shopping bags; Sensors 12 cameras (incl. time-of-flight), Radar, Ultrasonic sensors
+- Battery and charging: Auto-dock: yes; Dock type: wireless charging
 - Sources: https://www.starship.xyz/our-robots/, https://www.starship.xyz/faq/
 
 ### Woowa Brothers Dilly X3
@@ -9552,6 +9631,7 @@
 - Mobile platform · Tracked · Commercial · China
 - Summary: Heavy-duty IP67 tracked chassis for industrial inspection, emergency response and material transport over rugged terrain.
 - Specs: Length 1,080 mm; Width 785 mm; Height 470 mm; Weight 225 kg; Payload 120 kg; Max speed 1.5 m/s (5.4 km/h); Max slope 25 °; Max step height 150 mm; Stairs yes; Min turning radius 0 mm; Ground clearance 120 mm; Runtime 2.5 h; IP rating IP67; Status Commercial; API yes; SDK yes; SDK name AgileX UGV SDK (C++) + CAN protocol; ROS yes; ROS 2 yes; SDK languages C++, Python; API access open
+- Battery and charging: Battery chemistry: LiFePO4; Full charge time: 150 min
 - Sources: https://global.agilex.ai/products/bunker-pro, https://github.com/agilexrobotics/ugv_sdk, https://github.com/agilexrobotics/bunker_ros2, https://github.com/agilexrobotics/pyagxrobots, https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826
 
 ### AgileX Robotics Cobot Magic
@@ -9572,6 +9652,7 @@
 - Mobile platform · Wheeled · Commercial · China
 - Summary: Four-wheel-drive, four-wheel-steer omnidirectional base for delivery, logistics and indoor-outdoor AMR development.
 - Specs: Length 720 mm; Width 500 mm; Height 345 mm; Weight 73 kg; Payload 120 kg; Max speed 2 m/s (7.2 km/h); Wheels 4; Max slope 15 °; Max step height 75 mm; Min turning radius 0 mm; Ground clearance 105 mm; Runtime 3 h; Battery 1,152 Wh; IP rating IP54; Status Commercial; API yes; SDK yes; SDK name AgileX UGV SDK (C++) + CAN protocol; ROS yes; ROS 2 yes; SDK languages C++, Python; API access open
+- Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Full charge time: 90 min
 - Sources: https://global.agilex.ai/products/ranger-mini-3, https://www.agilex.ai/products/ranger-mini, https://github.com/agilexrobotics/ugv_sdk, https://github.com/agilexrobotics/ranger_ros2, https://github.com/agilexrobotics/pyagxrobots, https://cdn.shopify.com/s/files/1/0551/0630/6141/files/RANGER_MINI_3.0_USER_MANUAL_56669f58-ac26-4984-8aed-4ab40f7b6c74.pdf?v=1792566920
 
 ### AgileX Robotics SCOUT 2.0
@@ -9582,6 +9663,7 @@
 - Mobile platform · Wheeled · Commercial · China
 - Summary: Heavy-duty four-wheel-differential off-road UGV chassis for outdoor patrol, inspection, agriculture and field research builds.
 - Specs: Length 930 mm; Width 699 mm; Height 337 mm; Weight 67 kg; Payload 50 kg; Max speed 1.67 m/s (6.0 km/h); Wheels 4; Max slope 30 °; Max step height 110 mm; Min turning radius 0 mm; Ground clearance 115 mm; Runtime 2.5 h; Battery 720 Wh; IP rating IP22; Status Commercial; API yes; SDK yes; SDK name AgileX UGV SDK (C++) + CAN protocol; ROS yes; ROS 2 yes; SDK languages C++, Python; Simulation models URDF, Gazebo; API access open; On-board compute no
+- Battery and charging: Battery chemistry: Li-ion (ternary); Swappable battery: yes; Full charge time: 180 min
 - Sources: https://global.agilex.ai/products/scout-2-0, https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_2.0_USER_MANUAL.pdf?v=1787960361, https://github.com/agilexrobotics/ugv_sdk, https://github.com/agilexrobotics/scout_ros2, https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf, https://github.com/agilexrobotics/pyagxrobots, https://github.com/agilexrobotics/ugv_gazebo_sim
 
 ### AgileX Robotics SCOUT MINI
@@ -9592,6 +9674,7 @@
 - Mobile platform · Wheeled · Commercial · China
 - Summary: Compact 4WD hub-motor differential base for outdoor navigation research, sensor integration and mobile manipulation.
 - Specs: Length 612 mm; Width 580 mm; Height 245 mm; Weight 23 kg; Payload 10 kg; Max speed 1.5 m/s (5.4 km/h); Wheels 4; Max slope 15 °; Max step height 40 mm; Min turning radius 0 mm; Ground clearance 115 mm; Runtime 1 h; Battery 360 Wh; IP rating IP22; Status Commercial; API yes; SDK yes; SDK name AgileX UGV SDK (C++) + CAN protocol; ROS yes; SDK languages C++, Python; API access open; On-board compute no
+- Battery and charging: Battery chemistry: Li-ion; Full charge time: 120 min
 - Sources: https://global.agilex.ai/products/scout-mini, https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_MINI_USER_MANUAL_AgileX.pdf?v=1792636734, https://github.com/agilexrobotics/ugv_sdk, https://github.com/agilexrobotics/pyagxrobots, https://github.com/agilexrobotics/scout_ros
 
 ### AgileX Robotics TRACER 2.0
@@ -9602,6 +9685,7 @@
 - Mobile platform · Wheeled · Commercial · China
 - Summary: Low-profile two-wheel-differential indoor base (54–56 kg) for AGV/AMR material transport and line-side delivery development.
 - Specs: Length 702 mm; Width 610 mm; Height 169 mm; Weight 55 kg; Payload 150 kg; Max speed 2 m/s (7.2 km/h); Max slope 8 °; Max step height 10 mm; Min turning radius 0 mm; Ground clearance 27 mm; Runtime 3.5 h; IP rating IP22; Status Commercial; API yes; SDK yes; SDK name AgileX UGV SDK (C++) + CAN protocol; ROS yes; ROS 2 yes; SDK languages C++, Python; API access open; On-board compute no
+- Battery and charging: Battery chemistry: LiFePO4; Full charge time: 180 min
 - Sources: https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot, https://github.com/agilexrobotics/ugv_sdk, https://github.com/agilexrobotics/tracer_ros2, https://github.com/agilexrobotics/pyagxrobots, https://cdn.shopify.com/s/files/1/0551/0630/6141/files/TRACER_2.0_User_Manual_AgileX.pdf?v=1792611905
 
 ### Boston Dynamics Stretch
@@ -9663,6 +9747,7 @@
 - Mobile platform · Wheeled · Commercial · Canada
 - Summary: Indoor omnidirectional mecanum-wheel base for carrying manipulators and heavy payloads in mobile-manipulation research.
 - Specs: Length 960 mm; Width 793 mm; Height 311 mm; Weight 135 kg; Payload 100 kg; Max speed 1.1 m/s (4.0 km/h); Wheels 4; Ground clearance 18 mm; Min door width 800 mm; Runtime 15 h; Battery 2,400 Wh; Status Commercial; API yes; SDK yes; SDK name ROS 2 Jazzy; MoveIt / MoveIt Pro; ROS yes; ROS 2 yes; SDK languages C++, Python; API access open; On-board compute yes; Sensors 2D LiDAR (front, optional rear), IMU, Wheel encoders
+- Battery and charging: Battery chemistry: lead acid; Full charge time: 480 min; Dock type: charging cable
 - Sources: https://clearpathrobotics.com/ridgeback-indoor-robot-platform/, https://storage.pardot.com/92812/1748526548LF9RMqfY/RIDGEBACK_DATA_SHEET_May2025.pdf, https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback, https://github.com/clearpathrobotics/clearpath_robot
 
 ### Clearpath Robotics (Rockwell Automation) TurtleBot 4
@@ -9673,7 +9758,8 @@
 - Mobile platform · Wheeled · Commercial · Canada
 - Summary: Low-cost ROS 2 education and research robot built on the iRobot Create 3 base with lidar, stereo-depth camera and Raspberry Pi.
 - Specs: Length 342 mm; Width 339 mm; Height 351 mm; Weight 3.945 kg; Payload 9 kg; Max speed 0.46 m/s (1.7 km/h); Wheel diameter 72 mm; Ground clearance 4.5 mm; Runtime 2.5 h; Battery 26 Wh; Status Commercial; API yes; SDK yes; SDK name ROS 2 (TurtleBot 4 packages); ROS yes; ROS 2 yes; SDK languages C++, Python; Simulation models URDF, Gazebo; API access open; On-board compute yes; Compute Raspberry Pi 4B 4GB; Sensors 2D LiDAR (RPLIDAR A1M8), Depth camera (OAK-D-Pro)
-- Sources: https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html, https://github.com/turtlebot/turtlebot4, https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro, https://github.com/turtlebot/turtlebot4_simulator
+- Battery and charging: Battery capacity (maker-stated): 26 Wh; Battery chemistry: Li-ion; Full charge time: 150 min; Auto-dock: yes; Dock type: charging dock
+- Sources: https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html, https://github.com/turtlebot/turtlebot4, https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro, https://github.com/turtlebot/turtlebot4_simulator, https://iroboteducation.github.io/create3_docs/hw/overview/
 
 ### Cobalt AI Cobalt Robot
 
@@ -9773,6 +9859,7 @@
 - Mobile platform · Wheeled · Commercial · United States
 - Summary: Lightweight differential-drive mobile manipulator with lift and telescoping arm for in-home and assistive manipulation research.
 - Specs: Length 340 mm; Width 330 mm; Height 1,410 mm; Weight 24.5 kg; Payload 2 kg; Wheel diameter 101.6 mm; Runtime 2 h; Status Commercial; Price US$24,950 (list price on manufacturer product page); API yes; SDK yes; SDK name Python SDK + ROS 2; ROS yes; ROS 2 yes; SDK languages Python; Simulation models URDF, MuJoCo; API access open; On-board compute yes; Compute Intel NUC 12; Sensors Head RGB-D camera, Gripper RGB-D camera, Navigation 2D laser, Microphone array, IMU
+- Battery and charging: Dock type: charging dock
 - Sources: https://hello-stretch3.com/stretch-3-product, https://github.com/hello-robot/stretch_hardware_guides/blob/master/docs/hardware_guide_stretch_3.md, https://github.com/hello-robot/stretch_body, https://github.com/hello-robot/stretch_ros2, https://github.com/hello-robot/stretch_urdf, https://github.com/hello-robot/stretch_mujoco
 
 ### Hello Robot Stretch 4
@@ -9869,6 +9956,7 @@
 - Mobile platform · Wheeled · Pilot · China · released 2026
 - Summary: Compact three-wheel autonomous street sweeper for sidewalks, kerbs and narrow service roads.
 - Specs: Length 1,804 mm; Width 850 mm; Height 1,375 mm; Weight 640 kg; Max speed 2.78 m/s (10.0 km/h); Wheels 3; Battery 10,000 Wh; Released 2026; Status Pilot
+- Battery and charging: Battery capacity (maker-stated): 10,000 Wh
 - Sources: https://cowarobot.com/business/sweeper
 
 ### PAL Robotics TIAGo
@@ -9991,6 +10079,7 @@
 - Mobile platform · Wheeled · Commercial · China
 - Summary: IP65 differential hub-motor chassis for indoor/outdoor delivery, patrol and AGV builds; base of NVIDIA's Carter reference robot.
 - Specs: Length 730 mm; Width 499 mm; Height 280 mm; Weight 33 kg; Payload 50 kg; Max speed 3 m/s (10.8 km/h); Wheel diameter 280 mm; Max slope 8 °; Max step height 50 mm; Min turning radius 0 mm; Ground clearance 69 mm; Runtime 10 h; Battery 1,152 Wh; IP rating IP65; Status Commercial; API yes; SDK yes; SDK name Segway RMP SDK (C/C++, ROS; UART/CAN); ROS yes; Sensors IMU, Wheel encoders
+- Battery and charging: Battery capacity (maker-stated): 1,152 Wh; Swappable battery: yes
 - Sources: https://robotics.segway.com/rmp, https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf, https://robotics.segway.com/wp-content/uploads/2023/10/RMP220-User-Manual-v1.0.pdf
 
 ### SIGRobotics (University of Illinois Urbana-Champaign) LeKiwi

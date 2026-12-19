@@ -62,6 +62,19 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
+## Battery and charging
+
+- Battery capacity (maker-stated): 564 Wh
+- Battery chemistry: Li-ion
+- Swappable battery: yes
+- Full charge time: 210 min
+- Auto-dock: yes
+- Dock type: charging dock
+- Opportunity charging: yes
+- Battery certifications: UN 38.3, IEC 62133
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 319 values from 4 documents, checked against maker sources on 2026-11-04.
@@ -495,8 +508,9 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 - [spot.clobot.co.kr](https://spot.clobot.co.kr/)
 - [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf)
 - [bostondynamics.com](https://bostondynamics.com/partners/)
+- [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf) · [archived copy](https://web.archive.org/web/20261026222047/https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf)
 - [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

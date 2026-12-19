@@ -85,6 +85,31 @@ PRODUCT_FIELDS = [
 SIM_LABELS = {"urdf": "URDF", "mjcf": "MJCF", "usd": "USD", "isaac": "Isaac Sim", "mujoco": "MuJoCo", "gazebo": "Gazebo"}
 
 
+def battery_props(r):
+    """Battery and charging values (issue #192) as additionalProperty entries: only what the record
+    carries, with the units Wh and min. A maker-stated capacity equal to the existing headline
+    battery_wh is not repeated."""
+    out = []
+    cap = r.get("battery_capacity_wh")
+    if cap is not None and cap != r.get("battery_wh"):
+        out.append({"@type": "PropertyValue", "name": "stated battery capacity", "value": cap, "unitText": "Wh"})
+    if r.get("battery_chemistry"):
+        out.append({"@type": "PropertyValue", "name": "battery chemistry", "value": r["battery_chemistry"]})
+    for key, name in (("battery_swappable", "swappable battery"), ("auto_dock", "auto-dock"),
+                      ("opportunity_charging", "opportunity charging")):
+        v = r.get(key)
+        if v is not None:
+            out.append({"@type": "PropertyValue", "name": name, "value": "yes" if v else "no"})
+    ct = r.get("charge_time_full_min")
+    if ct is not None:
+        out.append({"@type": "PropertyValue", "name": "full charge time", "value": ct, "unitText": "min"})
+    if r.get("dock_type"):
+        out.append({"@type": "PropertyValue", "name": "dock type", "value": r["dock_type"]})
+    if r.get("battery_certs"):
+        out.append({"@type": "PropertyValue", "name": "battery certifications", "value": "; ".join(r["battery_certs"])})
+    return out
+
+
 def software_props(r):
     out = []
     sdk = r.get("sdk") or {}
@@ -325,6 +350,8 @@ def robot_node(r):
             prop["unitText"] = unit
         props.append(prop)
     props.extend(software_props(r))
+    # Battery and charging (issue #192): only the values the record holds, with Wh and min units.
+    props.extend(battery_props(r))
     # Fleet interoperability (issue #187): the standards and interfaces the maker states, as two
     # properties. A value the record does not carry is left out, and nothing is inferred.
     interop = r.get("interop") or {}
