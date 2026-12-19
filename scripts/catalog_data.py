@@ -19,6 +19,9 @@ CSV_COLUMNS = [
     "min_turning_radius_mm", "ground_clearance_mm", "min_door_width_mm", "terrain_source",
     "sold_in", "ordering", "distributors", "support_regions", "availability_source",
     "fleet_protocols", "integration_interfaces", "interop_source",
+    "assembly_country", "offline_operation", "cloud_required", "data_residency_options",
+    "security_certs", "secure_boot", "signed_ota_updates", "sbom_available",
+    "security_source", "security_checked", "security_note",
     "api_support", "sdk_available", "sdk_name", "onboard_compute",
     "compute_detail", "ros_support", "ros2_support", "ros_distros", "ros_source",
     "sdk_languages", "sdk_url", "sim_models", "api_access", "api_source", "sensors",
@@ -101,15 +104,36 @@ def interop_cells(record):
     }
 
 
+def security_cells(record):
+    """The security and provenance values (issue #193) flattened into CSV columns: only what the
+    record carries, so a record whose maker states nothing leaves every one of these cells empty."""
+    src = record.get("security_source") or "; ".join(record.get("security_sources") or [])
+    return {
+        "assembly_country": csv_cell(record.get("assembly_country")),
+        "offline_operation": csv_cell(record.get("offline_operation")),
+        "cloud_required": csv_cell(record.get("cloud_required")),
+        "data_residency_options": csv_cell(record.get("data_residency_options")),
+        "security_certs": csv_cell(record.get("security_certs")),
+        "secure_boot": csv_cell(record.get("secure_boot")),
+        "signed_ota_updates": csv_cell(record.get("signed_ota_updates")),
+        "sbom_available": csv_cell(record.get("sbom_available")),
+        "security_source": csv_cell(src or None),
+        "security_checked": csv_cell(record.get("security_checked")),
+        "security_note": csv_cell(record.get("security_note")),
+    }
+
+
 def csv_row(record, archive_count=None):
     """One record as a CSV row, in CSV_COLUMNS order. `archive_count` fills the last column, the
     number of archived copies the record has in data/archive.json (0 when none or unknown)."""
     avail = availability_cells(record)
     soft = software_cells(record)
     interop = interop_cells(record)
+    security = security_cells(record)
     cells = dict(avail)
     cells.update(soft)
     cells.update(interop)
+    cells.update(security)
     row = [cells[k] if k in cells else csv_cell(record.get(k)) for k in CSV_COLUMNS if k != "archive_url_count"]
     row.append(csv_cell(archive_count or 0))
     return row

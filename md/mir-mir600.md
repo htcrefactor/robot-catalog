@@ -26,6 +26,8 @@
 | IP rating | IP52 |
 | Status | Commercial |
 | API | yes |
+| Security certifications | IEC 62443-4-1 |
+| Secure boot | yes |
 | Sensors | 2x SICK microScan3 safety laser scanners (360°), 2x 3D cameras, 8x proximity sensors |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -46,6 +48,18 @@ Only what the maker's own site states: the countries it names a sales or support
 - Maker wording: Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
+
+## Security and provenance
+
+- Security certifications: IEC 62443-4-1
+- Secure boot: yes
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation)
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity)
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/product-security-program)
+- Checked: 2026-12-19
+- Maker wording: MiR (Teradyne Robotics) announced IEC 62443-4-1 ML3 certification of its secure product development process across Universal Robots and MiR (24 September 2026). MiR's Product Security Program follows the IEC 62443 standard family, and MiR states its AMRs use encrypted communication, access control and secure boot mechanisms — company-wide statements recorded on each MiR record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Battery and charging
 
@@ -240,7 +254,10 @@ Checked 2026-11-19 against the MiR specification page: 1350x910x322 mm, 240 kg, 
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/teradyne-robotics-achieves-iec-62443-4-1-ml3-certification-reinforcing-secure-by-design-in-industrial-automation)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/amrs-and-cybersecurity)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/product-security-program)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -131,6 +131,15 @@ const protoKey=v=>"fp_"+String(v).toLowerCase().replace(/[^a-z0-9]+/g,"_");
 const ifaceKey=v=>"if_"+String(v).toLowerCase().replace(/[^a-z0-9]+/g,"_");
 const protoLabel=v=>t(protoKey(v));
 const ifaceLabel=v=>t(ifaceKey(v));
+// ---- security and provenance (issue #193) ----
+// A record carries only what the maker's own security or compliance page states: assembly country,
+// offline operation, cloud requirement, data residency options, security certifications, secure boot,
+// signed OTA updates and SBOM availability. Absent means not published, not insecure; nothing is
+// inferred (the assembly country is never read from the headquarters country) and nothing is scored.
+const SEC_FIELDS=["assembly_country","offline_operation","cloud_required","data_residency_options","security_certs","secure_boot","signed_ota_updates","sbom_available"];
+const SEC_FILTERS=[["offline",r=>r.offline_operation===true],["certified",r=>(r.security_certs||[]).length>0]];
+const hasSecurity=r=>SEC_FIELDS.some(k=>hasVal(r[k]));
+const securitySource=r=>r.security_source||(r.security_sources||[])[0]||"";
 // ---- battery and charging (issue #192) ----
 // A record carries only the battery and charging values its maker states: a maker-stated capacity in
 // Wh, the chemistry, whether the pack is swappable, the full-charge time in minutes, autonomous

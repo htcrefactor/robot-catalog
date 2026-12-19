@@ -1526,7 +1526,8 @@
    "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot",
    "https://www.kuka.com/en-gb/company/press/news/2023/06/kmr-iisy-and-kmp-1500p",
    "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
-   "https://www.kuka.com/ko-kr/"
+   "https://www.kuka.com/ko-kr/",
+   "https://www.kuka.com/en-us/services/cybersecurity"
   ],
   "summary": "KUKA autonomous mobile cobot combining a SLAM-navigating platform (up to 200 kg) with an LBR iisy arm for machine tending, pick-and-place and cleanroom logistics.",
   "image_url": "https://www.kuka.com/-/media/kuka-corporate/images/products/mobility/kmr-iisy-mobile-cobot/kuka-kmr-iisy-mobile-cobot.jpg?rev=5a7824ca3d4743d688d471595472a703&w=767&hash=F431C8BCCFECAFC2D250451611FF4CBA",
@@ -1555,7 +1556,13 @@
     "kind": "direct",
     "url": "https://www.kuka.com/ko-kr/"
    }
-  ]
+  ],
+  "security_certs": [
+   "IEC 62443-4-1"
+  ],
+  "security_source": "https://www.kuka.com/en-us/services/cybersecurity",
+  "security_checked": "2026-12-19",
+  "security_note": "KUKA states that its Product Development Process has been certified by TÜV SÜD in accordance with IEC 62443-4-1 — a company-level process certificate recorded on each KUKA record."
  },
  {
   "id": "robotnik-rb-vogui-plus",
@@ -1751,7 +1758,8 @@
    "https://github.com/pal-robotics/tiago_robot",
    "https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro",
    "https://github.com/pal-robotics/tiago_simulation",
-   "https://pal-robotics.com/contact/"
+   "https://pal-robotics.com/contact/",
+   "https://docs.pal-robotics.com/edge/management/data-management"
   ],
   "summary": "Modular ROS-based mobile manipulator with lifting torso and 7-DoF arm, widely used for research and service robotics.",
   "image_url": null,
@@ -1796,7 +1804,12 @@
    ],
    "ordering": "quote-only",
    "source": "https://pal-robotics.com/contact/"
-  }
+  },
+  "offline_operation": true,
+  "cloud_required": false,
+  "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+  "security_checked": "2026-12-19",
+  "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
  },
  {
   "id": "kuka-kmr-iiwa",
@@ -1837,7 +1850,8 @@
    "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iiwa",
    "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf",
    "https://my.kuka.com/s/product/kmr-iiwa-omnimove-c/01t1i000000AQtGAAW?language=en_US",
-   "https://www.kuka.com/ko-kr/"
+   "https://www.kuka.com/ko-kr/",
+   "https://www.kuka.com/en-us/services/cybersecurity"
   ],
   "summary": "Autonomous HRC-capable mobile robot combining KUKA's LBR iiwa 7-axis cobot with an omnidirectional Mecanum-wheel platform.",
   "image_url": null,
@@ -1854,7 +1868,13 @@
     "kind": "direct",
     "url": "https://www.kuka.com/ko-kr/"
    }
-  ]
+  ],
+  "security_certs": [
+   "IEC 62443-4-1"
+  ],
+  "security_source": "https://www.kuka.com/en-us/services/cybersecurity",
+  "security_checked": "2026-12-19",
+  "security_note": "KUKA states that its Product Development Process has been certified by TÜV SÜD in accordance with IEC 62443-4-1 — a company-level process certificate recorded on each KUKA record."
  },
  {
   "id": "zebra-fetch-mobile-manipulator",

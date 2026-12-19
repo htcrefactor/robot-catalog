@@ -411,14 +411,19 @@
   "official_url": "https://www.agilityrobotics.com/solutions/digit-5",
   "sources": [
    "https://www.agilityrobotics.com/solutions/digit-5",
-   "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+   "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+   "https://www.agilityrobotics.com/"
   ],
   "summary": "Fifth-gen logistics humanoid for tote handling, palletizing and machine tending; specs (23 kg payload, 2.2 m reach, 10:1 run-to-charge) are preliminary and the product is in development.",
   "verification": "official",
   "notes": "Issue #17 (2026-11-17): height 1.81 m, weight 129 kg, 90 min runtime added from Agility's Digit 5 launch material; payload 23 kg is Agility's max figure (22.7 kg rated, preliminary on pre-production hardware). agilityrobotics.com timed out on re-check, so figures are the maker pages recorded in data/specs/agility-digit-5.json [replaced height_mm: None -> 1810; weight_kg: None -> 129; runtime_h: None -> 1.5]",
   "charge_time_full_min": 9,
   "auto_dock": true,
-  "dock_type": "charging dock"
+  "dock_type": "charging dock",
+  "assembly_country": "US",
+  "security_source": "https://www.agilityrobotics.com/",
+  "security_checked": "2026-12-19",
+  "security_note": "Agility Robotics states on its site: 'Humanoids assembled in the USA — Digit is assembled by the Agility team in Salem, OR.' No other security or provenance value is published for this record."
  },
  {
   "id": "figure-03",
@@ -581,7 +586,11 @@
    "source": "https://bostondynamics.com/partners/"
   },
   "charge_time_full_min": 90,
-  "battery_swappable": true
+  "battery_swappable": true,
+  "assembly_country": "US",
+  "security_source": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+  "security_checked": "2026-12-19",
+  "security_note": "The Boston Dynamics Atlas spec sheet states the robot is made in USA. No other security or provenance value is published for this record."
  },
  {
   "id": "apptronik-apollo-2",
@@ -1479,11 +1488,25 @@
   "official_url": null,
   "sources": [
    "https://www.agile-robots.com/en/products/humanoid-robots/agile-one/",
-   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj"
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-agileone-humanoid-activity-7417569512302129152-zLuj",
+   "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+   "https://www.agile-robots.com/en/about-us/"
   ],
   "summary": "Full-size humanoid from Agile Robots; b2b only, sold to businesses.",
   "verification": "official",
-  "notes": "Issue #17 (2026-11-17): 174 cm, 69 kg, 20 kg payload, 2.0 m/s on Agile Robots' product page; 71 DoF (21 per hand) and up to 8 h from Agile Robots' own LinkedIn post. HumanoidStore rows dropped."
+  "notes": "Issue #17 (2026-11-17): 174 cm, 69 kg, 20 kg payload, 2.0 m/s on Agile Robots' product page; 71 DoF (21 per hand) and up to 8 h from Agile Robots' own LinkedIn post. HumanoidStore rows dropped.",
+  "security_certs": [
+   "IEC 62443-4-1",
+   "TISAX"
+  ],
+  "security_sources": [
+   "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+   "https://www.agile-robots.com/en/about-us/"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Agile Robots publishes a TISAX assessment declaration (Scope S5R0X1, issued 10 March 2026, valid to 24 February 2029) and announced on 6 October 2026 that TÜV SÜD certified its secure product development lifecycle to IEC 62443-4-1 — company-level certificates recorded on each Agile Robots record."
  },
  {
   "id": "agile-robots-agile-one-sn",
@@ -1518,11 +1541,25 @@
   "price_note": null,
   "official_url": null,
   "sources": [
-   "https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/"
+   "https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/",
+   "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+   "https://www.agile-robots.com/en/about-us/"
   ],
   "summary": "Mid-size humanoid from Agile Robots; announced, sold to research buyers.",
   "verification": "official",
-  "notes": "Issue #17 (2026-11-17): Agile ONE SN - 1.4 m, 43 kg (NVIDIA lists 40 kg), 31 body DoF + 20 per hand = 71, 3 kg per arm, Jetson Thor, from Agile Robots' launch release. No speed, runtime or price published."
+  "notes": "Issue #17 (2026-11-17): Agile ONE SN - 1.4 m, 43 kg (NVIDIA lists 40 kg), 31 body DoF + 20 per hand = 71, 3 kg per arm, Jetson Thor, from Agile Robots' launch release. No speed, runtime or price published.",
+  "security_certs": [
+   "IEC 62443-4-1",
+   "TISAX"
+  ],
+  "security_sources": [
+   "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+   "https://www.agile-robots.com/en/about-us/"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Agile Robots publishes a TISAX assessment declaration (Scope S5R0X1, issued 10 March 2026, valid to 24 February 2029) and announced on 6 October 2026 that TÜV SÜD certified its secure product development lifecycle to IEC 62443-4-1 — company-level certificates recorded on each Agile Robots record."
  },
  {
   "id": "aimoga-mobo",
@@ -4577,7 +4614,8 @@
   "sources": [
    "https://pal-robotics.com/robot/reem-c/",
    "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-REEMC.pdf",
-   "https://pal-robotics.com/contact/"
+   "https://pal-robotics.com/contact/",
+   "https://docs.pal-robotics.com/edge/management/data-management"
   ],
   "summary": "PAL's research biped REEM-C: 1.65 m, 80 kg, 68 DoF, walking up to 2.5 km/h and 3 h of autonomy, fully ROS based with 19-DoF underactuated hands.",
   "verification": "official",
@@ -4592,7 +4630,12 @@
    ],
    "ordering": "quote-only",
    "source": "https://pal-robotics.com/contact/"
-  }
+  },
+  "offline_operation": true,
+  "cloud_required": false,
+  "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+  "security_checked": "2026-12-19",
+  "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
  },
  {
   "id": "pal-talos",
@@ -4637,7 +4680,8 @@
    "https://pal-robotics.com/contact/",
    "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_v2.urdf.xacro",
    "https://github.com/pal-robotics/talos_simulation",
-   "https://github.com/pal-robotics/talos_robot"
+   "https://github.com/pal-robotics/talos_robot",
+   "https://docs.pal-robotics.com/edge/management/data-management"
   ],
   "summary": "PAL's torque-controlled industrial research humanoid: 1.75 m, 95 kg, 32 DoF, 6 kg per arm and 1.5 h of walking, with EtherCAT control at 2 kHz.",
   "verification": "official",
@@ -4664,7 +4708,12 @@
    }
   },
   "ros2_url": "https://github.com/pal-robotics/talos_robot",
-  "ros2_support": true
+  "ros2_support": true,
+  "offline_operation": true,
+  "cloud_required": false,
+  "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+  "security_checked": "2026-12-19",
+  "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
  },
  {
   "id": "pndbotics-adam",
@@ -4845,7 +4894,8 @@
    "https://www.pudurobotics.com/en/products/d9",
    "https://cdn.pudutech.com/PUDU_D9_Product_Flyer_20250103_EN_0021e78f68.pdf",
    "https://www.pudurobotics.com/about/news/6763cce40767a20044b4a69a",
-   "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+   "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+   "https://www.pudurobotics.com/en/news/906"
   ],
   "summary": "Pudu Robotics' first full-size bipedal humanoid, built by Pudu X-Lab with 42 DoF, PUDU DH11 dexterous hands and a 20 kg payload for service and manipulation work.",
   "verification": "official",
@@ -4862,7 +4912,14 @@
     "US"
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-  }
+  },
+  "security_certs": [
+   "ISO/IEC 27001",
+   "ISO/IEC 27701"
+  ],
+  "security_source": "https://www.pudurobotics.com/en/news/906",
+  "security_checked": "2026-12-19",
+  "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
  },
  {
   "id": "rainbow-robotics-drc-hubo-plus",
@@ -6361,7 +6418,8 @@
   "sources": [
    "https://www.agilityrobotics.com/content/gxo-conducting-industry-leading-pilot-of-human-centric-robot",
    "http://agilityrobotics.com/content/agility-robotics-launches-next-generation-of-digit-worlds-first-human-centric-multi-purpose-robot-made-for-logistics-work",
-   "https://www.agilityrobotics.com/solutions/digit-5"
+   "https://www.agilityrobotics.com/solutions/digit-5",
+   "https://www.agilityrobotics.com/"
   ],
   "summary": "Bipedal humanoid for warehouse tote handling, commercially deployed under robots-as-a-service with logistics customers such as GXO.",
   "image_url": null,
@@ -6371,7 +6429,11 @@
    "https://botupyourlife.com/en/robots/agility-digit/"
   ],
   "verification": "official",
-  "note": "Maker figures: 5'9\" tall, 140 lb, lifts up to 35 lb (Agility GXO release, Dec 2023); next-gen Digit launched 20 Mar 2023 (ProMat). Agility's site now features Digit 5 (in development; preliminary 23 kg payload) and no longer hosts a v4 spec page, so speed/DoF/runtime/battery not confirmed from maker. Bipedal (legged)."
+  "note": "Maker figures: 5'9\" tall, 140 lb, lifts up to 35 lb (Agility GXO release, Dec 2023); next-gen Digit launched 20 Mar 2023 (ProMat). Agility's site now features Digit 5 (in development; preliminary 23 kg payload) and no longer hosts a v4 spec page, so speed/DoF/runtime/battery not confirmed from maker. Bipedal (legged).",
+  "assembly_country": "US",
+  "security_source": "https://www.agilityrobotics.com/",
+  "security_checked": "2026-12-19",
+  "security_note": "Agility Robotics states on its site: 'Humanoids assembled in the USA — Digit is assembled by the Agility team in Salem, OR.' No other security or provenance value is published for this record."
  },
  {
   "id": "dlr-toro",
@@ -8657,7 +8719,8 @@
   "official_url": "https://www.pudurobotics.com/en/products/d7",
   "sources": [
    "https://www.pudurobotics.com/en/products/d7",
-   "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
+   "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+   "https://www.pudurobotics.com/en/news/906"
   ],
   "summary": "Semi-humanoid service robot on a 360° omni chassis with dual arms for retail, logistics and commercial service tasks.",
   "image_url": "https://cdn.pudutech.com/S1_banner_D7_h5_e4401e6302.webp",
@@ -8686,7 +8749,14 @@
     "US"
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-  }
+  },
+  "security_certs": [
+   "ISO/IEC 27001",
+   "ISO/IEC 27701"
+  ],
+  "security_source": "https://www.pudurobotics.com/en/news/906",
+  "security_checked": "2026-12-19",
+  "security_note": "Pudu Robotics holds ISO/IEC 27001:2022 and ISO/IEC 27701:2019 certifications awarded by DNV (announced 8 May 2024) — company-level certificates recorded on each Pudu record."
  },
  {
   "id": "jaka-kargo",
@@ -10080,7 +10150,8 @@
    "https://github.com/pal-robotics/tiago_pro_robot",
    "https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro",
    "https://github.com/pal-robotics/tiago_pro_simulation",
-   "https://pal-robotics.com/contact/"
+   "https://pal-robotics.com/contact/",
+   "https://docs.pal-robotics.com/edge/management/data-management"
   ],
   "summary": "Open-source ROS 2 dual-arm mobile manipulator with an omnidirectional base and expressive head for embodied-AI and HRI research and applied development.",
   "image_url": "https://pal-robotics.com/wp-content/uploads/2025/01/TIAGoPro_Sided1_Mobile-Manipulator_PAL-Robotics-921x1024.webp",
@@ -10130,7 +10201,12 @@
    ],
    "ordering": "quote-only",
    "source": "https://pal-robotics.com/contact/"
-  }
+  },
+  "offline_operation": true,
+  "cloud_required": false,
+  "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+  "security_checked": "2026-12-19",
+  "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
  },
  {
   "id": "deep-robotics-dr01",
@@ -11811,7 +11887,8 @@
    "https://pal-robotics.com/wp-content/uploads/2025/02/ARI-Datasheet.pdf",
    "https://docs.pal-robotics.com/25.01/hardware/ari/hardware-overview.html",
    "https://pal-robotics.com/wp-content/uploads/2024/05/Brochure-ARI.pdf",
-   "https://pal-robotics.com/contact/"
+   "https://pal-robotics.com/contact/",
+   "https://docs.pal-robotics.com/edge/management/data-management"
   ],
   "summary": "ROS-based wheeled social humanoid with touchscreen, expressive LCD eyes and arms for human-robot interaction research and front-desk service.",
   "image_url": "https://pal-robotics.com/wp-content/uploads/2024/04/ARI-Robot.webp",
@@ -11845,7 +11922,12 @@
    ],
    "ordering": "quote-only",
    "source": "https://pal-robotics.com/contact/"
-  }
+  },
+  "offline_operation": true,
+  "cloud_required": false,
+  "security_source": "https://docs.pal-robotics.com/edge/management/data-management",
+  "security_checked": "2026-12-19",
+  "security_note": "PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations."
  },
  {
   "id": "keenon-xman-r1",
@@ -11952,7 +12034,9 @@
   "sources": [
    "https://addverb.ai/humanoid-robot-elixis",
    "https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb",
-   "https://addverb.com/contact-us/"
+   "https://addverb.com/contact-us/",
+   "https://addverb.com/quality-assurance/",
+   "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
   ],
   "summary": "Made-in-India wheeled dual-arm humanoid for warehouse and factory tasks, entering supervised proof-of-concept deployments.",
   "image_url": null,
@@ -11975,7 +12059,16 @@
     "US"
    ],
    "source": "https://addverb.com/contact-us/"
-  }
+  },
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "security_sources": [
+   "https://addverb.com/quality-assurance/",
+   "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
  },
  {
   "id": "agibot-raise-a1",
@@ -16718,7 +16811,9 @@
    "https://addverb.ai/humanoid-robot-elixis",
    "https://addverb.ai/elixis",
    "https://addverb.ai/blog/how-physical-ai-works-robot-stack",
-   "https://addverb.com/contact-us/"
+   "https://addverb.com/contact-us/",
+   "https://addverb.com/quality-assurance/",
+   "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
   ],
   "summary": "General-purpose biped humanoid with dexterous five-finger hands for industrial assistance in logistics, warehousing, healthcare and retail.",
   "image_url": null,
@@ -16740,7 +16835,16 @@
     "US"
    ],
    "source": "https://addverb.com/contact-us/"
-  }
+  },
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "security_sources": [
+   "https://addverb.com/quality-assurance/",
+   "https://addverb.com/wp-content/uploads/2026/05/Certificate_NABCB_ISO_27001_2022_ADDVERB-TECHNOLOGIES-LTD.pdf"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Addverb Technologies holds ISO/IEC 27001:2022 certification (certificate published on addverb.com) — a company-level certificate recorded on each Addverb record."
  },
  {
   "id": "aeirobot-aimy",
@@ -16915,7 +17019,10 @@
   "official_url": "https://www.agile-robots.cn/en/product/29",
   "sources": [
    "https://www.agile-robots.cn/en/product/29",
-   "https://www.agile-robots.cn/product/29"
+   "https://www.agile-robots.cn/product/29",
+   "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+   "https://www.agile-robots.com/en/about-us/"
   ],
   "summary": "Voice-controlled wheeled dual-arm assistant robot that grasps, carries and places objects for research, education and commercial use.",
   "image_url": null,
@@ -16925,7 +17032,18 @@
    "https://embodied.guide/robots/agile-robots-h10-w/"
   ],
   "verification": "official",
-  "note": "Wheeled dual-arm assistant robot (differential base + lifting torso + two 7-DoF Diana 3 arms). Single-arm payload 3 kg rated / 7 kg max. Fast DDS and gRPC interfaces."
+  "note": "Wheeled dual-arm assistant robot (differential base + lifting torso + two 7-DoF Diana 3 arms). Single-arm payload 3 kg rated / 7 kg max. Fast DDS and gRPC interfaces.",
+  "security_certs": [
+   "IEC 62443-4-1",
+   "TISAX"
+  ],
+  "security_sources": [
+   "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+   "https://www.agile-robots.com/en/about-us/"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Agile Robots publishes a TISAX assessment declaration (Scope S5R0X1, issued 10 March 2026, valid to 24 February 2029) and announced on 6 October 2026 that TÜV SÜD certified its secure product development lifecycle to IEC 62443-4-1 — company-level certificates recorded on each Agile Robots record."
  },
  {
   "id": "aimoga-intelligent-police-r001",
@@ -18918,7 +19036,8 @@
   "price_note": null,
   "official_url": "https://www.geekplus.com/resources/news/geekplus-brings-pioneering-geekplus-brain-embodied-intelligence-and-integrated-robotics-platform-to-logimat-2026",
   "sources": [
-   "https://www.geekplus.com/resources/news/geekplus-brings-pioneering-geekplus-brain-embodied-intelligence-and-integrated-robotics-platform-to-logimat-2026"
+   "https://www.geekplus.com/resources/news/geekplus-brings-pioneering-geekplus-brain-embodied-intelligence-and-integrated-robotics-platform-to-logimat-2026",
+   "https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en"
   ],
   "summary": "Geekplus humanoid robot built for warehousing, shown by video demo at LogiMAT 2026.",
   "image_url": null,
@@ -18929,7 +19048,13 @@
    "https://humanoid.guide/product/gino-1/"
   ],
   "verification": "official",
-  "note": "Confirmed only by a Geekplus press release (LogiMAT 2026) calling Gino 1 'the world's first humanoid robot built for warehousing'; no specs published there."
+  "note": "Confirmed only by a Geekplus press release (LogiMAT 2026) calling Gino 1 'the world's first humanoid robot built for warehousing'; no specs published there.",
+  "security_certs": [
+   "ISO/IEC 27001"
+  ],
+  "security_source": "https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en",
+  "security_checked": "2026-12-19",
+  "security_note": "Geekplus operates an Information Security Management System certified to ISO/IEC 27001:2022 by BSI (certificate IS 829404, effective 23 June 2025 to 22 June 2028) — a company-level certificate recorded on each Geekplus record."
  },
  {
   "id": "gelanruo-c1",
@@ -28422,12 +28547,26 @@
    "Back RGB-D camera"
   ],
   "sources": [
-   "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/"
+   "https://www.agile-robots.com/en/products/humanoid-robots/agile-one-s/",
+   "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+   "https://www.agile-robots.com/en/about-us/"
   ],
   "videos": [],
   "seen_on": [
    "https://botupyourlife.com/en/robots/agile-one-s/"
-  ]
+  ],
+  "security_certs": [
+   "IEC 62443-4-1",
+   "TISAX"
+  ],
+  "security_sources": [
+   "https://www.agile-robots.com/media/files/New_website/About_us/Certifications/AgileRobots_TISAX_Declaration_S5R0X1_EN.pdf",
+   "https://www.linkedin.com/posts/agile-robots-se_agilerobots-cybersecurity-iec62443-activity-7513141214485995520-4mPn",
+   "https://www.agile-robots.com/en/about-us/"
+  ],
+  "security_checked": "2026-12-19",
+  "security_note": "Agile Robots publishes a TISAX assessment declaration (Scope S5R0X1, issued 10 March 2026, valid to 24 February 2029) and announced on 6 October 2026 that TÜV SÜD certified its secure product development lifecycle to IEC 62443-4-1 — company-level certificates recorded on each Agile Robots record."
  },
  {
   "id": "aeirobot-alice-3",

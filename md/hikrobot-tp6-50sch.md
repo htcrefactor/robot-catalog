@@ -14,8 +14,18 @@
 | Field | Value |
 |---|---|
 | Status | Commercial |
+| Security certifications | IEC 62443-4-1 |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: IEC 62443-4-1
+- Maker source: [hikrobotics.com](https://www.hikrobotics.com/en/news/newsdetail/?id=71)
+- Checked: 2026-12-19
+- Maker wording: Hikrobot achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 28 May 2025); Hikrobot also announced that its iWMS and RCS software are certified to IEC 62443-4-2 SL3 — company-level certificates recorded on each Hikrobot record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -28,6 +38,7 @@ Hikrobot's CTU page confirms the TP6 high-density tote series but its spec tabs 
 ## Sources
 
 - Official page: [hikrobotics.com](https://www.hikrobotics.com/cn/mobilerobot/CTU)
+- [hikrobotics.com](https://www.hikrobotics.com/en/news/newsdetail/?id=71)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -35,4 +46,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -22,9 +22,27 @@
 | Released | 2026 |
 | Status | Pilot |
 | API | yes |
+| Assembly country | CH |
+| Works offline | yes |
+| Cloud required | no |
+| Security certifications | ISO/IEC 27001 |
 | Sensors | Zoom camera, Thermal camera (640x512 radiometric), Acoustic imager, Microphone, Gas sensing module (optional) |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Assembly country (ISO 3166-1 alpha-2): CH
+- Works offline: yes
+- Cloud required: no
+- Security certifications: ISO/IEC 27001
+- Maker source: [anybotics.com](https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/)
+- Maker source: [anybotics.com](https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/)
+- Maker source: [info.anybotics.com](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
+- Checked: 2026-12-19
+- Maker wording: ANYbotics holds ISO/IEC 27001 certification for its information security management system (announced 6 February 2026) — a company-level certificate recorded on each ANYmal record, not a certificate of the robot itself. ANYbotics states that its production partner Zollner manufactures ANYmal in Hombrechtikon, Switzerland ('All manufactured in Switzerland'). The ANYmal X brochure lists offline operation (stored missions continue offline with data buffered on board) and hosting as managed cloud, customer-hosted cloud or on-premises.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Battery and charging
 
@@ -198,7 +216,9 @@ Maker page: ATEX-certified for Zones 1 and 2 (IIB, T4, category 2G) with IECEx t
 
 - Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal-x/) · [archived copy](https://web.archive.org/web/20261112043743/https://www.anybotics.com/robotics/anymal-x/)
 - [info.anybotics.com](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
+- [anybotics.com](https://www.anybotics.com/news/anybotics-achieves-iso-27001-certification/)
+- [anybotics.com](https://www.anybotics.com/news/scaling-production-beyond-1000-anymals-with-zollner/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -23,9 +23,19 @@
 | Runtime | 4 h |
 | Battery | 4,992 Wh |
 | Status | Commercial |
+| Security certifications | IEC 62443-4-1 |
 | Sensors | Integrated safety laser scanners |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: IEC 62443-4-1
+- Maker source: [kuka.com](https://www.kuka.com/en-us/services/cybersecurity)
+- Checked: 2026-12-19
+- Maker wording: KUKA states that its Product Development Process has been certified by TÜV SÜD in accordance with IEC 62443-4-1 — a company-level process certificate recorded on each KUKA record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Battery and charging
 
@@ -174,7 +184,8 @@ Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values mat
 - [kuka.com](https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf)
 - [kuka.com](https://www.kuka.com/ko-kr/)
 - [kuka.com](https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf)
+- [kuka.com](https://www.kuka.com/en-us/services/cybersecurity)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

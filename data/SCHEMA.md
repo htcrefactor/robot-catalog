@@ -316,6 +316,66 @@ note above and the interfaces the makers state. `data/robots.csv` holds `fleet_p
 `glossary.html` and `glossary.ko.html` (`fleet_protocols`, `integration_interfaces`, and the standards
 list).
 
+## Security and provenance (`assembly_country`, `security_certs`, issue #193)
+
+Public-sector and enterprise buyers ask where a robot is assembled, whether it works offline, where
+the robot's data goes and which security certifications the maker holds. These values are **optional
+fields on the record**; a record whose maker states nothing carries none of them. **Absence means not
+published, not insecure** — no value is inferred, and no robot is scored or ranked on security.
+
+```json
+"assembly_country": "CH",                          // ISO 3166-1 alpha-2, capitals; the maker's stated assembly country
+"offline_operation": true,                          // true / false — maker states the robot works without a cloud or internet connection
+"cloud_required": false,                            // true / false — maker states a cloud connection is required to operate
+"data_residency_options": ["DE", "EU"],            // ISO 3166-1 alpha-2 + EU / EEA, sorted
+"security_certs": ["IEC 62443-4-1", "ISO/IEC 27001"],  // the schema's vocabulary, in its order
+"secure_boot": true,                                // true / false — signed boot software verified on the robot
+"signed_ota_updates": true,                         // true / false — over-the-air updates signed and verified on the device
+"sbom_available": false,                            // true / false — an SBOM is available to customers
+"security_source": "https://…",                     // or "security_sources": ["https://…"] — maker page(s); also in `sources`
+"security_checked": "2026-12-19",                   // YYYY-MM-DD the page was read
+"security_note": "…"                                // the maker's own wording and the scope (company-wide, alignment, not certified)
+```
+
+- **Official maker sources only**: the maker's own security, trust or compliance page, a security white
+  paper, manual, broker or press release, or the maker's own certificate document. A certification
+  registry, a reseller page, a news article or a competitor listing is never a source, and a field with
+  no maker statement stays absent (not `false`, not empty text).
+- **`assembly_country`** — an ISO 3166-1 alpha-2 code in capitals, filled only when the maker states
+  where the robot is assembled, manufactured or made. **It is never inferred from the maker's
+  headquarters country**: `country` stays the maker's HQ country and the two are separate values.
+- **`offline_operation`** — `true` when the maker states the robot works without a cloud or internet
+  connection, `false` when the maker states it needs one. **`cloud_required`** — `true` when the maker
+  states a cloud connection is required to operate the robot, `false` when it states none is. Stating
+  `offline_operation: true` and `cloud_required: true` on the same record is a contradiction and fails
+  validation. Neither field is filled from a hosting option (cloud or on-premises) alone.
+- **`data_residency_options`** — sorted ISO 3166-1 alpha-2 country codes plus the region codes `EU` and
+  `EEA`; only the places the maker states robot data can be stored or processed in.
+- **`security_certs`** — from this vocabulary only, listed in this order: `ETSI EN 303 645`,
+  `EN 18031`, `IEC 62443-4-1`, `IEC 62443-4-2`, `IEC 62443`, `ISO/IEC 27001`, `ISO/IEC 27017`,
+  `ISO/IEC 27018`, `ISO/IEC 27701`, `SOC 2 Type II`, `SOC 2 Type I`, `SOC 3`, `TISAX`, `KC`, `UL 2900`,
+  `FIPS 140-2`, `FIPS 140-3`, `FedRAMP`. The value records what the maker states it holds or follows;
+  where the maker says "aligned with" or "following" a standard rather than certified, or the
+  certificate is company-wide rather than for the robot, `security_note` says so in the maker's wording.
+- **`secure_boot`, `signed_ota_updates`, `sbom_available`** — `true`/`false` only where the maker says
+  so outright. An encrypted update channel is not a signed update, and a security advisory that
+  recommends customers keep an SBOM is not the maker offering one.
+- **`security_source`** (one URL) or **`security_sources`** (a list, when the values come from more than
+  one maker page) is required whenever any security value is present, and every URL is also in the
+  record's `sources`. **`security_checked`** (YYYY-MM-DD, never a future date) is the day the page was
+  read and is required with the source. `security_note` carries the maker's wording and scope.
+- **No scoring.** No field rates, ranks or recommends a robot, and an empty value means the maker
+  publishes nothing — never that the robot is insecure or uncertified.
+- `scripts/validate.py` fails on an unknown certification value or order, a bad country or residency
+  code, a non-boolean flag, an offline/cloud contradiction, a source URL that is not in `sources`, a
+  security value without a source URL or `security_checked`, or a missing EN/KO glossary entry.
+
+**Where it shows.** `robot.html` prints a "Security and provenance" panel with the values, the note
+that absence means not published, not insecure, and the maker source with its check date; `index.html`
+has the filter chips `works offline` and `certified` (the choice kept in the address as `?sec=offline`,
+`?sec=certified`); `glossary.html` / `glossary.ko.html` define each field; `data/robots.csv`,
+`md/<id>.md`, `llms.txt`, `llms-full.txt` and the JSON-LD `additionalProperty` carry the values.
+
 ## Battery and charging (`battery_capacity_wh`, `battery_chemistry`, issue #192)
 
 Runtime alone does not tell a buyer how a robot is powered or recharged. Each record may carry these

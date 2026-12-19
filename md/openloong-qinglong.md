@@ -97,4 +97,4 @@ OpenLoong's open-source hardware repository (V2.5, checked 2026-11-17): 1,850 mm
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

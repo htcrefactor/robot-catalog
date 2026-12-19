@@ -20,9 +20,19 @@
 | Max speed | 2 m/s (7.2 km/h) |
 | Released | 2021 |
 | Status | Commercial |
+| Security certifications | ISO/IEC 27001, SOC 2 Type II |
 | Sensors | 2D LiDAR (SLAM) |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: ISO/IEC 27001, SOC 2 Type II
+- Maker source: [greyorange.com](https://www.greyorange.com/datasecurity/)
+- Checked: 2026-12-19
+- Maker wording: GreyOrange's Data Security and Privacy document states that for standard services the measures are subject to periodic certification of compliance with ISO 27001:2022 and that GreyOrange is SOC 2 Type 2 certified — company-level attestations recorded on the record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -38,6 +48,7 @@ Official Intralogistics (IL) page now lists this trim as 'Ranger Uplift - L (RU-
 - [greyorange.com](https://www.greyorange.com/ril/)
 - [greyorange.com](https://www.greyorange.com/press-release/greyorange-enhances-automated-fulfillment-capabilities-to-move-heavy-inventory/)
 - [greyorange.com](https://www.greyorange.com/greymatter/case-picking-automation/)
+- [greyorange.com](https://www.greyorange.com/datasecurity/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +56,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

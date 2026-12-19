@@ -23,6 +23,19 @@ FLEET_PROTOCOLS = ["VDA 5050 v1", "VDA 5050 v2", "VDA 5050 v3", "VDA 5050", "Mas
 INTERFACES = ["REST API", "MQTT", "ROS 2", "PLC I/O", "WMS connector"]
 INTEROP_KEYS = {"fleet_protocols", "integration_interfaces", "source", "sources", "note"}
 INTEROP_CATS = {"AMR", "AGV", "Indoor delivery", "Outdoor delivery", "Mobile platform"}
+# Security and provenance (issue #193): the certifications and standards a record may name, in the order
+# they are listed, the region codes allowed beside ISO countries in data_residency_options, and the
+# keys a record's security/provenance values may carry. assembly_country is an ISO 3166-1 alpha-2 code;
+# it is only the country a maker states, never inferred from where the maker is headquartered.
+SECURITY_CERTS = ["ETSI EN 303 645", "EN 18031", "IEC 62443-4-1", "IEC 62443-4-2", "IEC 62443",
+                  "ISO/IEC 27001", "ISO/IEC 27017", "ISO/IEC 27018", "ISO/IEC 27701",
+                  "SOC 2 Type II", "SOC 2 Type I", "SOC 3", "TISAX", "KC", "UL 2900",
+                  "FIPS 140-2", "FIPS 140-3", "FedRAMP"]
+RESIDENCY_REGIONS = {"EU", "EEA"}
+SECURITY_BOOLS = ("offline_operation", "cloud_required", "secure_boot", "signed_ota_updates", "sbom_available")
+SECURITY_VALUES = ("assembly_country", "offline_operation", "cloud_required", "data_residency_options",
+                   "security_certs", "secure_boot", "signed_ota_updates", "sbom_available", "security_note")
+SECURITY_KEYS = set(SECURITY_VALUES) | {"security_source", "security_sources", "security_checked"}
 # Battery and charging (issue #192): optional record fields, the dock-type and certification
 # vocabularies, and sane ranges for the two numeric fields. A record with any of these fields must
 # also list a maker source in `sources`.
@@ -272,6 +285,88 @@ def check_interop(r, rid):
         err.append(f"{rid}: interop states a protocol or an interface without a source URL")
 
 
+def check_security(r, rid):
+    """One record's security and provenance values (issue #193): optional fields, each filled only from a
+    maker page (security_source/security_sources, also in the record's `sources`) and dated with the day
+    the page was read (security_checked). assembly_country is an ISO 3166-1 alpha-2 code the maker states
+    — the headquarters country is never read as an assembly country — data_residency_options are ISO
+    codes or the region codes EU/EEA, security_certs come from the schema vocabulary in its order, and a
+    record that states offline_operation true cannot also state cloud_required true. Absent means the
+    maker publishes nothing, never that the robot is insecure, and nothing here scores a robot."""
+    present = [k for k in SECURITY_KEYS if r.get(k) is not None]
+    if not present:
+        return
+    ac = r.get("assembly_country")
+    if ac is not None and not (isinstance(ac, str) and re.fullmatch(r"[A-Z]{2}", ac) and ac in ISO_COUNTRY):
+        err.append(f"{rid}: assembly_country {ac!r} must be an ISO 3166-1 alpha-2 code in capitals")
+    for k in SECURITY_BOOLS:
+        v = r.get(k)
+        if v is not None and v not in (True, False):
+            err.append(f"{rid}: {k} must be true or false (omit it when the maker states nothing)")
+    if r.get("offline_operation") is True and r.get("cloud_required") is True:
+        err.append(f"{rid}: offline_operation true contradicts cloud_required true")
+    dr = r.get("data_residency_options")
+    if dr is not None:
+        if not isinstance(dr, list) or not dr or not all(isinstance(x, str) and x for x in dr):
+            err.append(f"{rid}: data_residency_options must be a non-empty list of codes")
+        else:
+            if len(set(dr)) != len(dr):
+                err.append(f"{rid}: data_residency_options lists the same code more than once")
+            for c in dr:
+                if c in RESIDENCY_REGIONS:
+                    continue
+                if not (re.fullmatch(r"[A-Z]{2}", c) and c in ISO_COUNTRY):
+                    err.append(f"{rid}: data_residency_options code {c!r} must be an ISO 3166-1 alpha-2 code, EU or EEA")
+            if dr != sorted(set(dr)):
+                err.append(f"{rid}: data_residency_options must be sorted with no duplicates")
+    sc = r.get("security_certs")
+    if sc is not None:
+        if not isinstance(sc, list) or not sc:
+            err.append(f"{rid}: security_certs must be a non-empty list")
+        else:
+            if len(set(sc)) != len(sc):
+                err.append(f"{rid}: security_certs lists the same value more than once")
+            for x in sc:
+                if x not in SECURITY_CERTS:
+                    err.append(f"{rid}: security_certs value {x!r} is not one of {SECURITY_CERTS}")
+            order = [SECURITY_CERTS.index(x) for x in sc if x in SECURITY_CERTS]
+            if order != sorted(order):
+                err.append(f"{rid}: security_certs must be listed in the schema's order {SECURITY_CERTS}")
+    note = r.get("security_note")
+    if note is not None and (not isinstance(note, str) or not note.strip()):
+        err.append(f"{rid}: security_note must be a non-empty string or omitted")
+    src = r.get("security_source")
+    srcs = r.get("security_sources")
+    if src is not None and srcs is not None:
+        err.append(f"{rid}: security has both security_source and security_sources — keep one")
+    if srcs is not None and (not isinstance(srcs, list) or not srcs):
+        err.append(f"{rid}: security_sources must be a non-empty list of URLs")
+        srcs = []
+    listed = [src] if src is not None else (srcs or [])
+    for u in listed:
+        if not is_url(u):
+            err.append(f"{rid}: security source must be an http(s) URL, got {u!r}")
+        elif u not in (r.get("sources") or []):
+            err.append(f"{rid}: security source {u} is not listed in the record's sources")
+    if len(set(listed)) != len(listed):
+        err.append(f"{rid}: security source lists the same URL more than once")
+    chk = r.get("security_checked")
+    if chk is not None:
+        if not isinstance(chk, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", chk):
+            err.append(f"{rid}: security_checked must be YYYY-MM-DD, got {chk!r}")
+        else:
+            try:
+                if datetime.date.fromisoformat(chk) > today:
+                    warn.append(f"{rid}: security_checked {chk} is in the future")
+            except ValueError:
+                err.append(f"{rid}: security_checked {chk!r} is not a real date")
+    if any(r.get(k) is not None for k in SECURITY_VALUES):
+        if not listed:
+            err.append(f"{rid}: security values set but no security_source/security_sources URL is given")
+        if chk is None:
+            err.append(f"{rid}: security values set but security_checked is missing (the day the page was read)")
+
+
 def check_battery(r, rid):
     """A record's battery and charging fields (issue #192): types, units (Wh, min), sane ranges,
     the dock-type and certification vocabularies, and a maker source behind any value. Empty is not
@@ -379,6 +474,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         check_dev(r, i)
         check_availability(r, i)
         check_interop(r, i)
+        check_security(r, i)
         check_battery(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):

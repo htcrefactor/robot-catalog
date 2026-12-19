@@ -20,7 +20,7 @@ const aLink=u=>ARE[u]?` · <a class="small muted" data-lt="archive" href="${esc(
 // on glossary.html / glossary.ko.html. GLF is the same field list as scripts/build_glossary.py FIELDS
 // (scripts/test_glossary.py fails when they drift), and a spec key links by its key.
 const GLBASE=LANG==="ko"?"glossary.ko.html":"glossary.html";
-const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs"]);
+const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs","assembly_country","offline_operation","cloud_required","data_residency_options","security_certs","secure_boot","signed_ota_updates","sbom_available"]);
 const glHref=id=>`${GLBASE}#${id}`;
 const glLink=(text,id)=>`<a class="glref" href="${glHref(id)}" title="${esc(t("gl_title"))}">${esc(text)}</a>`;
 const fieldLabel=(k,f)=>typeof f==="string"&&GLF.has(f)?glLink(t(k),"f-"+f):t(k);
@@ -111,6 +111,25 @@ const terrainPanel=(()=>{const rows=[];const add=(k,f,u)=>{if(hasVal(r[f]))rows.
  return `<div class="panel"><h2>${t("terrain_title")}</h2><table>${rows.join("")}</table><p class="small muted">${t("terrain_note")}</p>${r.terrain_source?`<p class="small"><a data-lt="terrain" href="${esc(r.terrain_source)}" target="_blank" rel="noopener">${t("f_terrain_source")} ↗</a></p>`:""}</div>`;})();
 const short=u=>{const s=u.replace(/^https?:\/\/(www\.)?/,"");const p=s.split("/");if(p[0]==="github.com"&&p.length>=3){const f=p[p.length-1];return p[1]+"/"+p[2]+(p.length>3?` · ${f}`:"")}return s.length>58?s.slice(0,55)+"…":s};
 const link=u=>u?`<a href="${esc(u)}" target="_blank" rel="noopener" title="${esc(u)}">${esc(short(u))}</a>`:"—";
+// Security and provenance (issue #193): only what the maker's security or compliance page states. A
+// field the maker does not publish stays empty — absence means not published, not insecure — and the
+// assembly country is never read from the headquarters country. No score, no ranking.
+const secPanel=(()=>{const note=`<p class="small muted" style="margin:10px 0 0">${t("sec_absence")}</p>`;
+ if(!hasSecurity(r))return `<div class="panel"><h2>${t("sec_title")}</h2><p class="muted small" style="margin:0">${t("sec_none")}</p>${note}</div>`;
+ const rows=[];
+ if(hasVal(r.assembly_country))rows.push(row("sec_assembly",`${countryFlag(r.assembly_country)} ${esc(countryName(r.assembly_country))} <span class="muted small">${esc(r.assembly_country)}</span>`,"assembly_country"));
+ rows.push(row("sec_offline",yn(r.offline_operation),"offline_operation"));
+ rows.push(row("sec_cloud",yn(r.cloud_required),"cloud_required"));
+ if(hasVal(r.data_residency_options))rows.push(row("sec_residency",(r.data_residency_options||[]).map(esc).join(", "),"data_residency_options"));
+ if((r.security_certs||[]).length)rows.push(row("sec_certs",(r.security_certs||[]).map(v=>`<span class="tag plain">${esc(v)}</span>`).join(" "),"security_certs"));
+ rows.push(row("sec_secure_boot",yn(r.secure_boot),"secure_boot"));
+ rows.push(row("sec_signed_ota",yn(r.signed_ota_updates),"signed_ota_updates"));
+ rows.push(row("sec_sbom",yn(r.sbom_available),"sbom_available"));
+ const links=[];if(r.offline_operation===true)links.push(`<a href="index.html?sec=offline">${t("sec_see_offline")} →</a>`);
+ if((r.security_certs||[]).length)links.push(`<a href="index.html?sec=certified">${t("sec_see_certified")} →</a>`);
+ const srcs=(r.security_source?[r.security_source]:(r.security_sources||[]));
+ const srcHtml=srcs.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t("sec_source")} · ${esc(short(u))} ↗</a>`).join(" · ");
+ return `<div class="panel"><h2>${t("sec_title")}</h2><table>${rows.join("")}</table>${r.security_note?`<p class="small" style="margin:10px 0 0"><b>${t("sec_note")}:</b> ${esc(r.security_note)}</p>`:""}${note}${r.security_checked?`<p class="small muted" style="margin:6px 0 0">${t("sec_checked",{d:esc(r.security_checked)})}</p>`:""}${srcHtml?`<p class="small" style="margin:4px 0 0">${srcHtml}</p>`:""}${links.length?`<p class="small" style="margin:6px 0 0">${links.join(" · ")}</p>`:""}</div>`;})();
 const sdk=r.sdk||null;
 const sdkBits=sdk?[(sdk.languages||[]).length?`${t("sdk_langs")}: ${esc(sdk.languages.join(", "))}`:"",sdk.open_source===true?t("sdk_open"):sdk.open_source===false?t("sdk_closed"):"",sdk.license?esc(sdk.license):""].filter(Boolean).join(" · "):"";
 const simRows=SIMK.filter(k=>r.sim_models&&r.sim_models[k]).map(k=>{const v=r.sim_models[k];return `<tr><td>${t("sim_"+k)}</td><td>${link(v.url)}${v.license?` <span class="small muted">${esc(v.license)}</span>`:""}</td></tr>`}).join("");
@@ -148,6 +167,7 @@ ${pricePanel(r,fx)}
 ${krPanel}
 ${avPanel}
 ${ioPanel}
+${secPanel}
 ${r.misc_reason?`<div class="panel small"><b>${t("misc_why")}</b> ${esc(r.misc_reason)}</div>`:""}${(r.variants||[]).length?`<div class="panel"><h2>${t("variants")}</h2><ul class="small">${r.variants.map(v=>`<li><b>${esc(v.name)}</b> — ${esc(LANG==="ko"&&v.note_ko?v.note_ko:v.note)}${v.url?` <a data-lt="variant" href="${esc(v.url)}" target="_blank" rel="noopener">↗</a>`:""}</li>`).join("")}</ul></div>`:""}
 <div id="full"></div>
 <div class="panel"><h2>${t("sources")}</h2>${Object.keys(ARE).length?`<p class="small muted">${t("archived_note")}</p>`:""}${r.official_url?`<p><a data-lt="official" href="${esc(r.official_url)}" target="_blank" rel="noopener">${t("official")}</a></p>`:""}<ul class="small">${(r.sources||[]).map(s=>`<li><a data-lt="source" href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>${aLink(s)}</li>`).join("")}</ul></div>

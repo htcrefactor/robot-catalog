@@ -443,3 +443,34 @@ python3 scripts/validate.py
 python3 scripts/test_battery.py
 ```
 
+## 14. Security and provenance (`security_certs`, `assembly_country`, issue #193)
+
+Buyers ask where a robot is assembled, whether it works offline, where its data goes and which
+security certifications the maker holds. The option fields are on the record (see `data/SCHEMA.md`,
+"Security and provenance"): `assembly_country`, `offline_operation`, `cloud_required`,
+`data_residency_options`, `security_certs`, `secure_boot`, `signed_ota_updates`, `sbom_available`,
+with `security_source`/`security_sources`, `security_checked` and `security_note`.
+
+- **Official maker sources only**: the maker's own security, trust or compliance page, security white
+  paper, manual or certificate document. Absent means not published — **not insecure**; no value is
+  inferred, no robot is scored, and `assembly_country` is **never** taken from the HQ country.
+- **`security_certs`** comes from the schema vocabulary in its order; a company-wide certificate or an
+  "aligned with" statement goes in `security_note` as the maker words it. `offline_operation: true`
+  with `cloud_required: true` is a contradiction and fails validation.
+- **Where it shows.** `robot.html` (Security & provenance panel with the "absence means not published,
+  not insecure" note), `index.html` filter chips `works offline` and `certified` kept in the address as
+  `?sec=offline` and `?sec=certified`, the glossary, `data/robots.csv`, `md/<id>.md`, `llms.txt`,
+  `llms-full.txt` and JSON-LD. Every UI string is in `assets/i18n.js` in both languages.
+
+**To change a security value:** edit the record in `data/parts/`, add every URL it states to the
+record's `sources`, then run
+
+```
+python3 scripts/merge.py --notes "<what changed>"
+python3 scripts/build_glossary.py
+python3 scripts/build_sitemap.py && python3 scripts/build_llms.py
+python3 scripts/build_jsonld.py && python3 scripts/build_makers.py
+python3 scripts/validate.py
+python3 scripts/test_security.py       # data invariants, page helpers, EN/KO parity
+```
+

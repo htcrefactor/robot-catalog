@@ -9,9 +9,22 @@
 
 ## Core specs
 
-No core field is published for this robot yet.
+| Field | Value |
+|---|---|
+| Works offline | no |
+| Cloud required | yes |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Works offline: no
+- Cloud required: yes
+- Maker source: [bearrobotics.ai](https://www.bearrobotics.ai/faq)
+- Checked: 2026-12-19
+- Maker wording: Bear Robotics FAQ: 'Do I need an internet connection to operate Servi? To provide mapping, analytics, and instant feedback, Servi requires a high-speed internet connection.'
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -19,7 +32,7 @@ The full spec sheet for this robot is still being researched; the catalog core f
 
 ## Sources
 
-- No source URL recorded for this robot yet.
+- [bearrobotics.ai](https://www.bearrobotics.ai/faq)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -27,4 +40,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

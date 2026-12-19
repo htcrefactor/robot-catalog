@@ -125,6 +125,32 @@ def software_props(r):
     return out
 
 
+# Security and provenance (issue #193): the values a Product block states beyond the spec fields — the
+# assembly country, offline operation, cloud requirement, data residency, security certifications,
+# secure boot, signed updates and SBOM availability. Only a value the record actually holds is written;
+# nothing is inferred, and a value the maker does not publish is left out (absence is not a "no").
+def security_props(r):
+    out = []
+    yn = lambda v: "yes" if v is True else "no"
+    if r.get("assembly_country"):
+        out.append({"@type": "PropertyValue", "name": "assembly country", "value": r["assembly_country"]})
+    if r.get("offline_operation") is not None:
+        out.append({"@type": "PropertyValue", "name": "offline operation", "value": yn(r["offline_operation"])})
+    if r.get("cloud_required") is not None:
+        out.append({"@type": "PropertyValue", "name": "cloud required", "value": yn(r["cloud_required"])})
+    if r.get("data_residency_options"):
+        out.append({"@type": "PropertyValue", "name": "data residency options", "value": "; ".join(r["data_residency_options"])})
+    if r.get("security_certs"):
+        out.append({"@type": "PropertyValue", "name": "security certifications", "value": "; ".join(r["security_certs"])})
+    if r.get("secure_boot") is not None:
+        out.append({"@type": "PropertyValue", "name": "secure boot", "value": yn(r["secure_boot"])})
+    if r.get("signed_ota_updates") is not None:
+        out.append({"@type": "PropertyValue", "name": "signed OTA updates", "value": yn(r["signed_ota_updates"])})
+    if r.get("sbom_available") is not None:
+        out.append({"@type": "PropertyValue", "name": "SBOM available", "value": yn(r["sbom_available"])})
+    return out
+
+
 # Keys the blocks need from assets/i18n.js, in both languages (the Dataset text).
 REQUIRED_I18N = ["jl_dataset_name", "jl_dataset_desc"]
 
@@ -333,6 +359,7 @@ def robot_node(r):
         values = interop.get(key) or []
         if values:
             props.append({"@type": "PropertyValue", "name": name, "value": "; ".join(values)})
+    props.extend(security_props(r))
     if props:
         node["additionalProperty"] = props
     return node

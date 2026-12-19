@@ -15,9 +15,20 @@
 |---|---|
 | Released | 2026 |
 | Status | Commercial |
+| Security certifications | SOC 2 Type II, SOC 3 |
 | Sensors | AI vision cameras |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: SOC 2 Type II, SOC 3
+- Maker source: [locusrobotics.com](https://locusrobotics.com/platform/security-compliance/)
+- Maker source: [trust.locusrobotics.com](https://trust.locusrobotics.com/)
+- Checked: 2026-12-19
+- Maker wording: Locus Robotics states it maintains SOC 2 compliance and undergoes independent third-party audits; its trust center lists SOC 2 Type 2 and SOC 3 for the Locus autonomous mobile robot solution — company-level attestations recorded on each Locus record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -31,6 +42,8 @@ Locus datasheet confirms Locus Array: fully autonomous robots-to-goods mobile pi
 
 - Official page: [locusrobotics.com](https://locusrobotics.com/platform/locus-array/)
 - [locusrobotics.com](https://locusrobotics.com/wp-content/uploads/2026/05/Locus_Array_Datasheet.pdf)
+- [locusrobotics.com](https://locusrobotics.com/platform/security-compliance/)
+- [trust.locusrobotics.com](https://trust.locusrobotics.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -38,4 +51,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -23,6 +23,8 @@
 | Runtime | 3 h |
 | Battery | 1,225 Wh |
 | Status | Commercial |
+| Works offline | yes |
+| Cloud required | no |
 | Sensors | Stereo camera pair in the head, 6-axis F/T sensors at ankles and wrists, Laser range finder in each leg, Torque sensors in ankles and wrists |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -34,6 +36,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Maker source: [pal-robotics.com](https://pal-robotics.com/contact/)
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
+## Security and provenance
+
+- Works offline: yes
+- Cloud required: no
+- Maker source: [docs.pal-robotics.com](https://docs.pal-robotics.com/edge/management/data-management)
+- Checked: 2026-12-19
+- Maker wording: PAL OS documentation (Data management, security, data privacy): out of the box PAL's robots do not rely on any cloud-based services and need no internet connection for most operations; some optional chat skills need internet. The same page states PAL does not consider its robots a hardened IT system and recommends network-level mitigations.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -101,7 +113,8 @@ PAL's REEM-C page and datasheet (checked 2026-11-17): 165 cm, 60 cm wide, 80 kg,
 - Official page: [pal-robotics.com](https://pal-robotics.com/robot/reem-c/)
 - [pal-robotics.com](https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-REEMC.pdf)
 - [pal-robotics.com](https://pal-robotics.com/contact/)
+- [docs.pal-robotics.com](https://docs.pal-robotics.com/edge/management/data-management)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -16,8 +16,18 @@
 | Max speed | 4 m/s (14.4 km/h) |
 | Released | 2025 |
 | Status | Commercial |
+| Security certifications | IEC 62443-4-1 |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: IEC 62443-4-1
+- Maker source: [hairobotics.com](https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations)
+- Checked: 2026-12-19
+- Maker wording: Hai Robotics achieved IEC 62443-4-1 certification for its secure product development lifecycle (announced 2 April 2026) — a company-level certificate recorded on each Hai Robotics record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Full spec sheet
 
@@ -30,6 +40,7 @@ Maker names the robot 'HaiClimber'; 'HaiPick Climb' is the whole ASRS system it 
 ## Sources
 
 - Official page: [hairobotics.com](https://www.hairobotics.com/robots/haiclimber)
+- [hairobotics.com](https://www.hairobotics.com/news/hai-robotics-achieves-iec-62443-4-1-certification-strengthening-cybersecurity-automated-warehouse-operations)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -37,4 +48,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

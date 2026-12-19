@@ -31,6 +31,11 @@
 | SDK name | Spot SDK (Python client + gRPC/protobuf API) |
 | SDK languages | C++, Python |
 | API access | open |
+| Assembly country | US |
+| Works offline | yes |
+| Cloud required | no |
+| Secure boot | yes |
+| Signed OTA updates | yes |
 | Sensors | 360° terrain-sensing cameras (4 m range) |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
@@ -42,6 +47,20 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Maker source: [bostondynamics.com](https://bostondynamics.com/partners/)
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
+
+## Security and provenance
+
+- Assembly country (ISO 3166-1 alpha-2): US
+- Works offline: yes
+- Cloud required: no
+- Secure boot: yes
+- Signed OTA updates: yes
+- Maker source: [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf)
+- Maker source: [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf)
+- Checked: 2026-12-19
+- Maker wording: Boston Dynamics' Spot and Site Hub security white paper (Spot 4.0 / Orbit 4.0): secure boot verifies Boston Dynamics-signed software at every boot stage, updates are signed and verified on the device before installation, and Spot and the Site Hub can operate in a fully isolated environment without access to external networks. Assembly country from the Spot user manual: designed in Massachusetts, made in USA.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Battery and charging
 
@@ -490,7 +509,8 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 - [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf)
 - [bostondynamics.com](https://bostondynamics.com/partners/)
 - [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf) · [archived copy](https://web.archive.org/web/20261026222047/https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf)
+- [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2024/03/spot-and-site-hub-security-white-paper.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*

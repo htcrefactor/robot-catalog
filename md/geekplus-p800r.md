@@ -22,9 +22,19 @@
 | Max step height | 2 mm |
 | Battery | 1,426 Wh |
 | Status | Commercial |
+| Security certifications | ISO/IEC 27001 |
 | Sensors | Downward vision for QR-code grid navigation, Inertial navigation, LiDAR obstacle detection, Optional visual obstacle detection |
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Security and provenance
+
+- Security certifications: ISO/IEC 27001
+- Maker source: [geekplus.com](https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en)
+- Checked: 2026-12-19
+- Maker wording: Geekplus operates an Information Security Management System certified to ISO/IEC 27001:2022 by BSI (certificate IS 829404, effective 23 June 2025 to 22 June 2028) — a company-level certificate recorded on each Geekplus record.
+
+Only what the maker's own security or compliance page states. An empty value means the maker does not publish it, not that the robot is insecure; nothing here scores or ranks a robot, and the assembly country is never inferred from where the maker is headquartered.
 
 ## Battery and charging
 
@@ -146,7 +156,8 @@ Checked 2026-11-19 against the maker P-series datasheet: 1095x830x195 mm (regula
 
 - Official page: [geekplus.com](https://www.geekplus.com/technology-detail-page/p-series)
 - [geekplus.com](https://www.geekplus.com/hubfs/P-series.pdf)
+- [geekplus.com](https://www.geekplus.com/hubfs/Geekplus%20ISO%20statement.pdf?hsLang=en)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*
