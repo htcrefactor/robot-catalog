@@ -1,14 +1,14 @@
 # Robot Catalog
 
-> Open catalog of 1014 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1015 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
-Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 458 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
+Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 459 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1014. 885 records are verified against a maker source, 218 carry a full spec sheet.
+- Robots: 1015. 885 records are verified against a maker source, 218 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-18.
+- Data last merged: 2026-12-19.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - Fleet interoperability: 35 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
 - To cite a spec, link the robot's page and the maker document printed next to the value in its Markdown file.
@@ -360,7 +360,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [VisionNav Robotics VNR 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnr-20.md): Autonomous reach-truck forklift rated for 2,000 kg with a 7 m standard lift (up to 11.4 m optional).
 - [VisionNav Robotics VNST 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnst-20.md): Slim autonomous pallet mover carrying 2,000 kg at up to 1.8 m/s for ground-to-ground pallet moves.
 
-### Humanoid (570)
+### Humanoid (571)
 
 - [1X Technologies EVE](https://htcrefactor.github.io/robot-catalog/md/1x-technologies-eve.md): Wheeled (bimanual torso on a wheeled base) humanoid from 1X Technologies; b2b only, sold to businesses.
 - [1X Technologies NEO](https://htcrefactor.github.io/robot-catalog/md/1x-neo.md): Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands…
@@ -417,6 +417,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Anyverse Dynamics K15](https://htcrefactor.github.io/robot-catalog/md/anyverse-dynamics-k15.md): General-purpose dual-arm wheeled semi-humanoid for factory, service and home tasks, driven by the MWA latent…
 - [Apptronik Apollo 2](https://htcrefactor.github.io/robot-catalog/md/apptronik-apollo-2.md): Modular general-purpose humanoid (bipedal or wheeled base) for logistics and manufacturing, with swappable…
 - [Apptronik QDH](https://htcrefactor.github.io/robot-catalog/md/apptronik-qdh.md): Apptronik's Quick Development Humanoid, an early upper-body humanoid platform that preceded Apollo.
+- [ARDIA Robotics (formerly Datamentors) W1](https://htcrefactor.github.io/robot-catalog/md/ardia-robotics-w1.md): Wheeled humanoid for repetitive tasks in hotels, laundries, hospitals and logistics, first demonstrated in…
 - [Arkshel Robotics MX01](https://htcrefactor.github.io/robot-catalog/md/arkshel-mx01.md): Flying transformable humanoid prototype that switches between humanoid, quadruped and aerial configurations…
 - [ASC Arjun](https://htcrefactor.github.io/robot-catalog/md/asc-arjun.md): Indigenous humanoid robot deployed at Visakhapatnam station to assist railway police with face-recognition…
 - [Asimov Robotics SAYABOT](https://htcrefactor.github.io/robot-catalog/md/asimov-robotics-sayabot.md): Wheeled Indian multi-purpose humanoid-style service robot for reception, guidance, banking, healthcare and…
