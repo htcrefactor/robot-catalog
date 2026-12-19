@@ -443,3 +443,36 @@ python3 scripts/validate.py
 python3 scripts/test_battery.py
 ```
 
+## 14. Static JSON API (`data/api/`, issue #197)
+
+GitHub Pages has no server, so developers get small read-only JSON files generated from the same
+records by `scripts/build_api.py` (called by `scripts/merge.py` on every build — never edit a file
+under `data/api/` by hand):
+
+| file | holds |
+| --- | --- |
+| `data/api/index.json` | the endpoint list: every maker, category and spec-field file with its count and URL |
+| `data/api/makers/<slug>.json` | every record of one manufacturer, exactly as stored in `data/robots.json`, sorted by id |
+| `data/api/categories/<slug>.json` | every record of one category, exactly as stored, sorted by id |
+| `data/api/fields/<spec_key>.json` | one row per stored spec value: `id`, `value`, `unit`, `source` (only robots whose spec sheet stores the key) |
+| `data/api/openapi.json` | OpenAPI 3.0.3 description of every file and field |
+
+- Every file carries `schema_version` (API format, `1.0`), `version` (a 12-hex content hash of that
+  endpoint's payload, so it changes only when the endpoint's data changes), `generated_date` (the
+  merge date in `robots.json` meta) and `data_version` (`robots.json` meta.version). `openapi.json`
+  carries the same four as `x-` extensions.
+- Values and source URLs are passed through exactly as stored: nothing is derived, normalised,
+  scored or ranked, and only the catalog's mobile-robot records in `robots.json` are published.
+  A robot whose spec sheet stores two values for one key keeps both rows; a key no robot publishes
+  gets no file.
+- `slug` follows the maker-page rule (`build_makers.maker_slug`, with a `-2` suffix on a clash);
+  category slugs are the category lowercased with hyphens (`indoor-delivery`, `humanoid`, …).
+- The output is deterministic (it takes no clock of its own) and stays under ~1 MB per file — the
+  files are compact JSON, and the largest is the Humanoid category.
+- `data.html` documents the endpoints with a curl and a Python example, in EN and KO strings in
+  `assets/i18n.js` (`data_api_*`); `llms.txt` links them under "Static JSON API".
+
+**To rebuild:** `python3 scripts/merge.py` (or `python3 scripts/build_api.py`, then
+`python3 scripts/build_llms.py` for the index link). `scripts/validate.py` fails on a file that
+does not match a fresh build, a missing/stale/orphan file, a count that disagrees with
+`robots.json`, an orphan id, a file over the size limit, or a missing link/string.

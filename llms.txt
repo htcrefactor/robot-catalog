@@ -30,6 +30,16 @@ Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots b
 - [Full catalog in one file](https://htcrefactor.github.io/robot-catalog/llms-full.txt): every robot's core specs and sources in a single text file.
 - [Full spec sheets as JSON](https://htcrefactor.github.io/robot-catalog/data/specs/): one file per robot, keyed by the same id.
 
+## Static JSON API
+
+Small read-only JSON files generated from the same records on every build (issue #197). Every file carries a content-hash `version`, `generated_date` and `data_version`, and stays under 1 MB. Values and source URLs pass through exactly as stored — no derived scores, no rankings, mobile robots only.
+
+- [API endpoint index](https://htcrefactor.github.io/robot-catalog/data/api/index.json): every maker, category and spec-field endpoint with its count and URL.
+- [OpenAPI 3.0 schema](https://htcrefactor.github.io/robot-catalog/data/api/openapi.json): describes the files and their fields.
+- Per manufacturer: https://htcrefactor.github.io/robot-catalog/data/api/makers/<slug>.json — the maker's stored records, sorted by id.
+- Per category: https://htcrefactor.github.io/robot-catalog/data/api/categories/<slug>.json — the category's stored records, sorted by id.
+- Per spec field: https://htcrefactor.github.io/robot-catalog/data/api/fields/<spec_key>.json — robot id, value, unit and source URL for every robot whose spec sheet stores that key.
+
 ## Use cases
 
 Static landing pages for the task a visitor arrives with. Each page lists every robot whose published specs match one plain-language rule, with the count, the rule in words, the maker source behind each value and the same filters in the mega table. Alphabetical, no score, no ranking. The Korean page is listed beside each English one.
