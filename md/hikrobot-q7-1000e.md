@@ -35,6 +35,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Battery and charging
+
+- Battery chemistry: LiFePO4
+- Full charge time: 90 min
+- Auto-dock: yes
+- Dock type: charging dock
+- Opportunity charging: yes
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 49 values from 4 documents, checked against maker sources on 2026-11-04.
@@ -165,6 +175,8 @@ Checked 2026-11-19: record values come from the maker datasheet and Hikrobot LMR
 - [pdf.directindustry.com](https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html)
 - [media.rms.hikrobotics.com](https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf)
 - [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/software/)
+- [dev-images.bluestarinc-emea.com](https://dev-images.bluestarinc-emea.com/pdf/4753-datasheet.pdf)
+- [wiki-lmr.rms.hikrobotics.com](https://wiki-lmr.rms.hikrobotics.com/AMR/LMR/Q7/Q7-1000E/Quick-Start/Q7-1000E-parameters)
 
 ---
 

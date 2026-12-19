@@ -46,6 +46,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Battery and charging
+
+- Battery chemistry: Li-ion
+- Full charge time: 120 min
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 57 values from 2 documents, checked against maker sources on 2026-11-04.

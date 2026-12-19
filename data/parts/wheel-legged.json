@@ -246,7 +246,9 @@
   "max_step_height_mm": 300,
   "stairs": "yes",
   "max_slope_deg": 45,
-  "stairs_max_riser_mm": 300
+  "stairs_max_riser_mm": 300,
+  "battery_capacity_wh": 907.2,
+  "battery_swappable": true
  },
  {
   "id": "unitree-as2-w",
@@ -314,7 +316,10 @@
   "max_step_height_mm": 400,
   "stairs": "yes",
   "max_slope_deg": 45,
-  "stairs_max_riser_mm": 300
+  "stairs_max_riser_mm": 300,
+  "battery_capacity_wh": 648,
+  "dock_type": "charging dock",
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "deep-robotics-lynx-m20",
@@ -395,7 +400,11 @@
    "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
   },
   "api_access": "open",
-  "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy"
+  "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy",
+  "dock_type": "charging dock",
+  "charge_time_full_min": 90,
+  "auto_dock": true,
+  "battery_swappable": true
  },
  {
   "id": "limx-dynamics-tron-1",
@@ -466,7 +475,10 @@
   "compute_soc": "Intel Core i3 (12th gen)",
   "terrain_source": "https://www.limxdynamics.com/en/products/tron1/spec",
   "max_step_height_mm": 200,
-  "max_slope_deg": 30
+  "max_slope_deg": 30,
+  "charge_time_full_min": 90,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion (ternary)"
  },
  {
   "id": "direct-drive-tech-diablo",
@@ -512,7 +524,9 @@
   "compute_tops": null,
   "compute_soc": "Raspberry Pi 4B",
   "terrain_source": "https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform",
-  "max_step_height_mm": 80
+  "max_step_height_mm": 80,
+  "battery_capacity_wh": 178,
+  "charge_time_full_min": 60
  },
  {
   "id": "ascento-guard",
@@ -558,7 +572,9 @@
   ],
   "summary": "Two-wheeled, legged self-balancing autonomous outdoor security patrol robot sold as RaaS, with autonomous charging and 8 h+ battery (2023 launch spec: <30 kg, 4.5 h).",
   "note": "Ascento's own site (checked 2026-11-17) states 8 h battery life with fast charging and 24/7 availability for Guard, sold only as Robotics-as-a-Service. The maker's September 2023 launch factsheet, as reported at launch, gave 4.5 h and a walking speed of about 1.4 m/s with a system weight under 30 kg; those figures are press-sourced and the runtime conflict is recorded here rather than resolved. Ascento publishes no product page with a full specification table, so mass, dimensions and speed stay empty.",
-  "verification": "official"
+  "verification": "official",
+  "auto_dock": true,
+  "dock_type": "charging dock"
  },
  {
   "id": "rivr-one",
@@ -598,7 +614,8 @@
   ],
   "summary": "Wheeled-legged doorstep-delivery robot (formerly Swiss-Mile) that rides sidewalks at up to 14 km/h and climbs stairs; carries >30 kg, >30 km range, can deploy from delivery vans.",
   "note": "RIVR's product page (checked 2026-11-17): wheeled-legged doorstep delivery robot that rides sidewalks and bike lanes, climbs stairs and opens gates; more than 30 kg payload, up to 14 km/h (3.89 m/s) when needed, over 30 km range with a 2-3 h recharge, and van-dispensed delivery mode. Mass, dimensions and battery capacity are not published.",
-  "verification": "official"
+  "verification": "official",
+  "charge_time_full_min": 180
  },
  {
   "id": "hyundai-mobed-pro",
@@ -657,7 +674,10 @@
   "manufacturer_ko": "현대자동차그룹 로보틱스랩",
   "terrain_source": "https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do",
   "max_step_height_mm": 100,
-  "max_slope_deg": 8
+  "max_slope_deg": 8,
+  "battery_capacity_wh": 1470,
+  "dock_type": "charging dock",
+  "auto_dock": true
  },
  {
   "id": "hyundai-mobed-basic",
@@ -710,7 +730,10 @@
   "manufacturer_ko": "현대자동차그룹 로보틱스랩",
   "terrain_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
   "max_step_height_mm": 100,
-  "max_slope_deg": 10
+  "max_slope_deg": 10,
+  "battery_capacity_wh": 1470,
+  "dock_type": "cable",
+  "auto_dock": false
  },
  {
   "id": "deep-robotics-lynx-s10",
@@ -1811,7 +1834,9 @@
   "safety_pl": null,
   "terrain_source": "https://www.kellyrobot.com/news/kelly-c1-w-wheeled-legged-quadruped-robot/",
   "max_step_height_mm": 200,
-  "max_slope_deg": 30
+  "max_slope_deg": 30,
+  "auto_dock": true,
+  "battery_swappable": true
  },
  {
   "id": "iit-kyon",

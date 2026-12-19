@@ -20,6 +20,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Battery and charging
+
+- Battery chemistry: LiFePO4
+- Swappable battery: yes
+- Auto-dock: yes
+- Dock type: charging dock
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 39 values from 2 documents, checked against maker sources on 2026-12-16.
@@ -125,6 +134,7 @@ Maker page title reads "X-ant Autonomous Forklift (300KG)"; the 300 kg is not la
 ## Sources
 
 - Official page: [reemanrobot.com](https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html)
+- [reemanbot.com](https://reemanbot.com/products/x-ant-autonomous-forklift)
 
 Listed by these directories (discovery only, never used as a spec source):
 

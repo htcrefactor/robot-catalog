@@ -64,6 +64,10 @@ FIELDS = [
     ("onboard_compute", "onboard", ""),
     ("compute_detail", "compute", ""), ("compute_soc", "compute_soc", ""),
     ("compute_tops", "compute_tops", "TOPS"), ("compute_memory_gb", "compute_memory", "GB"),
+    ("battery_capacity_wh", "batt_capacity", "Wh"), ("battery_chemistry", "batt_chemistry", ""),
+    ("battery_swappable", "batt_swappable", ""), ("charge_time_full_min", "batt_charge_time", "min"),
+    ("auto_dock", "batt_auto_dock", ""), ("dock_type", "batt_dock_type", ""),
+    ("opportunity_charging", "batt_opp_charging", ""), ("battery_certs", "batt_certs", ""),
 ]
 FIELD_UNIT = {f: u for f, _, u in FIELDS}
 

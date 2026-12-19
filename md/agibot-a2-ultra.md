@@ -29,6 +29,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Battery and charging
+
+- Swappable battery: yes
+- Full charge time: 120 min
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 44 values from 1 document, checked against maker sources on 2026-11-22.

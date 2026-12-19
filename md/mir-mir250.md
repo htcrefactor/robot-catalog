@@ -47,6 +47,15 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Battery and charging
+
+- Battery capacity (maker-stated): 1,630 Wh
+- Battery chemistry: Li-ion
+- Auto-dock: yes
+- Dock type: charging dock
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 104 values from 2 documents, checked against maker sources on 2026-11-04.

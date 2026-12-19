@@ -101,7 +101,11 @@
    ],
    "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
    "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-  }
+  },
+  "battery_capacity_wh": 1630,
+  "dock_type": "charging dock",
+  "auto_dock": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "mir-mir600",
@@ -204,7 +208,10 @@
    ],
    "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
    "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-  }
+  },
+  "dock_type": "charging dock",
+  "auto_dock": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "mir-mir1200-pallet-jack",
@@ -249,7 +256,8 @@
    "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications",
    "https://mobile-industrial-robots.com/ko/contacts",
    "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
-   "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+   "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050",
+   "https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling"
   ],
   "summary": "Autonomous pallet jack that detects, lifts and delivers EU pallets up to 1,200 kg using AI-based perception.",
   "safety_note": null,
@@ -304,7 +312,11 @@
    ],
    "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
    "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-  }
+  },
+  "dock_type": "charging dock",
+  "opportunity_charging": true,
+  "auto_dock": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "otto-otto-100",
@@ -380,7 +392,10 @@
    ],
    "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
    "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
-  }
+  },
+  "dock_type": "charging dock",
+  "opportunity_charging": true,
+  "auto_dock": true
  },
  {
   "id": "otto-otto-1500",
@@ -459,7 +474,11 @@
    ],
    "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
    "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
-  }
+  },
+  "dock_type": "charging dock",
+  "opportunity_charging": true,
+  "auto_dock": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "kuka-kmp-600-s-diffdrive",
@@ -555,7 +574,8 @@
   "official_url": "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US",
   "sources": [
    "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
-   "https://www.kuka.com/ko-kr/"
+   "https://www.kuka.com/ko-kr/",
+   "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf"
   ],
   "summary": "Omnidirectional (Mecanum omniMove) 1.5 t platform that navigates freely to move products through flexible production.",
   "kr_distributors": [
@@ -566,7 +586,9 @@
    }
   ],
   "verification": "official",
-  "note": "Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values match. official_url now points to the KUKA product page instead of the home page."
+  "note": "Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values match. official_url now points to the KUKA product page instead of the home page.",
+  "charge_time_full_min": 60,
+  "dock_type": "contact plate"
  },
  {
   "id": "omron-ld-250",
@@ -645,7 +667,16 @@
   "note": "Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 match. Successor models LD-150 and LD-300 were announced 2026-11-18. Terrain (issue #166): slope stated as 1.7° / 3%.",
   "terrain_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf",
   "max_step_height_mm": 10,
-  "max_slope_deg": 1.7
+  "max_slope_deg": 1.7,
+  "battery_certs": [
+   "UN 38.3",
+   "UL 2271"
+  ],
+  "dock_type": "charging dock",
+  "charge_time_full_min": 130,
+  "auto_dock": true,
+  "battery_swappable": true,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "omron-hd-1500",
@@ -730,7 +761,15 @@
   "terrain_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf",
   "max_step_height_mm": 10,
   "max_slope_deg": 5,
-  "min_turning_radius_mm": 0
+  "min_turning_radius_mm": 0,
+  "battery_certs": [
+   "UN 38.3",
+   "UL 2271"
+  ],
+  "dock_type": "charging dock",
+  "auto_dock": true,
+  "battery_swappable": true,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "locus-robotics-locus-origin",
@@ -778,7 +817,8 @@
    "CE"
   ],
   "verification": "official",
-  "note": "Checked 2026-11-19 on the maker page: 20.4x22.8x62 in (518x579x1575 mm), 36 kg payload, up to 14 h runtime, ~50 min charge, CE-certified all match. Maker publishes no weight or speed."
+  "note": "Checked 2026-11-19 on the maker page: 20.4x22.8x62 in (518x579x1575 mm), 36 kg payload, up to 14 h runtime, ~50 min charge, CE-certified all match. Maker publishes no weight or speed.",
+  "charge_time_full_min": 50
  },
  {
   "id": "geekplus-p800r",
@@ -824,7 +864,9 @@
   "verification": "official",
   "note": "Checked 2026-11-19 against the maker P-series datasheet: 1095x830x195 mm (regular), 142 kg, 1,000 kg, 2.3 m/s no-load / 2.0 m/s loaded, DC51.1V 27.9Ah battery (1,426 Wh derived from V x Ah) all match.",
   "terrain_source": "https://www.geekplus.com/hubfs/P-series.pdf",
-  "max_step_height_mm": 2
+  "max_step_height_mm": 2,
+  "battery_chemistry": "Li-ion",
+  "opportunity_charging": true
  },
  {
   "id": "hikrobot-q7-1000e",
@@ -867,7 +909,9 @@
    "https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html",
    "https://www.hikrobotics.com/en/mobilerobot/LMR/",
    "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
-   "https://www.hikrobotics.com/en/mobilerobot/software/"
+   "https://www.hikrobotics.com/en/mobilerobot/software/",
+   "https://dev-images.bluestarinc-emea.com/pdf/4753-datasheet.pdf",
+   "https://wiki-lmr.rms.hikrobotics.com/AMR/LMR/Q7/Q7-1000E/Quick-Start/Q7-1000E-parameters"
   ],
   "summary": "Latent (under-ride) lifting robot that carries racks up to 1,000 kg on a 2D-code floor grid (1.8 m/s at rated load).",
   "verification": "official",
@@ -885,7 +929,12 @@
     "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
     "https://www.hikrobotics.com/en/mobilerobot/software/"
    ]
-  }
+  },
+  "dock_type": "charging dock",
+  "opportunity_charging": true,
+  "charge_time_full_min": 90,
+  "auto_dock": true,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "seegrid-lift-cr1",
@@ -935,7 +984,10 @@
    ],
    "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.",
    "source": "https://seegrid.com/vda-5050/"
-  }
+  },
+  "auto_dock": true,
+  "dock_type": "charging dock",
+  "opportunity_charging": true
  },
  {
   "id": "zebra-fetch-freight1500",
@@ -1033,7 +1085,9 @@
   "verification": "official",
   "note": "Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 m/s), 7° slope, ±20 mm positioning, IP67, -20 to 50 °C. A high-power option (20 km/h, 10° slope) and 5/7/10 t models (planned for 2026) are mentioned but have no full spec table. Terrain (issue #166): 7° standard, 10° with the high-output option.",
   "max_slope_deg": 7,
-  "terrain_source": "https://www.samhyun.co.kr/our-up/robot-industry/view?category_code=1210&code=164&tpf=product%2Fview"
+  "terrain_source": "https://www.samhyun.co.kr/our-up/robot-industry/view?category_code=1210&code=164&tpf=product%2Fview",
+  "dock_type": "charging dock",
+  "auto_dock": true
  },
  {
   "id": "pudu-t300",
@@ -5972,7 +6026,16 @@
   "terrain_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
   "max_step_height_mm": 15,
   "max_slope_deg": 5,
-  "min_turning_radius_mm": 0
+  "min_turning_radius_mm": 0,
+  "battery_capacity_wh": 1074,
+  "battery_certs": [
+   "UN 38.3",
+   "IEC 62619",
+   "UL 2271"
+  ],
+  "dock_type": "wireless charging",
+  "auto_dock": true,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "omron-ld-300",
@@ -6043,7 +6106,16 @@
   "terrain_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
   "max_step_height_mm": 10,
   "max_slope_deg": 5,
-  "min_turning_radius_mm": 0
+  "min_turning_radius_mm": 0,
+  "battery_capacity_wh": 1074,
+  "battery_certs": [
+   "UN 38.3",
+   "IEC 62619",
+   "UL 2271"
+  ],
+  "dock_type": "wireless charging",
+  "auto_dock": true,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "reeman-hammer-counterbalanced-autonomous-forklift-2",
@@ -6083,14 +6155,19 @@
   "note": "Maker page states 1.2 t load capacity, 2.5 m lifting height and 1.13 m turning radius (page file name stackman-1200).",
   "sensors": [],
   "sources": [
-   "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html"
+   "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html",
+   "https://reemanbot.com/products/hammer-2-autonomous-forklift"
   ],
   "videos": [],
   "seen_on": [
    "https://botupyourlife.com/en/robots/reeman-hammer-counterbalanced-autonomous-forklift-2-0/"
   ],
   "terrain_source": "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html",
-  "min_turning_radius_mm": 1130
+  "min_turning_radius_mm": 1130,
+  "dock_type": "charging dock",
+  "auto_dock": true,
+  "battery_swappable": true,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "reeman-titan-mini-autonomous-forklift",
@@ -6180,14 +6257,19 @@
    "Industrial pallet detection"
   ],
   "sources": [
-   "https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html"
+   "https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html",
+   "https://reemanbot.com/products/x-ant-autonomous-forklift"
   ],
   "videos": [],
   "seen_on": [
    "https://botupyourlife.com/en/robots/reeman-x-ant-autonomous-forklift/"
   ],
   "terrain_source": "https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html",
-  "min_turning_radius_mm": 1448
+  "min_turning_radius_mm": 1448,
+  "dock_type": "charging dock",
+  "auto_dock": true,
+  "battery_swappable": true,
+  "battery_chemistry": "LiFePO4"
  },
  {
   "id": "reeman-rhinoceros-autonomous-forklift-3",
@@ -6296,6 +6378,9 @@
    ],
    "note": "Maker product page and datasheet: fleet interface VDA 5050, stated for mixed-vendor fleets.",
    "source": "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/"
-  }
+  },
+  "battery_capacity_wh": 1502,
+  "charge_time_full_min": 77,
+  "battery_chemistry": "Li-ion"
  }
 ]

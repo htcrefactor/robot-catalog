@@ -2,7 +2,7 @@
  "id": "omron-ld-150",
  "name": "LD-150",
  "manufacturer": "OMRON",
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "events": [
   {
    "date": "2026-11-19",
@@ -34,6 +34,42 @@
      "field": "terrain_source",
      "from": null,
      "to": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "type": "updated",
+   "source": "https://robotics.omron.com/new-ld-series/",
+   "changes": [
+    {
+     "field": "auto_dock",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "battery_capacity_wh",
+     "from": null,
+     "to": 1074
+    },
+    {
+     "field": "battery_certs",
+     "from": null,
+     "to": [
+      "UN 38.3",
+      "IEC 62619",
+      "UL 2271"
+     ]
+    },
+    {
+     "field": "battery_chemistry",
+     "from": null,
+     "to": "LiFePO4"
+    },
+    {
+     "field": "dock_type",
+     "from": null,
+     "to": "wireless charging"
     }
    ]
   }

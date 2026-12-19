@@ -40,7 +40,8 @@
    "https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
    "https://spot.clobot.co.kr/",
    "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
-   "https://bostondynamics.com/partners/"
+   "https://bostondynamics.com/partners/",
+   "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
   ],
   "summary": "Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.",
   "verification": "official",
@@ -82,7 +83,18 @@
   "max_slope_deg": 30,
   "stairs_max_riser_mm": 220,
   "api_access": "open",
-  "api_source": "https://github.com/boston-dynamics/spot-sdk"
+  "api_source": "https://github.com/boston-dynamics/spot-sdk",
+  "battery_capacity_wh": 564,
+  "battery_certs": [
+   "UN 38.3",
+   "IEC 62133"
+  ],
+  "dock_type": "charging dock",
+  "opportunity_charging": true,
+  "charge_time_full_min": 210,
+  "auto_dock": true,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "anybotics-anymal-d",
@@ -146,7 +158,17 @@
   "max_step_height_mm": 250,
   "stairs": "yes",
   "max_slope_deg": 30,
-  "stairs_max_riser_mm": 230
+  "stairs_max_riser_mm": 230,
+  "battery_capacity_wh": 932.4,
+  "battery_certs": [
+   "UN 38.3"
+  ],
+  "dock_type": "charging dock",
+  "opportunity_charging": true,
+  "charge_time_full_min": 180,
+  "auto_dock": true,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "anybotics-anymal-x",
@@ -197,7 +219,11 @@
   "terrain_source": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
   "max_step_height_mm": 250,
   "stairs_max_riser_mm": 230,
-  "stairs": "yes"
+  "stairs": "yes",
+  "battery_capacity_wh": 1200,
+  "dock_type": "charging dock",
+  "auto_dock": true,
+  "battery_chemistry": "Li-ion"
  },
  {
   "id": "unitree-go2-air",
@@ -286,7 +312,8 @@
   ],
   "terrain_source": "https://www.unitree.com/go2",
   "max_step_height_mm": 150,
-  "max_slope_deg": 30
+  "max_slope_deg": 30,
+  "auto_dock": false
  },
  {
   "id": "unitree-go2-pro",
@@ -376,7 +403,8 @@
   ],
   "terrain_source": "https://www.unitree.com/go2",
   "max_step_height_mm": 160,
-  "max_slope_deg": 40
+  "max_slope_deg": 40,
+  "auto_dock": false
  },
  {
   "id": "unitree-go2-edu",
@@ -497,7 +525,9 @@
   ],
   "api_access": "open",
   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
-  "ros_source": "https://github.com/unitreerobotics/unitree_ros2"
+  "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+  "dock_type": "charging dock",
+  "auto_dock": true
  },
  {
   "id": "unitree-b2",
@@ -615,7 +645,11 @@
   ],
   "api_access": "open",
   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
-  "ros_source": "https://github.com/unitreerobotics/unitree_ros2"
+  "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+  "battery_capacity_wh": 2250,
+  "dock_type": "charging dock",
+  "auto_dock": true,
+  "battery_swappable": true
  },
  {
   "id": "unitree-a2",
@@ -715,7 +749,9 @@
   "max_slope_deg": 45,
   "stairs_max_riser_mm": 300,
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "battery_capacity_wh": 907.2,
+  "battery_swappable": true
  },
  {
   "id": "deep-robotics-x30-pro",
@@ -783,7 +819,12 @@
   "stairs_max_riser_mm": 200,
   "stairs": "yes",
   "api_access": "open",
-  "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy"
+  "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy",
+  "dock_type": "charging dock",
+  "charge_time_full_min": 180,
+  "auto_dock": true,
+  "battery_swappable": true,
+  "battery_chemistry": "Li-ion (ternary)"
  },
  {
   "id": "deep-robotics-lite3",
@@ -889,7 +930,9 @@
   "stairs": "yes",
   "max_slope_deg": 40,
   "api_access": "open",
-  "api_source": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
+  "api_source": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
+  "charge_time_full_min": 60,
+  "battery_swappable": true
  },
  {
   "id": "ghost-robotics-vision-60",
@@ -940,7 +983,11 @@
   "compute_soc": "NVIDIA Jetson Xavier",
   "ground_clearance_mm": 419,
   "terrain_source": "https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf",
-  "stairs": "yes"
+  "stairs": "yes",
+  "dock_type": "wireless charging",
+  "charge_time_full_min": 180,
+  "auto_dock": true,
+  "battery_swappable": true
  },
  {
   "id": "xiaomi-cyberdog-2",
@@ -993,7 +1040,17 @@
   "compute_memory_gb": 8,
   "compute_source": null,
   "compute_tops": 21,
-  "compute_soc": "NVIDIA Jetson Xavier NX"
+  "compute_soc": "NVIDIA Jetson Xavier NX",
+  "battery_capacity_wh": 97.2,
+  "battery_certs": [
+   "UN 38.3",
+   "GB 31241-2014"
+  ],
+  "dock_type": "cable",
+  "charge_time_full_min": 90,
+  "auto_dock": false,
+  "battery_swappable": false,
+  "battery_chemistry": "Li-ion polymer"
  },
  {
   "id": "rainbow-robotics-rbq-10",
@@ -1038,7 +1095,8 @@
    "https://rainbowrobotics.github.io/RBQ/manual/product-descriptions/general-specification.html",
    "https://www.hani.co.kr/arti/economy/marketing/1285758.html",
    "https://rainbow-robotics.com/",
-   "https://rainbow-robotics.com/en/company/contact-location/"
+   "https://rainbow-robotics.com/en/company/contact-location/",
+   "https://rainbowrobotics.github.io/RBQ/manual/related-products/battery.html"
   ],
   "summary": "Korean outdoor quadruped platform for patrol, inspection, observation and research with sensor expansion.",
   "verification": "official",
@@ -1061,7 +1119,9 @@
   "manufacturer_ko": "레인보우로보틱스",
   "terrain_source": "https://rainbowrobotics.github.io/RBQ/manual/product-descriptions/general-specification.html",
   "stairs": "yes",
-  "stairs_max_riser_mm": 250
+  "stairs_max_riser_mm": 250,
+  "battery_capacity_wh": 907,
+  "battery_swappable": true
  },
  {
   "id": "diden-robotics-diden-spider",

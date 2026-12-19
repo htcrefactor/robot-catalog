@@ -43,6 +43,15 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Battery and charging
+
+- Battery chemistry: Li-ion
+- Auto-dock: yes
+- Dock type: charging dock
+- Opportunity charging: yes
+
+Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 76 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -205,6 +214,7 @@ Checked 2026-11-19 against the MiR specification page: 1934x820x2120 mm, 750 kg,
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling)
 
 ---
 

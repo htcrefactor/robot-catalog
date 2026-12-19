@@ -52,7 +52,9 @@
    "verification": "official",
    "note": "Checked 2026-11-19 against the maker P-series datasheet: 1095x830x195 mm (regular), 142 kg, 1,000 kg, 2.3 m/s no-load / 2.0 m/s loaded, DC51.1V 27.9Ah battery (1,426 Wh derived from V x Ah) all match.",
    "terrain_source": "https://www.geekplus.com/hubfs/P-series.pdf",
-   "max_step_height_mm": 2
+   "max_step_height_mm": 2,
+   "battery_chemistry": "Li-ion",
+   "opportunity_charging": true
   },
   {
    "id": "hikrobot-q3-600d",
@@ -162,7 +164,9 @@
     "https://pdf.directindustry.com/pdf/hikrobot/latent-mobile-robot-mr-q7-1000e-hl-ce/242099-1031638.html",
     "https://www.hikrobotics.com/en/mobilerobot/LMR/",
     "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
-    "https://www.hikrobotics.com/en/mobilerobot/software/"
+    "https://www.hikrobotics.com/en/mobilerobot/software/",
+    "https://dev-images.bluestarinc-emea.com/pdf/4753-datasheet.pdf",
+    "https://wiki-lmr.rms.hikrobotics.com/AMR/LMR/Q7/Q7-1000E/Quick-Start/Q7-1000E-parameters"
    ],
    "summary": "Latent (under-ride) lifting robot that carries racks up to 1,000 kg on a 2D-code floor grid (1.8 m/s at rated load).",
    "verification": "official",
@@ -180,7 +184,12 @@
      "https://media.rms.hikrobotics.com/control/vda5050/%E7%A7%BB%E5%8A%A8%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%AE%BE%E5%A4%87%E6%8E%A5%E5%85%A5%E8%A7%84%E8%8C%83.pdf",
      "https://www.hikrobotics.com/en/mobilerobot/software/"
     ]
-   }
+   },
+   "dock_type": "charging dock",
+   "opportunity_charging": true,
+   "charge_time_full_min": 90,
+   "auto_dock": true,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "hikrobot-q8-2000a",
@@ -2586,7 +2595,8 @@
    "official_url": "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US",
    "sources": [
     "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
-    "https://www.kuka.com/ko-kr/"
+    "https://www.kuka.com/ko-kr/",
+    "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf"
    ],
    "summary": "Omnidirectional (Mecanum omniMove) 1.5 t platform that navigates freely to move products through flexible production.",
    "kr_distributors": [
@@ -2597,7 +2607,9 @@
     }
    ],
    "verification": "official",
-   "note": "Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values match. official_url now points to the KUKA product page instead of the home page."
+   "note": "Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values match. official_url now points to the KUKA product page instead of the home page.",
+   "charge_time_full_min": 60,
+   "dock_type": "contact plate"
   },
   {
    "id": "locus-robotics-locus-array",
@@ -2692,7 +2704,8 @@
     "CE"
    ],
    "verification": "official",
-   "note": "Checked 2026-11-19 on the maker page: 20.4x22.8x62 in (518x579x1575 mm), 36 kg payload, up to 14 h runtime, ~50 min charge, CE-certified all match. Maker publishes no weight or speed."
+   "note": "Checked 2026-11-19 on the maker page: 20.4x22.8x62 in (518x579x1575 mm), 36 kg payload, up to 14 h runtime, ~50 min charge, CE-certified all match. Maker publishes no weight or speed.",
+   "charge_time_full_min": 50
   },
   {
    "id": "locus-robotics-locus-vector",
@@ -2782,7 +2795,8 @@
     "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications",
     "https://mobile-industrial-robots.com/ko/contacts",
     "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
-    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
+    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050",
+    "https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling"
    ],
    "summary": "Autonomous pallet jack that detects, lifts and delivers EU pallets up to 1,200 kg using AI-based perception.",
    "safety_note": null,
@@ -2837,7 +2851,11 @@
     ],
     "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
     "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-   }
+   },
+   "dock_type": "charging dock",
+   "opportunity_charging": true,
+   "auto_dock": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "mir-mir1350",
@@ -3049,7 +3067,11 @@
     ],
     "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
     "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-   }
+   },
+   "battery_capacity_wh": 1630,
+   "dock_type": "charging dock",
+   "auto_dock": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "mir-mir600",
@@ -3152,7 +3174,10 @@
     ],
     "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
     "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-   }
+   },
+   "dock_type": "charging dock",
+   "auto_dock": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "mushiny-f15x2",
@@ -3447,7 +3472,10 @@
     ],
     "note": "Maker product page and datasheet: fleet interface VDA 5050, stated for mixed-vendor fleets.",
     "source": "https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/"
-   }
+   },
+   "battery_capacity_wh": 1502,
+   "charge_time_full_min": 77,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "neura-mav",
@@ -3588,7 +3616,15 @@
    "terrain_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf",
    "max_step_height_mm": 10,
    "max_slope_deg": 5,
-   "min_turning_radius_mm": 0
+   "min_turning_radius_mm": 0,
+   "battery_certs": [
+    "UN 38.3",
+    "UL 2271"
+   ],
+   "dock_type": "charging dock",
+   "auto_dock": true,
+   "battery_swappable": true,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "omron-ld-150",
@@ -3659,7 +3695,16 @@
    "terrain_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
    "max_step_height_mm": 15,
    "max_slope_deg": 5,
-   "min_turning_radius_mm": 0
+   "min_turning_radius_mm": 0,
+   "battery_capacity_wh": 1074,
+   "battery_certs": [
+    "UN 38.3",
+    "IEC 62619",
+    "UL 2271"
+   ],
+   "dock_type": "wireless charging",
+   "auto_dock": true,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "omron-ld-250",
@@ -3738,7 +3783,16 @@
    "note": "Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 match. Successor models LD-150 and LD-300 were announced 2026-11-18. Terrain (issue #166): slope stated as 1.7° / 3%.",
    "terrain_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf",
    "max_step_height_mm": 10,
-   "max_slope_deg": 1.7
+   "max_slope_deg": 1.7,
+   "battery_certs": [
+    "UN 38.3",
+    "UL 2271"
+   ],
+   "dock_type": "charging dock",
+   "charge_time_full_min": 130,
+   "auto_dock": true,
+   "battery_swappable": true,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "omron-ld-300",
@@ -3809,7 +3863,16 @@
    "terrain_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
    "max_step_height_mm": 10,
    "max_slope_deg": 5,
-   "min_turning_radius_mm": 0
+   "min_turning_radius_mm": 0,
+   "battery_capacity_wh": 1074,
+   "battery_certs": [
+    "UN 38.3",
+    "IEC 62619",
+    "UL 2271"
+   ],
+   "dock_type": "wireless charging",
+   "auto_dock": true,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "otto-otto-1200",
@@ -4095,7 +4158,10 @@
     ],
     "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
     "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
-   }
+   },
+   "dock_type": "charging dock",
+   "opportunity_charging": true,
+   "auto_dock": true
   },
   {
    "id": "otto-otto-1500",
@@ -4174,7 +4240,11 @@
     ],
     "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
     "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
-   }
+   },
+   "dock_type": "charging dock",
+   "opportunity_charging": true,
+   "auto_dock": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "orionstar-carrybot",
@@ -5161,14 +5231,19 @@
    "note": "Maker page states 1.2 t load capacity, 2.5 m lifting height and 1.13 m turning radius (page file name stackman-1200).",
    "sensors": [],
    "sources": [
-    "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html"
+    "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html",
+    "https://reemanbot.com/products/hammer-2-autonomous-forklift"
    ],
    "videos": [],
    "seen_on": [
     "https://botupyourlife.com/en/robots/reeman-hammer-counterbalanced-autonomous-forklift-2-0/"
    ],
    "terrain_source": "https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html",
-   "min_turning_radius_mm": 1130
+   "min_turning_radius_mm": 1130,
+   "dock_type": "charging dock",
+   "auto_dock": true,
+   "battery_swappable": true,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "reeman-hussar-pro",
@@ -5445,14 +5520,19 @@
     "Industrial pallet detection"
    ],
    "sources": [
-    "https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html"
+    "https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html",
+    "https://reemanbot.com/products/x-ant-autonomous-forklift"
    ],
    "videos": [],
    "seen_on": [
     "https://botupyourlife.com/en/robots/reeman-x-ant-autonomous-forklift/"
    ],
    "terrain_source": "https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html",
-   "min_turning_radius_mm": 1448
+   "min_turning_radius_mm": 1448,
+   "dock_type": "charging dock",
+   "auto_dock": true,
+   "battery_swappable": true,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "robotnik-rb-watcher",
@@ -5599,7 +5679,9 @@
    "verification": "official",
    "note": "Checked 2026-11-22 against the Samhyun BOLDUM page: 3 t payload, 5.7 km/h (1.58 m/s), 7° slope, ±20 mm positioning, IP67, -20 to 50 °C. A high-power option (20 km/h, 10° slope) and 5/7/10 t models (planned for 2026) are mentioned but have no full spec table. Terrain (issue #166): 7° standard, 10° with the high-output option.",
    "max_slope_deg": 7,
-   "terrain_source": "https://www.samhyun.co.kr/our-up/robot-industry/view?category_code=1210&code=164&tpf=product%2Fview"
+   "terrain_source": "https://www.samhyun.co.kr/our-up/robot-industry/view?category_code=1210&code=164&tpf=product%2Fview",
+   "dock_type": "charging dock",
+   "auto_dock": true
   },
   {
    "id": "seegrid-lift-cr1",
@@ -5649,7 +5731,10 @@
     ],
     "note": "Maker page 'Interoperability & VDA 5050': 'Prevent vendor lock-in and seamlessly integrate Seegrid AMRs into your mixed fleet via VDA 5050' — company-wide.",
     "source": "https://seegrid.com/vda-5050/"
-   }
+   },
+   "auto_dock": true,
+   "dock_type": "charging dock",
+   "opportunity_charging": true
   },
   {
    "id": "seegrid-lift-rs1",
@@ -6397,7 +6482,8 @@
    "compute_memory_gb": null,
    "compute_source": "https://www.1x.tech/neo",
    "compute_tops": null,
-   "compute_soc": "NVIDIA Jetson Thor"
+   "compute_soc": "NVIDIA Jetson Thor",
+   "battery_capacity_wh": 842
   },
   {
    "id": "aset-manav",
@@ -7855,7 +7941,9 @@
      "source": "https://store.agibot.com/products/a2-lite",
      "note": "store lists the A2 Lite at this price"
     }
-   ]
+   ],
+   "charge_time_full_min": 120,
+   "battery_swappable": true
   },
   {
    "id": "agibot-a2-ultra",
@@ -7913,7 +8001,9 @@
    "safety_source": "https://www.agibot.com/products/A2_Ultra",
    "note": "Checked 2026-11-22 against agibot.com/products/A2_Ultra: 169 cm, ~69 kg, 40 DoF, 1.2 m/s, ~2 kg arm load, 1.5 h+ walking / 3 h standing all match. The page also lists A2 Lite (23 DoF, ~64 kg, 0.8 m/s).",
    "terrain_source": "https://www.agibot.com/products/A2_Ultra",
-   "max_slope_deg": 10
+   "max_slope_deg": 10,
+   "charge_time_full_min": 120,
+   "battery_swappable": true
   },
   {
    "id": "agibot-g1",
@@ -8383,7 +8473,10 @@
      "source": "https://store.agibot.com/products/x2",
      "note": "store lists the X2 Neo"
     }
-   ]
+   ],
+   "charge_time_full_min": 90,
+   "battery_swappable": true,
+   "battery_capacity_wh": 500
   },
   {
    "id": "agile-robots-agile-one",
@@ -8651,7 +8744,10 @@
    ],
    "summary": "Fifth-gen logistics humanoid for tote handling, palletizing and machine tending; specs (23 kg payload, 2.2 m reach, 10:1 run-to-charge) are preliminary and the product is in development.",
    "verification": "official",
-   "notes": "Issue #17 (2026-11-17): height 1.81 m, weight 129 kg, 90 min runtime added from Agility's Digit 5 launch material; payload 23 kg is Agility's max figure (22.7 kg rated, preliminary on pre-production hardware). agilityrobotics.com timed out on re-check, so figures are the maker pages recorded in data/specs/agility-digit-5.json [replaced height_mm: None -> 1810; weight_kg: None -> 129; runtime_h: None -> 1.5]"
+   "notes": "Issue #17 (2026-11-17): height 1.81 m, weight 129 kg, 90 min runtime added from Agility's Digit 5 launch material; payload 23 kg is Agility's max figure (22.7 kg rated, preliminary on pre-production hardware). agilityrobotics.com timed out on re-check, so figures are the maker pages recorded in data/specs/agility-digit-5.json [replaced height_mm: None -> 1810; weight_kg: None -> 129; runtime_h: None -> 1.5]",
+   "charge_time_full_min": 9,
+   "auto_dock": true,
+   "dock_type": "charging dock"
   },
   {
    "id": "aimoga-intelligent-police-r001",
@@ -9196,7 +9292,9 @@
    ],
    "summary": "Modular general-purpose humanoid (bipedal or wheeled base) for logistics and manufacturing, with swappable batteries; no numeric specs published on its site.",
    "verification": "unconfirmed",
-   "notes": "Issue #17 (2026-11-17): Apptronik's Apollo 2 page publishes no numeric specifications; record kept with spec fields empty. HumanoidStore row dropped."
+   "notes": "Issue #17 (2026-11-17): Apptronik's Apollo 2 page publishes no numeric specifications; record kept with spec fields empty. HumanoidStore row dropped.",
+   "battery_swappable": true,
+   "opportunity_charging": true
   },
   {
    "id": "apptronik-qdh",
@@ -10333,7 +10431,8 @@
     "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf",
     "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml",
     "https://github.com/BoosterRobotics/booster_assets",
-    "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2"
+    "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+    "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/"
    ],
    "summary": "Booster Robotics' 1.18 m developer humanoid that won the RoboCup AdultSize 2025 title and is now superseded by T2 and K1.",
    "verification": "official",
@@ -10376,7 +10475,9 @@
    "api_access": "open",
    "api_source": "https://github.com/BoosterRobotics/booster_robotics_sdk",
    "ros2_url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
-   "ros2_support": true
+   "ros2_support": true,
+   "charge_time_full_min": 120,
+   "battery_swappable": true
   },
   {
    "id": "booster-t2",
@@ -10492,7 +10593,8 @@
     "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
     "https://bostondynamics.com/news/introducing-electric-atlas/",
     "https://humanoidstore.co/robots/bostondynamics-atlas",
-    "https://bostondynamics.com/partners/"
+    "https://bostondynamics.com/partners/",
+    "https://bostondynamics.com/blog/enterprise-robotics-redefined/"
    ],
    "summary": "Boston Dynamics' electric Atlas: a 1.9 m, 56-DoF humanoid built for factory part sequencing, machine tending and order fulfilment, with autonomous battery swap.",
    "verification": "official",
@@ -10512,7 +10614,9 @@
      }
     ],
     "source": "https://bostondynamics.com/partners/"
-   }
+   },
+   "charge_time_full_min": 90,
+   "battery_swappable": true
   },
   {
    "id": "boston-dynamics-atlas-hydraulic",
@@ -13452,7 +13556,9 @@
    "compute_memory_gb": 16,
    "compute_source": "https://en.engineai.com.cn/product-pm01.html",
    "compute_tops": null,
-   "compute_soc": "NVIDIA Jetson Orin NX 16GB"
+   "compute_soc": "NVIDIA Jetson Orin NX 16GB",
+   "charge_time_full_min": 120,
+   "battery_swappable": true
   },
   {
    "id": "engineai-sa01",
@@ -14189,7 +14295,12 @@
    "summary": "Figure's third-generation electric humanoid for household work, with tactile hands, palm cameras, inductive foot charging and a 5 h runtime.",
    "verification": "official",
    "notes": "Issue #17 (2026-11-17): 5'8\" (1727 mm), 61 kg, 20 kg payload, 1.2 m/s, 5 h runtime confirmed on figure.ai. HumanoidStore rows dropped.",
-   "note": "Maker page figure.ai/figure (checked 2026-11-17): 5 ft 8 in (1727 mm), 61 kg, 20 kg payload, 5 h runtime, 1.2 m/s, electric. The 'Introducing Figure 03' release adds 2 kW wireless inductive charging through coils in the feet, 10 Gbps mmWave data offload, fingertip tactile sensors that resolve about 3 g, palm cameras, cameras with twice the frame rate, a quarter of the latency and 60% wider field of view than Figure 02, 9% less mass than Figure 02 and a UN 38.3 battery. DoF is not published by the maker, so it stays empty; no price is published."
+   "note": "Maker page figure.ai/figure (checked 2026-11-17): 5 ft 8 in (1727 mm), 61 kg, 20 kg payload, 5 h runtime, 1.2 m/s, electric. The 'Introducing Figure 03' release adds 2 kW wireless inductive charging through coils in the feet, 10 Gbps mmWave data offload, fingertip tactile sensors that resolve about 3 g, palm cameras, cameras with twice the frame rate, a quarter of the latency and 60% wider field of view than Figure 02, 9% less mass than Figure 02 and a UN 38.3 battery. DoF is not published by the maker, so it stays empty; no price is published.",
+   "auto_dock": true,
+   "battery_certs": [
+    "UN 38.3"
+   ],
+   "dock_type": "wireless charging"
   },
   {
    "id": "flexiv-aico-2",
@@ -14677,7 +14788,10 @@
      "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml",
      "license": "GPL-3.0"
     }
-   }
+   },
+   "charge_time_full_min": 90,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "fourier-n1",
@@ -22093,7 +22207,8 @@
    "note": "Shown by Multiway Robotics from mid-Nov 2026 (5 Ways to Automate, 17 Nov; maker news 3 Dec). Maker datasheet: 720x720x1708 mm (max 777x777x1734), 440 kg, 2.7 m/s unloaded / 2 m/s loaded, 48 V/50 Ah, 6-8 h. English page lists 15 kg per arm; Japanese page lists 30 kg dual-arm. Release status and price not stated by the maker.",
    "name_ko": null,
    "manufacturer_ko": null,
-   "last_verified": "2026-12-15"
+   "last_verified": "2026-12-15",
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "nasa-robonaut-2",
@@ -29919,7 +30034,11 @@
    "compute_memory_gb": null,
    "compute_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
    "compute_tops": null,
-   "compute_soc": "NVIDIA Jetson Orin"
+   "compute_soc": "NVIDIA Jetson Orin",
+   "dock_type": "battery swap station",
+   "auto_dock": true,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "ubtech-walker-x",
@@ -30601,7 +30720,9 @@
    "compute_tops": null,
    "compute_soc": "NVIDIA Jetson Orin NX",
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "unitree-g1-d",
@@ -30818,7 +30939,9 @@
    ],
    "api_access": "open",
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
-   "ros_source": "https://github.com/unitreerobotics/unitree_ros2"
+   "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+   "battery_capacity_wh": 864,
+   "battery_swappable": true
   },
   {
    "id": "unitree-h1-2",
@@ -31011,7 +31134,10 @@
    "compute_tops": null,
    "compute_soc": "Intel Core i5",
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "battery_capacity_wh": 972,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "unitree-h2-d",
@@ -31175,7 +31301,10 @@
     "url": "https://github.com/unitreerobotics/unitree_sdk2"
    },
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "battery_capacity_wh": 1152,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "unitree-r1",
@@ -35687,7 +35816,11 @@
    ],
    "terrain_source": "https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf",
    "max_step_height_mm": 12,
-   "max_slope_deg": 7
+   "max_slope_deg": 7,
+   "dock_type": "charging dock",
+   "charge_time_full_min": 360,
+   "auto_dock": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "bear-robotics-servi-q",
@@ -36686,7 +36819,13 @@
     }
    ],
    "kr_note": "국내에서는 구매 외에 로봇 구독(RaaS) 방식으로도 공급합니다.",
-   "manufacturer_ko": "LG전자"
+   "manufacturer_ko": "LG전자",
+   "battery_certs": [
+    "UL 2271"
+   ],
+   "dock_type": "charging dock",
+   "charge_time_full_min": 210,
+   "auto_dock": true
   },
   {
    "id": "orionstar-greetingbot-ad",
@@ -36958,7 +37097,9 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "charge_time_full_min": 270,
+   "battery_swappable": true
   },
   {
    "id": "pudu-bellabot-pro",
@@ -37335,7 +37476,10 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "dock_type": "charging dock",
+   "charge_time_full_min": 240,
+   "auto_dock": true
   },
   {
    "id": "pudu-kettybot-pro",
@@ -37396,7 +37540,8 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "charge_time_full_min": 210
   },
   {
    "id": "pudu-pudubot-2",
@@ -38502,7 +38647,9 @@
     ],
     "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
     "source": "https://global.agilex.ai/products/bunker-pro"
-   }
+   },
+   "charge_time_full_min": 150,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "agilex-cobot-magic",
@@ -38635,7 +38782,10 @@
     ],
     "note": "Maker product page FAQ: 'Does it support ROS 2? Yes. It supports the AgileX UGV SDK, CAN-based control, and ROS 1 / ROS 2 development resources.'",
     "source": "https://global.agilex.ai/products/ranger-mini-3"
-   }
+   },
+   "charge_time_full_min": 90,
+   "battery_swappable": true,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "agilex-scout-2-0",
@@ -38726,7 +38876,10 @@
     ],
     "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
     "source": "https://global.agilex.ai/products/scout-2-0"
-   }
+   },
+   "charge_time_full_min": 180,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion (ternary)"
   },
   {
    "id": "agilex-scout-mini",
@@ -38798,7 +38951,9 @@
     ],
     "note": "Maker product page: ROS 1 / ROS 2 integration with the AgileX UGV SDK and CAN control.",
     "source": "https://global.agilex.ai/products/scout-mini"
-   }
+   },
+   "charge_time_full_min": 120,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "agilex-tracer-2-0",
@@ -38877,7 +39032,9 @@
     ],
     "note": "Maker product page FAQ: 'TRACER 2.0 provides C++ SDK resources and ROS 1 / ROS 2 packages.'",
     "source": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot"
-   }
+   },
+   "charge_time_full_min": 180,
+   "battery_chemistry": "LiFePO4"
   },
   {
    "id": "boston-dynamics-stretch",
@@ -39321,7 +39478,10 @@
     ],
     "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
     "source": "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/"
-   }
+   },
+   "dock_type": "cable",
+   "charge_time_full_min": 480,
+   "battery_chemistry": "lead acid"
   },
   {
    "id": "clearpath-turtlebot-4",
@@ -39362,7 +39522,8 @@
     "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
     "https://github.com/turtlebot/turtlebot4",
     "https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro",
-    "https://github.com/turtlebot/turtlebot4_simulator"
+    "https://github.com/turtlebot/turtlebot4_simulator",
+    "https://iroboteducation.github.io/create3_docs/hw/overview/"
    ],
    "summary": "Low-cost ROS 2 education and research robot built on the iRobot Create 3 base with lidar, stereo-depth camera and Raspberry Pi.",
    "verification": "official",
@@ -39407,7 +39568,12 @@
    "ground_clearance_mm": 4.5,
    "terrain_source": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
    "api_access": "open",
-   "api_source": "https://github.com/turtlebot/turtlebot4"
+   "api_source": "https://github.com/turtlebot/turtlebot4",
+   "battery_capacity_wh": 26,
+   "dock_type": "charging dock",
+   "charge_time_full_min": 150,
+   "auto_dock": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "cobalt-robot",
@@ -40003,7 +40169,8 @@
    "compute_tops": null,
    "compute_soc": "Intel NUC 12",
    "api_access": "open",
-   "api_source": "https://github.com/hello-robot/stretch_body"
+   "api_source": "https://github.com/hello-robot/stretch_body",
+   "dock_type": "charging dock"
   },
   {
    "id": "hello-robot-stretch-4",
@@ -40510,7 +40677,8 @@
    ],
    "summary": "Compact three-wheel autonomous street sweeper for sidewalks, kerbs and narrow service roads.",
    "verification": "official",
-   "notes": "Maker (COOWA, formerly Cowarobot) gives kerb weight 640 kg and gross 766 kg, 1804 x 850 x 1375 mm excluding a 1100 mm top section, a 10 kWh battery, 158 L hopper and 46 L clean-water tank, 1260 mm sweeping width, 1-5 km/h working speed and 10 km/h maximum (2.78 m/s, converted), 2320 mm turning diameter, 26% climb and 70 dB working noise. Three-wheel steer-by-wire chassis with independent suspension."
+   "notes": "Maker (COOWA, formerly Cowarobot) gives kerb weight 640 kg and gross 766 kg, 1804 x 850 x 1375 mm excluding a 1100 mm top section, a 10 kWh battery, 158 L hopper and 46 L clean-water tank, 1260 mm sweeping width, 1-5 km/h working speed and 10 km/h maximum (2.78 m/s, converted), 2320 mm turning diameter, 26% climb and 70 dB working noise. Three-wheel steer-by-wire chassis with independent suspension.",
+   "battery_capacity_wh": 10000
   },
   {
    "id": "pal-tiago",
@@ -41418,7 +41586,9 @@
    "ground_clearance_mm": 69,
    "terrain_source": "https://robotics.segway.com/wp-content/uploads/2021/04/Segway-RMP-220Lite-Specs.pdf",
    "min_turning_radius_mm": 0,
-   "max_step_height_mm": 50
+   "max_step_height_mm": 50,
+   "battery_capacity_wh": 1152,
+   "battery_swappable": true
   },
   {
    "id": "toyota-hsr",
@@ -41834,7 +42004,9 @@
    ],
    "summary": "Four-wheeled sidewalk courier robot with swappable battery and wireless charging, delivering Uber Eats orders in US cities.",
    "verification": "official",
-   "notes": "Maker page: 915 x 659 x 851 mm (1298 mm with flag), 25 kg maximum cargo, cargo bay 520 x 464 x 300 mm, 8 km/h (2.22 m/s), 50 km per charge and up to 12 h on one battery, IP66, four wheels, swappable battery and wireless charging, LiDAR with 60 m detection plus cameras and ultrasonic sensors."
+   "notes": "Maker page: 915 x 659 x 851 mm (1298 mm with flag), 25 kg maximum cargo, cargo bay 520 x 464 x 300 mm, 8 km/h (2.22 m/s), 50 km per charge and up to 12 h on one battery, IP66, four wheels, swappable battery and wireless charging, LiDAR with 60 m detection plus cameras and ultrasonic sensors.",
+   "battery_swappable": true,
+   "dock_type": "wireless charging"
   },
   {
    "id": "csjbot-renwoxing",
@@ -42031,7 +42203,8 @@
    "verification": "official",
    "notes": "Maker page gives 21 km/h (5.83 m/s, converted) top speed and 32 km range, with onboard cameras, LiDAR and GPS for pavement, bike-lane and road operation. Height, weight, payload and battery capacity are not published on that page.",
    "terrain_source": "https://www.cocodelivery.com/coco2",
-   "min_turning_radius_mm": 0
+   "min_turning_radius_mm": 0,
+   "battery_swappable": true
   },
   {
    "id": "hyprlabs-roobot",
@@ -42079,7 +42252,8 @@
    "videos": [],
    "seen_on": [],
    "verification": "official",
-   "note": "Maker states 25 mph / 40 km/h (max_speed_mps 11.1 derived from 40 km/h). Battery 1.25 kWh (1 kWh usable). Locomotion stated as two wheels; DoF = Angry Owl 6-DoF actuation. First city pilot to be announced in 2027."
+   "note": "Maker states 25 mph / 40 km/h (max_speed_mps 11.1 derived from 40 km/h). Battery 1.25 kWh (1 kWh usable). Locomotion stated as two wheels; DoF = Angry Owl 6-DoF actuation. First city pilot to be announced in 2027.",
+   "battery_capacity_wh": 1250
   },
   {
    "id": "neubility-neubie",
@@ -42144,7 +42318,9 @@
    "kr_note": "국내에서는 자율주행 배달·순찰 서비스로 운영합니다.",
    "manufacturer_ko": "뉴빌리티",
    "terrain_source": "https://www.neubility.ai/en/product",
-   "max_slope_deg": 15
+   "max_slope_deg": 15,
+   "battery_capacity_wh": 1500,
+   "dock_type": "charging dock"
   },
   {
    "id": "nuro-r2",
@@ -42239,7 +42415,8 @@
    ],
    "summary": "Passengerless electric on-road autonomous delivery vehicle with heated/cooled compartments and an external pedestrian airbag.",
    "verification": "official",
-   "note": "Maker spec sheet 'Nuro R3 - Third-generation vehicle' (2022, nuro.ai): 45 mph, 52 kWh battery, gross weight 1,610 kg, payload 225 kg, 0.917 m3 cargo, AC 6.6 kW / DC CCS charging; sensors camera/radar/lidar/thermal; external pedestrian airbag and collapsible front end. Dimensions are not in the specification list - they are the labels on the drawing (3.2 m, 1.44 m, 2.1 m). nuro.ai itself now markets the Nuro Driver rather than this vehicle, so the spec sheet is the only maker document for the R3."
+   "note": "Maker spec sheet 'Nuro R3 - Third-generation vehicle' (2022, nuro.ai): 45 mph, 52 kWh battery, gross weight 1,610 kg, payload 225 kg, 0.917 m3 cargo, AC 6.6 kW / DC CCS charging; sensors camera/radar/lidar/thermal; external pedestrian airbag and collapsible front end. Dimensions are not in the specification list - they are the labels on the drawing (3.2 m, 1.44 m, 2.1 m). nuro.ai itself now markets the Nuro Driver rather than this vehicle, so the spec sheet is the only maker document for the R3.",
+   "battery_capacity_wh": 52000
   },
   {
    "id": "otsaw-camello",
@@ -42655,7 +42832,9 @@
    ],
    "summary": "Six-wheeled insulated sidewalk robot delivering groceries and food within about 2 miles, the most deployed fleet worldwide.",
    "verification": "official",
-   "note": "Maker pages: our-robots lists 12 cameras including time-of-flight, radar, ultrasonic sensors, six wheels with a bogie system, 18 h battery and up to three shopping bags; the FAQ states approx. 38 kg without cargo and ~4 mph (6.4 km/h). Battery capacity and dimensions are not published."
+   "note": "Maker pages: our-robots lists 12 cameras including time-of-flight, radar, ultrasonic sensors, six wheels with a bogie system, 18 h battery and up to three shopping bags; the FAQ states approx. 38 kg without cargo and ~4 mph (6.4 km/h). Battery capacity and dimensions are not published.",
+   "auto_dock": true,
+   "dock_type": "wireless charging"
   },
   {
    "id": "woowa-dilly-x3",
@@ -42827,7 +43006,17 @@
    "max_step_height_mm": 250,
    "stairs": "yes",
    "max_slope_deg": 30,
-   "stairs_max_riser_mm": 230
+   "stairs_max_riser_mm": 230,
+   "battery_capacity_wh": 932.4,
+   "battery_certs": [
+    "UN 38.3"
+   ],
+   "dock_type": "charging dock",
+   "opportunity_charging": true,
+   "charge_time_full_min": 180,
+   "auto_dock": true,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "anybotics-anymal-b",
@@ -43001,7 +43190,11 @@
    "terrain_source": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
    "max_step_height_mm": 250,
    "stairs_max_riser_mm": 230,
-   "stairs": "yes"
+   "stairs": "yes",
+   "battery_capacity_wh": 1200,
+   "dock_type": "charging dock",
+   "auto_dock": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "addverb-trakr-20",
@@ -43974,7 +44167,8 @@
     "https://bostondynamics.com/blog/expanding-our-reach-in-korea/",
     "https://spot.clobot.co.kr/",
     "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
-    "https://bostondynamics.com/partners/"
+    "https://bostondynamics.com/partners/",
+    "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
    ],
    "summary": "Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.",
    "verification": "official",
@@ -44016,7 +44210,18 @@
    "max_slope_deg": 30,
    "stairs_max_riser_mm": 220,
    "api_access": "open",
-   "api_source": "https://github.com/boston-dynamics/spot-sdk"
+   "api_source": "https://github.com/boston-dynamics/spot-sdk",
+   "battery_capacity_wh": 564,
+   "battery_certs": [
+    "UN 38.3",
+    "IEC 62133"
+   ],
+   "dock_type": "charging dock",
+   "opportunity_charging": true,
+   "charge_time_full_min": 210,
+   "auto_dock": true,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "boston-dynamics-wildcat",
@@ -44718,7 +44923,9 @@
    "stairs": "yes",
    "max_slope_deg": 40,
    "api_access": "open",
-   "api_source": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK"
+   "api_source": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
+   "charge_time_full_min": 60,
+   "battery_swappable": true
   },
   {
    "id": "deep-robotics-x30-pro",
@@ -44786,7 +44993,12 @@
    "stairs_max_riser_mm": 200,
    "stairs": "yes",
    "api_access": "open",
-   "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy"
+   "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy",
+   "dock_type": "charging dock",
+   "charge_time_full_min": 180,
+   "auto_dock": true,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion (ternary)"
   },
   {
    "id": "dfki-quad-b12",
@@ -46083,7 +46295,11 @@
    "compute_soc": "NVIDIA Jetson Xavier",
    "ground_clearance_mm": 419,
    "terrain_source": "https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf",
-   "stairs": "yes"
+   "stairs": "yes",
+   "dock_type": "wireless charging",
+   "charge_time_full_min": 180,
+   "auto_dock": true,
+   "battery_swappable": true
   },
   {
    "id": "greentrans-gt3x",
@@ -48709,7 +48925,8 @@
     "https://rainbowrobotics.github.io/RBQ/manual/product-descriptions/general-specification.html",
     "https://www.hani.co.kr/arti/economy/marketing/1285758.html",
     "https://rainbow-robotics.com/",
-    "https://rainbow-robotics.com/en/company/contact-location/"
+    "https://rainbow-robotics.com/en/company/contact-location/",
+    "https://rainbowrobotics.github.io/RBQ/manual/related-products/battery.html"
    ],
    "summary": "Korean outdoor quadruped platform for patrol, inspection, observation and research with sensor expansion.",
    "verification": "official",
@@ -48732,7 +48949,9 @@
    "manufacturer_ko": "레인보우로보틱스",
    "terrain_source": "https://rainbowrobotics.github.io/RBQ/manual/product-descriptions/general-specification.html",
    "stairs": "yes",
-   "stairs_max_riser_mm": 250
+   "stairs_max_riser_mm": 250,
+   "battery_capacity_wh": 907,
+   "battery_swappable": true
   },
   {
    "id": "raion-robotics-raibo2",
@@ -49702,7 +49921,9 @@
    "max_slope_deg": 45,
    "stairs_max_riser_mm": 300,
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "battery_capacity_wh": 907.2,
+   "battery_swappable": true
   },
   {
    "id": "unitree-aliengo",
@@ -50101,7 +50322,11 @@
    ],
    "api_access": "open",
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
-   "ros_source": "https://github.com/unitreerobotics/unitree_ros2"
+   "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+   "battery_capacity_wh": 2250,
+   "dock_type": "charging dock",
+   "auto_dock": true,
+   "battery_swappable": true
   },
   {
    "id": "unitree-go1",
@@ -50303,7 +50528,8 @@
    ],
    "terrain_source": "https://www.unitree.com/go2",
    "max_step_height_mm": 150,
-   "max_slope_deg": 30
+   "max_slope_deg": 30,
+   "auto_dock": false
   },
   {
    "id": "unitree-go2-edu",
@@ -50424,7 +50650,9 @@
    ],
    "api_access": "open",
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
-   "ros_source": "https://github.com/unitreerobotics/unitree_ros2"
+   "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
+   "dock_type": "charging dock",
+   "auto_dock": true
   },
   {
    "id": "unitree-go2-pro",
@@ -50514,7 +50742,8 @@
    ],
    "terrain_source": "https://www.unitree.com/go2",
    "max_step_height_mm": 160,
-   "max_slope_deg": 40
+   "max_slope_deg": 40,
+   "auto_dock": false
   },
   {
    "id": "unitree-laikago",
@@ -51209,7 +51438,17 @@
    "compute_memory_gb": 8,
    "compute_source": null,
    "compute_tops": 21,
-   "compute_soc": "NVIDIA Jetson Xavier NX"
+   "compute_soc": "NVIDIA Jetson Xavier NX",
+   "battery_capacity_wh": 97.2,
+   "battery_certs": [
+    "UN 38.3",
+    "GB 31241-2014"
+   ],
+   "dock_type": "cable",
+   "charge_time_full_min": 90,
+   "auto_dock": false,
+   "battery_swappable": false,
+   "battery_chemistry": "Li-ion polymer"
   },
   {
    "id": "yahboom-dogzilla-s2",
@@ -51575,7 +51814,9 @@
    ],
    "summary": "Two-wheeled, legged self-balancing autonomous outdoor security patrol robot sold as RaaS, with autonomous charging and 8 h+ battery (2023 launch spec: <30 kg, 4.5 h).",
    "note": "Ascento's own site (checked 2026-11-17) states 8 h battery life with fast charging and 24/7 availability for Guard, sold only as Robotics-as-a-Service. The maker's September 2023 launch factsheet, as reported at launch, gave 4.5 h and a walking speed of about 1.4 m/s with a system weight under 30 kg; those figures are press-sourced and the runtime conflict is recorded here rather than resolved. Ascento publishes no product page with a full specification table, so mass, dimensions and speed stay empty.",
-   "verification": "official"
+   "verification": "official",
+   "auto_dock": true,
+   "dock_type": "charging dock"
   },
   {
    "id": "deep-robotics-lynx",
@@ -51705,7 +51946,11 @@
     "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
    },
    "api_access": "open",
-   "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy"
+   "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy",
+   "dock_type": "charging dock",
+   "charge_time_full_min": 90,
+   "auto_dock": true,
+   "battery_swappable": true
   },
   {
    "id": "deep-robotics-lynx-p50",
@@ -51944,7 +52189,9 @@
    "compute_tops": null,
    "compute_soc": "Raspberry Pi 4B",
    "terrain_source": "https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform",
-   "max_step_height_mm": 80
+   "max_step_height_mm": 80,
+   "battery_capacity_wh": 178,
+   "charge_time_full_min": 60
   },
   {
    "id": "faraday-future-fx-aegis-mega",
@@ -52058,7 +52305,9 @@
    "safety_pl": null,
    "terrain_source": "https://www.kellyrobot.com/news/kelly-c1-w-wheeled-legged-quadruped-robot/",
    "max_step_height_mm": 200,
-   "max_slope_deg": 30
+   "max_slope_deg": 30,
+   "auto_dock": true,
+   "battery_swappable": true
   },
   {
    "id": "genisom-gangben-l1-w",
@@ -52420,7 +52669,10 @@
    "manufacturer_ko": "현대자동차그룹 로보틱스랩",
    "terrain_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
    "max_step_height_mm": 100,
-   "max_slope_deg": 10
+   "max_slope_deg": 10,
+   "battery_capacity_wh": 1470,
+   "dock_type": "cable",
+   "auto_dock": false
   },
   {
    "id": "hyundai-mobed-pro",
@@ -52479,7 +52731,10 @@
    "manufacturer_ko": "현대자동차그룹 로보틱스랩",
    "terrain_source": "https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do",
    "max_step_height_mm": 100,
-   "max_slope_deg": 8
+   "max_slope_deg": 8,
+   "battery_capacity_wh": 1470,
+   "dock_type": "charging dock",
+   "auto_dock": true
   },
   {
    "id": "iit-kyon",
@@ -52646,7 +52901,10 @@
    "compute_soc": "Intel Core i3 (12th gen)",
    "terrain_source": "https://www.limxdynamics.com/en/products/tron1/spec",
    "max_step_height_mm": 200,
-   "max_slope_deg": 30
+   "max_slope_deg": 30,
+   "charge_time_full_min": 90,
+   "battery_swappable": true,
+   "battery_chemistry": "Li-ion (ternary)"
   },
   {
    "id": "limx-w1",
@@ -52901,7 +53159,8 @@
    ],
    "summary": "Wheeled-legged doorstep-delivery robot (formerly Swiss-Mile) that rides sidewalks at up to 14 km/h and climbs stairs; carries >30 kg, >30 km range, can deploy from delivery vans.",
    "note": "RIVR's product page (checked 2026-11-17): wheeled-legged doorstep delivery robot that rides sidewalks and bike lanes, climbs stairs and opens gates; more than 30 kg payload, up to 14 km/h (3.89 m/s) when needed, over 30 km range with a 2-3 h recharge, and van-dispensed delivery mode. Mass, dimensions and battery capacity are not published.",
-   "verification": "official"
+   "verification": "official",
+   "charge_time_full_min": 180
   },
   {
    "id": "rivr-two",
@@ -53145,7 +53404,9 @@
    "max_step_height_mm": 300,
    "stairs": "yes",
    "max_slope_deg": 45,
-   "stairs_max_riser_mm": 300
+   "stairs_max_riser_mm": 300,
+   "battery_capacity_wh": 907.2,
+   "battery_swappable": true
   },
   {
    "id": "unitree-as2-w",
@@ -53213,7 +53474,10 @@
    "max_step_height_mm": 400,
    "stairs": "yes",
    "max_slope_deg": 45,
-   "stairs_max_riser_mm": 300
+   "stairs_max_riser_mm": 300,
+   "battery_capacity_wh": 648,
+   "dock_type": "charging dock",
+   "battery_chemistry": "Li-ion"
   },
   {
    "id": "unitree-b2-w",
