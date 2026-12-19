@@ -12,6 +12,7 @@ Product specs for mobile robots of all kinds — AMRs, AGVs, humanoids, quadrupe
 - `feed.xml` — Atom feed of new robots and spec changes (`scripts/build_feed.py`)
 - `index.html` (all robots) · `robot.html?id=…` (one robot) · `dashboard.html` (charts) · `table.html` (mega table)
 - `research/disagreements.json` + `review.html` — maintainer-only cross-catalogue review aid (below)
+- `research/korea-certification.md` — research report for issue #198: Korean certification (KC safety, KIRIA 실외이동로봇 운행안전인증, KS) and Nara Marketplace procurement sources, machine-readability, 51-record pilot and proposed schema
 - `data/robots.csv` — the same records, one row per robot, written by the same `merge.py`
 - `index.html` (all robots) · `korea.html` (Korean-market view) · `use/<slug>.html` + `use/<slug>.ko.html` (use-case landing pages, EN/KO, generated from `data/usecases.json` by `scripts/build_usecases.py`) · `maker/<slug>.html` + `maker/<slug>.ko.html` (one page per manufacturer with its models, EN/KO, plus `maker/index.html`, generated from `data/robots.json` by `scripts/build_makers.py`) · `robot.html?id=…` (one robot) · `chips.html` (robots by compute chip) · `dashboard.html` (charts) · `table.html` (mega table) · `specs.html` (every spec field) · `data.html` (open data) · `embed.html?id=…` (embeddable spec card, noindex; reached from a robot page's “Embed / cite” button)
 
