@@ -476,3 +476,48 @@ under `data/api/` by hand):
 `python3 scripts/build_llms.py` for the index link). `scripts/validate.py` fails on a file that
 does not match a fresh build, a missing/stale/orphan file, a count that disagrees with
 `robots.json`, an orphan id, a file over the size limit, or a missing link/string.
+
+## 15. Parquet export and Hugging Face dataset card (`data/export/`, issue #202)
+
+Researchers work in pandas, Polars and notebooks. `scripts/build_parquet.py` writes two Apache
+Parquet files from the same data for them; `scripts/merge.py` calls it on every merge, so the
+export is regenerated with the catalog — **never edit a Parquet file by hand**:
+
+| file | holds |
+| --- | --- |
+| `data/export/robots.parquet` | one row per robot, sorted by `id` — the same count as `data/robots.json` — with 59 core columns (`CORE_COLUMNS` in `scripts/build_parquet.py`) |
+| `data/export/robot_specs.parquet` | long-form full-spec-sheet rows from `data/specs/<id>.json`: `robot_id`, `key`, `value` (text), `value_num`, `value_bool`, `unit`, `source_url`, `official`, `verification`, `label`, `group`, `note`, `ref` |
+| `data/export/README.md` | the **Hugging Face dataset card** (YAML frontmatter, schema, licence, update cadence, data rules, HF push workflow) — written by hand, keep its markers |
+| `examples/load.py`, `docs/notebook.ipynb` | the pandas quickstart: load from the Pages URL with no key, filter quadrupeds with `payload_kg >= 10`, cite `CITATION.cff` |
+
+- **Only what the catalog holds.** No value is derived, normalised, scored, ranked or added. Null =
+  the record does not carry it; a full-spec row is written only for a non-empty stored value (no
+  placeholder rows). `official` is true only when the record's `verification` is `official`;
+  `verification` keeps the tri-state (`official`, `unconfirmed`, null). Every spec row keeps its
+  stored `source_url`, `unit`, `note` and `ref`.
+- `onboard_compute` and `ros_support` are written as strings because some older records store free
+  text there beside true/false; the stored value is kept (`"true"`, `"false"` or the text).
+- Both files carry key-value metadata: `robot_catalog_version`, `robot_catalog_updated`,
+  `robot_catalog_count`, `robot_catalog_spec_rows`, `robot_catalog_export_hash` (16-hex hash of the
+  two row sets) and the licence/homepage. The build is deterministic (unchanged data -> identical bytes).
+- **PyArrow is a build-only dependency** (`scripts/requirements.txt`); the site and `validate.py`
+  need only the standard library. `validate.py` reads the Parquet footer with a pure-Python thrift
+  reader: it fails when `robots.parquet`'s row count differs from `data/robots.json`, when
+  `robot_specs.parquet` differs from the non-empty spec rows, when columns or metadata are stale,
+  or when `data.html`, `llms.txt`, the i18n strings (`data_parquet_*`, EN and KO) or the examples
+  do not link the export. Without PyArrow installed, `merge.py` finishes with a warning and leaves
+  the stale Parquet files for `validate.py` to flag.
+- **Hugging Face.** The owner creates the dataset repo and adds a write token as the Actions secret
+  `HF_TOKEN` plus the repo id as the variable `HF_DATASET_REPO`; **never commit a secret**. The
+  workflow is kept in `snapshots/hf-dataset.workflow.yml` for the owner to copy to
+  `.github/workflows/hf-dataset.yml` (the Pickle GitHub App lacks the `workflows` permission).
+
+**To rebuild:**
+
+```
+python3 -m pip install -r scripts/requirements.txt   # PyArrow, build/test only
+python3 scripts/build_parquet.py                    # or just run scripts/merge.py
+python3 scripts/build_llms.py                       # llms.txt links the export
+python3 scripts/validate.py
+python3 scripts/test_parquet.py                     # rows, flags, determinism, footer, docs
+```

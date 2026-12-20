@@ -146,6 +146,7 @@ def main(argv):
     import build_feed
     import build_stale_queue
     import build_api
+    import build_parquet
     build_feed.write()
     # the re-verification queue is read from the file just written above
     build_stale_queue.write()
@@ -153,6 +154,15 @@ def main(argv):
     api = build_api.write_all()
     print(f"{len(robots)} robots -> data/robots.json, data/robots.csv ({len(CSV_COLUMNS)} columns); {len(changed)} changed, history and feed.xml updated")
     print(f"data/api/: {api['files']} files, largest {api['largest']} ({api['largest_bytes']} bytes)")
+    # the Parquet export (issue #202) is rebuilt from the same robots.json and data/specs/*.json.
+    # PyArrow is a build-only dependency (scripts/requirements.txt); without it the merge still
+    # finishes and scripts/validate.py reports the stale export until scripts/build_parquet.py runs.
+    try:
+        pq = build_parquet.write_all()
+        print(f"data/export/: robots.parquet {pq['robots_rows']} rows ({pq['robots_bytes']} bytes), "
+              f"robot_specs.parquet {pq['specs_rows']} rows ({pq['specs_bytes']} bytes)")
+    except RuntimeError as e:
+        print(f"WARNING: data/export/*.parquet not rebuilt: {e}", file=sys.stderr)
 
 
 if __name__ == "__main__":

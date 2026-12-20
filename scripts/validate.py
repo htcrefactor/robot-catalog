@@ -1010,6 +1010,15 @@ else:
 # data.html and llms.txt must link the endpoints with EN/KO strings.
 import build_api  # noqa: E402
 err += build_api.check(root)
+# Parquet export and Hugging Face dataset card (issue #202): data/export/*.parquet are built by
+# scripts/build_parquet.py from data/robots.json and data/specs/*.json (scripts/merge.py calls it on
+# every build). The check reads the Parquet footer without PyArrow, so CI keeps working without the
+# build-only package: data/export/robots.parquet's row count must equal data/robots.json's count,
+# robot_specs.parquet's row count must equal the non-empty spec rows, the columns and metadata must
+# be the ones the build writes, and the dataset card, data.html, llms.txt and i18n strings must
+# link and name the export in EN and KO.
+import build_parquet  # noqa: E402
+err += build_parquet.check(root)
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

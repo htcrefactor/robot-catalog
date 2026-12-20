@@ -40,6 +40,15 @@ Small read-only JSON files generated from the same records on every build (issue
 - Per category: https://htcrefactor.github.io/robot-catalog/data/api/categories/<slug>.json — the category's stored records, sorted by id.
 - Per spec field: https://htcrefactor.github.io/robot-catalog/data/api/fields/<spec_key>.json — robot id, value, unit and source URL for every robot whose spec sheet stores that key.
 
+## Parquet export
+
+Two Apache Parquet files for pandas, Polars and notebooks, built from the same records by scripts/build_parquet.py on every merge — no key and no authentication (issue #202). Empty values are omitted rather than filled with placeholders; each spec row keeps its source URL, and `official` is true only where the record is verified against a maker source. No values are added, scored or ranked.
+
+- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1016 rows) with the core columns.
+- [robot_specs.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robot_specs.parquet): long-form full-spec-sheet rows — robot_id, key, value, unit, source_url, official.
+- [Hugging Face dataset card](https://htcrefactor.github.io/robot-catalog/data/export/README.md): schema, licence (CC BY 4.0), update cadence, data rules and the GitHub Action that pushes the files to Hugging Face.
+- pandas quickstart: [examples/load.py](https://github.com/htcrefactor/robot-catalogexamples/load.py) and [docs/notebook.ipynb](https://github.com/htcrefactor/robot-catalogdocs/notebook.ipynb).
+
 ## Use cases
 
 Static landing pages for the task a visitor arrives with. Each page lists every robot whose published specs match one plain-language rule, with the count, the rule in words, the maker source behind each value and the same filters in the mega table. Alphabetical, no score, no ranking. The Korean page is listed beside each English one.

@@ -570,6 +570,23 @@ def build_llms(data, specs):
       % BASE)
     a("- Per spec field: %sdata/api/fields/<spec_key>.json — robot id, value, unit and source URL "
       "for every robot whose spec sheet stores that key." % BASE)
+    a("")
+    a("## Parquet export")
+    a("")
+    a("Two Apache Parquet files for pandas, Polars and notebooks, built from the same records by "
+      "scripts/build_parquet.py on every merge — no key and no authentication (issue #202). Empty "
+      "values are omitted rather than filled with placeholders; each spec row keeps its source URL, "
+      "and `official` is true only where the record is verified against a maker source. No values "
+      "are added, scored or ranked.")
+    a("")
+    a("- [robots.parquet](%sdata/export/robots.parquet): one row per robot (%d rows) with the core "
+      "columns." % (BASE, len(robots)))
+    a("- [robot_specs.parquet](%sdata/export/robot_specs.parquet): long-form full-spec-sheet rows — "
+      "robot_id, key, value, unit, source_url, official." % BASE)
+    a("- [Hugging Face dataset card](%sdata/export/README.md): schema, licence (CC BY 4.0), update "
+      "cadence, data rules and the GitHub Action that pushes the files to Hugging Face." % BASE)
+    a("- pandas quickstart: [examples/load.py](%sexamples/load.py) and "
+      "[docs/notebook.ipynb](%sdocs/notebook.ipynb)." % (REPO, REPO))
     use_cases = load_usecases()
     if use_cases:
         a("")

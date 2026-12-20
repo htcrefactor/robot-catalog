@@ -1,0 +1,5 @@
+# Build/test-only dependency for the Parquet export (issue #202):
+# scripts/build_parquet.py writes data/export/*.parquet and scripts/test_parquet.py reads them.
+# The site, scripts/merge.py's other outputs and scripts/validate.py need only the standard library
+# (validate.py reads the Parquet footer without PyArrow), so CI does not install this file.
+pyarrow>=14
