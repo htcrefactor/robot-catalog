@@ -1,14 +1,14 @@
 # Robot Catalog
 
-> Open catalog of 1015 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1016 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
 Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 459 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1015. 885 records are verified against a maker source, 218 carry a full spec sheet.
+- Robots: 1016. 885 records are verified against a maker source, 218 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-19.
+- Data last merged: 2026-12-20.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - Fleet interoperability: 35 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
 - Battery and charging: 79 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
@@ -68,7 +68,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Apptronik](https://htcrefactor.github.io/robot-catalog/maker/apptronik.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/apptronik.ko.html
 - [Astribot](https://htcrefactor.github.io/robot-catalog/maker/astribot.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/astribot.ko.html
 - [Bear Robotics](https://htcrefactor.github.io/robot-catalog/maker/bear-robotics.html): 6 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/bear-robotics.ko.html
-- [Beijing Humanoid Robot Innovation Center (X-Humanoid)](https://htcrefactor.github.io/robot-catalog/maker/beijing-humanoid-robot-innovation-center-x-humanoid.html): 6 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/beijing-humanoid-robot-innovation-center-x-humanoid.ko.html
+- [Beijing Humanoid Robot Innovation Center (X-Humanoid)](https://htcrefactor.github.io/robot-catalog/maker/beijing-humanoid-robot-innovation-center-x-humanoid.html): 7 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/beijing-humanoid-robot-innovation-center-x-humanoid.ko.html
 - [Booster Robotics](https://htcrefactor.github.io/robot-catalog/maker/booster-robotics.html): 3 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/booster-robotics.ko.html
 - [Boston Dynamics](https://htcrefactor.github.io/robot-catalog/maker/boston-dynamics.html): 11 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/boston-dynamics.ko.html
 - [CASBOT](https://htcrefactor.github.io/robot-catalog/maker/casbot.html): 2 models — Korean: https://htcrefactor.github.io/robot-catalog/maker/casbot.ko.html
@@ -361,7 +361,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [VisionNav Robotics VNR 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnr-20.md): Autonomous reach-truck forklift rated for 2,000 kg with a 7 m standard lift (up to 11.4 m optional).
 - [VisionNav Robotics VNST 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnst-20.md): Slim autonomous pallet mover carrying 2,000 kg at up to 1.8 m/s for ground-to-ground pallet moves.
 
-### Humanoid (571)
+### Humanoid (572)
 
 - [1X Technologies EVE](https://htcrefactor.github.io/robot-catalog/md/1x-technologies-eve.md): Wheeled (bimanual torso on a wheeled base) humanoid from 1X Technologies; b2b only, sold to businesses.
 - [1X Technologies NEO](https://htcrefactor.github.io/robot-catalog/md/1x-neo.md): Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands…
@@ -432,6 +432,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Bear Robotics Kinisi](https://htcrefactor.github.io/robot-catalog/md/kinisi-kr1.md): Kinisi KR1, Bear Robotics' wheeled humanoid mobile manipulator for warehouse and factory pick, place, sort…
 - [Beijing Huiwen Technology iBen-A03](https://htcrefactor.github.io/robot-catalog/md/beijing-huiwen-iben-a03.md): Wheeled humanoid-style service robot (智灵动) for greeting, guidance and business consultation in banks, malls…
 - [Beijing Humanoid Robot Innovation Center (X-Humanoid) Tian Yi 2.0](https://htcrefactor.github.io/robot-catalog/md/x-humanoid-tianyi-2.md): Wheeled dual-arm humanoid for guided tours, patrol and inspection, and autonomous tasks like elevator riding…
+- [Beijing Humanoid Robot Innovation Center (X-Humanoid) Tian Yi 3.0](https://htcrefactor.github.io/robot-catalog/md/x-humanoid-tianyi-3.md): Third-generation mass-production wheeled humanoid for industrial manufacturing, logistics and warehousing…
 - [Beijing Humanoid Robot Innovation Center (X-Humanoid) Tiangong (1st generation)](https://htcrefactor.github.io/robot-catalog/md/x-humanoid-tiangong.md): First-generation full-size all-electric bipedal humanoid from X-Humanoid, demonstrated human-like running on…
 - [Beijing Humanoid Robot Innovation Center (X-Humanoid) Tiangong 2.0](https://htcrefactor.github.io/robot-catalog/md/x-humanoid-tiangong-2.md): Full-size bipedal humanoid with terrain-adaptive walking, hot-swappable dual batteries and 16 kg dual-arm…
 - [Beijing Humanoid Robot Innovation Center (X-Humanoid) Tiangong 3.0 (Embodied Tien Kung 3.0)](https://htcrefactor.github.io/robot-catalog/md/x-humanoid-tiangong-3.md): Full-size bipedal general-purpose humanoid platform from Beijing's X-Humanoid with open interfaces for…

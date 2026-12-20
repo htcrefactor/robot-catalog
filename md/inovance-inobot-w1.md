@@ -95,4 +95,4 @@ Shown at CIIF 2026 (Shanghai); Inovance's own CIIF write-up of 17 Dec 2026 is th
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-19). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-20). Source repository: https://github.com/htcrefactor/robot-catalog*
