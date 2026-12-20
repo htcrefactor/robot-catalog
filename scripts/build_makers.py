@@ -51,7 +51,9 @@ REQUIRED_I18N = ["nav_makers", "mk_n", "mk_models_word", "mk_models_h", "mk_mode
                  "uc_col_price", "col_maker", "robots", "categories", "pv_unconfirmed",
                  "pv_unconfirmed_t", "pv_unchecked_t", "kr_channel_direct",
                  "kr_channel_distributor", "kr_channel_reseller", "uc_unconf", "updated",
-                 "footer", "brand", "col_country"]
+                 "footer", "brand", "col_country",
+                 "mk_feed_title", "mk_follow_h", "mk_follow_sub", "mk_follow_copy",
+                 "mk_follow_copied", "mk_follow_note"]
 
 esc = uc.esc
 num_text = uc.num_text
@@ -174,9 +176,11 @@ def short_url(u):
     return s if len(s) <= 58 else s[:55] + "…"
 
 
-def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml"):
+def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml",
+              atom_title="Robot Catalog changes"):
     """The page head. `jsonld` is one block or a list of them (a maker page carries an Organization
-    and an ItemList, issue #183); each becomes its own <script type="application/ld+json">."""
+    and an ItemList, issue #183); each becomes its own <script type="application/ld+json">.
+    `atom` is the page's Atom alternate: the maker's own feed on a maker page (issue #203)."""
     alt = "".join('<link rel="alternate" hreflang="%s" href="%s">' % (code, esc(url))
                   for code, url in alternates)
     nodes = jsonld if isinstance(jsonld, list) else ([jsonld] if jsonld else [])
@@ -190,7 +194,7 @@ def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml")
         '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         '<base href="../">'
         '<link rel="stylesheet" href="assets/style.css">'
-        '<link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="%s">'
+        '<link rel="alternate" type="application/atom+xml" title="%s" href="%s">'
         "%s"
         '<script src="assets/i18n.js"></script><script src="assets/app.js"></script>'
         '<script src="assets/price.js"></script>'
@@ -199,7 +203,7 @@ def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml")
         '<meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog">'
         '<meta property="og:title" content="%s"><meta property="og:description" content="%s">'
         '<meta property="og:url" content="%s"><meta name="twitter:card" content="summary">'
-        "%s</head>\n" % (lang, atom, alt, esc(desc), esc(title), esc(canonical),
+        "%s</head>\n" % (lang, esc(atom_title), esc(atom), alt, esc(desc), esc(title), esc(canonical),
                          esc(title), esc(desc), esc(canonical), ld))
 
 
@@ -285,7 +289,9 @@ def render_page(e, entries, meta, strings, value_ko, lang):
                                         maker_name(e, lang))}
                   for i, r in enumerate(rows)]}
 
-    out = [head_html(lang, name + " — Robot Catalog", desc, url, alternates, [jsonld, models]),
+    out = [head_html(lang, name + " — Robot Catalog", desc, url, alternates, [jsonld, models],
+                     atom="feeds/maker/%s.xml" % e["slug"],
+                     atom_title=T_("mk_feed_title", {"maker": name})),
            body_open(lang, e["slug"])]
     out.append("<main>\n")
     out.append('<p class="small"><a href="maker/index%s.html">%s</a></p>\n'
@@ -304,6 +310,14 @@ def render_page(e, entries, meta, strings, value_ko, lang):
         links = ", ".join('<a href="%s">%s</a> (%d)' % (esc(entry_link(x, lang)), esc(maker_name(x, lang)), x["count"])
                           for x in alts)
         out.append('<p class="small muted">%s %s</p>\n' % (esc(T_("mk_also_label")), links))
+    # Follow row (issue #203): the maker's Atom feed URL with a copy button.
+    feed_url = BASE + "feeds/maker/%s.xml" % e["slug"]
+    out.append('<div class="panel follow"><h2>%s</h2><p class="small muted">%s</p>'
+               '<p class="followrow"><a href="%s" type="application/atom+xml">%s</a>'
+               '<button type="button" class="btn" id="feedCopy" data-url="%s" data-i18n="mk_follow_copy">'
+               '%s</button></p><p class="small muted">%s</p></div>\n'
+               % (esc(T_("mk_follow_h")), esc(T_("mk_follow_sub")), esc(feed_url), esc(feed_url),
+                  esc(feed_url), esc(T_("mk_follow_copy")), esc(T_("mk_follow_note"))))
     out.append("<h2>%s</h2>\n<p class=\"small muted\">%s</p>\n"
                % (esc(T_("mk_models_h")), esc(T_("mk_models_sub"))))
     out.append('<div class="tablewrap"><table class="use"><thead><tr><th>%s</th><th>%s</th><th>%s</th>'
@@ -329,6 +343,11 @@ def render_page(e, entries, meta, strings, value_ko, lang):
     out.append('<p class="small muted">%s</p>\n' % esc(T_("updated", {"d": meta.get("updated") or "—"})))
     out.append('<h2>%s</h2>\n<ul class="small"><li><a href="maker/index%s.html">%s</a></li></ul>\n'
                % (esc(T_("mk_all")), ".ko" if lang == "ko" else "", esc(T_("mk_index_title"))))
+    out.append('<script>(function(){var b=document.getElementById("feedCopy");if(!b)return;'
+               'b.addEventListener("click",async function(){var u=b.getAttribute("data-url");'
+               'try{await navigator.clipboard.writeText(u);b.textContent=t("mk_follow_copied");'
+               'setTimeout(function(){b.textContent=t("mk_follow_copy");},1500);}'
+               'catch(e){window.prompt(t("mk_follow_copy"),u);}});})();</script>\n')
     out.append(foot_html(meta))
     return "".join(out)
 

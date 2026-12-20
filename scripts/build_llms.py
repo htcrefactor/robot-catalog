@@ -458,6 +458,18 @@ def maker_entries(robots):
     return [e for e in build_makers.maker_entries(robots) if e["slug"]]
 
 
+def atom_feed_counts(robots):
+    """Recorded changes per category, capped at the scoped feed limit (issue #203)."""
+    import build_feed
+    events = build_feed.all_events(build_feed.robot_info(robots))
+    out = {}
+    for e in events:
+        c = e.get("category")
+        if c:
+            out[c] = out.get(c, 0) + 1
+    return {c: min(n, build_feed.SCOPED_LIMIT) for c, n in out.items()}
+
+
 def short_summary(r, limit=110):
     s = plain(r.get("summary") or "")
     if len(s) <= limit:
@@ -570,6 +582,27 @@ def build_llms(data, specs):
       % BASE)
     a("- Per spec field: %sdata/api/fields/<spec_key>.json — robot id, value, unit and source URL "
       "for every robot whose spec sheet stores that key." % BASE)
+    a("")
+    a("## Atom feeds")
+    a("")
+    a("Atom 1.0 feeds of the changes the catalog records (issue #203), rebuilt on every merge from "
+      "the same field-level history as feed.xml: each entry restates one recorded change with its "
+      "date, old and new values, the robot page, the changelog entry and the source. A record whose "
+      "verification is unconfirmed is labelled unconfirmed in its entries. No score, no ranking.")
+    a("")
+    a("- [Global change feed](%sfeed.xml): the latest 100 changes across the catalog." % BASE)
+    a("- [Feed index](%sfeeds/index.json): every per-maker and per-category feed with its URL, page, "
+      "latest date and entry count." % BASE)
+    a("- Per maker: %sfeeds/maker/<slug>.xml — one feed for every maker with a profile page (the "
+      "maker page slug), the latest 50 entries; each maker line below links its feed." % BASE)
+    a("- Per category: %sfeeds/category/<slug>.xml — the latest 50 entries of one category (the "
+      "data/api category slug)." % BASE)
+    import build_api
+    fc = atom_feed_counts(robots)
+    for c in build_api.category_entries(robots):
+        a("  - [%s](%sfeeds/category/%s.xml): %d changes recorded — page: %stable.html?cat=%s"
+          % (c["category"], BASE, c["slug"], fc.get(c["category"], 0),
+             BASE, c["category"].replace(" ", "%20")))
     use_cases = load_usecases()
     if use_cases:
         a("")
@@ -598,8 +631,8 @@ def build_llms(data, specs):
         a("- [Makers index](%smaker/index.html): every maker with its model count — Korean: "
           "%smaker/index.ko.html" % (BASE, BASE))
         for e in maker_pages:
-            a("- [%s](%smaker/%s.html): %d models — Korean: %smaker/%s.ko.html"
-              % (e["name"], BASE, e["slug"], e["count"], BASE, e["slug"]))
+            a("- [%s](%smaker/%s.html): %d models — [Atom feed](%sfeeds/maker/%s.xml) — Korean: %smaker/%s.ko.html"
+              % (e["name"], BASE, e["slug"], e["count"], BASE, e["slug"], BASE, e["slug"]))
     a("")
     a("## Robots")
     a("")
