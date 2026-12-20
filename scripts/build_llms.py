@@ -553,6 +553,23 @@ def build_llms(data, specs):
       "text file." % BASE)
     a("- [Full spec sheets as JSON](%sdata/specs/): one file per robot, keyed by the same id."
       % BASE)
+    a("")
+    a("## Static JSON API")
+    a("")
+    a("Small read-only JSON files generated from the same records on every build (issue #197). "
+      "Every file carries a content-hash `version`, `generated_date` and `data_version`, and stays "
+      "under 1 MB. Values and source URLs pass through exactly as stored — no derived scores, no "
+      "rankings, mobile robots only.")
+    a("")
+    a("- [API endpoint index](%sdata/api/index.json): every maker, category and spec-field endpoint "
+      "with its count and URL." % BASE)
+    a("- [OpenAPI 3.0 schema](%sdata/api/openapi.json): describes the files and their fields." % BASE)
+    a("- Per manufacturer: %sdata/api/makers/<slug>.json — the maker's stored records, sorted by id."
+      % BASE)
+    a("- Per category: %sdata/api/categories/<slug>.json — the category's stored records, sorted by id."
+      % BASE)
+    a("- Per spec field: %sdata/api/fields/<spec_key>.json — robot id, value, unit and source URL "
+      "for every robot whose spec sheet stores that key." % BASE)
     use_cases = load_usecases()
     if use_cases:
         a("")

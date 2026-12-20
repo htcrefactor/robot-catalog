@@ -145,10 +145,14 @@ def main(argv):
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
     import build_feed
     import build_stale_queue
+    import build_api
     build_feed.write()
     # the re-verification queue is read from the file just written above
     build_stale_queue.write()
+    # the static JSON API (issue #197) is rebuilt from the robots.json just written
+    api = build_api.write_all()
     print(f"{len(robots)} robots -> data/robots.json, data/robots.csv ({len(CSV_COLUMNS)} columns); {len(changed)} changed, history and feed.xml updated")
+    print(f"data/api/: {api['files']} files, largest {api['largest']} ({api['largest_bytes']} bytes)")
 
 
 if __name__ == "__main__":

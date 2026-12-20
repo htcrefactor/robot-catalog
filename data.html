@@ -75,6 +75,29 @@ console.log(robots.filter(r => r.api_support === true).length);</pre>
 </div>
 
 <div class="panel">
+<h2 data-i18n="data_api_h"></h2><p class="small muted" data-i18n="data_api_sub"></p>
+<div class="dlgrid" id="api"></div>
+<h3 class="lbl" data-i18n="data_api_curl"></h3>
+<pre class="code">curl -sL https://htcrefactor.github.io/robot-catalog/data/api/index.json | jq '.counts'
+curl -sL https://htcrefactor.github.io/robot-catalog/data/api/makers/boston-dynamics.json | jq '.robots[].name'
+curl -sL https://htcrefactor.github.io/robot-catalog/data/api/fields/weight.json | jq '.values[:3]'</pre>
+<h3 class="lbl" data-i18n="data_api_py"></h3>
+<pre class="code">import json, urllib.request
+
+def get(path):
+    url = "https://htcrefactor.github.io/robot-catalog/data/api/" + path
+    with urllib.request.urlopen(url) as r:
+        return json.load(r)
+
+print(get("index.json")["counts"])
+
+# every robot that publishes a weight, with the stored unit and the maker source
+for row in get("fields/weight.json")["values"][:5]:
+    print(row["id"], row["value"], row["unit"], row["source"])</pre>
+<p class="small muted" data-i18n="data_api_note"></p>
+</div>
+
+<div class="panel">
 <h2 data-i18n="data_links_h"></h2>
 <ul class="small" id="links"></ul>
 </div>
@@ -157,6 +180,14 @@ const present=f=>robots.filter(r=>{const v=AVKEYS[f.k]?availVal(r,f.k):r[f.k];re
 const body=Object.entries(DATA_GROUPS).map(([g,gg])=>`<tr class="grp"><th colspan="5">${esc(gg[LANG]||gg.en)}</th></tr>`+
  DATA_FIELDS.filter(f=>f.g===g).map(f=>`<tr><td><code>${f.k}</code></td><td class="small">${t("type_"+f.t)}</td><td class="small">${f.u||"—"}</td><td>${esc(f[LANG]||f.en)}</td><td class="num small">${t("pub_of",{n:present(f),t:robots.length})}</td></tr>`).join("")).join("");
 document.getElementById("fields").innerHTML=`<thead><tr><th>${t("col_field")}</th><th>${t("col_type")}</th><th>${t("col_unit")}</th><th>${t("col_meaning")}</th><th>${t("col_pub")}</th></tr></thead><tbody>${body}</tbody>`;
+
+// Static JSON API (issue #197): endpoint index, OpenAPI schema and one example file of each kind.
+const api=[["data/api/index.json","data_api_index","JSON"],
+ ["data/api/openapi.json","data_api_openapi","OpenAPI 3.0"],
+ ["data/api/makers/boston-dynamics.json","data_api_makers","JSON"],
+ ["data/api/categories/humanoid.json","data_api_cat","JSON"],
+ ["data/api/fields/weight.json","data_api_field","JSON"]];
+document.getElementById("api").innerHTML=api.map(([href,k,note])=>`<a class="dl" href="${href}"><span class="f">${href.split("/").pop()}</span><b>${t(k)}</b><span class="small">${esc(note)}</span></a>`).join("");
 
 // Elsewhere.
 document.getElementById("links").innerHTML=[["changelog.html",t("lnk_changelog")],
