@@ -1,0 +1,43 @@
+# This file belongs at .github/workflows/hf-dataset.yml — GitHub only runs workflows from that path.
+# It lives here because the GitHub App that maintains this repository has no `workflows` permission,
+# so a push that adds .github/workflows/hf-dataset.yml is refused. The repository owner can copy
+# this file there in the GitHub web editor (or after granting the app the Workflows permission).
+#
+# Before the first run (issue #202):
+#   1. Create the dataset repo on Hugging Face (for example <owner>/robot-catalog, dataset, public).
+#   2. Create a fine-grained WRITE token limited to that dataset repo and add it here as the Actions
+#      secret HF_TOKEN (Settings -> Secrets and variables -> Actions -> New repository secret).
+#   3. Add the dataset repo id (owner/name) as the Actions variable HF_DATASET_REPO.
+# Never commit a token or secret to this repository. The workflow only reads data/export/ and
+# uploads robots.parquet, robot_specs.parquet and README.md (the dataset card) to the dataset repo.
+name: Push Parquet export to Hugging Face
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/export/robots.parquet"
+      - "data/export/robot_specs.parquet"
+      - "data/export/README.md"
+permissions:
+  contents: read
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install huggingface_hub
+        run: pip install -U "huggingface_hub[cli]"
+      - name: Upload data/export to the dataset repo
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET_REPO: ${{ vars.HF_DATASET_REPO }}
+        run: |
+          if [ -z "$HF_TOKEN" ] || [ -z "$HF_DATASET_REPO" ]; then
+            echo "Set the HF_TOKEN secret and the HF_DATASET_REPO variable first." >&2
+            exit 1
+          fi
+          hf upload "$HF_DATASET_REPO" data/export . --repo-type dataset --commit-message "Robot Catalog ${GITHUB_SHA}"
