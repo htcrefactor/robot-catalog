@@ -94,7 +94,27 @@
   "charge_time_full_min": 210,
   "auto_dock": true,
   "battery_swappable": true,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
+    "label": "Spot specifications (PDF)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/boston-dynamics/spot-sdk",
+    "label": "Spot SDK (boston-dynamics/spot-sdk)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://dev.bostondynamics.com/",
+    "label": "Spot SDK documentation (dev.bostondynamics.com)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "anybotics-anymal-d",
@@ -168,7 +188,21 @@
   "charge_time_full_min": 180,
   "auto_dock": true,
   "battery_swappable": true,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://www.anybotics.com/anymal-technical-specifications.pdf",
+    "label": "ANYmal (Gen D) technical specifications (PDF)",
+    "lang": "en"
+   },
+   {
+    "type": "urdf",
+    "url": "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+    "label": "ANYmal D URDF (anymal_d_simple_description)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "anybotics-anymal-x",
@@ -223,7 +257,15 @@
   "battery_capacity_wh": 1200,
   "dock_type": "charging dock",
   "auto_dock": true,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
+    "label": "ANYmal X brochure with specifications (PDF)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "unitree-go2-air",
@@ -313,7 +355,21 @@
   "terrain_source": "https://www.unitree.com/go2",
   "max_step_height_mm": 150,
   "max_slope_deg": 30,
-  "auto_dock": false
+  "auto_dock": false,
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+    "label": "Go2 URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco",
+    "label": "unitree_mujoco simulator (Go2 model)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "unitree-go2-pro",
@@ -404,7 +460,21 @@
   "terrain_source": "https://www.unitree.com/go2",
   "max_step_height_mm": 160,
   "max_slope_deg": 40,
-  "auto_dock": false
+  "auto_dock": false,
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+    "label": "Go2 URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco",
+    "label": "unitree_mujoco simulator (Go2 model)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "unitree-go2-edu",
@@ -527,7 +597,39 @@
   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
   "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
   "dock_type": "charging dock",
-  "auto_dock": true
+  "auto_dock": true,
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+    "label": "Go2 URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco",
+    "label": "unitree_mujoco simulator (Go2 model)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/unitreerobotics/unitree_sdk2",
+    "label": "unitree_sdk2 (C++/Python SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd",
+    "label": "Go2 USD asset (unitree_model)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+    "label": "unitree_rl_lab (Isaac Lab training environment)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "unitree-b2",
@@ -649,7 +751,33 @@
   "battery_capacity_wh": 2250,
   "dock_type": "charging dock",
   "auto_dock": true,
-  "battery_swappable": true
+  "battery_swappable": true,
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+    "label": "B2 URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+    "label": "B2 MJCF model (unitree_mujoco)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/unitreerobotics/unitree_sdk2",
+    "label": "unitree_sdk2 (C++/Python SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+    "label": "B2 USD asset (unitree_model)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "unitree-a2",
@@ -751,7 +879,27 @@
   "api_access": "open",
   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
   "battery_capacity_wh": 907.2,
-  "battery_swappable": true
+  "battery_swappable": true,
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a2_description/urdf/a2.urdf",
+    "label": "A2 URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a2_description/a2.xml",
+    "label": "A2 MJCF model (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/unitreerobotics/unitree_sdk2",
+    "label": "unitree_sdk2 (C++/Python SDK)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "deep-robotics-x30-pro",
@@ -824,7 +972,33 @@
   "charge_time_full_min": 180,
   "auto_dock": true,
   "battery_swappable": true,
-  "battery_chemistry": "Li-ion (ternary)"
+  "battery_chemistry": "Li-ion (ternary)",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf",
+    "label": "X30 URDF (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml",
+    "label": "X30 MJCF model (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd",
+    "label": "X30 USD asset (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+    "label": "DEEP Robotics SDK (sdk_deploy)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "deep-robotics-lite3",
@@ -932,7 +1106,45 @@
   "api_access": "open",
   "api_source": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
   "charge_time_full_min": 60,
-  "battery_swappable": true
+  "battery_swappable": true,
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf",
+    "label": "Lite3 quadruped robot specifications (PDF)",
+    "lang": "en"
+   },
+   {
+    "type": "manual",
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf",
+    "label": "Lite3 AI user manual V1.0.3 (PDF)",
+    "lang": "en"
+   },
+   {
+    "type": "urdf",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf",
+    "label": "Lite3 URDF (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/mjcf/Lite3.xml",
+    "label": "Lite3 MJCF model (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/usd/Lite3.usd",
+    "label": "Lite3 USD asset (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
+    "label": "Lite3 MotionSDK (GitHub)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "ghost-robotics-vision-60",
@@ -1374,6 +1586,14 @@
     "kind": "distributor",
     "url": "https://www.younginmobility.com/"
    }
+  ],
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a1_description/urdf/a1.urdf",
+    "label": "A1 URDF (unitree_ros)",
+    "lang": "en"
+   }
   ]
  },
  {
@@ -1696,7 +1916,21 @@
   "stairs": "yes",
   "max_slope_deg": 25,
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk"
+  "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/aliengo_description/urdf/aliengo.urdf",
+    "label": "AlienGo URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/unitreerobotics/unitree_legged_sdk",
+    "label": "unitree_legged_sdk (C++ SDK)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "unitree-b1",
@@ -1807,7 +2041,8 @@
    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go1_description/urdf/go1.urdf",
    "https://github.com/unitreerobotics/unitree_ros",
    "https://shop.unitree.com/products/unitreeyushutechnologydog-artificial-intelligence-companion-bionic-companion-intelligent-robot-go1-quadruped-robot-dog",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/download/go1/"
   ],
   "summary": "Consumer-level bionic companion quadruped (12 kg) with super-sensing stereo cameras, AI compute and up to 3.7 m/s (Edu).",
   "image_url": null,
@@ -1875,7 +2110,27 @@
    }
   ],
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk"
+  "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go1_description/urdf/go1.urdf",
+    "label": "Go1 URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/unitreerobotics/unitree_legged_sdk",
+    "label": "unitree_legged_sdk (C++ SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://www.unitree.com/download/go1/",
+    "label": "Unitree Download Center — Go1 firmware and tools",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "hengbot-sirius",
@@ -3070,7 +3325,15 @@
   "compute_memory_gb": null,
   "compute_source": "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
   "compute_tops": null,
-  "compute_soc": "Intel Core i7"
+  "compute_soc": "Intel Core i7",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+    "label": "ANYmal C URDF (anymal_c_simple_description)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "magiclab-magicdog-t1",
@@ -3643,7 +3906,33 @@
   "max_slope_deg": 40,
   "stairs_max_riser_mm": 250,
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/urdf/as2.urdf",
+    "label": "As2 URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/as2.xml",
+    "label": "As2 MJCF model (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/unitreerobotics/unitree_sdk2",
+    "label": "unitree_sdk2 (C++/Python SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "manual",
+    "url": "https://support.unitree.com/home/en/AS2_SDK_Development_Guide",
+    "label": "As2 SDK development guide (Unitree Support)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "kawasaki-corleo",
@@ -4200,7 +4489,15 @@
     "url": "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
     "license": "BSD-3-Clause"
    }
-  }
+  },
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
+    "label": "ANYmal B URDF (anymal_b_simple_description)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "arl-llama",
@@ -7825,6 +8122,14 @@
     "name": "영인모빌리티 (Unitree 한국 공식 파트너)",
     "kind": "distributor",
     "url": "https://www.younginmobility.com/"
+   }
+  ],
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/laikago_description/urdf/laikago.urdf",
+    "label": "Laikago URDF (unitree_ros)",
+    "lang": "en"
    }
   ]
  },

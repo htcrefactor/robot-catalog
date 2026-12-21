@@ -41,6 +41,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- sdk · en — [unitree_sdk2 (C++/Python SDK)](https://github.com/unitreerobotics/unitree_sdk2)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 50 values from 3 documents, checked against maker sources on 2026-12-16.
@@ -179,4 +185,4 @@ Maker page: 1725x455x245 mm standing, 65+ kg with battery (varies by configurati
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

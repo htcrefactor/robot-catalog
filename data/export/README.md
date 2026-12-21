@@ -50,7 +50,7 @@ key-value metadata: `robot_catalog_version` (catalog snapshot), `robot_catalog_u
 
 | file | rows | what it holds |
 | --- | --- | --- |
-| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 59 core columns. Same count as `data/robots.json`. |
+| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 62 core columns. Same count as `data/robots.json`. |
 | `robot_specs.parquet` | 7,216 (218 robots) | Long-form full-spec-sheet rows: `robot_id`, `key`, `value`, `unit`, `source_url`, `official` and companions. |
 
 ### `robots.parquet` — core columns
@@ -66,6 +66,7 @@ Parquet `list<string>`; an empty list is null.
 | Power and charging | `runtime_h`, `battery_wh`, `battery_capacity_wh`, `charge_time_full_min` (float64), `battery_chemistry`, `dock_type` (string), `battery_swappable`, `auto_dock`, `opportunity_charging` (bool) |
 | Protection | `ip_rating` (string) |
 | Software and compute | `api_support`, `sdk_available`, `ros2_support` (bool), `sdk_name`, `compute_detail`, `compute_soc`, `api_access` (string), `compute_tops`, `compute_memory_gb` (float64), `onboard_compute`, `ros_support` (string), `ros_distros` (list<string>) |
+| Official downloads | `has_downloads` (bool), `download_types`, `downloads` (list<string>) |
 | Features and provenance | `sensors`, `certifications`, `safety_standards`, `sources` (list<string>), `price_usd` (float64), `price_note`, `official_url`, `summary`, `verification`, `last_verified` (string) |
 
 Notes on particular columns:
@@ -80,6 +81,11 @@ Notes on particular columns:
 - `sources` lists the URLs the record cites; `official_url` is the maker's product page when one is
   recorded. `price_usd` is the legacy single undated price (null on records that carry dated
   `price_observations` in `data/robots.json`); it is not converted or normalised.
+- `downloads` (issue #206) is flattened into three columns: `has_downloads` is true when the record
+  carries at least one entry; `download_types` lists the document kinds in the schema's order
+  (`datasheet`, `manual`, `cad`, `urdf`, `mjcf`, `sdk`, `other`); `downloads` holds one
+  `type|lang|label|url` string per entry. Every entry is a maker-official URL the record also lists
+  in `sources`; a record with no maker download has `has_downloads = false` and null list columns.
 - Nested source-catalog objects (`sdk`, `sim_models`, `availability`, `interop`,
   `price_observations`, `variants`) are not flattened into these core columns; they stay in
   `data/robots.json`, the static JSON API (`data/api/`) and the full spec-sheet rows.

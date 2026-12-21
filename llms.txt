@@ -8,10 +8,11 @@ Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots b
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-21.
+- Data last merged: 2026-12-22.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - Fleet interoperability: 35 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
 - Battery and charging: 79 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
+- Official downloads: 80 records link maker-published documents — datasheets, manuals, CAD and simulation models (URDF, MJCF, USD, Isaac Lab), and SDKs. Every link is the maker's own site, documentation site or repository, and is also listed in the record's sources; the mega table filters on them with ?dl=has|<type>. A record whose maker publishes none has no list.
 - To cite a spec, link the robot's page and the maker document printed next to the value in its Markdown file.
 - Attribution: some humanoid prices and sales status come from HumanoidStore open data (CC BY 4.0, humanoidstore.co); the records that use it say so in their Markdown file.
 
@@ -57,7 +58,7 @@ Atom 1.0 feeds of the changes the catalog records (issue #203), rebuilt on every
 - Per maker: https://htcrefactor.github.io/robot-catalog/feeds/maker/<slug>.xml — one feed for every maker with a profile page (the maker page slug), the latest 50 entries; each maker line below links its feed.
 - Per category: https://htcrefactor.github.io/robot-catalog/feeds/category/<slug>.xml — the latest 50 entries of one category (the data/api category slug).
   - [AMR](https://htcrefactor.github.io/robot-catalog/feeds/category/amr.xml): 50 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=AMR
-  - [AGV](https://htcrefactor.github.io/robot-catalog/feeds/category/agv.xml): 33 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=AGV
+  - [AGV](https://htcrefactor.github.io/robot-catalog/feeds/category/agv.xml): 34 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=AGV
   - [Humanoid](https://htcrefactor.github.io/robot-catalog/feeds/category/humanoid.xml): 50 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Humanoid
   - [Quadruped](https://htcrefactor.github.io/robot-catalog/feeds/category/quadruped.xml): 50 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Quadruped
   - [Wheel-legged](https://htcrefactor.github.io/robot-catalog/feeds/category/wheel-legged.xml): 50 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Wheel-legged

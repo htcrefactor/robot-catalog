@@ -34,6 +34,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- datasheet · en — [KUKA AMR product brochure (PDF)](https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf)
+- other · en — [KMP 1500 product presentation (PDF)](https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 45 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -177,4 +184,4 @@ Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values mat
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

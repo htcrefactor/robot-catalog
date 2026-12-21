@@ -2,7 +2,7 @@
  "id": "unitree-as2",
  "name": "As2",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -50,6 +50,43 @@
      "field": "api_source",
      "from": null,
      "to": "https://github.com/unitreerobotics/unitree_sdk2"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.unitree.com/As2",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/urdf/as2.urdf",
+       "label": "As2 URDF (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/as2.xml",
+       "label": "As2 MJCF model (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "label": "unitree_sdk2 (C++/Python SDK)",
+       "lang": "en"
+      },
+      {
+       "type": "manual",
+       "url": "https://support.unitree.com/home/en/AS2_SDK_Development_Guide",
+       "label": "As2 SDK development guide (Unitree Support)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

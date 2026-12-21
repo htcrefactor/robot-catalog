@@ -35,6 +35,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Official downloads
+
+- datasheet · en — [KUKA AMR product brochure (PDF)](https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 60 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -187,4 +193,4 @@ Checked 2026-11-19 against the KUKA AMR brochure: 1,000x750x353 mm, 246 kg, 600 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

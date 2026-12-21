@@ -40,6 +40,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Official downloads
+
+- datasheet · en — [TIAGo Pro datasheet 2026 (PDF)](https://pal-robotics.com/wp-content/uploads/2026/10/2026-Datasheet-TIAGo-Pro.pdf)
+- urdf · en — [TIAGo Pro URDF (tiago_pro_robot)](https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro)
+- other · en — [TIAGo Pro simulation (tiago_pro_simulation)](https://github.com/pal-robotics/tiago_pro_simulation)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -56,6 +64,7 @@ Category correction: TIAGo Pro is a WHEELED mobile manipulator (omnidirectional 
 - [github.com](https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro)
 - [github.com](https://github.com/pal-robotics/tiago_pro_simulation)
 - [pal-robotics.com](https://pal-robotics.com/contact/)
+- [pal-robotics.com](https://pal-robotics.com/wp-content/uploads/2026/10/2026-Datasheet-TIAGo-Pro.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -66,4 +75,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

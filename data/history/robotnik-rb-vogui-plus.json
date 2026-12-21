@@ -2,7 +2,7 @@
  "id": "robotnik-rb-vogui-plus",
  "name": "RB-VOGUI+",
  "manufacturer": "Robotnik",
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-17",
@@ -55,6 +55,37 @@
       "note": "Maker product page: 'All Robotnik robots are modular and have a ROS 2-based architecture.'",
       "source": "https://robotnik.eu/products/mobile-robots/rb-vogui+"
      }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://robotnik.eu/products/mobile-robots/rb-vogui+",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "datasheet",
+       "url": "https://robotnik.eu/wp-content/uploads/2023/03/Robotnik-RB-VOGUIDatasheet-230301-EN.pdf",
+       "label": "RB-VOGUI datasheet (PDF)",
+       "lang": "en"
+      },
+      {
+       "type": "urdf",
+       "url": "https://github.com/RobotnikAutomation/rbvogui_common/blob/noetic-devel/rbvogui_description/urdf/bases/rbvogui_base.urdf.xacro",
+       "label": "RB-VOGUI URDF (rbvogui_common)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/RobotnikAutomation/rbvogui_sim",
+       "label": "RB-VOGUI Gazebo simulation (rbvogui_sim)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

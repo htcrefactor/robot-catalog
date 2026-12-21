@@ -43,6 +43,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- urdf · en — [G1 29-DoF URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf)
+- mjcf · en — [G1 29-DoF MJCF model (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml)
+- sdk · en — [unitree_sdk2 (C++/Python SDK)](https://github.com/unitreerobotics/unitree_sdk2)
+- manual · en — [G1 developer documentation (Unitree Support)](https://support.unitree.com/home/en/G1_developer/about_G1)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 130 values from 5 documents, checked against maker sources on 2026-11-04.
@@ -287,4 +296,4 @@ Maker page unitree.com/g1 re-checked 2026-11-17: standing 1,320 x 450 x 200 mm (
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

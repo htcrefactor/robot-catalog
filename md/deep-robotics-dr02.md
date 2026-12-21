@@ -38,6 +38,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- urdf · en — [DR02 URDF (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/urdf/standard/DR02-std.urdf)
+- mjcf · en — [DR02 MJCF model (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/mjcf/standard/DR02_std.xml)
+- other · en — [DR02 USD asset (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/usd/standard/DR02-std.usd)
+- sdk · en — [DEEP Robotics SDK (sdk_deploy)](https://github.com/DeepRoboticsLab/sdk_deploy)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 12 values from 1 document, checked against maker sources on 2026-11-13.
@@ -108,4 +117,4 @@ Maker product page (deeprobotics.cn/en/products/detail/5.html): standing size ap
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

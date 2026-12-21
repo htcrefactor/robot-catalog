@@ -39,6 +39,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- urdf · en — [T1 23-DoF URDF (booster_assets)](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf)
+- mjcf · en — [T1 23-DoF MJCF model (booster_assets)](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml)
+- sdk · en — [Booster Robotics SDK (GitHub)](https://github.com/BoosterRobotics/booster_robotics_sdk) · [archived copy](https://web.archive.org/web/20261104102333/https://github.com/BoosterRobotics/booster_robotics_sdk)
+- manual · en — [T1 product manual — specifications (docs.booster.tech)](https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/) · [archived copy](https://web.archive.org/web/20261203074104/https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 66 values from 5 documents, checked against maker sources on 2026-11-04.
@@ -215,4 +224,4 @@ Maker T1 manual (docs.booster.tech > T1 > Specifications): height 1.18 m, ~30 kg
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -45,6 +45,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- urdf · en — [H1 URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_description/urdf/h1.urdf)
+- mjcf · en — [H1 MJCF model (unitree_mujoco)](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h1/h1.xml)
+- sdk · en — [unitree_sdk2 (C++/Python SDK)](https://github.com/unitreerobotics/unitree_sdk2)
+- manual · en — [H1 developer documentation (Unitree Support)](https://support.unitree.com/home/en/H1_developer/About_H1)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 68 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -203,4 +212,4 @@ Maker figures: about 180 cm, about 47 kg, (1520+285) x 570 x 220 mm, 5 DoF per l
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

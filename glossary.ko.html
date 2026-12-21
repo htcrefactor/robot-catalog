@@ -54,6 +54,7 @@
 <div class="glrow" id="f-dock_type"><h3>도크 유형</h3><p>제조사가 밝힌 충전 장치 유형: 충전 도크, 배터리 교체 스테이션, 무선 충전, 케이블, 접촉식 충전판.</p><p class="small"><b>측정 모호성:</b> 한 로봇이 도크와 수동 케이블·배터리 교체를 모두 지원할 수 있고, 충전 스테이션이 기본 포함인지 별도 판매인지 다를 수 있습니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 주된 또는 자동 충전 수단이 무엇인지, 기본 포함인지.</p></div>
 <div class="glrow" id="f-opportunity_charging"><h3>틈새 충전</h3><p>제조사가 로봇이 임무 사이거나 작업 중 짧게 충전할 수 있다고 밝힌 경우 true. 전용 스테이션 유무는 따로 봅니다.</p><p class="small"><b>측정 모호성:</b> 예약된 자동 재충전을 &#x27;틈새 충전&#x27;이라 부를 수도 있고, 그 표현만으로 충전 시간이나 도크 복귀 여부가 정해지지는 않습니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 도크·무선 패드·작업 중 정지 시 충전인지, 기본 동작인지.</p></div>
 <div class="glrow" id="f-battery_certs"><h3>배터리 인증</h3><p>제조사가 배터리 팩에 대해 밝힌 안전·운송 기준. UN 38.3, IEC 62133, IEC 62619, UL 2271, GB 31241-2014 등입니다.</p><p class="small"><b>측정 모호성:</b> 시험했다는 뜻인지 인증받았다는 뜻인지, 인증이 전체 로봇이 아니라 특정 배터리 옵션에 대한 것일 수 있습니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 인증인지 시험인지, 어떤 배터리 옵션에 대한 것인지.</p></div>
+<div class="glrow" id="f-downloads"><h3>내려받기</h3><p>제조사가 로봇을 위해 직접 공개한 기술 문서와 파일 링크입니다: 데이터시트, 사용 설명서, CAD 모델, URDF·MJCF 파일, SDK, 그 밖의 제조사 문서. 각 항목에 유형·URL·이름·언어가 붙습니다.</p><p class="small"><b>측정 모호성:</b> 같은 문서가 판매처나 커뮤니티 저장소에 다시 올라가 있거나, 제조사가 특정 변형·구버전 펌웨어용 파일을 공개한 경우가 있습니다. 카탈로그는 제조사 자체의 공식 링크만 싣고, 제조사가 공개한 파일이 없는 레코드에는 downloads 목록 자체가 없습니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 문서 유형(datasheet, manual, cad, urdf, mjcf, sdk, other)과 언어, 그리고 링크가 제조사 자체 사이트·문서·저장소인지.</p></div>
 </div>
 <div class="panel"><h2>그룹으로 이동</h2>
 <p class="small"><a href="#g-identity">식별 정보</a> <span class="muted">27</span> · <a href="#g-dimensions-mass">크기 및 무게</a> <span class="muted">46</span> · <a href="#g-mobility-performance">이동 및 성능</a> <span class="muted">65</span> · <a href="#g-terrain-navigation-limits">지형 및 주행 한계</a> <span class="muted">61</span> · <a href="#g-power-battery">전원 및 배터리</a> <span class="muted">49</span> · <a href="#g-charging-docking">충전 및 도킹</a> <span class="muted">53</span> · <a href="#g-environment-protection">환경 및 보호 등급</a> <span class="muted">28</span> · <a href="#g-sensors-perception">센서 및 인지</a> <span class="muted">95</span> · <a href="#g-compute-software">컴퓨팅 및 소프트웨어</a> <span class="muted">59</span> · <a href="#g-connectivity-interfaces">통신 및 인터페이스</a> <span class="muted">51</span> · <a href="#g-payload-mounting">페이로드 및 장착</a> <span class="muted">83</span> · <a href="#g-manipulation">매니퓰레이션</a> <span class="muted">33</span> · <a href="#g-actuation-joints">구동 및 관절</a> <span class="muted">55</span> · <a href="#g-safety-compliance">안전 및 인증</a> <span class="muted">95</span> · <a href="#g-controls-operation">제어 및 운용</a> <span class="muted">66</span> · <a href="#g-audio-lights-hmi">음향, 조명 및 HMI</a> <span class="muted">24</span> · <a href="#g-transport-storage">운송 및 보관</a> <span class="muted">18</span> · <a href="#g-commercial">판매 정보</a> <span class="muted">27</span> · <a href="#g-other">Other</a> <span class="muted">4</span></p>
@@ -1189,8 +1190,8 @@
 </details>
 </section>
 <p class="small muted">정의는 그 항목이 무엇을 기록하는지를 설명합니다. 로봇이 달성해야 할 기준이 아니며, 제조사가 밝힌 값은 카탈로그가 검증한 수치가 아니라 제조사의 주장으로 기록됩니다.</p>
-<p class="small muted">data/spec_keys.json과 data/glossary.json으로 생성했습니다. 마지막 데이터 병합 2026-12-21.</p>
+<p class="small muted">data/spec_keys.json과 data/glossary.json으로 생성했습니다. 마지막 데이터 병합 2026-12-22.</p>
 <p class="small"><a href="specs.html">항목별 공개 모델 전체 보기: 전체 사양 →</a></p>
 </main><div id="foot"></div>
-<script>document.getElementById("foot").innerHTML=footer({updated:"2026-12-21"});</script>
+<script>document.getElementById("foot").innerHTML=footer({updated:"2026-12-22"});</script>
 <script src="assets/glossary.js"></script></body></html>

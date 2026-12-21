@@ -47,6 +47,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- urdf · en — [As2-W URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2w_description/as2w.urdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 58 values from 1 document, checked against maker sources on 2026-11-04.
@@ -200,4 +206,4 @@ Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with ba
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

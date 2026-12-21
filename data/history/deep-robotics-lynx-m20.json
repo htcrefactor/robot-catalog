@@ -2,7 +2,7 @@
  "id": "deep-robotics-lynx-m20",
  "name": "LYNX M20",
  "manufacturer": "DEEP Robotics",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -132,6 +132,49 @@
      "field": "dock_type",
      "from": null,
      "to": "charging dock"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.deeprobotics.cn/en/index/lynx.html",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "manual",
+       "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+       "label": "Lynx M20 Pro user manual V1.0.2 (PDF)",
+       "lang": "en"
+      },
+      {
+       "type": "urdf",
+       "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf",
+       "label": "M20 URDF (deep_robotics_model)",
+       "lang": "en"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml",
+       "label": "M20 MJCF model (deep_robotics_model)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd",
+       "label": "M20 USD asset (deep_robotics_model)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+       "label": "DEEP Robotics SDK (sdk_deploy)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

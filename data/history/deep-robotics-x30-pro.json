@@ -2,7 +2,7 @@
  "id": "deep-robotics-x30-pro",
  "name": "X30 Pro",
  "manufacturer": "DEEP Robotics",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -95,6 +95,43 @@
      "field": "dock_type",
      "from": null,
      "to": "charging dock"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.deeprobotics.cn/en/index/product3.html",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf",
+       "label": "X30 URDF (deep_robotics_model)",
+       "lang": "en"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml",
+       "label": "X30 MJCF model (deep_robotics_model)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd",
+       "label": "X30 USD asset (deep_robotics_model)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+       "label": "DEEP Robotics SDK (sdk_deploy)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

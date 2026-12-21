@@ -36,6 +36,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- urdf · en — [H1-2 URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.urdf)
+- mjcf · en — [H1-2 MJCF model (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.xml)
+- sdk · en — [unitree_sdk2 (C++/Python SDK)](https://github.com/unitreerobotics/unitree_sdk2)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 14 values from 1 document, checked against maker sources on 2026-11-13.
@@ -109,4 +117,4 @@ Maker figures: about 178 cm, about 70 kg, (1503+285) x 510 x 287 mm, 27 DoF tota
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

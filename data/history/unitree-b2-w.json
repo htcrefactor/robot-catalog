@@ -2,7 +2,7 @@
  "id": "unitree-b2-w",
  "name": "B2-W",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -102,6 +102,37 @@
       "https://github.com/unitreerobotics/unitree_mujoco",
       "https://www.younginmobility.com/",
       "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2w/b2w.xml"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.unitree.com/b2-w",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2w_description/urdf/b2w_description.urdf",
+       "label": "B2-W URDF (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2w/b2w.xml",
+       "label": "B2-W MJCF model (unitree_mujoco)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "label": "unitree_sdk2 (C++/Python SDK)",
+       "lang": "en"
+      }
      ]
     }
    ]

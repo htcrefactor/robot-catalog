@@ -2,7 +2,7 @@
  "id": "agilex-scout-2-0",
  "name": "SCOUT 2.0",
  "manufacturer": "AgileX Robotics",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -149,6 +149,37 @@
      "field": "charge_time_full_min",
      "from": null,
      "to": 180
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://global.agilex.ai/products/scout-2-0",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf",
+       "label": "SCOUT 2.0 URDF (scout_ros2)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/agilexrobotics/ugv_sdk",
+       "label": "ugv_sdk (AgileX SDK)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/agilexrobotics/ugv_gazebo_sim",
+       "label": "ugv_gazebo_sim (AgileX simulation)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

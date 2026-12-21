@@ -48,6 +48,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- manual · en — [TurtleBot 4 user manual — features](https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html) · [archived copy](https://web.archive.org/web/20261018050159/https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html)
+- urdf · en — [TurtleBot 4 URDF (turtlebot4_description)](https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro)
+- sdk · en — [turtlebot4 (GitHub)](https://github.com/turtlebot/turtlebot4) · [archived copy](https://web.archive.org/web/20260328210723/https://github.com/turtlebot/turtlebot4)
+- other · en — [TurtleBot 4 simulator (turtlebot4_simulator)](https://github.com/turtlebot/turtlebot4_simulator) · [archived copy](https://web.archive.org/web/20260422200830/https://github.com/turtlebot/turtlebot4_simulator)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 52 values from 6 documents, checked against maker sources on 2026-11-04.
@@ -183,4 +192,4 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

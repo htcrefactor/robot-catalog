@@ -29,6 +29,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- datasheet · en — [Digit 5 product sheet (PDF)](https://resources.agilityrobotics.com/hubfs/Digit%205%20Product%20Sheet.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 36 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -144,7 +150,8 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 - Official page: [agilityrobotics.com](https://www.agilityrobotics.com/solutions/digit-5) · [archived copy](https://web.archive.org/web/20261209011433/https://www.agilityrobotics.com/solutions/digit-5)
 - [agilityrobotics.com](https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale) · [archived copy](https://web.archive.org/web/20261209210833/https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale)
+- [resources.agilityrobotics.com](https://resources.agilityrobotics.com/hubfs/Digit%205%20Product%20Sheet.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

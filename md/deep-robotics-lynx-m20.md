@@ -48,6 +48,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- manual · en — [Lynx M20 Pro user manual V1.0.2 (PDF)](https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf) · [archived copy](https://web.archive.org/web/20251130084818/https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf)
+- urdf · en — [M20 URDF (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf)
+- mjcf · en — [M20 MJCF model (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml)
+- other · en — [M20 USD asset (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd)
+- sdk · en — [DEEP Robotics SDK (sdk_deploy)](https://github.com/DeepRoboticsLab/sdk_deploy)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 66 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -224,4 +234,4 @@ DEEP Robotics Lynx M20 product page (checked 2026-11-17): standing 820 x 430 x 5
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

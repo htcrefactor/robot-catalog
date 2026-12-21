@@ -373,6 +373,46 @@ filters; `index.html` has filter chips for swappable and auto-dock in the addres
 `md/<id>.md`, `llms.txt`, `llms-full.txt` and `jsonld/<id>.json` carry the fields; `glossary.html` /
 `glossary.ko.html` define them and cite the battery standards.
 
+## Official downloads (`downloads`, issue #206)
+
+Buyers need the engineering documents a maker publishes — datasheets, user manuals, CAD,
+URDF/MJCF models and SDKs. Each record may carry one optional `downloads` list; a record whose
+maker publishes none omits the key entirely.
+
+```json
+"downloads": [
+  {"type": "datasheet", "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
+   "label": "Spot specifications (PDF)", "lang": "en"},
+  {"type": "urdf", "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+   "label": "Go2 URDF (unitree_ros)", "lang": "en"}
+]
+```
+
+- **`type`** is one of `datasheet`, `manual`, `cad`, `urdf`, `mjcf`, `sdk`, `other`.
+- **`url`** is the https address of the document, model file, repository or documentation page on
+  the maker's own official site, documentation site or repository. The maker's own GitHub
+  organisation or GitHub Pages site counts as the maker. A mirror, reseller, community port,
+  third-party aggregator or CDN copy is never listed.
+- **`label`** is a short name for the document; **`lang`** is its language code (`en`, `zh`, `ko`,
+  `ja`, …), omitted when the maker states none. Both are copied as the maker writes them.
+- Every `url` is also listed in the record's `sources`, and its host must be the maker's own: the
+  same site domain as `official_url`, a domain of the maker-published developer fields (`sdk`,
+  `sim_models`, `open_source_repos`, `ros2_url`, `ros_source`, `api_source`), or the maker's own
+  GitHub organisation / GitHub Pages account cited by those fields.
+- A record with no maker download omits the field — nothing is filled in, guessed or linked from a
+  third-party copy. Nothing here scores or ranks a robot, and `verification` is unchanged: an
+  `unconfirmed` record stays `unconfirmed`.
+- `scripts/validate.py` fails on a URL that is not https, an unknown `type`, a missing `label`, a
+  malformed `lang`, a duplicate URL, a URL that is not in the record's `sources`, or a URL outside
+  the maker's own domain / GitHub organisation.
+
+**Where it shows.** `robot.html` adds a "Downloads" panel (EN/KO); `table.html` adds a Downloads
+column and a shareable `?dl=has|<type>` filter; `data/robots.csv` gains `has_downloads`,
+`download_types` and `downloads` (each entry `type|lang|label|url`); the static JSON API carries
+the list as stored; `data/export/robots.parquet` carries the same three columns; `jsonld/<id>.json`
+adds one `PropertyValue` per download; `md/<id>.md`, `llms-full.txt` and the glossary define them.
+Every UI string is in `assets/i18n.js` in both languages.
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what

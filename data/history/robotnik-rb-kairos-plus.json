@@ -2,7 +2,7 @@
  "id": "robotnik-rb-kairos-plus",
  "name": "RB-KAIROS+",
  "manufacturer": "Robotnik",
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-17",
@@ -55,6 +55,37 @@
       "note": "Maker product page: 'All Robotnik robots are modular and have a ROS 2-based architecture.'",
       "source": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/"
      }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "datasheet",
+       "url": "https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-KAIROS-5e_2024_EN.pdf",
+       "label": "RB-KAIROS 5e datasheet 2024 (PDF)",
+       "lang": "en"
+      },
+      {
+       "type": "urdf",
+       "url": "https://github.com/RobotnikAutomation/rbkairos_common/blob/melodic-devel/rbkairos_description/urdf/bases/rbkairos_base.urdf.xacro",
+       "label": "RB-KAIROS URDF (rbkairos_common)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/RobotnikAutomation/rbkairos_sim",
+       "label": "RB-KAIROS Gazebo simulation (rbkairos_sim)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }
