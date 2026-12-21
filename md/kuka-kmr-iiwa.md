@@ -27,6 +27,17 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [kuka.com](https://www.kuka.com/ko-kr/)
+- Documentation source: [kuka.com](https://www.kuka.com/en-de)
+- Korean distributor: 쿠카로보틱스코리아 (KUKA Robotics Korea Co., Ltd.) https://www.kuka.com/ko-kr/
+- Distributor source: [kuka.com](https://www.kuka.com/ko-kr/)
+- Korean support contact: [kuka.com](https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -41,6 +52,8 @@ KUKA brochure: platform 700 x 1080 x 630 mm (H x L x W incl. scanners), 390 kg, 
 - [kuka.com](https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf)
 - [my.kuka.com](https://my.kuka.com/s/product/kmr-iiwa-omnimove-c/01t1i000000AQtGAAW?language=en_US)
 - [kuka.com](https://www.kuka.com/ko-kr/)
+- [kuka.com](https://www.kuka.com/en-de)
+- [kuka.com](https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -48,4 +61,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

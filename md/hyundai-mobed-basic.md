@@ -39,6 +39,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [robotics.hyundai.com](https://robotics.hyundai.com/unveiled-robots/mobile/mobedNew.do)
+- Documentation source: [robotics.hyundai.com](https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 42 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -168,7 +176,9 @@ Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table:
 
 - Official page: [hyundai.com](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082)
 - [robotics.hyundai.com](https://robotics.hyundai.com/story/log/view.do?seq=181)
+- [robotics.hyundai.com](https://robotics.hyundai.com/unveiled-robots/mobile/mobedNew.do)
+- [robotics.hyundai.com](https://robotics.hyundai.com/en/unveiled-robots/mobile/mobedNew.do)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

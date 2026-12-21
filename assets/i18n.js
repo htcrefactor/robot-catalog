@@ -194,6 +194,15 @@ en:{
  data_parquet_card:"Hugging Face dataset card — schema, licence, update cadence, data rules, push workflow",
  data_parquet_py:"pandas quickstart",
  data_parquet_note:"Both files are built by scripts/build_parquet.py from data/robots.json and data/specs/*.json on every merge. Empty values are left out, never filled with placeholders; official is true only where the record is verified against a maker source, and every spec row keeps its source URL. No values are added, scored or ranked.",
+ docs_languages:"Doc languages",docs_source:"Docs source",kr_distributor_label:"Korean distributor",kr_support_contact_label:"Korean support contact",
+ kr_support_title:"Korean documentation and support",
+ kr_support_note:"Only what the maker's own pages, or the official Korean distributor the maker names, state: the ISO 639-1 languages of the official documentation, the distributor and a Korean support contact page. An empty value means none was published, never a guess; no distributor is rated, scored or ranked, and an unconfirmed record stays unconfirmed.",
+ kr_support_filter:"Korean support",kr_support_all:"Any",kr_support_any:"Has Korean support",kr_support_docs:"Korean documentation",kr_support_distributor:"KR distributor",kr_support_contact:"KR support contact",
+ kr_support_badge_docs:"KO docs",kr_support_badge_dist:"KR distributor",kr_support_badge_contact:"Support",
+ kr_support_see:"Show every robot with Korean support",col_kr_support:"Korean support",korea_f_support:"Korean support",
+ kr_support_h:"Korean documentation and support",
+ kr_support_sub:"Robots whose maker publishes Korean documentation, has an official Korean distributor or lists a Korean support contact page. Counts are records, not a rating; published material is listed in alphabetical order where shown.",
+ kr_support_stat_docs:"with Korean documentation",kr_support_stat_dist:"with a Korean distributor",kr_support_stat_contact:"with a Korean support contact",kr_support_stat_any:"with any Korean support",
 },
 ko:{
  brand:"로봇 카탈로그",nav_robots:"로봇",nav_korea:"한국 시장",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",nav_fresh:"데이터 신선도",nav_sitefit:"공간 적합성",sf_table_link:"공간에 맞을까요? 출입문·통로·엘리베이터·가반하중으로 걸러 보기 ↗",
@@ -388,7 +397,16 @@ ko:{
  data_parquet_card:"Hugging Face 데이터셋 카드 — 스키마·라이선스·갱신 주기·데이터 규칙·푸시 워크플로",
  data_parquet_py:"pandas 빠른 예제",
  data_parquet_note:"두 파일은 빌드(병합)할 때마다 scripts/build_parquet.py가 data/robots.json과 data/specs/*.json에서 생성합니다. 빈 값은 빈칸 표시 없이 빠지며, official은 레코드가 제조사 출처로 검증된 경우에만 참이고 모든 사양 행은 출처 URL을 유지합니다. 값을 새로 더하거나 점수·순위를 매기지 않습니다.",
-}
+ docs_languages:"문서 언어",docs_source:"문서 출처",kr_distributor_label:"국내 총판",kr_support_contact_label:"국내 지원 연락처",
+ kr_support_title:"한국어 문서 및 국내 지원",
+ kr_support_note:"제조사 자체 페이지 또는 제조사가 지정한 국내 공식 총판 페이지에 적힌 내용만 담았습니다: 공식 문서의 ISO 639-1 언어, 국내 총판, 한국어 지원 연락처 페이지입니다. 값이 비어 있다는 것은 공개된 자료가 없다는 뜻이고 추정하지 않습니다. 총판을 평가하거나 점수·순위를 매기지 않으며 미확인 레코드는 미확인으로 남습니다.",
+ kr_support_filter:"한국어 지원",kr_support_all:"전체",kr_support_any:"한국어 지원 있음",kr_support_docs:"한국어 문서",kr_support_distributor:"국내 총판",kr_support_contact:"국내 지원 연락처",
+ kr_support_badge_docs:"한국어 문서",kr_support_badge_dist:"국내 총판",kr_support_badge_contact:"지원 연락처",
+ kr_support_see:"한국어 지원이 있는 로봇 전체 보기",col_kr_support:"한국어 지원",korea_f_support:"한국어 지원",
+ kr_support_h:"한국어 문서와 국내 지원",
+ kr_support_sub:"제조사가 한국어 문서를 공개했거나 국내 공식 총판이 있거나 국내 지원 연락처를 밝힌 로봇입니다. 숫자는 레코드 수일 뿐 평가가 아닙니다.",
+ kr_support_stat_docs:"한국어 문서 있음",kr_support_stat_dist:"국내 총판 있음",kr_support_stat_contact:"국내 지원 연락처 있음",kr_support_stat_any:"한국어 지원 있음",
+},
 };
 const VALUE_KO={"AMR":"AMR","AGV":"AGV","Humanoid":"휴머노이드","Quadruped":"4족 보행","Wheel-legged":"바퀴-다리형","Indoor delivery":"실내 배송","Outdoor delivery":"실외 배송","Mobile platform":"모바일 플랫폼","Misc":"기타",
 "Wheeled":"바퀴형","Tracked":"궤도형","Legged":"보행형","Commercial":"상용","Pre-order":"사전 주문","Pilot":"시범 운영","Research":"연구용","Discontinued":"단종","Announced":"발표됨","Prototype":"프로토타입",
@@ -402,7 +420,8 @@ const FIELD_LABEL={name:"f_name",manufacturer:"col_maker",country:"col_country",
  original_category:"f_origcat",verification:"f_verification",last_verified:"f_last_verified",note:"f_note",data_source:"f_datasource",image_url:"f_image",image_source:"f_imagesrc",
  videos:"f_videos",seen_on:"f_seenon",id:"f_name",
  max_slope_deg:"t_max_slope",max_step_height_mm:"t_max_step",stairs:"t_stairs",stairs_max_riser_mm:"t_stairs_riser",min_turning_radius_mm:"t_turn",ground_clearance_mm:"t_clearance",min_door_width_mm:"t_door",terrain_source:"f_terrain_source",availability:"avail_title",interop:"io_title",
- battery_capacity_wh:"batt_capacity",battery_chemistry:"batt_chemistry",battery_swappable:"batt_swappable",charge_time_full_min:"batt_charge_time",auto_dock:"batt_auto_dock",dock_type:"batt_dock_type",opportunity_charging:"batt_opp_charging",battery_certs:"batt_certs"};
+ battery_capacity_wh:"batt_capacity",battery_chemistry:"batt_chemistry",battery_swappable:"batt_swappable",charge_time_full_min:"batt_charge_time",auto_dock:"batt_auto_dock",dock_type:"batt_dock_type",opportunity_charging:"batt_opp_charging",battery_certs:"batt_certs",
+ docs_languages:"docs_languages",docs_source:"docs_source",kr_distributor:"kr_distributor_label",kr_support_contact_url:"kr_support_contact_label"};
 // Units shown next to a changed value in the change lists.
 const FIELD_UNIT={length_mm:"mm",width_mm:"mm",height_mm:"mm",wheel_diameter_mm:"mm",weight_kg:"kg",payload_kg:"kg",max_speed_mps:"m/s",min_speed_mps:"m/s",runtime_h:"h",battery_wh:"Wh",price_usd:"USD",
  max_slope_deg:"°",max_step_height_mm:"mm",stairs_max_riser_mm:"mm",min_turning_radius_mm:"mm",ground_clearance_mm:"mm",min_door_width_mm:"mm",battery_capacity_wh:"Wh",charge_time_full_min:"min"};

@@ -558,3 +558,43 @@ is deterministic (no clock: the dates come from `data/history/*.json`, `data/CHA
 `python3 scripts/build_makers.py`, `python3 scripts/build_usecases.py`, `python3 scripts/build_llms.py`
 and `python3 scripts/validate.py`. `python3 scripts/test_feeds.py` checks every feed parses as Atom,
 scope, limits, unconfirmed labels, the index, page links and EN/KO strings.
+
+## 16. Korean documentation and local support (`docs_languages`, `kr_distributor`, `kr_support_contact_url`, issue #207)
+
+Korean buyers need to know whether a maker publishes Korean documentation and where to ask for
+local support. Each record may carry these optional, maker-sourced fields (full rules in
+`data/SCHEMA.md`). A record whose maker publishes none of them omits every one — nothing is filled in
+by guess, no distributor is rated or ranked, and an `unconfirmed` record stays `unconfirmed`.
+
+```json
+"docs_languages": ["en", "ko"],             // ISO 639-1 lowercase codes, sorted
+"docs_sources": ["https://…", "https://…"], // maker pages behind the list (or "docs_source": "https://…")
+"kr_distributor": {"name": "…", "url": "https://…", "source": "https://…"},
+"kr_support_contact_url": "https://…"       // maker or maker-named Korean support contact page
+```
+
+- **Official maker or official distributor pages only**: the maker's own page/document, or the
+  official Korean distributor's page. Every URL is also listed in the record's `sources`.
+- `docs_languages` needs `docs_source` (one URL) or `docs_sources` (a list). `kr_distributor` is one
+  object with `name`, `url` (https) and `source` (https) — the maker page naming the distributor, or
+  the distributor's own official page stating the partnership. `kr_support_contact_url` is an https
+  URL of the maker's or the distributor's Korean support/contact page.
+- The KC certification and public-procurement fields of #198/#200 are separate and are not repeated.
+- **Where it shows.** `robot.html` prints a "Korean documentation and support" panel (glossary-linked);
+  `table.html` has a "Korean support" filter (`?krsupport=docs|distributor|contact|any`) and a
+  `Korean support` badge column; `korea.html` has a Korean support section, filter chip and badges;
+  `data/robots.csv`, `data/export/robots.parquet`, `md/<id>.md`, `llms.txt` and `jsonld/<id>.json`
+  carry the values; `glossary.html` / `glossary.ko.html` define the fields. Every UI string is in
+  `assets/i18n.js` in both EN and KO (`kr_support_*`, `docs_languages`, `kr_distributor_label`,
+  `kr_support_contact_label`, `col_kr_support`, `korea_f_support`).
+
+**To change a value:** edit the record in `data/parts/` by id, add the URL(s) to its `sources`, then run
+
+```
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_sitemap.py && python3 scripts/build_llms.py
+python3 scripts/build_jsonld.py && python3 scripts/build_makers.py
+python3 scripts/build_glossary.py
+python3 scripts/validate.py
+python3 scripts/test_korean_support.py   # data invariants, UI helpers, i18n parity, CSV/Parquet/API
+```

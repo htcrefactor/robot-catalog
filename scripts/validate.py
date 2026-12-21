@@ -30,6 +30,15 @@ BATTERY_KEYS = ("battery_capacity_wh", "battery_chemistry", "battery_swappable",
                 "auto_dock", "dock_type", "opportunity_charging", "battery_certs")
 DOCK_TYPES = ["charging dock", "battery swap station", "wireless charging", "cable", "contact plate"]
 BATTERY_CERTS = ["UN 38.3", "IEC 62133", "IEC 62619", "UL 2271", "UL 2054", "GB 31241-2014"]
+# Korean documentation and local support (issue #207): the record keys the feature adds, the keys one
+# kr_distributor object may carry, and the ISO 639-1 language codes a record may list.
+KR_SUPPORT_KEYS = ("docs_languages", "docs_source", "docs_sources", "kr_distributor", "kr_support_contact_url")
+KR_DIST_KEYS = {"name", "url", "source"}
+ISO_LANGS = set("""aa ab ae af ak am an ar as av ay az ba be bg bh bi bm bn bo br bs ca ce ch co cr cs cu cv cy da de
+ dv dz ee el en eo es et eu fa ff fi fj fo fr fy ga gd gl gn gu gv ha he hi ho hr ht hu hy hz ia id ie ig ii ik io
+ is it iu ja jv ka kg ki kj kk kl km kn ko kr ks ku kv kw ky la lb lg li ln lo lt lu lv mg mh mi mk ml mn mr ms mt
+ my na nb nd ne ng nl nn no nr nv ny oc oj om or os pa pi pl ps pt qu rm rn ro ru rw sa sc sd se sg si sk sl sm sn
+ so sq sr ss st su sv sw ta te tg th ti tk tl tn to tr ts tt tw ty ug uk ur uz ve vi vo wa wo xh yi yo za zh zu""".split())
 ISO_COUNTRY = set("""AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS
 BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET
 FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO
@@ -314,6 +323,78 @@ def check_battery(r, rid):
                 err.append(f"{rid}: battery_certs must be listed in the schema's order {BATTERY_CERTS}")
 
 
+def check_korean_support(r, rid):
+    """A record's Korean documentation and local support fields (issue #207): ISO 639-1 language codes
+    with a maker source behind them, an optional official Korean distributor object (name + https URL +
+    https source) and an optional Korean support contact URL. Every URL is listed in the record's
+    sources; nothing is inferred, and no distributor is rated or ranked."""
+    if not any(k in r and r.get(k) is not None for k in KR_SUPPORT_KEYS):
+        return
+    srcs = r.get("sources") or []
+    if not srcs:
+        err.append(f"{rid}: Korean support fields are set but the record has no source URL")
+    dl = r.get("docs_languages")
+    ds = r.get("docs_source")
+    dss = r.get("docs_sources")
+    if dl is not None:
+        if not isinstance(dl, list) or not dl or not all(isinstance(x, str) and x for x in dl):
+            err.append(f"{rid}: docs_languages must be a non-empty list of ISO 639-1 codes")
+        else:
+            if len(set(dl)) != len(dl):
+                err.append(f"{rid}: docs_languages lists the same language more than once")
+            for x in dl:
+                if not re.fullmatch(r"[a-z]{2}", x) or x not in ISO_LANGS:
+                    err.append(f"{rid}: docs_languages value {x!r} is not an ISO 639-1 code in lowercase")
+            if dl != sorted(set(dl)):
+                err.append(f"{rid}: docs_languages must be sorted with no duplicates")
+    if ds is not None and dss is not None:
+        err.append(f"{rid}: docs_languages has both docs_source and docs_sources — keep one")
+    if dss is not None and (not isinstance(dss, list) or not dss):
+        err.append(f"{rid}: docs_sources must be a non-empty list of URLs")
+        dss = []
+    listed = [ds] if ds is not None else (dss or [])
+    for u in listed:
+        if not is_url(u):
+            err.append(f"{rid}: docs source must be an http(s) URL, got {u!r}")
+        elif u not in srcs:
+            err.append(f"{rid}: docs source {u} is not listed in the record's sources")
+    if len(set(listed)) != len(listed):
+        err.append(f"{rid}: docs source lists the same URL more than once")
+    if dl is not None and not listed:
+        err.append(f"{rid}: docs_languages needs docs_source or docs_sources as an http(s) URL")
+    if listed and dl is None:
+        err.append(f"{rid}: docs_source is set but docs_languages is missing")
+    kd = r.get("kr_distributor")
+    if kd is not None:
+        if not isinstance(kd, dict):
+            err.append(f"{rid}: kr_distributor must be an object")
+        else:
+            for k in sorted(set(kd) - KR_DIST_KEYS):
+                err.append(f"{rid}: unknown kr_distributor key {k}")
+            missing = KR_DIST_KEYS - set(kd)
+            if missing:
+                err.append(f"{rid}: kr_distributor is missing {sorted(missing)}")
+            nm = kd.get("name")
+            if not (isinstance(nm, str) and nm.strip()) or len(str(nm)) > 160:
+                err.append(f"{rid}: kr_distributor.name must be a non-empty string")
+            u = kd.get("url")
+            if not (isinstance(u, str) and u.startswith("https://")):
+                err.append(f"{rid}: kr_distributor.url must be an https URL")
+            elif u not in srcs:
+                err.append(f"{rid}: kr_distributor.url {u} is not listed in the record's sources")
+            s = kd.get("source")
+            if not (isinstance(s, str) and s.startswith("https://")):
+                err.append(f"{rid}: kr_distributor.source must be an https URL")
+            elif s not in srcs:
+                err.append(f"{rid}: kr_distributor.source {s} is not listed in the record's sources")
+    kc = r.get("kr_support_contact_url")
+    if kc is not None:
+        if not (isinstance(kc, str) and kc.startswith("https://")):
+            err.append(f"{rid}: kr_support_contact_url must be an https URL")
+        elif kc not in srcs:
+            err.append(f"{rid}: kr_support_contact_url {kc} is not listed in the record's sources")
+
+
 def load_fx():
     p = os.path.join(root, "data/fx.json")
     try:
@@ -380,6 +461,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         check_availability(r, i)
         check_interop(r, i)
         check_battery(r, i)
+        check_korean_support(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
             v = r.get(k)

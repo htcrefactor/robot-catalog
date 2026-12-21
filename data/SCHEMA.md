@@ -373,6 +373,45 @@ filters; `index.html` has filter chips for swappable and auto-dock in the addres
 `md/<id>.md`, `llms.txt`, `llms-full.txt` and `jsonld/<id>.json` carry the fields; `glossary.html` /
 `glossary.ko.html` define them and cite the battery standards.
 
+## Korean documentation and local support (`docs_languages`, `kr_distributor`, `kr_support_contact_url`, issue #207)
+
+Korean buyers, SIs and researchers need to find official material in Korean and a local place to ask.
+A record may carry these optional, maker-sourced fields; a record whose maker publishes none of them
+omits every one of them (never `null`, never an empty list), and nothing is filled in by inference.
+The KC certification and public-procurement fields of issue #198/#200 are separate and are not
+repeated here.
+
+```json
+"docs_languages": ["en", "ko"],                 // ISO 639-1 lowercase codes, sorted, no duplicates
+"docs_source": "https://…",                     // maker page that states the documentation languages
+"docs_sources": ["https://…", "https://…"],     // one per language when no single page carries both
+"kr_distributor": {                             // the maker's official Korean distributor; omit when none
+  "name": "영인모빌리티(주)",
+  "url": "https://www.younginmobility.com/",    // the distributor's official page (https)
+  "source": "https://…"                         // maker or distributor page that names the channel
+},
+"kr_support_contact_url": "https://…"           // maker or maker-named Korean support contact page
+```
+
+- **Official maker or official distributor pages only.** `docs_languages` lists the languages the
+  maker publishes its official documentation in, as ISO 639-1 codes in lowercase, sorted and without
+  duplicates. `docs_source` (one URL) or `docs_sources` (a list, when the languages are evidenced by
+  more than one page) is the maker page behind the list; it is required whenever `docs_languages` is
+  present, and both are always also listed in the record's `sources`.
+- **`kr_distributor`** is one object: the distributor's official `name`, its official `url` (https)
+  and a `source` https URL — the maker page that names the distributor, or the distributor's own
+  official page where it states the official partnership. Both URLs are also listed in the record's
+  `sources`. It is omitted when the maker names no Korean distributor (a Korean maker selling direct
+  keeps no block). No distributor is rated, scored or ranked.
+- **`kr_support_contact_url`** is the official Korean support or contact page (the maker's own
+  Korean page or the Korean distributor's support page), https, and also listed in `sources`.
+- A record's `verification` is never changed by these fields: an `unconfirmed` record stays
+  `unconfirmed`, and a record with no official page for a value leaves the field out.
+- `scripts/validate.py` fails on an unknown key, a language code that is not ISO 639-1 lowercase, an
+  unsorted or duplicated list, a `docs_languages` without a source, a source URL not listed in the
+  record's `sources`, a non-https URL in `kr_distributor`/`kr_support_contact_url`, or a
+  `kr_distributor` entry without name, url and source.
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what

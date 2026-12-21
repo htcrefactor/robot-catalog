@@ -52,6 +52,16 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en
+- Documentation source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/)
+- Korean distributor: MiR 코리아 (Mobile Industrial Robots - 한국) https://mobile-industrial-robots.com/ko/contacts
+- Distributor source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
+- Korean support contact: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 76 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -215,7 +225,8 @@ Checked 2026-11-19 against the MiR specification page: 1934x820x2120 mm, 750 kg,
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

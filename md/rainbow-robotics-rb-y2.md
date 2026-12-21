@@ -24,6 +24,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [rainbow-robotics.com](https://rainbow-robotics.com/%ea%b3%a0%ea%b0%9d%ec%a7%80%ec%9b%90/%ec%9e%90%eb%a3%8c%ec%8b%a4/download/)
+- Documentation source: [rainbow-robotics.com](https://rainbow-robotics.com/en/customer-support/resources/)
+- Korean support contact: [rainbow-robotics.com](https://rainbow-robotics.com/%ea%b3%a0%ea%b0%9d%ec%a7%80%ec%9b%90/%eb%ac%b8%ec%9d%98%ed%95%98%ea%b8%b0/)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -38,6 +47,9 @@ Official product page exists but marked 'Coming soon' with no published specs. S
 - [rainbow-robotics.com](https://rainbow-robotics.com/en/products/lineup)
 - [rainbow-robotics.com](https://rainbow-robotics.com/)
 - [rainbow-robotics.com](https://rainbow-robotics.com/en/company/contact-location/)
+- [rainbow-robotics.com](https://rainbow-robotics.com/%ea%b3%a0%ea%b0%9d%ec%a7%80%ec%9b%90/%ec%9e%90%eb%a3%8c%ec%8b%a4/download/)
+- [rainbow-robotics.com](https://rainbow-robotics.com/en/customer-support/resources/)
+- [rainbow-robotics.com](https://rainbow-robotics.com/%ea%b3%a0%ea%b0%9d%ec%a7%80%ec%9b%90/%eb%ac%b8%ec%9d%98%ed%95%98%ea%b8%b0/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -45,4 +57,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

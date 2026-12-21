@@ -19,6 +19,8 @@ CSV_COLUMNS = [
     "min_turning_radius_mm", "ground_clearance_mm", "min_door_width_mm", "terrain_source",
     "sold_in", "ordering", "distributors", "support_regions", "availability_source",
     "fleet_protocols", "integration_interfaces", "interop_source",
+    "docs_languages", "docs_source", "kr_distributor", "kr_distributor_url", "kr_distributor_source",
+    "kr_support_contact_url",
     "api_support", "sdk_available", "sdk_name", "onboard_compute",
     "compute_detail", "ros_support", "ros2_support", "ros_distros", "ros_source",
     "sdk_languages", "sdk_url", "sim_models", "api_access", "api_source", "sensors",
@@ -101,15 +103,33 @@ def interop_cells(record):
     }
 
 
+def korean_support_cells(record):
+    """The Korean documentation and local support fields (issue #207) flattened into CSV columns:
+    the documentation languages and the page behind them, the official Korean distributor (name, URL
+    and source) and the Korean support contact URL. Only values the record carries are printed."""
+    kd = record.get("kr_distributor") or {}
+    docs_src = record.get("docs_source") or "; ".join(record.get("docs_sources") or [])
+    return {
+        "docs_languages": csv_cell(record.get("docs_languages") or None),
+        "docs_source": csv_cell(docs_src or None),
+        "kr_distributor": csv_cell(kd.get("name") or None),
+        "kr_distributor_url": csv_cell(kd.get("url") or None),
+        "kr_distributor_source": csv_cell(kd.get("source") or None),
+        "kr_support_contact_url": csv_cell(record.get("kr_support_contact_url") or None),
+    }
+
+
 def csv_row(record, archive_count=None):
     """One record as a CSV row, in CSV_COLUMNS order. `archive_count` fills the last column, the
     number of archived copies the record has in data/archive.json (0 when none or unknown)."""
     avail = availability_cells(record)
     soft = software_cells(record)
     interop = interop_cells(record)
+    krsup = korean_support_cells(record)
     cells = dict(avail)
     cells.update(soft)
     cells.update(interop)
+    cells.update(krsup)
     row = [cells[k] if k in cells else csv_cell(record.get(k)) for k in CSV_COLUMNS if k != "archive_url_count"]
     row.append(csv_cell(archive_count or 0))
     return row

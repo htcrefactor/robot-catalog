@@ -35,6 +35,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [kuka.com](https://www.kuka.com/ko-kr/)
+- Documentation source: [kuka.com](https://www.kuka.com/en-de)
+- Korean distributor: 쿠카로보틱스코리아 (KUKA Robotics Korea Co., Ltd.) https://www.kuka.com/ko-kr/
+- Distributor source: [kuka.com](https://www.kuka.com/ko-kr/)
+- Korean support contact: [kuka.com](https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 60 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -184,7 +195,9 @@ Checked 2026-11-19 against the KUKA AMR brochure: 1,000x750x353 mm, 246 kg, 600 
 - Official page: [kuka.com](https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive)
 - [kuka.com](https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf)
 - [kuka.com](https://www.kuka.com/ko-kr/)
+- [kuka.com](https://www.kuka.com/en-de)
+- [kuka.com](https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

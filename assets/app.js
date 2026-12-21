@@ -140,6 +140,21 @@ const DOCK_TYPES=["charging dock","battery swap station","wireless charging","ca
 const dockKey=v=>"dock_"+String(v||"").toLowerCase().replace(/[^a-z0-9]+/g,"_");
 const dockLabel=v=>t(dockKey(v));
 const hasBatteryInfo=r=>["battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs"].some(k=>hasVal(r&&r[k]));
+// ---- Korean documentation and local support (issue #207) ----
+// A record carries only what its maker (or the official Korean distributor it names) publishes: the
+// ISO 639-1 languages of the official documentation, the Korean distributor and the Korean support
+// contact page. An absent value means none was published; nothing is inferred or ranked.
+const NK_KR_SUPPORT=["docs_languages","docs_source","docs_sources","kr_distributor","kr_support_contact_url"];
+const docsLangs=r=>Array.isArray(r&&r.docs_languages)?r.docs_languages:[];
+const krDistributor=r=>(r&&r.kr_distributor)||null;
+const krSupportContact=r=>(r&&r.kr_support_contact_url)||"";
+const hasKoreanDocs=r=>docsLangs(r).includes("ko");
+const hasKoreanDistributor=r=>!!krDistributor(r);
+const hasKoreanSupport=r=>hasKoreanDocs(r)||hasKoreanDistributor(r)||!!krSupportContact(r);
+const KR_SUPPORT_FILTERS=["any","docs","distributor","contact"];
+const krSupportBadges=r=>[hasKoreanDocs(r)&&"docs",hasKoreanDistributor(r)&&"distributor",!!krSupportContact(r)&&"contact"].filter(Boolean);
+function krSupportMatch(r,v){if(!v)return true;if(v==="any")return hasKoreanSupport(r);if(v==="docs")return hasKoreanDocs(r);
+ if(v==="distributor")return hasKoreanDistributor(r);if(v==="contact")return !!krSupportContact(r);return false;}
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

@@ -44,6 +44,16 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en
+- Documentation source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/)
+- Korean distributor: MiR 코리아 (Mobile Industrial Robots - 한국) https://mobile-industrial-robots.com/ko/contacts
+- Distributor source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
+- Korean support contact: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -59,6 +69,7 @@ Runtime 9 h 50 min with no payload (6 h 45 min at max payload); 'up to 10 h' hea
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -66,4 +77,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

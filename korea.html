@@ -4,6 +4,7 @@
 <h1 data-i18n="korea_title"></h1>
 <p class="muted" data-i18n="korea_sub"></p>
 <div class="stats" id="stats"></div>
+<div class="panel" id="krsupPanel"></div>
 <div class="controls"><input type="search" id="q" data-i18n-ph="search"><select id="cat" data-i18n-aria="category"></select><span class="small muted" id="n"></span></div>
 <div class="controls"><span class="small muted" id="rlabel"></span><div class="chiprow" id="reasons"></div></div>
 <div class="grid" id="grid"></div>
@@ -19,7 +20,7 @@ const madeKR=r=>r.country==="South Korea";
 const hasChan=r=>(r.kr_distributors||[]).length>0;
 const hasKRW=r=>(r.price_observations||[]).some(o=>o.currency==="KRW");
 const inKR=r=>madeKR(r)||hasChan(r)||!!r.name_ko||hasKRW(r);
-const REASONS=[["maker",madeKR,"korean_makers"],["chan",hasChan,"kr_channels"],["krw",hasKRW,"korea_f_krw"]];
+const REASONS=[["maker",madeKR,"korean_makers"],["chan",hasChan,"kr_channels"],["krw",hasKRW,"korea_f_krw"],["krsup",hasKoreanSupport,"korea_f_support"]];
 const P0=new URLSearchParams(location.search); // filter state is read from the URL, so a view can be shared
 let all=[],cat="All",picked=new Set(),fx=null;
 // A picked reason narrows the list to robots that match at least one of the picked reasons.
@@ -47,7 +48,7 @@ document.getElementById("n").textContent=t("n_of",{n:list.length,m:all.length});
 document.getElementById("grid").innerHTML=list.map(r=>`<a class="card" href="robot.html?id=${encodeURIComponent(r.id)}">
 <div class="mk">${esc(makerText(r))}${makerSub(r)?` <span class="muted small">${esc(makerSub(r))}</span>`:""}</div>
 <div class="nm">${esc(nameText(r))}${nameSub(r)?` <span class="muted small">${esc(nameSub(r))}</span>`:""}</div>
-<div><span class="tag" style="background:${CAT_COLORS[r.category]}22;color:${CAT_COLORS[r.category]}">${esc(tv(r.category))}</span>${madeKR(r)?`<span class="tag plain">${t("korea_made_tag")}</span>`:""}${hasChan(r)?`<span class="tag plain">🇰🇷 ${t("kr_market")}</span>`:""}${r.verification!=="official"?`<span class="tag plain" title="${esc(r.verification==="unconfirmed"?t("pv_unconfirmed_t"):t("pv_unchecked_t"))}">${t("pv_unconfirmed")}</span>`:""}</div>
+<div><span class="tag" style="background:${CAT_COLORS[r.category]}22;color:${CAT_COLORS[r.category]}">${esc(tv(r.category))}</span>${madeKR(r)?`<span class="tag plain">${t("korea_made_tag")}</span>`:""}${hasChan(r)?`<span class="tag plain">🇰🇷 ${t("kr_market")}</span>`:""}${hasKoreanDocs(r)?`<span class="tag plain">${t("kr_support_badge_docs")}</span>`:""}${hasKoreanDistributor(r)?`<span class="tag plain">${t("kr_support_badge_dist")}</span>`:""}${krSupportContact(r)?`<span class="tag plain">${t("kr_support_badge_contact")}</span>`:""}${r.verification!=="official"?`<span class="tag plain" title="${esc(r.verification==="unconfirmed"?t("pv_unconfirmed_t"):t("pv_unchecked_t"))}">${t("pv_unconfirmed")}</span>`:""}</div>
 <div class="kv"><span>${t("max_speed")}</span><span>${fmt(r.max_speed_mps,"m/s")}</span><span>${t("payload")}</span><span>${fmt(r.payload_kg,"kg")}</span></div>
 ${priceLine(r)}${chanLine(r)}</a>`).join("")||`<p class="muted">${t("no_match")}</p>`;}
 // Only the reasons that actually apply to a record are offered as filters, each with its count.
@@ -58,6 +59,7 @@ const k=b.dataset.r;if(picked.has(k))picked.delete(k);else picked.add(k);writeUR
 (async()=>{const d=await loadData();all=d.robots.filter(inKR);fx=await loadFx();
 document.getElementById("rlabel").textContent=t("korea_filter_group");
 document.getElementById("stats").innerHTML=`<div class="stat"><b>${all.length}</b>${t("robots")}</div><div class="stat"><b>${new Set(all.map(r=>r.manufacturer)).size}</b>${t("manufacturers")}</div><div class="stat"><b>${new Set(all.filter(madeKR).map(r=>r.manufacturer)).size}</b>${t("korean_makers")}</div><div class="stat"><b>${all.filter(hasChan).length}</b>${t("korea_stat_chan")}</div>`;
+document.getElementById("krsupPanel").innerHTML=`<h2>${t("kr_support_h")}</h2><p class="small muted">${t("kr_support_sub")}</p><div class="stats"><div class="stat"><b>${all.filter(hasKoreanDocs).length}</b>${t("kr_support_stat_docs")}</div><div class="stat"><b>${all.filter(hasKoreanDistributor).length}</b>${t("kr_support_stat_dist")}</div><div class="stat"><b>${all.filter(r=>!!krSupportContact(r)).length}</b>${t("kr_support_stat_contact")}</div><div class="stat"><b>${all.filter(hasKoreanSupport).length}</b>${t("kr_support_stat_any")}</div></div><p class="small"><a href="table.html?krsupport=any" title="${esc(t("kr_support_see"))}">${t("kr_support_see")} →</a></p>`;
 const sel=document.getElementById("cat");sel.setAttribute("aria-label",t("category"));sel.add(new Option(t("all_cats"),"All"));
 CATS.filter(c=>all.some(r=>r.category===c)).forEach(c=>sel.add(new Option(tv(c),c)));
 if([...sel.options].some(o=>o.value===P0.get("cat"))){cat=P0.get("cat");sel.value=cat;}

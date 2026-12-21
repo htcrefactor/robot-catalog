@@ -21,6 +21,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): ko
+- Documentation source: [robot.baemin.com](https://robot.baemin.com)
+- Korean support contact: [robot.baemin.com](https://robot.baemin.com/contactus)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 19 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -109,7 +117,8 @@ Woowa Brothers' own robot site (robot.baemin.com) describes Dilly only in servic
 - Official page: [robot.baemin.com](https://robot.baemin.com)
 - [kiria.org](https://www.kiria.org/portal/cert/portalCertEstiStats.do)
 - [mk.co.kr](https://www.mk.co.kr/news/business/10547977)
+- [robot.baemin.com](https://robot.baemin.com/contactus)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

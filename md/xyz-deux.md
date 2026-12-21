@@ -33,6 +33,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): ko
+- Documentation source: [xyzjp.imweb.me](https://xyzjp.imweb.me/DEUX)
+- Korean support contact: [xyzjp.imweb.me](https://xyzjp.imweb.me/contact)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -45,6 +53,7 @@ Maker spec table: W530 x D652 mm, height 900-1550 mm (the taller figure is recor
 
 - Official page: [xyzjp.imweb.me](https://xyzjp.imweb.me/DEUX)
 - [github.com](https://github.com/xyz-brainx/deux_description)
+- [xyzjp.imweb.me](https://xyzjp.imweb.me/contact)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -53,4 +62,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

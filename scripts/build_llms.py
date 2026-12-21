@@ -128,6 +128,25 @@ def battery_rows(r):
     return rows
 
 
+def korean_support_rows(r):
+    """The Korean documentation and local support fields (issue #207) as Markdown lines. Only stored
+    values are printed, and a record with none of them prints nothing."""
+    rows = []
+    if r.get("docs_languages"):
+        rows.append("Documentation languages (ISO 639-1): " + ", ".join(r["docs_languages"]))
+    docs_srcs = [r["docs_source"]] if r.get("docs_source") else list(r.get("docs_sources") or [])
+    for u in docs_srcs:
+        rows.append("Documentation source: %s" % link(u))
+    kd = r.get("kr_distributor") or {}
+    if kd.get("name"):
+        rows.append("Korean distributor: %s %s" % (plain(kd["name"]), kd.get("url") or ""))
+    if kd.get("source"):
+        rows.append("Distributor source: %s" % link(kd["source"]))
+    if r.get("kr_support_contact_url"):
+        rows.append("Korean support contact: %s" % link(r["kr_support_contact_url"]))
+    return rows
+
+
 def load():
     data = json.load(open(os.path.join(ROOT, "data", "robots.json"), encoding="utf-8"))
     specs = {}
@@ -366,6 +385,19 @@ def robot_md(r, meta, spec, archive=None):
           "left out rather than estimated. Nothing is scored or ranked.")
         a("")
 
+    ks_rows = korean_support_rows(r)
+    if ks_rows:
+        a("## Korean documentation and support")
+        a("")
+        for line in ks_rows:
+            a("- " + line)
+        a("")
+        a("Only official maker pages, or the official Korean distributor the maker names, are recorded "
+          "here: the ISO 639-1 languages of the official documentation, the distributor and the Korean "
+          "support contact page. No distributor is rated, scored or ranked, and a value the maker does "
+          "not state is left out.")
+        a("")
+
     if spec and spec.get("specs"):
         docs = spec.get("documents") or []
         a("## Full spec sheet")
@@ -488,6 +520,7 @@ def build_llms(data, specs):
     with_availability = sum(1 for r in robots if r.get("availability"))
     with_interop = sum(1 for r in robots if r.get("interop"))
     with_battery = sum(1 for r in robots if battery_rows(r))
+    with_kr_support = sum(1 for r in robots if korean_support_rows(r))
 
     out = []
     a = out.append
@@ -526,6 +559,11 @@ def build_llms(data, specs):
       "opportunity charging, battery certifications); the mega table filters on swappable with "
       "?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none."
       % with_battery)
+    a("- Korean documentation and local support: %d records state the ISO 639-1 languages of the "
+      "official documentation, an official Korean distributor or a Korean support contact page, each "
+      "taken from a maker or official distributor page; the mega table filters on it with "
+      "?krsupport=docs|distributor|contact|any and korea.html has a Korean support section. A record "
+      "whose maker states none keeps no field." % with_kr_support)
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "

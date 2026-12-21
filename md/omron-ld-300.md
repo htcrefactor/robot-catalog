@@ -41,6 +41,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [robotics.omron.com](https://robotics.omron.com/ko/)
+- Documentation source: [robotics.omron.com](https://robotics.omron.com/)
+- Korean distributor: 한국오므론제어기기(주) https://www.omron.co.kr/
+- Distributor source: [omron.co.kr](https://www.omron.co.kr/)
+- Korean support contact: [robotics.omron.com](https://robotics.omron.com/ko/contact/)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 69 values from 3 documents, checked against maker sources on 2026-11-19.
@@ -199,7 +210,11 @@ Announced and opened for orders 2026-11-18 (Americas and Europe first); shipment
 - Official page: [robotics.omron.com](https://robotics.omron.com/new-ld-series/)
 - [robotics.omron.com](https://robotics.omron.com/news/new-ld-series-amr-launch/)
 - [robotics.omron.com](https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf)
+- [robotics.omron.com](https://robotics.omron.com/ko/)
+- [robotics.omron.com](https://robotics.omron.com/)
+- [omron.co.kr](https://www.omron.co.kr/)
+- [robotics.omron.com](https://robotics.omron.com/ko/contact/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

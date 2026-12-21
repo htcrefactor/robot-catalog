@@ -22,6 +22,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): ko
+- Documentation source: [t-robotics.co.kr](https://www.t-robotics.co.kr/)
+- Korean support contact: [t-robotics.co.kr](https://www.t-robotics.co.kr/onlineInquiry/onlineInquiryView.do?menu=5&submenu=2&fpCode=FIELD_TYPE)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -35,6 +43,8 @@ Maker product page lists TR-WORKS as its next-generation humanoid for semiconduc
 - Official page: [t-robotics.co.kr](http://www.t-robotics.co.kr/product_rehabilitation.do)
 - [irobotnews.com](https://www.irobotnews.com/news/articleView.html?idxno=45174)
 - [t-robotics.co.kr](http://www.t-robotics.co.kr/)
+- [t-robotics.co.kr](https://www.t-robotics.co.kr/)
+- [t-robotics.co.kr](https://www.t-robotics.co.kr/onlineInquiry/onlineInquiryView.do?menu=5&submenu=2&fpCode=FIELD_TYPE)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +52,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

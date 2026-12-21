@@ -47,6 +47,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, zh
+- Documentation source: [unitree.com](https://www.unitree.com/)
+- Documentation source: [unitree.com](https://www.unitree.com/cn/)
+- Korean distributor: 영인모빌리티(주) (Youngin Mobility) https://www.younginmobility.com/
+- Distributor source: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+- Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 71 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -228,7 +239,10 @@ Unitree Go2 page comparison table (EDU column, checked 2026-11-17): 70 x 31 x 40
 - [younginmobility.com](https://www.younginmobility.com/)
 - [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd)
 - [github.com](https://github.com/unitreerobotics/unitree_rl_lab)
+- [unitree.com](https://www.unitree.com/)
+- [unitree.com](https://www.unitree.com/cn/)
+- [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

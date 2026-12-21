@@ -56,6 +56,16 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en
+- Documentation source: [bostondynamics.com](https://bostondynamics.com/)
+- Korean distributor: 클로봇 (Clobot) https://spot.clobot.co.kr/
+- Distributor source: [bostondynamics.com](https://bostondynamics.com/partners/)
+- Korean support contact: [clobot.co.kr](https://clobot.co.kr/inquiry)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 319 values from 4 documents, checked against maker sources on 2026-11-04.
@@ -490,7 +500,9 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 - [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf)
 - [bostondynamics.com](https://bostondynamics.com/partners/)
 - [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf) · [archived copy](https://web.archive.org/web/20261026222047/https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf)
+- [bostondynamics.com](https://bostondynamics.com/)
+- [clobot.co.kr](https://clobot.co.kr/inquiry)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

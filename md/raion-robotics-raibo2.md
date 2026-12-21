@@ -24,6 +24,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [raionrobotics.com](https://raionrobotics.com/ko/robots/raibo2)
+- Documentation source: [raionrobotics.com](https://raionrobotics.com/en/robots/raibo2)
+- Korean support contact: [raionrobotics.com](https://raionrobotics.com/ko/contact)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -39,6 +48,9 @@ Developed by KAIST RaiLab (Prof. Hwangbo), commercialized by spin-off Raion Robo
 - [railab.kaist.ac.kr](https://railab.kaist.ac.kr/sections/robots.html)
 - [doi.org](https://doi.org/10.21203/rs.3.rs-6040970/v1)
 - [raionrobotics.com](https://raionrobotics.com/)
+- [raionrobotics.com](https://raionrobotics.com/ko/robots/raibo2)
+- [raionrobotics.com](https://raionrobotics.com/en/robots/raibo2)
+- [raionrobotics.com](https://raionrobotics.com/ko/contact)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -46,4 +58,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -19,6 +19,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [lge.co.kr](https://www.lge.co.kr/story/newsroom/234937)
+- Documentation source: [solutions.lg.com](https://solutions.lg.com/us/cloi-servebot/lg-ldltr30)
+- Korean support contact: [lge.co.kr](https://www.lge.co.kr/support)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+
 ## Full spec sheet
 
 13 values from 2 documents, checked against maker sources on 2026-12-18.
@@ -87,7 +96,9 @@ Media (2026-11-17): press photo of CLOiD folding laundry from LG's own CES 2026 
 - [humanoid.pub](https://humanoid.pub/en/robots/lg-cloid)
 - [lge.co.kr](https://www.lge.co.kr/story/newsroom/234937)
 - [lge.co.kr](https://www.lge.co.kr/story/newsroom/225625)
+- [solutions.lg.com](https://solutions.lg.com/us/cloi-servebot/lg-ldltr30)
+- [lge.co.kr](https://www.lge.co.kr/support)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
