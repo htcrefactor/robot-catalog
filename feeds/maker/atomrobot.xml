@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Robot Catalog — ATOMROBOT robots: new models and spec changes</title>
+  <subtitle>New models and field-level spec changes the Robot Catalog records for ATOMROBOT: every old value, new value and source.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://htcrefactor.github.io/robot-catalog/feeds/maker/atomrobot.xml"/>
+  <link rel="alternate" type="text/html" href="https://htcrefactor.github.io/robot-catalog/maker/atomrobot.html"/>
+  <id>tag:htcrefactor.github.io,2026:robot-catalog/feed/maker/atomrobot</id>
+  <updated>2026-11-24T00:00:00Z</updated>
+  <author><name>Robot Catalog</name><uri>https://github.com/htcrefactor/robot-catalog</uri></author>
+  <entry>
+    <id>tag:htcrefactor.github.io,2026:robot-catalog/atomrobot-tianbing-1/updated/2026-11-24</id>
+    <title>ATOMROBOT Tianbing-1: 5 fields changed</title>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-tianbing-1"/>
+    <category term="updated"/>
+    <summary type="html">&lt;ul&gt;&lt;li&gt;note: Model code AR-H1 / ATOM01 ('天兵一号'). Wheeled omnidirectional base with Stewart parallel waist. First 2025 version was 140 cm/70 kg/37 DoF; Dec 2025 update 27 DoF; current product page 26 DoF — values below from current page. Maker: Tianjin Atom Robotics (ATOMROBOT). spec: height 165–175 cm (max used); payload 12.5 kg per arm; api_support from 'open full secondary-development interface'; status Commercial per official 'external sales' statement (May 2026) → Model code AR-H1 / ATOM01 ('天兵一号'). Wheeled omnidirectional base with Stewart parallel waist. First 2025 version was 140 cm/70 kg/37 DoF; Dec 2025 update 27 DoF; current product page 26 DoF — values below from current page. Maker: Tianjin Atom Robotics (ATOMROBOT). spec: height 165–175 cm (max used); payload 12.5 kg per arm; api_support from 'open full secondary-development interface'; status Commercial per official 'external sales' statement (May 2026) | Issue #1 (2026-11-24): ATOMBOT's English AR-H1 page (same robot, 'SkyBot AR-H1') gives 26 DoF (dual 7-DoF arms, 2-DoF neck, 6-DoF Stewart waist, 4-DoF chassis), 12.5 kg per arm, 686 mm reach, 170 TOPS and 4 h runtime (runtime added here). It also states a 180 kg body weight while the Chinese product list gives 200 kg for the same model; the 200 kg value is kept and the conflict recorded. The duplicate record atomrobot-skybot-ar-h1 was folded into this record's variants (count -1).&lt;/li&gt;&lt;li&gt;official_url: https://www.atomrobot.com/product/163 → https://www.atomrobot.ai/products/embodied-intelligent-robots/skybot-ar-h1/&lt;/li&gt;&lt;li&gt;runtime_h: &lt;em&gt;—&lt;/em&gt; → 4.0 h&lt;/li&gt;&lt;li&gt;sources: https://www.atomrobot.com/product/163; https://www.atomrobot.com/detail/16/1900; https://www.atomrobot.com/detail/16/… → https://www.atomrobot.com/product/163; https://www.atomrobot.com/detail/16/1900; https://www.atomrobot.com/detail/16/…&lt;/li&gt;&lt;li&gt;variants: &lt;em&gt;—&lt;/em&gt; → {'id': 'atomrobot-skybot-ar-h1', 'name': 'SkyBot AR-H1', 'note': 'English product name of the same robot as Tianbing-…&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-tianbing-1"&gt;ATOMROBOT Tianbing-1 — robot page&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://htcrefactor.github.io/robot-catalog/changelog.html#d-2026-11-24"&gt;Changelog — 2026-11-24&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.atomrobot.ai/products/embodied-intelligent-robots/skybot-ar-h1/"&gt;https://www.atomrobot.ai/products/embodied-intelligent-robots/skybot-ar-h1/&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>tag:htcrefactor.github.io,2026:robot-catalog/atomrobot-skyrise-ar-h2/updated/2026-11-24</id>
+    <title>ATOMROBOT SkyRise AR-H2: 17 fields changed</title>
+    <updated>2026-11-24T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-skyrise-ar-h2"/>
+    <category term="updated"/>
+    <summary type="html">&lt;ul&gt;&lt;li&gt;api_support: &lt;em&gt;—&lt;/em&gt; → YES&lt;/li&gt;&lt;li&gt;compute_detail: &lt;em&gt;—&lt;/em&gt; → 12-core Arm Cortex-A78AE CPU + 2048-core NVIDIA CUDA GPU&lt;/li&gt;&lt;li&gt;dof: &lt;em&gt;—&lt;/em&gt; → 25&lt;/li&gt;&lt;li&gt;height_mm: &lt;em&gt;—&lt;/em&gt; → 1851 mm&lt;/li&gt;&lt;li&gt;length_mm: &lt;em&gt;—&lt;/em&gt; → 735 mm&lt;/li&gt;&lt;li&gt;max_speed_mps: &lt;em&gt;—&lt;/em&gt; → 1.5 m/s&lt;/li&gt;&lt;li&gt;note: &lt;em&gt;—&lt;/em&gt; → Issue #1 (2026-11-24): 25 DoF (dual 7-DoF force-controlled arms, lifting torso, 4-DoF omnidirectional chassis), 800 mm lift stroke, 686 mm arm reach, 12 kg rated per arm, 1.5 m/s, 220 kg, 735 x 644 x 1,851 mm (zh product list gives height 185.1 cm), 48 V battery with 4-6 h runtime (4 h recorded), 12-core Arm Cortex-A78AE + 2,048-core NVIDIA CUDA GPU, 2 depth cameras + 2 multi-line + 2 single-line LiDAR + 8 ultrasonic radars, 485/24 V end-effector interface. Battery Ah and AI TOPS are not stated, so battery_wh and compute_tops stay empty; the maker does not state availability, so status stays empty.&lt;/li&gt;&lt;li&gt;official_url: &lt;em&gt;—&lt;/em&gt; → https://www.atomrobot.ai/products/embodied-intelligent-robots/skyrise-ar-h2/&lt;/li&gt;&lt;li&gt;onboard_compute: &lt;em&gt;—&lt;/em&gt; → YES&lt;/li&gt;&lt;li&gt;payload_kg: &lt;em&gt;—&lt;/em&gt; → 12 kg&lt;/li&gt;&lt;li&gt;runtime_h: &lt;em&gt;—&lt;/em&gt; → 4.0 h&lt;/li&gt;&lt;li&gt;sensors:  → Depth camera; Multi-line LiDAR; Single-line LiDAR; Ultrasonic radar&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;5 more field(s) changed.&lt;/p&gt;&lt;p&gt;&lt;a href="https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-skyrise-ar-h2"&gt;ATOMROBOT SkyRise AR-H2 — robot page&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://htcrefactor.github.io/robot-catalog/changelog.html#d-2026-11-24"&gt;Changelog — 2026-11-24&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.atomrobot.ai/products/embodied-intelligent-robots/skyrise-ar-h2/"&gt;https://www.atomrobot.ai/products/embodied-intelligent-robots/skyrise-ar-h2/&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>tag:htcrefactor.github.io,2026:robot-catalog/atomrobot-tianbing-1/added/2026-11-14</id>
+    <title>New robot: ATOMROBOT Tianbing-1</title>
+    <updated>2026-11-14T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-tianbing-1"/>
+    <category term="added"/>
+    <summary type="html">&lt;p&gt;&lt;a href="https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-tianbing-1"&gt;ATOMROBOT Tianbing-1 — robot page&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://htcrefactor.github.io/robot-catalog/changelog.html#d-2026-11-14"&gt;Changelog — 2026-11-14&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <id>tag:htcrefactor.github.io,2026:robot-catalog/atomrobot-skyrise-ar-h2/added/2026-11-14</id>
+    <title>New robot: ATOMROBOT SkyRise AR-H2</title>
+    <updated>2026-11-14T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-skyrise-ar-h2"/>
+    <category term="added"/>
+    <summary type="html">&lt;p&gt;&lt;a href="https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-skyrise-ar-h2"&gt;ATOMROBOT SkyRise AR-H2 — robot page&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href="https://htcrefactor.github.io/robot-catalog/changelog.html#d-2026-11-14"&gt;Changelog — 2026-11-14&lt;/a&gt;&lt;/p&gt;</summary>
+  </entry>
+</feed>

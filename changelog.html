@@ -39,7 +39,7 @@ else{const cnt=k=>feed.filter(e=>e.kind===k).length;
  liven.textContent=t("cl_live_count",{a:cnt("added"),u:cnt("updated"),r:cnt("removed")});
  const days=[...new Set(feed.map(e=>e.date))];
  live.innerHTML=days.map(day=>{const rows=feed.filter(e=>e.date===day);
-  return `<div class="panel"><h2>${esc(day)} <span class="muted small">${rows.length}</span></h2><ul class="small cl">${rows.map(e=>{const k=KIND_OF[e.kind]||[e.kind,e.kind,"unk"];
+  return `<div class="panel" id="d-${esc(day)}"><h2>${esc(day)} <span class="muted small">${rows.length}</span></h2><ul class="small cl">${rows.map(e=>{const k=KIND_OF[e.kind]||[e.kind,e.kind,"unk"];
    const label=k[0]==="added"||k[0]==="updated"||k[0]==="removed"?t(k[1]):esc(e.kind||"—");
    const body=e.link?`<a href="${esc(e.link)}">${esc(e.title)}</a>`:esc(e.title);
    return `<li><span class="badge ${k[2]}">${label}</span> ${body}</li>`;}).join("")}</ul></div>`;}).join("");}

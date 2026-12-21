@@ -1,4 +1,4 @@
-"""Validate catalog data. Fails on bad JSON, duplicate ids, missing required fields, unknown categories, a stale robots.json, robots.csv, feed.xml, sitemap.xml or md/ layer, bad dated price observations, a missing FX table, or an unexplained drop in robot count."""
+"""Validate catalog data. Fails on bad JSON, duplicate ids, missing required fields, unknown categories, a stale robots.json, robots.csv, feed.xml, feeds/ (per-maker and per-category Atom feeds), sitemap.xml or md/ layer, bad dated price observations, a missing FX table, or an unexplained drop in robot count."""
 import csv, json, glob, os, re, sys, datetime
 from urllib.parse import unquote
 
@@ -593,6 +593,10 @@ else:
     except Exception as e: err.append(f"feed.xml is not valid XML ({e})")
     if open(feed_path, encoding="utf-8").read() != build_feed.build():
         err.append("feed.xml is out of date: run scripts/merge.py (or scripts/build_feed.py)")
+# Per-maker and per-category Atom feeds (issue #203): feeds/ holds one feed per maker with a page
+# and one per category plus feeds/index.json; every feed must parse as Atom, stay fresh and match a
+# fresh build, label unconfirmed records, and be linked from the maker, use and robot pages.
+err += build_feed.check(root)
 # The re-verification queue must follow the same records and the same check dates.
 import build_stale_queue  # noqa: E402
 queue_path = os.path.join(root, "data", "stale_queue.json")

@@ -82,6 +82,13 @@ def _slug(text):
     return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", str(text or "").lower()))
 
 
+def category_slug(text):
+    """The category slug: the category lowercased with hyphens (`indoor-delivery`). The same rule
+    names data/api/categories/<slug>.json and the per-category Atom feed feeds/category/<slug>.xml
+    (issue #203)."""
+    return _slug(text)
+
+
 def maker_entries(robots):
     """One entry per manufacturer name, alphabetical, each with a unique slug.
 

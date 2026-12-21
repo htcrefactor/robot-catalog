@@ -2,7 +2,8 @@
 download: the same records, one row per robot) and record per-robot history.
 
 Every merge compares each record with the previous data/robots.json and appends field-level
-events (old -> new, date, source) to data/history/<id>.json, then rebuilds feed.xml.
+events (old -> new, date, source) to data/history/<id>.json, then rebuilds feed.xml and the
+per-maker and per-category Atom feeds under feeds/ (issue #203) through build_feed.write().
 History is additive: a robot's file keeps its past events (newest last, capped at 100) and is
 never rewritten from scratch, so a rename, a filled-in spec or a removal stays on record.
 
@@ -147,12 +148,12 @@ def main(argv):
     import build_stale_queue
     import build_api
     import build_parquet
-    build_feed.write()
+    feed = build_feed.write()
     # the re-verification queue is read from the file just written above
     build_stale_queue.write()
     # the static JSON API (issue #197) is rebuilt from the robots.json just written
     api = build_api.write_all()
-    print(f"{len(robots)} robots -> data/robots.json, data/robots.csv ({len(CSV_COLUMNS)} columns); {len(changed)} changed, history and feed.xml updated")
+    print(f"{len(robots)} robots -> data/robots.json, data/robots.csv ({len(CSV_COLUMNS)} columns); {len(changed)} changed, history and feeds updated")
     print(f"data/api/: {api['files']} files, largest {api['largest']} ({api['largest_bytes']} bytes)")
     # the Parquet export (issue #202) is rebuilt from the same robots.json and data/specs/*.json.
     # PyArrow is a build-only dependency (scripts/requirements.txt); without it the merge still
@@ -163,6 +164,7 @@ def main(argv):
               f"robot_specs.parquet {pq['specs_rows']} rows ({pq['specs_bytes']} bytes)")
     except RuntimeError as e:
         print(f"WARNING: data/export/*.parquet not rebuilt: {e}", file=sys.stderr)
+    print(f"feeds/: feed.xml + {feed['scoped']} scoped feeds ({feed['makers']} maker, {feed['categories']} category) + feeds/index.json, largest {feed['largest']} ({feed['largest_bytes']} bytes)")
 
 
 if __name__ == "__main__":

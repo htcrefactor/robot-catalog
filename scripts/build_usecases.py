@@ -29,6 +29,9 @@ import re
 import sys
 from urllib.parse import quote
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import build_api  # noqa: E402  (category_slug: the rule feeds/category/<slug>.xml uses, issue #203)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://htcrefactor.github.io/robot-catalog/"
 REPO = "https://github.com/htcrefactor/robot-catalog"
@@ -62,7 +65,7 @@ STAIRS_VALUES = {"yes", "no", "unspecified"}
 REQUIRED_I18N = ["nav_use", "uc_n", "uc_rule", "uc_rule_sub", "uc_cond_eq", "uc_cond_gte",
                  "uc_cond_lte", "uc_cond_ip", "uc_cond_price", "uc_table", "uc_table_sub",
                  "uc_col_price", "uc_pmax", "uc_order", "uc_unconf", "uc_empty", "uc_more",
-                 "uc_index_title", "uc_index_sub", "robots", "manufacturers", "categories",
+                 "uc_index_title", "uc_index_sub", "uc_feed_title", "robots", "manufacturers", "categories",
                  "robot", "col_maker", "category", "payload", "ip", "t_stairs", "yes", "no",
                  "pv_unconfirmed", "pv_unconfirmed_t", "pv_unchecked_t", "price_legacy",
                  "kind_list", "kind_from", "kind_rental", "kind_edu", "stairs_yes", "stairs_no",
@@ -312,7 +315,18 @@ def page_file(slug, lang):
     return slug + (".ko" if lang == "ko" else "") + ".html"
 
 
-def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml"):
+def category_filter(uc):
+    """The category a use-case page's rule is, when the rule is one category filter; else None.
+    Such a page points its Atom alternate at feeds/category/<slug>.xml (issue #203); every other
+    use-case page keeps the global feed.xml."""
+    f = uc.get("filters") or []
+    if len(f) == 1 and f[0].get("field") == "category" and f[0].get("op") == "eq":
+        return f[0].get("value")
+    return None
+
+
+def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml",
+              atom_title="Robot Catalog changes"):
     alt = "".join('<link rel="alternate" hreflang="%s" href="%s">' % (code, esc(url))
                   for code, url in alternates)
     ld = ('<script type="application/ld+json">%s</script>'
@@ -325,7 +339,7 @@ def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml")
         '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         '<base href="../">'
         '<link rel="stylesheet" href="assets/style.css">'
-        '<link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="%s">'
+        '<link rel="alternate" type="application/atom+xml" title="%s" href="%s">'
         "%s"
         '<script src="assets/i18n.js"></script><script src="assets/app.js"></script>'
         '<script src="assets/price.js"></script>'
@@ -334,7 +348,7 @@ def head_html(lang, title, desc, canonical, alternates, jsonld, atom="feed.xml")
         '<meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog">'
         '<meta property="og:title" content="%s"><meta property="og:description" content="%s">'
         '<meta property="og:url" content="%s"><meta name="twitter:card" content="summary">'
-        "%s</head>\n" % (lang, atom, alt, esc(desc), esc(title), esc(canonical),
+        "%s</head>\n" % (lang, esc(atom_title), atom, alt, esc(desc), esc(title), esc(canonical),
                          esc(title), esc(desc), esc(canonical), ld))
 
 
@@ -390,8 +404,17 @@ def render_page(uc, lang, robots, meta, strings, value_ko):
     }
     makers = len({r.get("manufacturer") for r in rows if r.get("manufacturer")})
     cats = len({r.get("category") for r in rows if r.get("category")})
+    # Atom alternate (issue #203): a page whose rule is one category points at that category's feed;
+    # every other use-case page keeps the global feed.xml.
+    cat = category_filter(uc)
+    if cat:
+        atom = "feeds/category/%s.xml" % build_api.category_slug(cat)
+        atom_title = T_("uc_feed_title", {"category": value_ko.get(cat, cat) if lang == "ko" else cat})
+    else:
+        atom, atom_title = "feed.xml", "Robot Catalog changes"
 
-    out = [head_html(lang, title + " — Robot Catalog", desc, url, alternates, jsonld),
+    out = [head_html(lang, title + " — Robot Catalog", desc, url, alternates, jsonld,
+                     atom=atom, atom_title=atom_title),
            body_open(lang, "use/" + slug + ".html", slug)]
     out.append("<main>\n")
     out.append("<h1>%s</h1>\n<p class=\"muted\">%s</p>\n" % (esc(title), esc(intro)))
