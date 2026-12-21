@@ -1,14 +1,14 @@
 # Robot Catalog
 
-> Open catalog of 1016 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1017 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
-Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 459 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
+Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 460 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1016. 885 records are verified against a maker source, 218 carry a full spec sheet.
+- Robots: 1017. 886 records are verified against a maker source, 219 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-20.
+- Data last merged: 2026-12-21.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - Fleet interoperability: 35 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
 - Battery and charging: 79 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
@@ -252,7 +252,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 
 ## Robots
 
-### AMR (97)
+### AMR (98)
 
 - [6 River Systems (Ocado Intelligent Automation) Chuck](https://htcrefactor.github.io/robot-catalog/md/6-river-systems-chuck.md): Collaborative person-to-goods picking cart AMR that guides warehouse associates and carries up to 90 kg of…
 - [Addverb Technologies Dynamo](https://htcrefactor.github.io/robot-catalog/md/addverb-dynamo.md): Addverb's natural-navigation AMR family for warehouse material movement, picking and tugging, from 100 kg to…
@@ -317,6 +317,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [OTTO by Rockwell Automation (formerly OTTO Motors / Clearpath) OTTO 100](https://htcrefactor.github.io/robot-catalog/md/otto-otto-100.md): Compact all-metal AMR with an integrated lift for moving boxes, bins and carts up to 150 kg in manufacturing.
 - [OTTO by Rockwell Automation (formerly OTTO Motors / Clearpath) OTTO 1500](https://htcrefactor.github.io/robot-catalog/md/otto-otto-1500.md): Heavy-duty AMR for pallet-sized loads up to 1,900 kg (capacity includes attachment) in demanding plants.
 - [PAL Robotics StockBot](https://htcrefactor.github.io/robot-catalog/md/pal-stockbot.md): AMR
+- [Piezo Sonic Mighty-D4](https://htcrefactor.github.io/robot-catalog/md/piezo-sonic-mighty-d4.md): Japanese-made indoor/outdoor AMR with a patented frame (lunar-rover heritage) for steps, gravel and wet…
 - [Pudu Robotics PUDU MP2000](https://htcrefactor.github.io/robot-catalog/md/pudu-mp2000.md): Pudu's AI-native autonomous pallet mover carrying 2,000 kg with 3D LiDAR + VSLAM navigation and 20-second…
 - [Pudu Robotics PUDU T150](https://htcrefactor.github.io/robot-catalog/md/pudu-t150.md): Light-payload (150 kg) industrial delivery AMR for factory and warehouse material runs, deployable in about…
 - [Pudu Robotics PUDU T300](https://htcrefactor.github.io/robot-catalog/md/pudu-t300.md): Industrial AMR that autonomously hauls up to 300 kg of materials in factories and commercial venues with…

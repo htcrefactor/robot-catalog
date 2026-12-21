@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20",
- "robots_with_specs": 218,
+ "updated": "2026-12-21",
+ "robots_with_specs": 219,
  "keys": [
   {
    "key": "dof_per_arm",
@@ -3094,6 +3094,17 @@
    "numeric": 0
   },
   {
+   "key": "operation_modes",
+   "group": "Controls & Operation",
+   "label": "Operation modes",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 3,
+   "numeric": 0
+  },
+  {
    "key": "operator_buttons",
    "group": "Controls & Operation",
    "label": "Operator panel controls",
@@ -3158,17 +3169,6 @@
    "f2b": 1,
    "robots": 2,
    "numeric": 1
-  },
-  {
-   "key": "operation_modes",
-   "group": "Controls & Operation",
-   "label": "Operation modes",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 0
   },
   {
    "key": "power_button_hold_time",
@@ -5169,8 +5169,8 @@
    "dim": "speed",
    "base": "m/s",
    "f2b": 1,
-   "robots": 153,
-   "numeric": 178
+   "robots": 154,
+   "numeric": 179
   },
   {
    "key": "degrees_of_freedom",
@@ -5191,8 +5191,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 98,
-   "numeric": 100
+   "robots": 99,
+   "numeric": 101
   },
   {
    "key": "max_payload",
@@ -5635,6 +5635,17 @@
    "numeric": 0
   },
   {
+   "key": "towing_capacity",
+   "group": "Mobility & Performance",
+   "label": "Towing capacity",
+   "unit": "kg",
+   "dim": "mass",
+   "base": "kg",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 2
+  },
+  {
    "key": "acrobatics",
    "group": "Mobility & Performance",
    "label": "Backflip / consecutive backflip",
@@ -5850,17 +5861,6 @@
    "unit": "m/s",
    "dim": "speed",
    "base": "m/s",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 1
-  },
-  {
-   "key": "towing_capacity",
-   "group": "Mobility & Performance",
-   "label": "Towing capacity",
-   "unit": "kg",
-   "dim": "mass",
-   "base": "kg",
    "f2b": 1,
    "robots": 1,
    "numeric": 1
@@ -6841,8 +6841,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 0.0166666667,
-   "robots": 160,
-   "numeric": 174
+   "robots": 161,
+   "numeric": 175
   },
   {
    "key": "battery_voltage",
@@ -7076,6 +7076,17 @@
    "numeric": 3
   },
   {
+   "key": "continuous_operation",
+   "group": "Power & Battery",
+   "label": "Continuous operation",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
    "key": "battery_idle_damage_time",
    "group": "Power & Battery",
    "label": "Max time battery may be left in powered-off robot",
@@ -7250,17 +7261,6 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 1
-  },
-  {
-   "key": "continuous_operation",
-   "group": "Power & Battery",
-   "label": "Continuous operation",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
   },
   {
    "key": "dual_battery",
@@ -8825,6 +8825,17 @@
    "numeric": 0
   },
   {
+   "key": "obstacle_sensing_range",
+   "group": "Sensors & Perception",
+   "label": "Camera (obstacle) sensing range",
+   "unit": "m",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1000,
+   "robots": 2,
+   "numeric": 2
+  },
+  {
    "key": "camera_interface",
    "group": "Sensors & Perception",
    "label": "Camera interface",
@@ -8977,17 +8988,6 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 0
-  },
-  {
-   "key": "obstacle_sensing_range",
-   "group": "Sensors & Perception",
-   "label": "Camera (obstacle) sensing range",
-   "unit": "m",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 1000,
-   "robots": 1,
-   "numeric": 1
   },
   {
    "key": "calibration_panel",
@@ -9470,8 +9470,8 @@
    "dim": "angle",
    "base": "°",
    "f2b": 1,
-   "robots": 54,
-   "numeric": 40
+   "robots": 55,
+   "numeric": 41
   },
   {
    "key": "max_obstacle_height",
@@ -9481,8 +9481,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 33,
-   "numeric": 31
+   "robots": 34,
+   "numeric": 32
   },
   {
    "key": "navigation_method",
@@ -9738,6 +9738,17 @@
    "numeric": 0
   },
   {
+   "key": "wading_depth",
+   "group": "Terrain & Navigation Limits",
+   "label": "Max water/liquid depth",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 2
+  },
+  {
    "key": "floor_levelness_requirement",
    "group": "Terrain & Navigation Limits",
    "label": "Minimum floor levelness",
@@ -9920,17 +9931,6 @@
    "unit": "°",
    "dim": "angle",
    "base": "°",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 1
-  },
-  {
-   "key": "wading_depth",
-   "group": "Terrain & Navigation Limits",
-   "label": "Max water/liquid depth",
-   "unit": "mm",
-   "dim": "length",
-   "base": "mm",
    "f2b": 1,
    "robots": 1,
    "numeric": 1
