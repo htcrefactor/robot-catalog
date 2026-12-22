@@ -1190,6 +1190,13 @@ err += build_api.check(root)
 # link and name the export in EN and KO.
 import build_parquet  # noqa: E402
 err += build_parquet.check(root)
+# Recent changes pages (issue #213): changes.html and changes.ko.html are built by
+# scripts/build_changes.py from data/history only. Both must equal a fresh build, carry the GTM
+# snippet, meta description, canonical and EN/KO alternates, be listed in sitemap.xml and llms.txt,
+# be linked from the shared footer, and state the current data version and 12-week window (a page
+# left on an older data version fails the freshness check).
+import build_changes  # noqa: E402
+err += build_changes.check(root)
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
