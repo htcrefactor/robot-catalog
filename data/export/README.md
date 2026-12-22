@@ -50,7 +50,7 @@ key-value metadata: `robot_catalog_version` (catalog snapshot), `robot_catalog_u
 
 | file | rows | what it holds |
 | --- | --- | --- |
-| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 59 core columns. Same count as `data/robots.json`. |
+| `robots.parquet` | 1,017 | One row per robot, sorted by `id`, with 65 core columns. Same count as `data/robots.json`. |
 | `robot_specs.parquet` | 7,216 (218 robots) | Long-form full-spec-sheet rows: `robot_id`, `key`, `value`, `unit`, `source_url`, `official` and companions. |
 
 ### `robots.parquet` — core columns
@@ -67,6 +67,7 @@ Parquet `list<string>`; an empty list is null.
 | Protection | `ip_rating` (string) |
 | Software and compute | `api_support`, `sdk_available`, `ros2_support` (bool), `sdk_name`, `compute_detail`, `compute_soc`, `api_access` (string), `compute_tops`, `compute_memory_gb` (float64), `onboard_compute`, `ros_support` (string), `ros_distros` (list<string>) |
 | Features and provenance | `sensors`, `certifications`, `safety_standards`, `sources` (list<string>), `price_usd` (float64), `price_note`, `official_url`, `summary`, `verification`, `last_verified` (string) |
+| Korean documentation and support | `docs_languages` (list<string>), `docs_source`, `kr_distributor`, `kr_distributor_url`, `kr_distributor_source`, `kr_support_contact_url` (string) |
 
 Notes on particular columns:
 
@@ -82,7 +83,10 @@ Notes on particular columns:
   `price_observations` in `data/robots.json`); it is not converted or normalised.
 - Nested source-catalog objects (`sdk`, `sim_models`, `availability`, `interop`,
   `price_observations`, `variants`) are not flattened into these core columns; they stay in
-  `data/robots.json`, the static JSON API (`data/api/`) and the full spec-sheet rows.
+  `data/robots.json`, the static JSON API (`data/api/`) and the full spec-sheet rows. The
+  `kr_distributor` object of issue #207 is flattened into `kr_distributor` (name),
+  `kr_distributor_url` and `kr_distributor_source`; `docs_source` carries `docs_source` or the
+  `docs_sources` list joined with `; `. Empty values are null, never placeholders.
 
 ### `robot_specs.parquet` — long form
 

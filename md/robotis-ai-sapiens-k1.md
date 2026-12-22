@@ -26,6 +26,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [docs.robotis.com](https://docs.robotis.com/docs/systems/op3/introduction/)
+- Documentation source: [docs.robotis.com](https://docs.robotis.com/ko/docs/systems/op3/introduction/)
+- Korean support contact: [robotis.com](https://www.robotis.com/ko/contactus)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Official downloads
 
 - manual · en — [AI Sapiens hardware specifications (ROBOTIS docs)](https://docs.robotis.com/docs/systems/aisapiens/specifications/hardware)
@@ -49,6 +57,9 @@ Official docs + ROS 2 GitHub. Hardware page says 1355 mm/35 kg; robotis.us DYNAM
 - [robotis.com](https://www.robotis.com/en/product/ecosystem-aisapiens.php)
 - [robotis.us](https://www.robotis.us/dynamixel-q)
 - [robotis.com](https://www.robotis.com/ko/)
+- [docs.robotis.com](https://docs.robotis.com/docs/systems/op3/introduction/)
+- [docs.robotis.com](https://docs.robotis.com/ko/docs/systems/op3/introduction/)
+- [robotis.com](https://www.robotis.com/ko/contactus)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -57,4 +68,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

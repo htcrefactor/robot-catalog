@@ -39,6 +39,15 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en
+- Documentation source: [bostondynamics.com](https://bostondynamics.com/)
+- Korean distributor: 클로봇 (Clobot) https://spot.clobot.co.kr/
+- Distributor source: [bostondynamics.com](https://bostondynamics.com/partners/)
+- Korean support contact: [clobot.co.kr](https://clobot.co.kr/inquiry)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Official downloads
 
 - datasheet · en — [Atlas spec sheet (PDF)](https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf) · [archived copy](https://web.archive.org/web/20261112043736/https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf)
@@ -188,7 +197,10 @@ Maker Atlas spec sheet (Rev 10/15/2026, bostondynamics.com/wp-content/uploads/20
 - [humanoidstore.co](https://humanoidstore.co/robots/bostondynamics-atlas)
 - [bostondynamics.com](https://bostondynamics.com/partners/)
 - [bostondynamics.com](https://bostondynamics.com/blog/enterprise-robotics-redefined/) · [archived copy](https://web.archive.org/web/20261027194440/https://bostondynamics.com/blog/enterprise-robotics-redefined/)
+- [bostondynamics.com](https://bostondynamics.com/)
+- [spot.clobot.co.kr](https://spot.clobot.co.kr/)
+- [clobot.co.kr](https://clobot.co.kr/inquiry)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

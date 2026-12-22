@@ -21,6 +21,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [arobot4all.com](https://www.arobot4all.com/)
+- Documentation source: [eng.arobot4all.com](https://eng.arobot4all.com/)
+- Korean support contact: [arobot4all.com](https://www.arobot4all.com/inquiry)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Full spec sheet
 
 10 values from 1 document, checked against maker sources on 2026-11-13.
@@ -70,7 +78,10 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - [hsl.robocup.org](https://hsl.robocup.org/wp-content/uploads/2026/03/large_HERoEHS-specs-697d5d67a1742.pdf) · [archived copy](https://web.archive.org/web/20260512064450/https://hsl.robocup.org/wp-content/uploads/2026/03/large_HERoEHS-specs-697d5d67a1742.pdf)
 - [humanoidstore.co](https://humanoidstore.co/robots/aeirobot-alice-4)
 - [arobot4all.com](http://www.arobot4all.com/) · [archived copy](https://web.archive.org/web/20261120113911/http://www.arobot4all.com/)
+- [arobot4all.com](https://www.arobot4all.com/)
+- [eng.arobot4all.com](https://eng.arobot4all.com/)
+- [arobot4all.com](https://www.arobot4all.com/inquiry)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

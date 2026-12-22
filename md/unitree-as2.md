@@ -39,6 +39,16 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, zh
+- Documentation source: [unitree.com](https://www.unitree.com/)
+- Documentation source: [unitree.com](https://www.unitree.com/cn/)
+- Korean distributor: 영인모빌리티(주) (Youngin Mobility) https://www.younginmobility.com/
+- Distributor source: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+- Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Official downloads
 
 - urdf · en — [As2 URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/urdf/as2.urdf)
@@ -69,6 +79,9 @@ Official page + shop. Variants Air/Pro/X/EDU; Air ships with Unitree L2 LiDAR, o
 - [github.com](https://github.com/unitreerobotics/unitree_ros2)
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [unitree.com](https://www.unitree.com/)
+- [unitree.com](https://www.unitree.com/cn/)
+- [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -76,4 +89,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

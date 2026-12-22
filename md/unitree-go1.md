@@ -29,6 +29,16 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, zh
+- Documentation source: [unitree.com](https://www.unitree.com/)
+- Documentation source: [unitree.com](https://www.unitree.com/cn/)
+- Korean distributor: 영인모빌리티(주) (Youngin Mobility) https://www.younginmobility.com/
+- Distributor source: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+- Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Official downloads
 
 - urdf · en — [Go1 URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go1_description/urdf/go1.urdf)
@@ -53,6 +63,9 @@ Three versions: Air ($2,700, 0–2.5 m/s), Pro ($3,500, 0–3.5 m/s), Edu (conta
 - [github.com](https://github.com/unitreerobotics/unitree_ros)
 - [shop.unitree.com](https://shop.unitree.com/products/unitreeyushutechnologydog-artificial-intelligence-companion-bionic-companion-intelligent-robot-go1-quadruped-robot-dog)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [unitree.com](https://www.unitree.com/)
+- [unitree.com](https://www.unitree.com/cn/)
+- [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 - [unitree.com](https://www.unitree.com/download/go1/)
 
 Listed by these directories (discovery only, never used as a spec source):
@@ -65,4 +78,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

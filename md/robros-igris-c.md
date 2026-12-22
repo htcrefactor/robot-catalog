@@ -30,6 +30,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [robros.co.kr](https://www.robros.co.kr/ko/developers)
+- Documentation source: [robros.co.kr](https://www.robros.co.kr/en/developers)
+- Korean support contact: [robros.co.kr](https://www.robros.co.kr/ko/contact)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Full spec sheet
 
 15 values from 1 document, checked against maker sources on 2026-11-13.
@@ -98,7 +106,10 @@ Maker product page: 154 cm, 56 kg, 17,000 mAh 48 V battery (=816 Wh, derived), 2
 - [robros.co.kr](https://www.robros.co.kr/ko/developers/v2.1.1/c304d82d-d289-40e1-a6dd-036e028279de/Overview)
 - [humanoidstore.co](https://humanoidstore.co/robots/robros-igris-c)
 - [robros.co.kr](https://www.robros.co.kr/ko)
+- [robros.co.kr](https://www.robros.co.kr/ko/developers)
+- [robros.co.kr](https://www.robros.co.kr/en/developers)
+- [robros.co.kr](https://www.robros.co.kr/ko/contact)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

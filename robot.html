@@ -20,7 +20,7 @@ const aLink=u=>ARE[u]?` · <a class="small muted" data-lt="archive" href="${esc(
 // on glossary.html / glossary.ko.html. GLF is the same field list as scripts/build_glossary.py FIELDS
 // (scripts/test_glossary.py fails when they drift), and a spec key links by its key.
 const GLBASE=LANG==="ko"?"glossary.ko.html":"glossary.html";
-const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs","downloads"]);
+const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs","docs_languages","kr_distributor","kr_support_contact_url","downloads"]);
 const glHref=id=>`${GLBASE}#${id}`;
 const glLink=(text,id)=>`<a class="glref" href="${glHref(id)}" title="${esc(t("gl_title"))}">${esc(text)}</a>`;
 const fieldLabel=(k,f)=>typeof f==="string"&&GLF.has(f)?glLink(t(k),"f-"+f):t(k);
@@ -135,6 +135,14 @@ ${row("onboard",yn(r.onboard_compute),"onboard_compute")}
 ${row("compute",fmt(r.compute_detail),"compute_detail")}${r.compute_soc?row("compute_soc",`${esc(r.compute_soc)}${chipIds(r).map(id=>` <a class="small" href="chips.html#chip-${id}">${esc(chipLabel(id))} ↗</a>`).join("")}`,"compute_soc"):""}${r.compute_tops!=null?row("compute_tops",`${fmt(r.compute_tops,"TOPS")}${r.compute_tops_precision?` <span class="small muted">${esc(r.compute_tops_precision)}</span>`:""}`,"compute_tops"):""}${r.compute_memory_gb!=null?row("compute_memory",fmt(r.compute_memory_gb,"GB"),"compute_memory_gb"):""}${r.compute_source?row("compute_source",`<a href="${esc(r.compute_source)}" target="_blank" rel="noopener">${t("compute_source_open")}</a>`):""}
 ${row("sensors",(r.sensors||[]).map(esc).join(", ")||"—","sensors")}
 </table><p class="small muted">${t("dev_note")}</p></div>`;
+const krSupPanel=(()=>{const dl=docsLangs(r),kd=krDistributor(r),kc=krSupportContact(r);if(!dl.length&&!kd&&!kc)return "";
+ const ds=[r.docs_source].filter(Boolean).concat(r.docs_source?[]:(r.docs_sources||[]));
+ const rows=[];
+ if(dl.length)rows.push(row("docs_languages",dl.map(esc).join(", "),"docs_languages"));
+ if(ds.length)rows.push(`<tr><td>${t("docs_source")}</td><td>${ds.map(link).join(" · ")}</td></tr>`);
+ if(kd)rows.push(row("kr_distributor_label",`<a href="${esc(kd.url)}" target="_blank" rel="noopener" data-lt="distributor">${esc(kd.name)}</a>${kd.source?` <span class="small">${link(kd.source)}</span>`:""}`,"kr_distributor"));
+ if(kc)rows.push(row("kr_support_contact_label",`<a href="${esc(kc)}" target="_blank" rel="noopener">${t("kr_support_contact_label")} ↗</a>`,"kr_support_contact_url"));
+ return `<div class="panel"><h2>${t("kr_support_title")}</h2><table>${rows.join("")}</table><p class="small muted">${t("kr_support_note")}</p></div>`;})();
 m.innerHTML=`<p class="small"><a href="index.html">${t("back")}</a></p>
 <div class="muted" style="text-transform:uppercase;font-size:12px;letter-spacing:.5px">${makerHref?`<a href="${esc(makerHref)}" data-lt="maker">${esc(makerName)}</a>`:esc(makerName)}${makerSub?` · ${esc(makerSub)}`:""} · ${esc(tv(r.country))}</div>
 <h1>${esc(titleName)}${titleSub?` <span class="muted" style="font-size:.55em;letter-spacing:0">${esc(titleSub)}</span>`:""}</h1>
@@ -155,6 +163,7 @@ ${buildPanel}
 </div>
 ${pricePanel(r,fx)}
 ${krPanel}
+${krSupPanel}
 ${avPanel}
 ${ioPanel}
 ${dlPanel}

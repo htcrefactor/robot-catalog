@@ -31,6 +31,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [docs.robotis.com](https://docs.robotis.com/docs/systems/op3/introduction/)
+- Documentation source: [docs.robotis.com](https://docs.robotis.com/ko/docs/systems/op3/introduction/)
+- Korean support contact: [robotis.com](https://www.robotis.com/ko/contactus)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Full spec sheet
 
 16 values from 1 document, checked against maker sources on 2026-11-13.
@@ -101,7 +109,10 @@ Maker spec table for the follower FFW-SG2: 604 x 602 x 1,623 mm, 90 kg, 25 total
 - [robotis.us](https://robotis.us/ai-worker-ffw-sg2-us/)
 - [humanoidstore.co](https://humanoidstore.co/robots/robotis-ai-worker)
 - [robotis.com](https://www.robotis.com/ko/)
+- [docs.robotis.com](https://docs.robotis.com/docs/systems/op3/introduction/)
+- [docs.robotis.com](https://docs.robotis.com/ko/docs/systems/op3/introduction/)
+- [robotis.com](https://www.robotis.com/ko/contactus)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

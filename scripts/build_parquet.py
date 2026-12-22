@@ -64,9 +64,21 @@ CORE_COLUMNS = [
     ("api_access", "string"),
     ("has_downloads", "bool"), ("download_types", "list"), ("downloads", "list"),
     ("sensors", "list"), ("certifications", "list"), ("safety_standards", "list"), ("ros_distros", "list"),
+    ("docs_languages", "list"), ("docs_source", "string"),
+    ("kr_distributor", "string"), ("kr_distributor_url", "string"), ("kr_distributor_source", "string"),
+    ("kr_support_contact_url", "string"),
     ("price_usd", "float"), ("price_note", "string"), ("official_url", "string"), ("summary", "string"),
     ("verification", "string"), ("last_verified", "string"), ("sources", "list"),
 ]
+
+# Korean documentation and support (issue #207): the three CSV-shaped columns that read a nested field
+# or combine docs_source/docs_sources. Everything else in CORE_COLUMNS is a top-level record field.
+DERIVED_COLUMNS = {
+    "docs_source": lambda r: r.get("docs_source") or "; ".join(r.get("docs_sources") or []) or None,
+    "kr_distributor": lambda r: (r.get("kr_distributor") or {}).get("name"),
+    "kr_distributor_url": lambda r: (r.get("kr_distributor") or {}).get("url"),
+    "kr_distributor_source": lambda r: (r.get("kr_distributor") or {}).get("source"),
+}
 
 # Columns of robot_specs.parquet, in order (all required by the issue are present):
 # robot_id, key, value, unit, source_url, official.
@@ -203,7 +215,8 @@ def core_rows(robots):
         row = {}
         derived = download_values(r)
         for column, kind in CORE_COLUMNS:
-            value = derived[column] if column in derived else r.get(column)
+            value = (DERIVED_COLUMNS[column](r) if column in DERIVED_COLUMNS
+                     else derived[column] if column in derived else r.get(column))
             row[column] = _convert(rid, column, kind, value)
         rows.append(row)
     return rows

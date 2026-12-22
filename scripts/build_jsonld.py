@@ -110,6 +110,21 @@ def battery_props(r):
     return out
 
 
+def korean_support_props(r):
+    """Korean documentation and local support (issue #207) as additionalProperty entries: only what
+    the record carries — the documentation languages, the official Korean distributor and the Korean
+    support contact page. Nothing is inferred and no distributor is scored or ranked."""
+    out = []
+    if r.get("docs_languages"):
+        out.append({"@type": "PropertyValue", "name": "documentation languages", "value": "; ".join(r["docs_languages"])})
+    kd = r.get("kr_distributor") or {}
+    if kd.get("name"):
+        out.append({"@type": "PropertyValue", "name": "Korean distributor", "value": kd["name"]})
+    if r.get("kr_support_contact_url"):
+        out.append({"@type": "PropertyValue", "name": "Korean support contact", "value": r["kr_support_contact_url"]})
+    return out
+
+
 def download_props(r):
     """Official downloads (issue #206) as additionalProperty entries: one per entry the record
     carries, with the maker URL as the value and the label as the description. A record without the
@@ -351,6 +366,8 @@ def robot_node(r):
         values = interop.get(key) or []
         if values:
             props.append({"@type": "PropertyValue", "name": name, "value": "; ".join(values)})
+    # Korean documentation and local support (issue #207): only the values the record holds.
+    props.extend(korean_support_props(r))
     if props:
         node["additionalProperty"] = props
     return node

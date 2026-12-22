@@ -40,6 +40,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [robotics.omron.com](https://robotics.omron.com/ko/)
+- Documentation source: [robotics.omron.com](https://robotics.omron.com/)
+- Korean distributor: 한국오므론제어기기(주) https://www.omron.co.kr/
+- Distributor source: [omron.co.kr](https://www.omron.co.kr/)
+- Korean support contact: [robotics.omron.com](https://robotics.omron.com/ko/contact/)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Full spec sheet
 
 76 values from 1 document, checked against maker sources on 2026-11-04.
@@ -209,7 +219,10 @@ Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 m
 - [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf)
 - [omron.co.kr](https://www.omron.co.kr/)
 - [robotics.omron.com](https://robotics.omron.com/ko/products/mobile-robots/ld-series/ld-250/)
+- [robotics.omron.com](https://robotics.omron.com/ko/)
+- [robotics.omron.com](https://robotics.omron.com/)
+- [robotics.omron.com](https://robotics.omron.com/ko/contact/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

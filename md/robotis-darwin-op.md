@@ -26,6 +26,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [docs.robotis.com](https://docs.robotis.com/docs/systems/op3/introduction/)
+- Documentation source: [docs.robotis.com](https://docs.robotis.com/ko/docs/systems/op3/introduction/)
+- Korean support contact: [robotis.com](https://www.robotis.com/ko/contactus)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Official downloads
 
 - manual · en — [DARwIn-OP getting started (ROBOTIS e-Manual)](https://emanual.robotis.com/docs/en/platform/op/getting_started/)
@@ -45,6 +53,9 @@ Maker product page and e-manual: 20 actuator modules (6 DOF leg x 2, 3 DOF arm x
 - Official page: [en.robotis.com](https://en.robotis.com/model/page.php?co_id=prd_op)
 - [emanual.robotis.com](https://emanual.robotis.com/docs/en/platform/op/getting_started/)
 - [robotis.com](https://www.robotis.com/ko/about.php)
+- [docs.robotis.com](https://docs.robotis.com/docs/systems/op3/introduction/)
+- [docs.robotis.com](https://docs.robotis.com/ko/docs/systems/op3/introduction/)
+- [robotis.com](https://www.robotis.com/ko/contactus)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -52,4 +63,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

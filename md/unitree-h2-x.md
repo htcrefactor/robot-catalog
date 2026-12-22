@@ -41,6 +41,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, zh
+- Documentation source: [unitree.com](https://www.unitree.com/)
+- Documentation source: [unitree.com](https://www.unitree.com/cn/)
+- Korean distributor: 영인모빌리티(주) (Youngin Mobility) https://www.younginmobility.com/
+- Distributor source: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+- Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Official downloads
 
 - sdk · en — [unitree_sdk2 (C++/Python SDK)](https://github.com/unitreerobotics/unitree_sdk2)
@@ -182,7 +192,11 @@ Maker page: 1725x455x245 mm standing, 65+ kg with battery (varies by configurati
 - [unitree.com](https://www.unitree.com/cn/H2-X)
 - [stdaily.com](https://www.stdaily.com/web/English/2026-12/15/content_629613.html)
 - [github.com](https://github.com/unitreerobotics/unitree_sdk2)
+- [unitree.com](https://www.unitree.com/)
+- [unitree.com](https://www.unitree.com/cn/)
+- [younginmobility.com](https://www.younginmobility.com/)
+- [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

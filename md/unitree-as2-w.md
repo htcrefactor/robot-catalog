@@ -47,6 +47,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, zh
+- Documentation source: [unitree.com](https://www.unitree.com/)
+- Documentation source: [unitree.com](https://www.unitree.com/cn/)
+- Korean distributor: 영인모빌리티(주) (Youngin Mobility) https://www.younginmobility.com/
+- Distributor source: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+- Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Official downloads
 
 - urdf · en — [As2-W URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2w_description/as2w.urdf)
@@ -203,7 +213,10 @@ Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with ba
 - Official page: [unitree.com](https://www.unitree.com/As2-W)
 - [github.com](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2w_description/as2w.urdf)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [unitree.com](https://www.unitree.com/)
+- [unitree.com](https://www.unitree.com/cn/)
+- [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

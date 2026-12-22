@@ -41,7 +41,9 @@
    "https://spot.clobot.co.kr/",
    "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
    "https://bostondynamics.com/partners/",
-   "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+   "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
+   "https://bostondynamics.com/",
+   "https://clobot.co.kr/inquiry"
   ],
   "summary": "Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.",
   "verification": "official",
@@ -95,6 +97,16 @@
   "auto_dock": true,
   "battery_swappable": true,
   "battery_chemistry": "Li-ion",
+  "docs_languages": [
+   "en"
+  ],
+  "docs_source": "https://bostondynamics.com/",
+  "kr_distributor": {
+   "name": "클로봇 (Clobot)",
+   "url": "https://spot.clobot.co.kr/",
+   "source": "https://bostondynamics.com/partners/"
+  },
+  "kr_support_contact_url": "https://clobot.co.kr/inquiry",
   "downloads": [
    {
     "type": "datasheet",
@@ -308,7 +320,10 @@
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://github.com/unitreerobotics/unitree_ros",
    "https://shop.unitree.com/products/unitree-go2",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Entry consumer quadruped robot dog with 4D LiDAR for hobby and companionship use.",
   "note": "Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 x 31 x 40 cm, about 15 kg, payload about 7 kg (max ~10 kg), 0-2.5 m/s, 12 joint motors, battery 8000 mAh at 28-33.6 V, battery life about 1-2 h, max climb 30 deg, $1,600 tax and freight excluded. No IP rating is given for any Go2 version and no battery Wh figure is published, so both stay empty. Terrain (issue #166): maximum climb drop height about 15 cm.",
@@ -356,6 +371,20 @@
   "max_step_height_mm": 150,
   "max_slope_deg": 30,
   "auto_dock": false,
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -413,7 +442,10 @@
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://github.com/unitreerobotics/unitree_ros",
    "https://shop.unitree.com/products/unitree-go2",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Consumer quadruped with 4G, voice and side-follow features for enthusiasts.",
   "note": "Unitree Go2 page comparison table (PRO column, checked 2026-11-17): 70 x 31 x 40 cm, about 15 kg, payload about 8 kg (max ~10 kg), 0-3.5 m/s, 12 joint motors, 8000 mAh battery, 1-2 h, 4D LiDAR L2 + HD wide-angle camera + wireless vector positioning module, 8-core CPU, $2,800. IP rating and battery Wh are not published.",
@@ -461,6 +493,20 @@
   "max_step_height_mm": 160,
   "max_slope_deg": 40,
   "auto_dock": false,
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -523,7 +569,10 @@
    "https://github.com/unitreerobotics/unitree_ros",
    "https://www.younginmobility.com/",
    "https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd",
-   "https://github.com/unitreerobotics/unitree_rl_lab"
+   "https://github.com/unitreerobotics/unitree_rl_lab",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Research and education version of Go2 with secondary-development access, foot force sensors and a long-endurance battery.",
   "note": "Unitree Go2 page comparison table (EDU column, checked 2026-11-17): 70 x 31 x 40 cm, about 15 kg, payload about 8 kg (max ~12 kg), 0-3.7 m/s (max ~5 m/s), 12 joint motors, long-endurance 15000 mAh battery, about 2-4 h (2 h recorded is the lower bound), foot-end force sensor, depth camera, secondary development supported; optional Orin module 40-100 TOPS. Only EDU supports the full SDK and secondary development.",
@@ -598,6 +647,20 @@
   "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
   "dock_type": "charging dock",
   "auto_dock": true,
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -678,7 +741,10 @@
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://www.younginmobility.com/",
    "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
-   "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd"
+   "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Heavy industrial quadruped for power inspection, emergency rescue and logistics with 40 kg walking load.",
   "note": "Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.",
@@ -752,6 +818,20 @@
   "dock_type": "charging dock",
   "auto_dock": true,
   "battery_swappable": true,
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -824,7 +904,10 @@
    "https://github.com/unitreerobotics/unitree_ros",
    "https://github.com/unitreerobotics/unitree_ros2",
    "https://github.com/unitreerobotics/unitree_mujoco",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Mid-size industrial quadruped with hot-swappable dual batteries for inspection, logistics and rescue.",
   "note": "Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with battery (35 kg without), 12 joint motors, single battery 9000 mAh (453.6 Wh) and dual 18000 mAh (907.2 Wh) - the 907.2 Wh recorded is the dual-battery figure; walking load about 25 kg (ideally ~35 kg), standing load about 100 kg; battery life >5 h without load / >3 h with 25 kg (the 3 h recorded is the loaded figure); speed 0-3.7 m/s (up to ~5 m/s in special configuration); IP56 on A2, IP56-IP67 on A2 Pro. A2 Pro adds a second LiDAR and wireless-vector follow module. Terrain (issue #166): stair step height 30 cm; the page also states a maximum climb height of 0.5–1 m for platform climbing.",
@@ -880,6 +963,20 @@
   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
   "battery_capacity_wh": 907.2,
   "battery_swappable": true,
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -1308,7 +1405,10 @@
    "https://www.hani.co.kr/arti/economy/marketing/1285758.html",
    "https://rainbow-robotics.com/",
    "https://rainbow-robotics.com/en/company/contact-location/",
-   "https://rainbowrobotics.github.io/RBQ/manual/related-products/battery.html"
+   "https://rainbowrobotics.github.io/RBQ/manual/related-products/battery.html",
+   "https://rainbow-robotics.com/%ea%b3%a0%ea%b0%9d%ec%a7%80%ec%9b%90/%ec%9e%90%eb%a3%8c%ec%8b%a4/download/",
+   "https://rainbow-robotics.com/en/customer-support/resources/",
+   "https://rainbow-robotics.com/%ea%b3%a0%ea%b0%9d%ec%a7%80%ec%9b%90/%eb%ac%b8%ec%9d%98%ed%95%98%ea%b8%b0/"
   ],
   "summary": "Korean outdoor quadruped platform for patrol, inspection, observation and research with sensor expansion.",
   "verification": "official",
@@ -1333,7 +1433,16 @@
   "stairs": "yes",
   "stairs_max_riser_mm": 250,
   "battery_capacity_wh": 907,
-  "battery_swappable": true
+  "battery_swappable": true,
+  "docs_languages": [
+   "en",
+   "ko"
+  ],
+  "docs_sources": [
+   "https://rainbow-robotics.com/%ea%b3%a0%ea%b0%9d%ec%a7%80%ec%9b%90/%ec%9e%90%eb%a3%8c%ec%8b%a4/download/",
+   "https://rainbow-robotics.com/en/customer-support/resources/"
+  ],
+  "kr_support_contact_url": "https://rainbow-robotics.com/%ea%b3%a0%ea%b0%9d%ec%a7%80%ec%9b%90/%eb%ac%b8%ec%9d%98%ed%95%98%ea%b8%b0/"
  },
  {
   "id": "diden-robotics-diden-spider",
@@ -1373,7 +1482,8 @@
    "https://robotworld.or.kr/visitors/pop_list_of_exhibitors.php?idx=1431",
    "https://www.eweek.com/news/news-diden-spider-30-magnetic-robot-shipyards-south-korea-apac/",
    "https://en.fnnews.com/news/202611041829341672",
-   "https://www.didenrobotics.com/"
+   "https://www.didenrobotics.com/",
+   "https://www.didenrobotics.com/en/"
   ],
   "summary": "Magnetic-foot quadruped that climbs steel walls and ceilings inside ship blocks to carry welding and inspection tools.",
   "verification": "official",
@@ -1386,7 +1496,15 @@
     "url": "https://www.didenrobotics.com/"
    }
   ],
-  "manufacturer_ko": "디든로보틱스"
+  "manufacturer_ko": "디든로보틱스",
+  "docs_languages": [
+   "en",
+   "ko"
+  ],
+  "docs_sources": [
+   "https://www.didenrobotics.com/",
+   "https://www.didenrobotics.com/en/"
+  ]
  },
  {
   "id": "kuwa-d0",
@@ -1561,7 +1679,10 @@
   "sources": [
    "https://www.unitree.com/a1/",
    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a1_description/urdf/a1.urdf",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Mid-size research quadruped with 3.3 m/s continuous running speed, 5 kg payload and high/low-level real-time API for secondary development.",
   "image_url": null,
@@ -1587,6 +1708,20 @@
     "url": "https://www.younginmobility.com/"
    }
   ],
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -1868,7 +2003,10 @@
    "https://github.com/unitreerobotics/unitree_legged_sdk",
    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/aliengo_description/urdf/aliengo.urdf",
    "https://shop.unitree.com/products/aliengo",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Industrial-level research quadruped with 12 servo motors, 13 kg load, C/C++ and ROS high/low-level control interfaces.",
   "image_url": null,
@@ -1917,6 +2055,20 @@
   "max_slope_deg": 25,
   "api_access": "open",
   "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk",
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -1968,7 +2120,10 @@
   "official_url": "https://www.unitree.com/b1/",
   "sources": [
    "https://www.unitree.com/b1/",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "IP68 industrial heavy-load quadruped (~50 kg) carrying 20 kg while walking, with five depth cameras and 932 Wh battery.",
   "image_url": null,
@@ -1996,7 +2151,21 @@
   "compute_soc": "NVIDIA Jetson Xavier NX",
   "terrain_source": "https://www.unitree.com/b1/",
   "stairs": "yes",
-  "stairs_max_riser_mm": 200
+  "stairs_max_riser_mm": 200,
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131"
  },
  {
   "id": "unitree-go1",
@@ -2042,6 +2211,9 @@
    "https://github.com/unitreerobotics/unitree_ros",
    "https://shop.unitree.com/products/unitreeyushutechnologydog-artificial-intelligence-companion-bionic-companion-intelligent-robot-go1-quadruped-robot-dog",
    "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131",
    "https://www.unitree.com/download/go1/"
   ],
   "summary": "Consumer-level bionic companion quadruped (12 kg) with super-sensing stereo cameras, AI compute and up to 3.7 m/s (Edu).",
@@ -2111,6 +2283,20 @@
   ],
   "api_access": "open",
   "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk",
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -3833,7 +4019,10 @@
    "https://github.com/unitreerobotics/unitree_ros",
    "https://github.com/unitreerobotics/unitree_ros2",
    "https://github.com/unitreerobotics/unitree_mujoco",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Compact 20 kg industrial quadruped with 15 kg walking payload, IP54, 648 Wh battery for 4+ h, and up to 5 m/s.",
   "image_url": null,
@@ -3907,6 +4096,20 @@
   "stairs_max_riser_mm": 250,
   "api_access": "open",
   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",
@@ -4629,7 +4832,10 @@
   "sources": [
    "https://bostondynamics.com/legacy/",
    "https://skoge.folk.ntnu.no/prost/proceedings/ifac2008/data/papers/4278.pdf",
-   "https://bostondynamics.com/partners/"
+   "https://bostondynamics.com/partners/",
+   "https://bostondynamics.com/",
+   "https://spot.clobot.co.kr/",
+   "https://clobot.co.kr/inquiry"
   ],
   "summary": "Boston Dynamics' first legged robot to leave the lab: a hydraulic rough-terrain carrier funded by DARPA.",
   "image_url": null,
@@ -4654,7 +4860,17 @@
     }
    ],
    "source": "https://bostondynamics.com/partners/"
-  }
+  },
+  "docs_languages": [
+   "en"
+  ],
+  "docs_source": "https://bostondynamics.com/",
+  "kr_distributor": {
+   "name": "클로봇 (Clobot)",
+   "url": "https://spot.clobot.co.kr/",
+   "source": "https://bostondynamics.com/partners/"
+  },
+  "kr_support_contact_url": "https://clobot.co.kr/inquiry"
  },
  {
   "id": "boston-dynamics-cheetah",
@@ -4690,7 +4906,10 @@
   "official_url": "https://www.youtube.com/watch?v=chPanW0QWhA",
   "sources": [
    "https://www.youtube.com/watch?v=chPanW0QWhA",
-   "https://bostondynamics.com/partners/"
+   "https://bostondynamics.com/partners/",
+   "https://bostondynamics.com/",
+   "https://spot.clobot.co.kr/",
+   "https://clobot.co.kr/inquiry"
   ],
   "summary": "DARPA-funded laboratory sprinting quadruped that set the 2012 legged-robot speed record on a treadmill.",
   "image_url": null,
@@ -4715,7 +4934,17 @@
     }
    ],
    "source": "https://bostondynamics.com/partners/"
-  }
+  },
+  "docs_languages": [
+   "en"
+  ],
+  "docs_source": "https://bostondynamics.com/",
+  "kr_distributor": {
+   "name": "클로봇 (Clobot)",
+   "url": "https://spot.clobot.co.kr/",
+   "source": "https://bostondynamics.com/partners/"
+  },
+  "kr_support_contact_url": "https://clobot.co.kr/inquiry"
  },
  {
   "id": "boston-dynamics-littledog",
@@ -4757,7 +4986,10 @@
   "official_url": "http://www.cs.cmu.edu/~cga/bdi/LittleDog_User_Guide_V1.0.0.pdf",
   "sources": [
    "http://www.cs.cmu.edu/~cga/bdi/LittleDog_User_Guide_V1.0.0.pdf",
-   "https://bostondynamics.com/partners/"
+   "https://bostondynamics.com/partners/",
+   "https://bostondynamics.com/",
+   "https://spot.clobot.co.kr/",
+   "https://clobot.co.kr/inquiry"
   ],
   "summary": "Small research quadruped built by Boston Dynamics for the DARPA Learning Locomotion programme, controlled over a wireless host link.",
   "image_url": null,
@@ -4782,7 +5014,17 @@
     }
    ],
    "source": "https://bostondynamics.com/partners/"
-  }
+  },
+  "docs_languages": [
+   "en"
+  ],
+  "docs_source": "https://bostondynamics.com/",
+  "kr_distributor": {
+   "name": "클로봇 (Clobot)",
+   "url": "https://spot.clobot.co.kr/",
+   "source": "https://bostondynamics.com/partners/"
+  },
+  "kr_support_contact_url": "https://clobot.co.kr/inquiry"
  },
  {
   "id": "boston-dynamics-ls3",
@@ -4818,7 +5060,10 @@
   "official_url": "https://bostondynamics.com/legacy/",
   "sources": [
    "https://bostondynamics.com/legacy/",
-   "https://bostondynamics.com/partners/"
+   "https://bostondynamics.com/partners/",
+   "https://bostondynamics.com/",
+   "https://spot.clobot.co.kr/",
+   "https://clobot.co.kr/inquiry"
   ],
   "summary": "Boston Dynamics' Legged Squad Support System: a rough-terrain hydraulic quadruped built to carry a squad's equipment for a day's march.",
   "image_url": null,
@@ -4843,7 +5088,17 @@
     }
    ],
    "source": "https://bostondynamics.com/partners/"
-  }
+  },
+  "docs_languages": [
+   "en"
+  ],
+  "docs_source": "https://bostondynamics.com/",
+  "kr_distributor": {
+   "name": "클로봇 (Clobot)",
+   "url": "https://spot.clobot.co.kr/",
+   "source": "https://bostondynamics.com/partners/"
+  },
+  "kr_support_contact_url": "https://clobot.co.kr/inquiry"
  },
  {
   "id": "boston-dynamics-wildcat",
@@ -4879,7 +5134,10 @@
   "official_url": "https://bostondynamics.com/legacy/",
   "sources": [
    "https://bostondynamics.com/legacy/",
-   "https://bostondynamics.com/partners/"
+   "https://bostondynamics.com/partners/",
+   "https://bostondynamics.com/",
+   "https://spot.clobot.co.kr/",
+   "https://clobot.co.kr/inquiry"
   ],
   "summary": "Untethered outdoor version of the Cheetah line, built as the fastest quadruped of its time.",
   "image_url": null,
@@ -4904,7 +5162,17 @@
     }
    ],
    "source": "https://bostondynamics.com/partners/"
-  }
+  },
+  "docs_languages": [
+   "en"
+  ],
+  "docs_source": "https://bostondynamics.com/",
+  "kr_distributor": {
+   "name": "클로봇 (Clobot)",
+   "url": "https://spot.clobot.co.kr/",
+   "source": "https://bostondynamics.com/partners/"
+  },
+  "kr_support_contact_url": "https://clobot.co.kr/inquiry"
  },
  {
   "id": "coowa-c0",
@@ -6885,7 +7153,12 @@
     "kind": "direct",
     "url": "https://maum.ai/"
    }
-  ]
+  ],
+  "docs_languages": [
+   "en",
+   "ko"
+  ],
+  "docs_source": "https://maum.ai/"
  },
  {
   "id": "microrobotech-haoqizhe-s01",
@@ -7578,7 +7851,10 @@
    "https://www.hannovermesse.de/apollo/hannover_messe_2026/obs/Binary/A1513828/Company%20ProfileEN_smallsize_1.pdf",
    "https://railab.kaist.ac.kr/sections/robots.html",
    "https://doi.org/10.21203/rs.3.rs-6040970/v1",
-   "https://raionrobotics.com/"
+   "https://raionrobotics.com/",
+   "https://raionrobotics.com/ko/robots/raibo2",
+   "https://raionrobotics.com/en/robots/raibo2",
+   "https://raionrobotics.com/ko/contact"
   ],
   "summary": "Energy-efficient field quadruped with in-house actuators and RL control, running up to 6 m/s and walking about 8 hours per charge.",
   "image_url": "https://raionrobotics.com/news/marathon_raibo2.png",
@@ -7597,7 +7873,16 @@
     "kind": "direct",
     "url": "https://raionrobotics.com/"
    }
-  ]
+  ],
+  "docs_languages": [
+   "en",
+   "ko"
+  ],
+  "docs_sources": [
+   "https://raionrobotics.com/ko/robots/raibo2",
+   "https://raionrobotics.com/en/robots/raibo2"
+  ],
+  "kr_support_contact_url": "https://raionrobotics.com/ko/contact"
  },
  {
   "id": "roketsan-koz",
@@ -8100,7 +8385,10 @@
    "https://www.youtube.com/watch?v=d6Ja643GqL8",
    "https://github.com/unitreerobotics/laikago_ros",
    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/laikago_description/urdf/laikago.urdf",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/",
+   "https://www.younginmobility.com/sub-main/131"
   ],
   "summary": "Unitree's first quadruped, an all-electric research platform from 2017 named after the space dog Laika and later replaced by the Aliengo and Go series.",
   "image_url": null,
@@ -8124,6 +8412,20 @@
     "url": "https://www.younginmobility.com/"
    }
   ],
+  "docs_languages": [
+   "en",
+   "zh"
+  ],
+  "docs_sources": [
+   "https://www.unitree.com/",
+   "https://www.unitree.com/cn/"
+  ],
+  "kr_distributor": {
+   "name": "영인모빌리티(주) (Youngin Mobility)",
+   "url": "https://www.younginmobility.com/",
+   "source": "https://www.younginmobility.com/sub-main/131"
+  },
+  "kr_support_contact_url": "https://www.younginmobility.com/sub-main/131",
   "downloads": [
    {
     "type": "urdf",

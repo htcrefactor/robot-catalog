@@ -19,6 +19,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Korean documentation and support
+
+- Documentation languages (ISO 639-1): en, ko
+- Documentation source: [didenrobotics.com](https://www.didenrobotics.com/)
+- Documentation source: [didenrobotics.com](https://www.didenrobotics.com/en/)
+
+Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
 ## Full spec sheet
 
 34 values from 6 documents, checked against maker sources on 2026-11-04.
@@ -123,7 +130,8 @@ Maker sources (products page and the GTC 2026 article) state a 30 kg payload and
 - [eweek.com](https://www.eweek.com/news/news-diden-spider-30-magnetic-robot-shipyards-south-korea-apac/)
 - [en.fnnews.com](https://en.fnnews.com/news/202611041829341672)
 - [didenrobotics.com](https://www.didenrobotics.com/) · [archived copy](https://web.archive.org/web/20261016123925/https://www.didenrobotics.com/)
+- [didenrobotics.com](https://www.didenrobotics.com/en/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
