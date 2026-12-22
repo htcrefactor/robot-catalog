@@ -155,6 +155,16 @@ const KR_SUPPORT_FILTERS=["any","docs","distributor","contact"];
 const krSupportBadges=r=>[hasKoreanDocs(r)&&"docs",hasKoreanDistributor(r)&&"distributor",!!krSupportContact(r)&&"contact"].filter(Boolean);
 function krSupportMatch(r,v){if(!v)return true;if(v==="any")return hasKoreanSupport(r);if(v==="docs")return hasKoreanDocs(r);
  if(v==="distributor")return hasKoreanDistributor(r);if(v==="contact")return !!krSupportContact(r);return false;}
+// ---- official downloads (issue #206) ----
+// A record's `downloads` list holds only documents the maker publishes on its own site, documentation
+// site or repository: datasheet, manual, CAD, URDF, MJCF, SDK or other. Nothing is inferred, and a
+// record without the list shows no panel and matches no download filter.
+const DOWNLOAD_TYPES=["datasheet","manual","cad","urdf","mjcf","sdk","other"];
+const dlTypeKey=v=>"dl_type_"+String(v||"").toLowerCase().replace(/[^a-z0-9]+/g,"_");
+const dlTypeLabel=v=>t(dlTypeKey(v));
+function downloadList(r){return (r&&Array.isArray(r.downloads))?r.downloads.filter(d=>d&&d.url):[];}
+function hasDownloads(r){return downloadList(r).length>0;}
+function downloadTypes(r){const have=new Set(downloadList(r).map(d=>d.type));return DOWNLOAD_TYPES.filter(x=>have.has(x));}
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

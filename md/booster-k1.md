@@ -29,6 +29,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- urdf · en — [K1 22-DoF URDF (booster_assets)](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.urdf)
+- mjcf · en — [K1 22-DoF MJCF model (booster_assets)](https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.xml)
+- sdk · en — [Booster Robotics SDK (GitHub)](https://github.com/BoosterRobotics/booster_robotics_sdk)
+- manual · en — [K1 product manual — specifications (docs.booster.tech)](https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications) · [archived copy](https://web.archive.org/web/20261108101639/https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 35 values from 3 documents, checked against maker sources on 2026-11-14.
@@ -130,4 +139,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

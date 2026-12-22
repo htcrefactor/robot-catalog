@@ -43,7 +43,6 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Korean support contact: [lge.co.kr](https://www.lge.co.kr/support)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
-
 ## Full spec sheet
 
 48 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -176,4 +175,4 @@ Only official maker pages, or the official Korean distributor the maker names, a
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

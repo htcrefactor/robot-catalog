@@ -44,6 +44,12 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Korean support contact: [kuka.com](https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+## Official downloads
+
+- datasheet · en — [KUKA AMR product brochure (PDF)](https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf)
+- other · en — [KMP 1500 product presentation (PDF)](https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
 ## Full spec sheet
 
@@ -190,4 +196,4 @@ Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values mat
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

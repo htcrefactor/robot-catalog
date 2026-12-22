@@ -64,7 +64,6 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Korean support contact: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
-
 ## Full spec sheet
 
 95 values from 1 document, checked against maker sources on 2026-11-19.
@@ -254,4 +253,4 @@ Checked 2026-11-19 against the MiR specification page: 1350x910x322 mm, 240 kg, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

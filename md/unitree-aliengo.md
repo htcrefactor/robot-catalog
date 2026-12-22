@@ -44,6 +44,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+## Official downloads
+
+- urdf · en — [AlienGo URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/aliengo_description/urdf/aliengo.urdf)
+- sdk · en — [unitree_legged_sdk (C++ SDK)](https://github.com/unitreerobotics/unitree_legged_sdk)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
 ## Full spec sheet
 
@@ -72,4 +78,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

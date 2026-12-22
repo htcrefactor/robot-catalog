@@ -2,7 +2,7 @@
  "id": "unitree-g1",
  "name": "G1",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
   {
    "date": "2026-12-17",
@@ -107,6 +107,43 @@
   },
   {
    "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.unitree.com/g1/",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf",
+       "label": "G1 29-DoF URDF (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml",
+       "label": "G1 29-DoF MJCF model (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "label": "unitree_sdk2 (C++/Python SDK)",
+       "lang": "en"
+      },
+      {
+       "type": "manual",
+       "url": "https://support.unitree.com/home/en/G1_developer/about_G1",
+       "label": "G1 developer documentation (Unitree Support)",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "type": "updated",
    "source": "https://www.unitree.com/g1/",
    "changes": [

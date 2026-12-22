@@ -55,7 +55,6 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
-
 ## Full spec sheet
 
 63 values from 1 document, checked against maker sources on 2026-11-04.
@@ -216,4 +215,4 @@ Unitree A2-W page (checked 2026-11-17): standing 900 x 440 x 625 mm, 52 kg with 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -49,7 +49,6 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Korean support contact: [robotics.omron.com](https://robotics.omron.com/ko/contact/)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
-
 ## Full spec sheet
 
 81 values from 1 document, checked against maker sources on 2026-11-04.
@@ -230,4 +229,4 @@ Checked 2026-11-19 against OMRON datasheet I855: 506 kg with battery, 1,500 kg, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

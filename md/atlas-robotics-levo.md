@@ -1,0 +1,81 @@
+# Atlas Robotics LeVO
+
+> AI-operated autonomous pallet jack for truck loading/unloading, put-away, replenishment and cross-docking in unmodified warehouses, offered as a robots-as-a-service hire.
+
+- Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=atlas-robotics-levo
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/atlas-robotics-levo.json
+- Category: AMR
+- Locomotion: Wheeled
+- Manufacturer: Atlas Robotics (United States)
+- Verification: official — checked against a maker source
+
+## Core specs
+
+| Field | Value |
+|---|---|
+| Payload | 2,500 kg |
+| Max speed | 2.5 m/s (9.0 km/h) |
+| Runtime | 12 h |
+| Status | Commercial |
+| Sensors | 3D LiDAR, Depth camera, Barcode camera array |
+
+Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Full spec sheet
+
+7 values from 1 document, checked against maker sources on 2026-12-22.
+
+### Mobility & Performance
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Top speed | 2.5 m/s | 5.6 mph / 9 km/h | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+
+### Terrain & Navigation Limits
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Navigation | Autonomous navigation in unstructured environments, no taped lanes or reflectors |  | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+
+### Power & Battery
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Battery life | 720 min | "12 hrs" | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+
+### Sensors & Perception
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| LiDAR | Continuous LiDAR and depth sensing, 360° awareness |  | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+
+### Payload & Mounting
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Lift capacity | 2,500 kg | "Up to 2.5 tons" | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+| Pallet types | Plastic/UPP, CHEP/Block, GMA (48 x 40 in / 1,219 x 1,016 mm); Euro pallets |  | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+
+### Controls & Operation
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Charging | Self-charging with autonomous redeployment |  | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+
+## Documents
+
+- [Atlas LeVO product page](https://www.atlas-robotics.com/levo)
+
+## Notes
+
+Maker page: lift capacity up to 2.5 tons (page says 2.5 tons; a separate LeVO Double Fork page states 2,000 kg), 5.6 mph / 2.5 m/s, 12 h battery. Shown at CES 2027 (6-9 Jan, booth 14107); announced for CES on 21 Dec 2026, product itself earlier. Atlas also lists upcoming Mantis, LeVO3D and LeVO Double Fork.
+
+## Sources
+
+- Official page: [atlas-robotics.com](https://www.atlas-robotics.com/levo)
+- [atlas-robotics.com](https://www.atlas-robotics.com/news)
+- [atlas-robotics.com](https://www.atlas-robotics.com/company)
+
+---
+
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -2,7 +2,7 @@
  "id": "unitree-aliengo",
  "name": "AlienGo",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
   {
    "date": "2026-12-12",
@@ -45,6 +45,31 @@
   },
   {
    "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.unitree.com/aliengo/",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/aliengo_description/urdf/aliengo.urdf",
+       "label": "AlienGo URDF (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_legged_sdk",
+       "label": "unitree_legged_sdk (C++ SDK)",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "type": "updated",
    "source": "https://www.unitree.com/aliengo/",
    "changes": [

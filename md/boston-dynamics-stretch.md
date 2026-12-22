@@ -34,6 +34,11 @@ Only what the maker's own site states: the countries it names a sales or support
 - Korean support contact: [clobot.co.kr](https://clobot.co.kr/inquiry)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+## Official downloads
+
+- datasheet · en — [Stretch brochure 2026 (PDF)](https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
 ## Full spec sheet
 
@@ -50,6 +55,7 @@ Wheeled box-handling mobile manipulator, not legged. Maker page gives no numeric
 - [bostondynamics.com](https://bostondynamics.com/)
 - [spot.clobot.co.kr](https://spot.clobot.co.kr/)
 - [clobot.co.kr](https://clobot.co.kr/inquiry)
+- [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -58,4 +64,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

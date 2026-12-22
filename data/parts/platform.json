@@ -100,7 +100,21 @@
    ],
    "note": "Maker product page: 'It ships with ROS 2'; the spec table lists ROS 2 Jazzy under ROS compatibility.",
    "source": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/"
-  }
+  },
+  "downloads": [
+   {
+    "type": "manual",
+    "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
+    "label": "Husky A300 user manual (Clearpath Robotics docs)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/clearpathrobotics/clearpath_robot",
+    "label": "Clearpath robot packages (clearpath_robot)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "clearpath-jackal",
@@ -188,7 +202,21 @@
    ],
    "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
    "source": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/"
-  }
+  },
+  "downloads": [
+   {
+    "type": "manual",
+    "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal",
+    "label": "Jackal user manual (Clearpath Robotics docs)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/clearpathrobotics/clearpath_robot",
+    "label": "Clearpath robot packages (clearpath_robot)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "clearpath-ridgeback",
@@ -266,7 +294,21 @@
   },
   "dock_type": "cable",
   "charge_time_full_min": 480,
-  "battery_chemistry": "lead acid"
+  "battery_chemistry": "lead acid",
+  "downloads": [
+   {
+    "type": "manual",
+    "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback",
+    "label": "Ridgeback user manual (Clearpath Robotics docs)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/clearpathrobotics/clearpath_robot",
+    "label": "Clearpath robot packages (clearpath_robot)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "clearpath-dingo-o",
@@ -337,7 +379,21 @@
    ],
    "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
    "source": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/"
-  }
+  },
+  "downloads": [
+   {
+    "type": "manual",
+    "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
+    "label": "Dingo user manual (Clearpath Robotics docs)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/clearpathrobotics/clearpath_robot",
+    "label": "Clearpath robot packages (clearpath_robot)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "agilex-scout-2-0",
@@ -431,7 +487,27 @@
   },
   "charge_time_full_min": 180,
   "battery_swappable": true,
-  "battery_chemistry": "Li-ion (ternary)"
+  "battery_chemistry": "Li-ion (ternary)",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf",
+    "label": "SCOUT 2.0 URDF (scout_ros2)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "label": "ugv_sdk (AgileX SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/agilexrobotics/ugv_gazebo_sim",
+    "label": "ugv_gazebo_sim (AgileX simulation)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "agilex-scout-mini",
@@ -505,7 +581,21 @@
    "source": "https://global.agilex.ai/products/scout-mini"
   },
   "charge_time_full_min": 120,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "downloads": [
+   {
+    "type": "sdk",
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "label": "ugv_sdk (AgileX SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/agilexrobotics/scout_ros",
+    "label": "SCOUT ROS packages (scout_ros)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "agilex-bunker-pro-2-0",
@@ -587,7 +677,21 @@
    "source": "https://global.agilex.ai/products/bunker-pro"
   },
   "charge_time_full_min": 150,
-  "battery_chemistry": "LiFePO4"
+  "battery_chemistry": "LiFePO4",
+  "downloads": [
+   {
+    "type": "sdk",
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "label": "ugv_sdk (AgileX SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/agilexrobotics/bunker_ros2",
+    "label": "BUNKER ROS 2 packages (bunker_ros2)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "agilex-ranger-mini-3-0",
@@ -670,7 +774,21 @@
   },
   "charge_time_full_min": 90,
   "battery_swappable": true,
-  "battery_chemistry": "LiFePO4"
+  "battery_chemistry": "LiFePO4",
+  "downloads": [
+   {
+    "type": "sdk",
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "label": "ugv_sdk (AgileX SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/agilexrobotics/ranger_ros2",
+    "label": "RANGER ROS 2 packages (ranger_ros2)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "agilex-tracer-2-0",
@@ -751,7 +869,21 @@
    "source": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot"
   },
   "charge_time_full_min": 180,
-  "battery_chemistry": "LiFePO4"
+  "battery_chemistry": "LiFePO4",
+  "downloads": [
+   {
+    "type": "sdk",
+    "url": "https://github.com/agilexrobotics/ugv_sdk",
+    "label": "ugv_sdk (AgileX SDK)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/agilexrobotics/tracer_ros2",
+    "label": "TRACER ROS 2 packages (tracer_ros2)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "clearpath-turtlebot-4",
@@ -843,7 +975,33 @@
   "dock_type": "charging dock",
   "charge_time_full_min": 150,
   "auto_dock": true,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "downloads": [
+   {
+    "type": "manual",
+    "url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+    "label": "TurtleBot 4 user manual — features",
+    "lang": "en"
+   },
+   {
+    "type": "urdf",
+    "url": "https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro",
+    "label": "TurtleBot 4 URDF (turtlebot4_description)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/turtlebot/turtlebot4",
+    "label": "turtlebot4 (GitHub)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/turtlebot/turtlebot4_simulator",
+    "label": "TurtleBot 4 simulator (turtlebot4_simulator)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "hello-robot-stretch-3",
@@ -1571,7 +1729,15 @@
    "url": "https://www.kuka.com/ko-kr/",
    "source": "https://www.kuka.com/ko-kr/"
   },
-  "kr_support_contact_url": "https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98"
+  "kr_support_contact_url": "https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98",
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
+    "label": "KUKA AMR product brochure (PDF)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "robotnik-rb-vogui-plus",
@@ -1645,7 +1811,27 @@
    ],
    "note": "Maker product page: 'All Robotnik robots are modular and have a ROS 2-based architecture.'",
    "source": "https://robotnik.eu/products/mobile-robots/rb-vogui+"
-  }
+  },
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://robotnik.eu/wp-content/uploads/2023/03/Robotnik-RB-VOGUIDatasheet-230301-EN.pdf",
+    "label": "RB-VOGUI datasheet (PDF)",
+    "lang": "en"
+   },
+   {
+    "type": "urdf",
+    "url": "https://github.com/RobotnikAutomation/rbvogui_common/blob/noetic-devel/rbvogui_description/urdf/bases/rbvogui_base.urdf.xacro",
+    "label": "RB-VOGUI URDF (rbvogui_common)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/RobotnikAutomation/rbvogui_sim",
+    "label": "RB-VOGUI Gazebo simulation (rbvogui_sim)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "robotnik-rb-kairos-plus",
@@ -1719,7 +1905,27 @@
    ],
    "note": "Maker product page: 'All Robotnik robots are modular and have a ROS 2-based architecture.'",
    "source": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/"
-  }
+  },
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-KAIROS-5e_2024_EN.pdf",
+    "label": "RB-KAIROS 5e datasheet 2024 (PDF)",
+    "lang": "en"
+   },
+   {
+    "type": "urdf",
+    "url": "https://github.com/RobotnikAutomation/rbkairos_common/blob/melodic-devel/rbkairos_description/urdf/bases/rbkairos_base.urdf.xacro",
+    "label": "RB-KAIROS URDF (rbkairos_common)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/RobotnikAutomation/rbkairos_sim",
+    "label": "RB-KAIROS Gazebo simulation (rbkairos_sim)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "pal-tiago",
@@ -1812,7 +2018,27 @@
    ],
    "ordering": "quote-only",
    "source": "https://pal-robotics.com/contact/"
-  }
+  },
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro",
+    "label": "TIAGo URDF (tiago_robot)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/pal-robotics/tiago_simulation",
+    "label": "TIAGo simulation (tiago_simulation)",
+    "lang": "en"
+   },
+   {
+    "type": "manual",
+    "url": "https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html",
+    "label": "TIAGo hardware documentation (PAL SDK 24.09)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "kuka-kmr-iiwa",
@@ -1886,7 +2112,15 @@
    "url": "https://www.kuka.com/ko-kr/",
    "source": "https://www.kuka.com/ko-kr/"
   },
-  "kr_support_contact_url": "https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98"
+  "kr_support_contact_url": "https://www.kuka.com/ko-kr/%ec%84%9c%eb%b9%84%ec%8a%a4/%ea%b3%a0%ea%b0%9d-%ec%84%9c%eb%b9%84%ec%8a%a4-%ec%97%b0%eb%9d%bd%ec%b2%98",
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf",
+    "label": "KMR iiWA brochure (PDF)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "zebra-fetch-mobile-manipulator",
@@ -2086,7 +2320,8 @@
    "https://bostondynamics.com/partners/",
    "https://bostondynamics.com/",
    "https://spot.clobot.co.kr/",
-   "https://clobot.co.kr/inquiry"
+   "https://clobot.co.kr/inquiry",
+   "https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf"
   ],
   "summary": "Wheeled mobile manipulator with a vacuum-gripper arm and perception mast that unloads trucks and containers for multiple shifts.",
   "image_url": "https://bostondynamics.com/wp-content/uploads/2023/06/Stretch-unloads-carboard-cases-min-1-scaled.jpg",
@@ -2122,7 +2357,15 @@
    "url": "https://spot.clobot.co.kr/",
    "source": "https://bostondynamics.com/partners/"
   },
-  "kr_support_contact_url": "https://clobot.co.kr/inquiry"
+  "kr_support_contact_url": "https://clobot.co.kr/inquiry",
+  "downloads": [
+   {
+    "type": "datasheet",
+    "url": "https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf",
+    "label": "Stretch brochure 2026 (PDF)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "agilex-cobot-magic",

@@ -57,6 +57,11 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+## Official downloads
+
+- urdf · en — [As2-W URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2w_description/as2w.urdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
 ## Full spec sheet
 
@@ -214,4 +219,4 @@ Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with ba
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

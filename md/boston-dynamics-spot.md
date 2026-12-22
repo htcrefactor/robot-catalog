@@ -65,6 +65,13 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Korean support contact: [clobot.co.kr](https://clobot.co.kr/inquiry)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+## Official downloads
+
+- datasheet · en — [Spot specifications (PDF)](https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf) · [archived copy](https://web.archive.org/web/20261026222047/https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf)
+- sdk · en — [Spot SDK (boston-dynamics/spot-sdk)](https://github.com/boston-dynamics/spot-sdk) · [archived copy](https://web.archive.org/web/20261026223402/https://github.com/boston-dynamics/spot-sdk)
+- sdk · en — [Spot SDK documentation (dev.bostondynamics.com)](https://dev.bostondynamics.com/) · [archived copy](https://web.archive.org/web/20261202074728/https://dev.bostondynamics.com/)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
 ## Full spec sheet
 
@@ -505,4 +512,4 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

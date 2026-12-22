@@ -2,7 +2,7 @@
  "id": "unitree-b2",
  "name": "B2",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
   {
    "date": "2026-12-12",
@@ -164,6 +164,43 @@
   },
   {
    "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.unitree.com/b2",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+       "label": "B2 URDF (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+       "label": "B2 MJCF model (unitree_mujoco)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "label": "unitree_sdk2 (C++/Python SDK)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+       "label": "B2 USD asset (unitree_model)",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "type": "updated",
    "source": "https://www.unitree.com/b2",
    "changes": [

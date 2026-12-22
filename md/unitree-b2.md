@@ -59,6 +59,14 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Korean support contact: [younginmobility.com](https://www.younginmobility.com/sub-main/131)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
+## Official downloads
+
+- urdf · en — [B2 URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf)
+- mjcf · en — [B2 MJCF model (unitree_mujoco)](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml)
+- sdk · en — [unitree_sdk2 (C++/Python SDK)](https://github.com/unitreerobotics/unitree_sdk2)
+- other · en — [B2 USD asset (unitree_model)](https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
 ## Full spec sheet
 
@@ -198,4 +206,4 @@ Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

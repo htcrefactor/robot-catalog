@@ -2,7 +2,7 @@
  "id": "fourier-gr-3",
  "name": "GR-3",
  "manufacturer": "Fourier",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -104,6 +104,43 @@
      "field": "charge_time_full_min",
      "from": null,
      "to": 90
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://support.fftai.com/en/gr3/getting-started/general-information",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf",
+       "label": "GR-3 URDF (Wiki-GRx-Models)",
+       "lang": "en"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml",
+       "label": "GR-3 MJCF model (Wiki-GRx-Models)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/FFTAI/fourier-grx-client",
+       "label": "fourier-grx-client SDK (GitHub)",
+       "lang": "en"
+      },
+      {
+       "type": "manual",
+       "url": "https://support.fftai.com/en/gr3/getting-started/general-information",
+       "label": "GR-3 documentation — general information (Fourier Support)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

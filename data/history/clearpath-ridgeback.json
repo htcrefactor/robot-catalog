@@ -2,7 +2,7 @@
  "id": "clearpath-ridgeback",
  "name": "Ridgeback",
  "manufacturer": "Clearpath Robotics (Rockwell Automation)",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -80,6 +80,31 @@
      "field": "dock_type",
      "from": null,
      "to": "cable"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "manual",
+       "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback",
+       "label": "Ridgeback user manual (Clearpath Robotics docs)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/clearpathrobotics/clearpath_robot",
+       "label": "Clearpath robot packages (clearpath_robot)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

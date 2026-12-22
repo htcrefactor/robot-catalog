@@ -32,7 +32,6 @@ Fields the maker does not publish are left out here — the catalog never fills 
 - Korean support contact: [corp.wirobotics.com](https://corp.wirobotics.com/ko/contact-us)
 
 Only official maker pages, or the official Korean distributor the maker names, are recorded here: the ISO 639-1 languages of the official documentation, the distributor and the Korean support contact page. No distributor is rated, scored or ranked, and a value the maker does not state is left out.
-
 ## Full spec sheet
 
 24 values from 3 documents, checked against maker sources on 2026-12-14.
@@ -133,4 +132,4 @@ First shown 14 Dec 2026 for CES 2027 (6-9 Jan, LVCC South Hall 3, booth 40708). 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -70,6 +70,7 @@ FIELDS = [
     ("opportunity_charging", "batt_opp_charging", ""), ("battery_certs", "batt_certs", ""),
     ("docs_languages", "docs_languages", ""), ("kr_distributor", "kr_distributor_label", ""),
     ("kr_support_contact_url", "kr_support_contact_label", ""),
+    ("downloads", "dl_title", ""),
 ]
 FIELD_UNIT = {f: u for f, _, u in FIELDS}
 

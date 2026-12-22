@@ -62,6 +62,7 @@ CORE_COLUMNS = [
     ("compute_detail", "string"), ("compute_soc", "string"), ("compute_tops", "float"),
     ("compute_memory_gb", "float"), ("ros_support", "bool_text"), ("ros2_support", "bool"),
     ("api_access", "string"),
+    ("has_downloads", "bool"), ("download_types", "list"), ("downloads", "list"),
     ("sensors", "list"), ("certifications", "list"), ("safety_standards", "list"), ("ros_distros", "list"),
     ("docs_languages", "list"), ("docs_source", "string"),
     ("kr_distributor", "string"), ("kr_distributor_url", "string"), ("kr_distributor_source", "string"),
@@ -192,14 +193,30 @@ def value_text(v):
     return str(v)
 
 
+DOWNLOAD_TYPES = ["datasheet", "manual", "cad", "urdf", "mjcf", "sdk", "other"]
+
+
+def download_values(r):
+    """The `downloads` list (issue #206) flattened for the core columns: whether the record carries
+    any maker download, the document kinds in the schema's order, and one `type|lang|label|url`
+    string per download. A record without the list gives false and nulls, never an empty placeholder."""
+    dls = [d for d in (r.get("downloads") or []) if isinstance(d, dict) and d.get("url")]
+    types = [t for t in DOWNLOAD_TYPES if any(d.get("type") == t for d in dls)]
+    entries = ["%s|%s|%s|%s" % (d.get("type", ""), d.get("lang", ""), d.get("label", ""), d.get("url", ""))
+               for d in dls]
+    return {"has_downloads": bool(dls), "download_types": types or None, "downloads": entries or None}
+
+
 def core_rows(robots):
     """robots.parquet rows: one per robot, sorted by id (a join key, not a ranking)."""
     rows = []
     for r in sorted(robots, key=lambda x: x.get("id") or ""):
         rid = r.get("id")
         row = {}
+        derived = download_values(r)
         for column, kind in CORE_COLUMNS:
-            value = DERIVED_COLUMNS[column](r) if column in DERIVED_COLUMNS else r.get(column)
+            value = (DERIVED_COLUMNS[column](r) if column in DERIVED_COLUMNS
+                     else derived[column] if column in derived else r.get(column))
             row[column] = _convert(rid, column, kind, value)
         rows.append(row)
     return rows

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21",
- "robots_with_specs": 219,
+ "updated": "2026-12-22",
+ "robots_with_specs": 221,
  "keys": [
   {
    "key": "dof_per_arm",
@@ -890,7 +890,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 46,
+   "robots": 47,
    "numeric": 0
   },
   {
@@ -3930,6 +3930,17 @@
    "numeric": 2
   },
   {
+   "key": "chassis_height",
+   "group": "Dimensions & Mass",
+   "label": "Chassis height",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 2
+  },
+  {
    "key": "thickness",
    "group": "Dimensions & Mass",
    "label": "Depth",
@@ -4027,17 +4038,6 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 0
-  },
-  {
-   "key": "chassis_height",
-   "group": "Dimensions & Mass",
-   "label": "Chassis height",
-   "unit": "mm",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 1
   },
   {
    "key": "wheel_effective_radius",
@@ -4201,7 +4201,7 @@
    "dim": "temp",
    "base": "°C",
    "f2b": 1,
-   "robots": 55,
+   "robots": 56,
    "numeric": 45
   },
   {
@@ -4212,7 +4212,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 46,
+   "robots": 47,
    "numeric": 0
   },
   {
@@ -5169,8 +5169,8 @@
    "dim": "speed",
    "base": "m/s",
    "f2b": 1,
-   "robots": 154,
-   "numeric": 179
+   "robots": 156,
+   "numeric": 181
   },
   {
    "key": "degrees_of_freedom",
@@ -5191,8 +5191,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 99,
-   "numeric": 101
+   "robots": 100,
+   "numeric": 102
   },
   {
    "key": "max_payload",
@@ -5635,6 +5635,17 @@
    "numeric": 0
   },
   {
+   "key": "omnidirectional_motion",
+   "group": "Mobility & Performance",
+   "label": "Omnidirectional motion",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
    "key": "towing_capacity",
    "group": "Mobility & Performance",
    "label": "Towing capacity",
@@ -5792,17 +5803,6 @@
    "key": "multi_robot_coordination",
    "group": "Mobility & Performance",
    "label": "Multi-robot coordination",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
-   "key": "omnidirectional_motion",
-   "group": "Mobility & Performance",
-   "label": "Omnidirectional motion",
    "unit": "",
    "dim": "",
    "base": "",
@@ -6152,6 +6152,17 @@
    "numeric": 3
   },
   {
+   "key": "pallet_types",
+   "group": "Payload & Mounting",
+   "label": "Pallet types",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 3,
+   "numeric": 0
+  },
+  {
    "key": "mounting_points",
    "group": "Payload & Mounting",
    "label": "Top plate mounting points",
@@ -6160,6 +6171,17 @@
    "base": "",
    "f2b": 1,
    "robots": 3,
+   "numeric": 2
+  },
+  {
+   "key": "max_lift_capacity",
+   "group": "Payload & Mounting",
+   "label": "Lift capacity",
+   "unit": "kg",
+   "dim": "mass",
+   "base": "kg",
+   "f2b": 1,
+   "robots": 2,
    "numeric": 2
   },
   {
@@ -6188,17 +6210,6 @@
    "key": "mounting_pattern",
    "group": "Payload & Mounting",
    "label": "Mounting pattern",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 0
-  },
-  {
-   "key": "pallet_types",
-   "group": "Payload & Mounting",
-   "label": "Pallet types",
    "unit": "",
    "dim": "",
    "base": "",
@@ -6488,17 +6499,6 @@
    "unit": "mm",
    "dim": "length",
    "base": "mm",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 1
-  },
-  {
-   "key": "max_lift_capacity",
-   "group": "Payload & Mounting",
-   "label": "Maximum lifting capacity",
-   "unit": "kg",
-   "dim": "mass",
-   "base": "kg",
    "f2b": 1,
    "robots": 1,
    "numeric": 1
@@ -6841,8 +6841,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 0.0166666667,
-   "robots": 161,
-   "numeric": 175
+   "robots": 162,
+   "numeric": 176
   },
   {
    "key": "battery_voltage",
@@ -7395,20 +7395,20 @@
    "numeric": 0
   },
   {
-   "key": "certifications",
+   "key": "obstacle_avoidance",
    "group": "Safety & Compliance",
-   "label": "Certification",
+   "label": "Obstacle avoidance",
    "unit": "",
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 26,
+   "robots": 27,
    "numeric": 0
   },
   {
-   "key": "obstacle_avoidance",
+   "key": "certifications",
    "group": "Safety & Compliance",
-   "label": "Obstacle avoidance",
+   "label": "Certification",
    "unit": "",
    "dim": "",
    "base": "",
@@ -8436,7 +8436,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 34,
+   "robots": 35,
    "numeric": 1
   },
   {
@@ -9492,7 +9492,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 28,
+   "robots": 29,
    "numeric": 0
   },
   {

@@ -559,7 +559,50 @@ is deterministic (no clock: the dates come from `data/history/*.json`, `data/CHA
 and `python3 scripts/validate.py`. `python3 scripts/test_feeds.py` checks every feed parses as Atom,
 scope, limits, unconfirmed labels, the index, page links and EN/KO strings.
 
-## 16. Korean documentation and local support (`docs_languages`, `kr_distributor`, `kr_support_contact_url`, issue #207)
+## 16. Official downloads (`downloads`, issue #206)
+
+Buyers and integrators also ask which models have an official datasheet, manual, CAD or simulation
+model, or SDK they can download. Each record may carry one optional `downloads` list; a record whose
+maker publishes none omits the key entirely.
+
+```json
+"downloads": [
+  {"type": "datasheet", "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
+   "label": "Spot specifications (PDF)", "lang": "en"},
+  {"type": "urdf", "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+   "label": "Go2 URDF (unitree_ros)", "lang": "en"}
+]
+```
+
+- `type` is one of `datasheet`, `manual`, `cad`, `urdf`, `mjcf`, `sdk`, `other`; `label` is a short
+  name, and `lang` is the document's language code (`en`, `zh`, `ko`, …), omitted when the maker
+  states none.
+- **Official maker URLs only.** The link is the maker's own site, documentation site or repository;
+  the maker's own GitHub organisation or GitHub Pages account counts as the maker. Mirrors,
+  resellers, community ports, third-party aggregators and CDN copies are never listed.
+- Every `url` is also listed in the record's `sources`, and its host must be the maker's own: the
+  `official_url` domain, a domain of the maker-published developer fields (`sdk`, `sim_models`,
+  `open_source_repos`, `ros2_url`, `ros_source`, `api_source`), or one of their GitHub accounts.
+- Empty when absent: a record with no maker download omits the field rather than linking a
+  third-party copy. Nothing is scored or ranked, and `verification` is unchanged — an `unconfirmed`
+  record stays `unconfirmed`.
+- `scripts/validate.py` fails on a non-https URL, an unknown `type`, a missing `label`, a malformed
+  `lang`, a duplicate URL, a URL that is not in `sources`, or a host outside the maker's own domain
+  or GitHub organisation.
+
+**Where it shows.** `robot.html` adds a "Downloads" panel (EN/KO); `table.html` adds a Downloads
+column and a shareable `?dl=has|<type>` filter; `data/robots.csv` gains `has_downloads`,
+`download_types` and `downloads` (`type|lang|label|url` per entry); `data/api/` records carry the
+list as stored; `data/export/robots.parquet` carries the same three columns; `jsonld/<id>.json`
+adds one `PropertyValue` per download; `md/<id>.md` and `llms-full.txt` print the list; the glossary
+(`data/glossary.json`, `fields.downloads`) defines it. Every UI string is in `assets/i18n.js` in both
+languages.
+
+**To rebuild:** `python3 scripts/merge.py`, then `python3 scripts/build_jsonld.py`,
+`python3 scripts/build_llms.py`, `python3 scripts/build_glossary.py` and `python3 scripts/validate.py`
+(`python3 scripts/test_downloads.py` checks the data, helpers, page wiring, i18n parity and exports).
+
+## 17. Korean documentation and local support (`docs_languages`, `kr_distributor`, `kr_support_contact_url`, issue #207)
 
 Korean buyers need to know whether a maker publishes Korean documentation and where to ask for
 local support. Each record may carry these optional, maker-sourced fields (full rules in

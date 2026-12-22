@@ -50,6 +50,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Official downloads
+
+- manual · en — [Husky A300 user manual (Clearpath Robotics docs)](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky) · [archived copy](https://web.archive.org/web/20260811112114/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky)
+- sdk · en — [Clearpath robot packages (clearpath_robot)](https://github.com/clearpathrobotics/clearpath_robot)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 140 values from 4 documents, checked against maker sources on 2026-11-04.
@@ -291,4 +298,4 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

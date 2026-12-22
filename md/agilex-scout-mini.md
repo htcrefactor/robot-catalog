@@ -53,6 +53,13 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- sdk · en — [ugv_sdk (AgileX SDK)](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
+- other · en — [SCOUT ROS packages (scout_ros)](https://github.com/agilexrobotics/scout_ros) · [archived copy](https://web.archive.org/web/20250816202008/https://github.com/agilexrobotics/scout_ros)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 57 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -199,4 +206,4 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

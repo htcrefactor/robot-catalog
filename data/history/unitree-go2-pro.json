@@ -2,7 +2,7 @@
  "id": "unitree-go2-pro",
  "name": "Go2 Pro",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
   {
    "date": "2026-12-12",
@@ -40,6 +40,31 @@
   },
   {
    "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.unitree.com/go2",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+       "label": "Go2 URDF (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/unitreerobotics/unitree_mujoco",
+       "label": "unitree_mujoco simulator (Go2 model)",
+       "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
    "type": "updated",
    "source": "https://www.unitree.com/go2",
    "changes": [
