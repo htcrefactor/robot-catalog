@@ -370,7 +370,15 @@
     ],
     "note": "Maker product page: 'Since the platform is VDA 5050 compatible, it can be easily and quickly integrated into any existing production system.'",
     "source": "https://www.kuka.com/en-gb/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-600-s-diffdrive"
-   }
+   },
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
+     "label": "KUKA AMR product brochure (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "linde-i-matic-core",
@@ -2720,7 +2728,21 @@
    "verification": "official",
    "note": "Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values match. official_url now points to the KUKA product page instead of the home page.",
    "charge_time_full_min": 60,
-   "dock_type": "contact plate"
+   "dock_type": "contact plate",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
+     "label": "KUKA AMR product brochure (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf",
+     "label": "KMP 1500 product presentation (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "locus-robotics-locus-array",
@@ -3815,7 +3837,15 @@
    ],
    "dock_type": "wireless charging",
    "auto_dock": true,
-   "battery_chemistry": "LiFePO4"
+   "battery_chemistry": "LiFePO4",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
+     "label": "OMRON LD-150/300 mobile robot datasheet (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "omron-ld-250",
@@ -3983,7 +4013,15 @@
    ],
    "dock_type": "wireless charging",
    "auto_dock": true,
-   "battery_chemistry": "LiFePO4"
+   "battery_chemistry": "LiFePO4",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf",
+     "label": "OMRON LD-150/300 mobile robot datasheet (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "otto-otto-1200",
@@ -7131,7 +7169,15 @@
     "https://humanoidversus.com/robots/akinrobotics-ada-7"
    ],
    "verification": "official",
-   "note": "Wheeled social service robot (humanoid upper body on mobile base), CE-certified, sold/rented by AKINROBOTICS. release: release_year = official project end date 15.12.2022"
+   "note": "Wheeled social service robot (humanoid upper body on mobile base), CE-certified, sold/rented by AKINROBOTICS. release: release_year = official project end date 15.12.2022",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://www.akinrobotics.com/asset/pdf/kilavuz/social-robot-ada-7-manual-user-guide.pdf",
+     "label": "ADA-7 user guide (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "akinrobotics-akinci-2",
@@ -8906,14 +8952,23 @@
    "official_url": "https://www.agilityrobotics.com/solutions/digit-5",
    "sources": [
     "https://www.agilityrobotics.com/solutions/digit-5",
-    "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+    "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
+    "https://resources.agilityrobotics.com/hubfs/Digit%205%20Product%20Sheet.pdf"
    ],
    "summary": "Fifth-gen logistics humanoid for tote handling, palletizing and machine tending; specs (23 kg payload, 2.2 m reach, 10:1 run-to-charge) are preliminary and the product is in development.",
    "verification": "official",
    "notes": "Issue #17 (2026-11-17): height 1.81 m, weight 129 kg, 90 min runtime added from Agility's Digit 5 launch material; payload 23 kg is Agility's max figure (22.7 kg rated, preliminary on pre-production hardware). agilityrobotics.com timed out on re-check, so figures are the maker pages recorded in data/specs/agility-digit-5.json [replaced height_mm: None -> 1810; weight_kg: None -> 129; runtime_h: None -> 1.5]",
    "charge_time_full_min": 9,
    "auto_dock": true,
-   "dock_type": "charging dock"
+   "dock_type": "charging dock",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://resources.agilityrobotics.com/hubfs/Digit%205%20Product%20Sheet.pdf",
+     "label": "Digit 5 product sheet (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "aimoga-intelligent-police-r001",
@@ -10600,7 +10655,33 @@
      "license": "BSD-3-Clause"
     }
    },
-   "api_source": "https://github.com/BoosterRobotics/booster_robotics_sdk"
+   "api_source": "https://github.com/BoosterRobotics/booster_robotics_sdk",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.urdf",
+     "label": "K1 22-DoF URDF (booster_assets)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.xml",
+     "label": "K1 22-DoF MJCF model (booster_assets)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk",
+     "label": "Booster Robotics SDK (GitHub)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications",
+     "label": "K1 product manual — specifications (docs.booster.tech)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "booster-t1",
@@ -10692,7 +10773,33 @@
    "ros2_url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
    "ros2_support": true,
    "charge_time_full_min": 120,
-   "battery_swappable": true
+   "battery_swappable": true,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf",
+     "label": "T1 23-DoF URDF (booster_assets)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml",
+     "label": "T1 23-DoF MJCF model (booster_assets)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk",
+     "label": "Booster Robotics SDK (GitHub)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/",
+     "label": "T1 product manual — specifications (docs.booster.tech)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "booster-t2",
@@ -10766,7 +10873,33 @@
     }
    },
    "ros2_url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
-   "ros2_support": true
+   "ros2_support": true,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.urdf",
+     "label": "T2 31-DoF URDF (booster_assets)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.xml",
+     "label": "T2 31-DoF MJCF model (booster_assets)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk",
+     "label": "Booster Robotics SDK (GitHub)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications",
+     "label": "T2 제품 매뉴얼 — 사양 (docs.booster.tech)",
+     "lang": "zh"
+    }
+   ]
   },
   {
    "id": "boston-dynamics-atlas",
@@ -10831,7 +10964,15 @@
     "source": "https://bostondynamics.com/partners/"
    },
    "charge_time_full_min": 90,
-   "battery_swappable": true
+   "battery_swappable": true,
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf",
+     "label": "Atlas spec sheet (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "boston-dynamics-atlas-hydraulic",
@@ -12419,7 +12560,33 @@
    "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy",
    "ros2_url": "https://github.com/DeepRoboticsLab/deep-robotics-sdk2",
    "ros_source": "https://github.com/DeepRoboticsLab/deep-robotics-sdk2",
-   "ros2_support": true
+   "ros2_support": true,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/urdf/standard/DR02-std.urdf",
+     "label": "DR02 URDF (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/mjcf/standard/DR02_std.xml",
+     "label": "DR02 MJCF model (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/usd/standard/DR02-std.usd",
+     "label": "DR02 USD asset (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+     "label": "DEEP Robotics SDK (sdk_deploy)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "dfki-rh5-manus",
@@ -13953,7 +14120,15 @@
    "summary": "EngineAI's heavy-duty industrial humanoid with 450 N.m leg joints and an active-cooled leg for sustained work, sold in Basic, Open Source, Pro and Max editions.",
    "verification": "official",
    "notes": "Issue #17 (2026-11-17): T800 - 173 cm, 84.5 kg (Developer) / 85.3 kg (Pro), 25 DoF Developer / 29 + 14 hands Pro, walking 0-1.5 m/s, running <3 m/s, 1.22 kWh, 2 h standard. HumanoidStore's US$26,000 removed: EngineAI publishes no price. [replaced weight_kg: 75 -> 85; dof: 25 -> 29; max_speed_mps: 2 -> 3.0; runtime_h: 4.0 -> 2.0; battery_wh: None -> 1220 | emptied (no maker value) price_usd=25000; price_note=list 25000 USD (maker), per HumanoidStore, checked 2026-10]",
-   "note": "Maker product page and open-platform documentation: 173 cm, 75-85 kg by configuration (84.5 kg with battery as the Developer Edition), 25 DoF in the basic edition (5 per arm, 6 per leg, 1 waist, 2 neck) rising to 43 (Pro) and 46 (Max) with 7-DoF dexterous hands, leg joint peak torque 450 N.m, forward walking 0-1.5 m/s with hardware supporting up to <3 m/s, 20 cm steps and 20 deg slopes, 1.22 kWh ternary lithium battery with 2 h standard runtime and 2.5 h charging, AGX Orin 64GB with 256 GB SSD, stereo camera plus 3D LiDAR, secondary development supported. The marketing page quotes 3-5 h battery life while the documentation states 2 h standard - documentation value recorded and the range noted. Maker publishes no list price, so the HumanoidStore figure stands with its own label."
+   "note": "Maker product page and open-platform documentation: 173 cm, 75-85 kg by configuration (84.5 kg with battery as the Developer Edition), 25 DoF in the basic edition (5 per arm, 6 per leg, 1 waist, 2 neck) rising to 43 (Pro) and 46 (Max) with 7-DoF dexterous hands, leg joint peak torque 450 N.m, forward walking 0-1.5 m/s with hardware supporting up to <3 m/s, 20 cm steps and 20 deg slopes, 1.22 kWh ternary lithium battery with 2 h standard runtime and 2.5 h charging, AGX Orin 64GB with 256 GB SSD, stereo camera plus 3D LiDAR, secondary development supported. The marketing page quotes 3-5 h battery life while the documentation states 2 h standard - documentation value recorded and the range noted. Maker publishes no list price, so the HumanoidStore figure stands with its own label.",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://en.engineai.com.cn/open/docs/t800/t800/robot-specifications-electrical-interfaces",
+     "label": "T800 robot specifications and electrical interfaces (EngineAI docs)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "estun-codroid-02",
@@ -14752,7 +14927,15 @@
     "https://humanoidversus.com/robots/fourier-gr-mini"
    ],
    "verification": "official",
-   "note": "Debuted at WAIC, July 2026; specs from Fourier's Oct 2026 GR family catalogue (25 DOF: head 2, legs 6 each, waist 1, arms 5 each; 463 Wh, ~2 h)."
+   "note": "Debuted at WAIC, July 2026; specs from Fourier's Oct 2026 GR family catalogue (25 DOF: head 2, legs 6 each, waist 1, arms 5 each; 463 Wh, ~2 h).",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.fftai.com/pdf/en/Fourier_GR_Family_Product_Catalog_202610.pdf",
+     "label": "Fourier GR family product catalogue 2026 (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "fourier-gr-1",
@@ -14830,7 +15013,33 @@
      "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR1/gr1t1/urdf/gr1t1_fourier_hand_6dof.urdf",
      "license": "GPL-3.0"
     }
-   }
+   },
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR1/gr1t1/urdf/gr1t1_fourier_hand_6dof.urdf",
+     "label": "GR-1 URDF (Wiki-GRx-Models)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/FFTAI/fourier-grx-client",
+     "label": "fourier-grx-client SDK (GitHub)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://fftai.github.io/fourier-grx-GR1/",
+     "label": "GR-1 developer documentation (Fourier)",
+     "lang": "en"
+    },
+    {
+     "type": "datasheet",
+     "url": "https://www.fftai.com/pdf/en/Fourier_GR_Family_Product_Catalog_202610.pdf",
+     "label": "Fourier GR family product catalogue 2026 (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "fourier-intelligence-gr-2",
@@ -14897,7 +15106,27 @@
      "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR2/GR2v3.0.1/urdf/GR2v3.0.1.urdf",
      "license": "GPL-3.0"
     }
-   }
+   },
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.fftai.com/pdf/en/gr2.pdf",
+     "label": "GR-2 product brochure (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR2/GR2v3.0.1/urdf/GR2v3.0.1.urdf",
+     "label": "GR-2 URDF (Wiki-GRx-Models)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/FFTAI/fourier-grx-client",
+     "label": "fourier-grx-client SDK (GitHub)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "fourier-gr-3",
@@ -15006,7 +15235,33 @@
    },
    "charge_time_full_min": 90,
    "battery_swappable": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf",
+     "label": "GR-3 URDF (Wiki-GRx-Models)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml",
+     "label": "GR-3 MJCF model (Wiki-GRx-Models)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/FFTAI/fourier-grx-client",
+     "label": "fourier-grx-client SDK (GitHub)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://support.fftai.com/en/gr3/getting-started/general-information",
+     "label": "GR-3 documentation — general information (Fourier Support)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "fourier-n1",
@@ -15085,7 +15340,33 @@
      "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd",
      "license": "GPL-3.0"
     }
-   }
+   },
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/urdf/N1_rotor.urdf",
+     "label": "N1 URDF (Wiki-GRx-Models)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd",
+     "label": "N1 USD asset (Wiki-GRx-Models)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/FFTAI/fourier-grx-client",
+     "label": "fourier-grx-client SDK (GitHub)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
+     "label": "N1 documentation — introduction (Fourier Support)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "foxtech-xtron-roban",
@@ -18627,7 +18908,15 @@
    "summary": "IIT's open-source child-sized iCub, the standard platform for embodied-cognition research, with 53 DoF and a full-body capacitive skin.",
    "verification": "official",
    "notes": "Issue #17 (2026-11-17): IIT iCub technical specification Rev 2.5 - about 105 cm, 33 kg with battery pack (30 kg body), 53 DoF (eyes 3, head 3, chest 3, arms 7x2, hands 9x2, legs 6x2), 36 V 9 Ah (324 Wh) battery listed as not yet available. HumanoidStore's price removed: IIT quotes per request. [replaced battery_wh: None -> 324] HumanoidStore price (US$280625) removed: no maker list price confirmed.",
-   "note": "Maker material (RobotCub leaflet and the iCub paper by IIT/Univ. of Genoa): 104 cm, 53 DoF (head 6, arms 7x2, hands 9x2, legs 6x2, waist 3), 25 kg without battery / 29 kg with battery (IIT facility documentation; weight field = 29 kg), 48 V on-board battery pack, ~4,000-point capacitive skin, YARP/ROS middleware, GPL/FDL open hardware and software. Earlier leaflets quote 22 kg. The 280,625 USD price was an aggregator conversion of a 250,000 EUR figure and was removed - IIT sells iCubs to labs by quotation."
+   "note": "Maker material (RobotCub leaflet and the iCub paper by IIT/Univ. of Genoa): 104 cm, 53 DoF (head 6, arms 7x2, hands 9x2, legs 6x2, waist 3), 25 kg without battery / 29 kg with battery (IIT facility documentation; weight field = 29 kg), 48 V on-board battery pack, ~4,000-point capacitive skin, YARP/ROS middleware, GPL/FDL open hardware and software. Earlier leaflets quote 22 kg. The 280,625 USD price was an aggregator conversion of a 250,000 EUR figure and was removed - IIT sells iCubs to labs by quotation.",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://icub.iit.it/documents/175012/528824/Technical-specs_iCub_robot_Rev_2.3_05082019+%282%29.pdf",
+     "label": "iCub technical specifications Rev 2.3 (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "iit-r1",
@@ -23874,7 +24163,21 @@
     ],
     "ordering": "quote-only",
     "source": "https://pal-robotics.com/contact/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://pal-robotics.com/wp-content/uploads/2025/02/ARI-Datasheet.pdf",
+     "label": "ARI datasheet (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://docs.pal-robotics.com/25.01/hardware/ari/hardware-overview.html",
+     "label": "ARI hardware documentation (PAL Robotics docs)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "pal-kangaroo",
@@ -23987,7 +24290,15 @@
     ],
     "ordering": "quote-only",
     "source": "https://pal-robotics.com/contact/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-REEMC.pdf",
+     "label": "REEM-C datasheet (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "pal-talos",
@@ -24032,7 +24343,8 @@
     "https://pal-robotics.com/contact/",
     "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_v2.urdf.xacro",
     "https://github.com/pal-robotics/talos_simulation",
-    "https://github.com/pal-robotics/talos_robot"
+    "https://github.com/pal-robotics/talos_robot",
+    "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_common.urdf.xacro"
    ],
    "summary": "PAL's torque-controlled industrial research humanoid: 1.75 m, 95 kg, 32 DoF, 6 kg per arm and 1.5 h of walking, with EtherCAT control at 2 kHz.",
    "verification": "official",
@@ -24059,7 +24371,27 @@
     }
    },
    "ros2_url": "https://github.com/pal-robotics/talos_robot",
-   "ros2_support": true
+   "ros2_support": true,
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://pal-robotics.com/wp-content/uploads/2025/09/TALOS-DataSheet-1.pdf",
+     "label": "TALOS datasheet 2025 (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_common.urdf.xacro",
+     "label": "TALOS robot description (talos_robot)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/pal-robotics/talos_simulation",
+     "label": "TALOS Gazebo simulation (talos_simulation)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "pal-tiago-pro",
@@ -24105,7 +24437,8 @@
     "https://github.com/pal-robotics/tiago_pro_robot",
     "https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro",
     "https://github.com/pal-robotics/tiago_pro_simulation",
-    "https://pal-robotics.com/contact/"
+    "https://pal-robotics.com/contact/",
+    "https://pal-robotics.com/wp-content/uploads/2026/10/2026-Datasheet-TIAGo-Pro.pdf"
    ],
    "summary": "Open-source ROS 2 dual-arm mobile manipulator with an omnidirectional base and expressive head for embodied-AI and HRI research and applied development.",
    "image_url": "https://pal-robotics.com/wp-content/uploads/2025/01/TIAGoPro_Sided1_Mobile-Manipulator_PAL-Robotics-921x1024.webp",
@@ -24155,7 +24488,27 @@
     ],
     "ordering": "quote-only",
     "source": "https://pal-robotics.com/contact/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://pal-robotics.com/wp-content/uploads/2026/10/2026-Datasheet-TIAGo-Pro.pdf",
+     "label": "TIAGo Pro datasheet 2026 (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro",
+     "label": "TIAGo Pro URDF (tiago_pro_robot)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/pal-robotics/tiago_pro_simulation",
+     "label": "TIAGo Pro simulation (tiago_pro_simulation)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "phybot-c1",
@@ -25470,7 +25823,15 @@
    "compute_memory_gb": 16,
    "compute_source": "https://docs.robotis.com/docs/systems/aisapiens/specifications/electrical_system/",
    "compute_tops": null,
-   "compute_soc": "NVIDIA Jetson Orin NX 16GB"
+   "compute_soc": "NVIDIA Jetson Orin NX 16GB",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://docs.robotis.com/docs/systems/aisapiens/specifications/hardware",
+     "label": "AI Sapiens hardware specifications (ROBOTIS docs)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "robotis-ai-worker",
@@ -25580,7 +25941,15 @@
    ],
    "verification": "official",
    "note": "Maker product page and e-manual: 20 actuator modules (6 DOF leg x 2, 3 DOF arm x 2, 2 DOF neck), DYNAMIXEL MX-28 actuators with metallic gears (the academic-edition datasheet lists RX-28M), CM-730 sub-controller (ARM Cortex-M3 STM32F103RE), Intel Atom Z530 1.6 GHz PC with 4 GB flash, default walking speed 24.0 cm/s at 0.25 s per step, 3-axis gyro and accelerometer, two microphones, battery good for about 30 minutes with hot-swap support, 3 Mbps DYNAMIXEL bus. Height 454.5 mm and weight 2.9 kg are from the ROBOTIS DARwIn-OP academic-edition datasheet (SKU 905-0012-310); the maker page shows the same figures in an image table. Line is discontinued. No payload or IP rating is published.",
-   "manufacturer_ko": "로보티즈"
+   "manufacturer_ko": "로보티즈",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://emanual.robotis.com/docs/en/platform/op/getting_started/",
+     "label": "DARwIn-OP getting started (ROBOTIS e-Manual)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "robotis-k0",
@@ -25681,7 +26050,15 @@
    ],
    "verification": "official",
    "note": "Maker product page: 20 actuator modules (6 DOF leg x 2, 3 DOF arm x 2, 2 DOF neck), DYNAMIXEL MX-28T, CM-740 sub-controller, Intel Atom N2600 1.6 GHz dual-core PC with 4 GB DDR3 and 32 GB mSATA, default walking speed 24.0 cm/s at 0.25 s per step, 1,800 mAh LiPo good for about 30 minutes (hot-swappable with external power attached), 1 Mbps DYNAMIXEL bus, 3-axis gyro and accelerometer, two microphones. Height 454.5 mm and weight 3.0 kg are the maker's spec figures (identical frame to DARwIn-OP). Battery energy 20 Wh is derived (11.1 V x 1,800 mAh). Line discontinued.",
-   "manufacturer_ko": "로보티즈"
+   "manufacturer_ko": "로보티즈",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://emanual.robotis.com/docs/en/platform/op2/getting_started/",
+     "label": "OP2 getting started (ROBOTIS e-Manual)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "robros-igris-max",
@@ -26909,7 +27286,15 @@
    "compute_memory_gb": 32,
    "compute_source": "https://docs.cloud.robotera.com/en/manuals/M7/v1.11.0",
    "compute_tops": null,
-   "compute_soc": "AMD Ryzen AI 9 HX 370"
+   "compute_soc": "AMD Ryzen AI 9 HX 370",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://docs.cloud.robotera.com/en/manuals/M7/v1.11.0",
+     "label": "ROBOTERA M7 user manual v1.11.0",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "robotera-star1",
@@ -26964,7 +27349,15 @@
    "compute_memory_gb": null,
    "compute_source": null,
    "compute_tops": 275,
-   "compute_soc": "NVIDIA Jetson Orin + Intel CPU"
+   "compute_soc": "NVIDIA Jetson Orin + Intel CPU",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.robotera.com/upload/goods/20250108/c8e2f76b3177dd9f2483fef1176fe85e.pdf",
+     "label": "STAR1 product brochure (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "robotis-op3",
@@ -29794,7 +30187,21 @@
     "https://humanoidversus.com/robots/ubtech-alpha-1s"
    ],
    "verification": "official",
-   "note": "Official user manual (UBTECH assets) confirms Alpha 1S. Not in current UBTECH Alpha lineup (Alpha Mini, Alpha 1E); status not stated. Battery 7.4V 2200mAh."
+   "note": "Official user manual (UBTECH assets) confirms Alpha 1S. Not in current UBTECH Alpha lineup (Alpha Mini, Alpha 1E); status not stated. Battery 7.4V 2200mAh.",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://assets-new.ubtrobot.com/Alpha%201S%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.pdf?download=",
+     "label": "Alpha 1S 사용자 설명서 (PDF)",
+     "lang": "zh"
+    },
+    {
+     "type": "other",
+     "url": "https://assets-new.ubtrobot.com/Alpha1%E7%B3%BB%E5%88%97%E8%93%9D%E7%89%99%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89.pdf?download=",
+     "label": "Alpha1 series Bluetooth protocol (PDF, English)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "ubtech-alpha-2",
@@ -29842,7 +30249,21 @@
     "https://humanoidversus.com/robots/ubtech-alpha-2"
    ],
    "verification": "official",
-   "note": "Official UBTECH press release (2015) and Alpha 2 manual. Not in current UBTECH lineup; status not stated. Dims from manual 438x218x122 mm (H x W x T)."
+   "note": "Official UBTECH press release (2015) and Alpha 2 manual. Not in current UBTECH lineup; status not stated. Dims from manual 438x218x122 mm (H x W x T).",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://assets-new.ubtrobot.com/Alpha%202%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89.pdf?download=",
+     "label": "Alpha 2 user manual (English PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://developer.ubtrobot.com/",
+     "label": "UBTECH developer portal (SDK)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "ubtech-alpha-mini",
@@ -29896,7 +30317,15 @@
     "https://humanoidversus.com/robots/ubtech-alpha-mini"
    ],
    "verification": "official",
-   "note": "Listed on current UBTECH Alpha Series pages (CN name 悟空 Wukong). Battery 3.85V 4060mAh."
+   "note": "Listed on current UBTECH Alpha Series pages (CN name 悟空 Wukong). Battery 3.85V 4060mAh.",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://docs.ubtrobot.com/alphamini/python-sdk-en/",
+     "label": "Alpha Mini Python SDK documentation (UBTECH docs)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "ubtech-cruzr-1s",
@@ -30592,7 +31021,15 @@
    "compute_memory_gb": null,
    "compute_source": "https://artemis.romela.org/static/pdfs/artemis_final.pdf",
    "compute_tops": null,
-   "compute_soc": "Intel Core i7-12700T"
+   "compute_soc": "Intel Core i7-12700T",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://artemis.romela.org/static/pdfs/artemis_final.pdf",
+     "label": "ARTEMIS technical overview (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "uma-northstar",
@@ -30937,7 +31374,33 @@
    "api_access": "open",
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
    "battery_swappable": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf",
+     "label": "G1 29-DoF URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml",
+     "label": "G1 29-DoF MJCF model (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://support.unitree.com/home/en/G1_developer/about_G1",
+     "label": "G1 developer documentation (Unitree Support)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-g1-d",
@@ -30983,7 +31446,8 @@
     "https://support.unitree.com/home/en/G1D_Developer/about",
     "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d.urdf",
     "https://www.younginmobility.com/",
-    "https://github.com/unitreerobotics/unitree_sdk2"
+    "https://github.com/unitreerobotics/unitree_sdk2",
+    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d_with_dex1_1.urdf"
    ],
    "summary": "Wheeled dual-arm humanoid platform with a lifting column for embodied-AI data collection, training and deployment.",
    "image_url": null,
@@ -31022,7 +31486,27 @@
     "url": "https://github.com/unitreerobotics/unitree_sdk2"
    },
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d_with_dex1_1.urdf",
+     "label": "G1-D URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://support.unitree.com/home/en/G1D_Developer/about",
+     "label": "G1-D developer documentation (Unitree Support)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-h1",
@@ -31156,7 +31640,33 @@
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
    "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
    "battery_capacity_wh": 864,
-   "battery_swappable": true
+   "battery_swappable": true,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_description/urdf/h1.urdf",
+     "label": "H1 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h1/h1.xml",
+     "label": "H1 MJCF model (unitree_mujoco)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://support.unitree.com/home/en/H1_developer/About_H1",
+     "label": "H1 developer documentation (Unitree Support)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-h1-2",
@@ -31233,7 +31743,27 @@
     "url": "https://github.com/unitreerobotics/unitree_sdk2"
    },
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.urdf",
+     "label": "H1-2 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.xml",
+     "label": "H1-2 MJCF model (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-h2",
@@ -31352,7 +31882,33 @@
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
    "battery_capacity_wh": 972,
    "battery_swappable": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h2_description/H2.urdf",
+     "label": "H2 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml",
+     "label": "H2 MJCF model (unitree_mujoco)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://support.unitree.com/home/en/H2_developer/About_H2",
+     "label": "H2 developer documentation (Unitree Support)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-h2-d",
@@ -31442,7 +31998,27 @@
      "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab",
      "license": "Apache-2.0"
     }
-   }
+   },
+   "downloads": [
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd",
+     "label": "H2 USD asset (unitree_model)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/unitreerobotics/unitree_sim_isaaclab",
+     "label": "unitree_sim_isaaclab (Isaac Lab simulation)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-h2-x",
@@ -31519,7 +32095,15 @@
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
    "battery_capacity_wh": 1152,
    "battery_swappable": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-r1",
@@ -31634,7 +32218,27 @@
     }
    ],
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/r1_description/R1.urdf",
+     "label": "R1 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml",
+     "label": "R1 MJCF model (unitree_mujoco)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-superman",
@@ -32994,7 +33598,15 @@
    "compute_memory_gb": 8,
    "compute_source": "http://store.westwoodrobotics.io/product/bruce-humanoid-open-platform-16-dof-kid-size-biped-robot",
    "compute_tops": 6,
-   "compute_soc": null
+   "compute_soc": null,
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.westwoodrobotics.io/wp-content/uploads/2023/08/BRUCE_EN_061823_E.pdf",
+     "label": "BRUCE brochure (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "westwood-robotics-themis",
@@ -33035,7 +33647,8 @@
    "sources": [
     "https://www.westwoodrobotics.io/themis/",
     "http://westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
-    "https://docs.westwoodrobotics.io/files/themis/THEMIS-User-Manual.pdf"
+    "https://docs.westwoodrobotics.io/files/themis/THEMIS-User-Manual.pdf",
+    "https://westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf"
    ],
    "summary": "Full-size general-purpose humanoid on in-house BEAR actuators with force-controlled motion, aimed at research, service and industrial work.",
    "image_url": null,
@@ -33062,7 +33675,21 @@
    "compute_memory_gb": null,
    "compute_source": "https://www.westwoodrobotics.io/themis/",
    "compute_tops": null,
-   "compute_soc": "AMD Ryzen 7840 + NVIDIA Jetson Orin"
+   "compute_soc": "AMD Ryzen 7840 + NVIDIA Jetson Orin",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf",
+     "label": "THEMIS 2.5 brochure (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://docs.westwoodrobotics.io/files/themis/THEMIS-User-Manual.pdf",
+     "label": "THEMIS user manual (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "workfar-syntro",
@@ -36035,7 +36662,15 @@
    "dock_type": "charging dock",
    "charge_time_full_min": 360,
    "auto_dock": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf",
+     "label": "Servi Plus user manual (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "bear-robotics-servi-q",
@@ -38864,7 +39499,21 @@
     "source": "https://global.agilex.ai/products/bunker-pro"
    },
    "charge_time_full_min": 150,
-   "battery_chemistry": "LiFePO4"
+   "battery_chemistry": "LiFePO4",
+   "downloads": [
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "label": "ugv_sdk (AgileX SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/agilexrobotics/bunker_ros2",
+     "label": "BUNKER ROS 2 packages (bunker_ros2)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "agilex-cobot-magic",
@@ -39000,7 +39649,21 @@
    },
    "charge_time_full_min": 90,
    "battery_swappable": true,
-   "battery_chemistry": "LiFePO4"
+   "battery_chemistry": "LiFePO4",
+   "downloads": [
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "label": "ugv_sdk (AgileX SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/agilexrobotics/ranger_ros2",
+     "label": "RANGER ROS 2 packages (ranger_ros2)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "agilex-scout-2-0",
@@ -39094,7 +39757,27 @@
    },
    "charge_time_full_min": 180,
    "battery_swappable": true,
-   "battery_chemistry": "Li-ion (ternary)"
+   "battery_chemistry": "Li-ion (ternary)",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf",
+     "label": "SCOUT 2.0 URDF (scout_ros2)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "label": "ugv_sdk (AgileX SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/agilexrobotics/ugv_gazebo_sim",
+     "label": "ugv_gazebo_sim (AgileX simulation)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "agilex-scout-mini",
@@ -39168,7 +39851,21 @@
     "source": "https://global.agilex.ai/products/scout-mini"
    },
    "charge_time_full_min": 120,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "label": "ugv_sdk (AgileX SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/agilexrobotics/scout_ros",
+     "label": "SCOUT ROS packages (scout_ros)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "agilex-tracer-2-0",
@@ -39249,7 +39946,21 @@
     "source": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot"
    },
    "charge_time_full_min": 180,
-   "battery_chemistry": "LiFePO4"
+   "battery_chemistry": "LiFePO4",
+   "downloads": [
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "label": "ugv_sdk (AgileX SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/agilexrobotics/tracer_ros2",
+     "label": "TRACER ROS 2 packages (tracer_ros2)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "boston-dynamics-stretch",
@@ -39285,7 +39996,8 @@
    "official_url": "https://bostondynamics.com/products/stretch/",
    "sources": [
     "https://bostondynamics.com/products/stretch/",
-    "https://bostondynamics.com/partners/"
+    "https://bostondynamics.com/partners/",
+    "https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf"
    ],
    "summary": "Wheeled mobile manipulator with a vacuum-gripper arm and perception mast that unloads trucks and containers for multiple shifts.",
    "image_url": "https://bostondynamics.com/wp-content/uploads/2023/06/Stretch-unloads-carboard-cases-min-1-scaled.jpg",
@@ -39311,7 +40023,15 @@
      }
     ],
     "source": "https://bostondynamics.com/partners/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf",
+     "label": "Stretch brochure 2026 (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "bracket-bot-bracketbot-2-5",
@@ -39427,7 +40147,21 @@
     ],
     "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
     "source": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
+     "label": "Dingo user manual (Clearpath Robotics docs)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "label": "Clearpath robot packages (clearpath_robot)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "clearpath-husky-a300",
@@ -39530,7 +40264,21 @@
     ],
     "note": "Maker product page: 'It ships with ROS 2'; the spec table lists ROS 2 Jazzy under ROS compatibility.",
     "source": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
+     "label": "Husky A300 user manual (Clearpath Robotics docs)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "label": "Clearpath robot packages (clearpath_robot)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "clearpath-jackal",
@@ -39618,7 +40366,21 @@
     ],
     "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
     "source": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal",
+     "label": "Jackal user manual (Clearpath Robotics docs)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "label": "Clearpath robot packages (clearpath_robot)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "clearpath-ridgeback",
@@ -39696,7 +40458,21 @@
    },
    "dock_type": "cable",
    "charge_time_full_min": 480,
-   "battery_chemistry": "lead acid"
+   "battery_chemistry": "lead acid",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback",
+     "label": "Ridgeback user manual (Clearpath Robotics docs)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "label": "Clearpath robot packages (clearpath_robot)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "clearpath-turtlebot-4",
@@ -39788,7 +40564,33 @@
    "dock_type": "charging dock",
    "charge_time_full_min": 150,
    "auto_dock": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+     "label": "TurtleBot 4 user manual — features",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro",
+     "label": "TurtleBot 4 URDF (turtlebot4_description)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/turtlebot/turtlebot4",
+     "label": "turtlebot4 (GitHub)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/turtlebot/turtlebot4_simulator",
+     "label": "TurtleBot 4 simulator (turtlebot4_simulator)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "cobalt-robot",
@@ -40560,6 +41362,14 @@
      "kind": "direct",
      "url": "https://www.kuka.com/ko-kr/"
     }
+   ],
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
+     "label": "KUKA AMR product brochure (PDF)",
+     "lang": "en"
+    }
    ]
   },
   {
@@ -40617,6 +41427,14 @@
      "name": "쿠카로보틱스코리아 (KUKA Robotics Korea Co., Ltd.)",
      "kind": "direct",
      "url": "https://www.kuka.com/ko-kr/"
+    }
+   ],
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf",
+     "label": "KMR iiWA brochure (PDF)",
+     "lang": "en"
     }
    ]
   },
@@ -40986,7 +41804,27 @@
     ],
     "ordering": "quote-only",
     "source": "https://pal-robotics.com/contact/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro",
+     "label": "TIAGo URDF (tiago_robot)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/pal-robotics/tiago_simulation",
+     "label": "TIAGo simulation (tiago_simulation)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html",
+     "label": "TIAGo hardware documentation (PAL SDK 24.09)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "pal-tiago-base",
@@ -41350,7 +42188,27 @@
     ],
     "note": "Maker product page: 'All Robotnik robots are modular and have a ROS 2-based architecture.'",
     "source": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/"
-   }
+   },
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://robotnik.eu/wp-content/uploads/2024/07/Robotnik_Datasheet_RB-KAIROS-5e_2024_EN.pdf",
+     "label": "RB-KAIROS 5e datasheet 2024 (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/RobotnikAutomation/rbkairos_common/blob/melodic-devel/rbkairos_description/urdf/bases/rbkairos_base.urdf.xacro",
+     "label": "RB-KAIROS URDF (rbkairos_common)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/RobotnikAutomation/rbkairos_sim",
+     "label": "RB-KAIROS Gazebo simulation (rbkairos_sim)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "robotnik-rb-summit",
@@ -41534,7 +42392,27 @@
     ],
     "note": "Maker product page: 'All Robotnik robots are modular and have a ROS 2-based architecture.'",
     "source": "https://robotnik.eu/products/mobile-robots/rb-vogui+"
-   }
+   },
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://robotnik.eu/wp-content/uploads/2023/03/Robotnik-RB-VOGUIDatasheet-230301-EN.pdf",
+     "label": "RB-VOGUI datasheet (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/RobotnikAutomation/rbvogui_common/blob/noetic-devel/rbvogui_description/urdf/bases/rbvogui_base.urdf.xacro",
+     "label": "RB-VOGUI URDF (rbvogui_common)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/RobotnikAutomation/rbvogui_sim",
+     "label": "RB-VOGUI Gazebo simulation (rbvogui_sim)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "sigrobotics-lekiwi",
@@ -43231,7 +44109,21 @@
    "charge_time_full_min": 180,
    "auto_dock": true,
    "battery_swappable": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.anybotics.com/anymal-technical-specifications.pdf",
+     "label": "ANYmal (Gen D) technical specifications (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+     "label": "ANYmal D URDF (anymal_d_simple_description)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "anybotics-anymal-b",
@@ -43290,7 +44182,15 @@
      "url": "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
      "license": "BSD-3-Clause"
     }
-   }
+   },
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf",
+     "label": "ANYmal B URDF (anymal_b_simple_description)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "anybotics-anymal-c",
@@ -43354,7 +44254,15 @@
    "compute_memory_gb": null,
    "compute_source": "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
    "compute_tops": null,
-   "compute_soc": "Intel Core i7"
+   "compute_soc": "Intel Core i7",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+     "label": "ANYmal C URDF (anymal_c_simple_description)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "anybotics-anymal-x",
@@ -43409,7 +44317,15 @@
    "battery_capacity_wh": 1200,
    "dock_type": "charging dock",
    "auto_dock": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
+     "label": "ANYmal X brochure with specifications (PDF)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "addverb-trakr-20",
@@ -44436,7 +45352,27 @@
    "charge_time_full_min": 210,
    "auto_dock": true,
    "battery_swappable": true,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
+     "label": "Spot specifications (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/boston-dynamics/spot-sdk",
+     "label": "Spot SDK (boston-dynamics/spot-sdk)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://dev.bostondynamics.com/",
+     "label": "Spot SDK documentation (dev.bostondynamics.com)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "boston-dynamics-wildcat",
@@ -45140,7 +46076,45 @@
    "api_access": "open",
    "api_source": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
    "charge_time_full_min": 60,
-   "battery_swappable": true
+   "battery_swappable": true,
+   "downloads": [
+    {
+     "type": "datasheet",
+     "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf",
+     "label": "Lite3 quadruped robot specifications (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf",
+     "label": "Lite3 AI user manual V1.0.3 (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf",
+     "label": "Lite3 URDF (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/mjcf/Lite3.xml",
+     "label": "Lite3 MJCF model (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/usd/Lite3.usd",
+     "label": "Lite3 USD asset (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
+     "label": "Lite3 MotionSDK (GitHub)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "deep-robotics-x30-pro",
@@ -45213,7 +46187,33 @@
    "charge_time_full_min": 180,
    "auto_dock": true,
    "battery_swappable": true,
-   "battery_chemistry": "Li-ion (ternary)"
+   "battery_chemistry": "Li-ion (ternary)",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf",
+     "label": "X30 URDF (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml",
+     "label": "X30 MJCF model (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd",
+     "label": "X30 USD asset (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+     "label": "DEEP Robotics SDK (sdk_deploy)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "dfki-quad-b12",
@@ -50036,6 +51036,14 @@
      "kind": "distributor",
      "url": "https://www.younginmobility.com/"
     }
+   ],
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a1_description/urdf/a1.urdf",
+     "label": "A1 URDF (unitree_ros)",
+     "lang": "en"
+    }
    ]
   },
   {
@@ -50138,7 +51146,27 @@
    "api_access": "open",
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
    "battery_capacity_wh": 907.2,
-   "battery_swappable": true
+   "battery_swappable": true,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a2_description/urdf/a2.urdf",
+     "label": "A2 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/a2_description/a2.xml",
+     "label": "A2 MJCF model (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-aliengo",
@@ -50230,7 +51258,21 @@
    "stairs": "yes",
    "max_slope_deg": 25,
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk"
+   "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/aliengo_description/urdf/aliengo.urdf",
+     "label": "AlienGo URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_legged_sdk",
+     "label": "unitree_legged_sdk (C++ SDK)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-as2",
@@ -50353,7 +51395,33 @@
    "max_slope_deg": 40,
    "stairs_max_riser_mm": 250,
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/urdf/as2.urdf",
+     "label": "As2 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/as2.xml",
+     "label": "As2 MJCF model (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "manual",
+     "url": "https://support.unitree.com/home/en/AS2_SDK_Development_Guide",
+     "label": "As2 SDK development guide (Unitree Support)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-b1",
@@ -50541,7 +51609,33 @@
    "battery_capacity_wh": 2250,
    "dock_type": "charging dock",
    "auto_dock": true,
-   "battery_swappable": true
+   "battery_swappable": true,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+     "label": "B2 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+     "label": "B2 MJCF model (unitree_mujoco)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+     "label": "B2 USD asset (unitree_model)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-go1",
@@ -50586,7 +51680,8 @@
     "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go1_description/urdf/go1.urdf",
     "https://github.com/unitreerobotics/unitree_ros",
     "https://shop.unitree.com/products/unitreeyushutechnologydog-artificial-intelligence-companion-bionic-companion-intelligent-robot-go1-quadruped-robot-dog",
-    "https://www.younginmobility.com/"
+    "https://www.younginmobility.com/",
+    "https://www.unitree.com/download/go1/"
    ],
    "summary": "Consumer-level bionic companion quadruped (12 kg) with super-sensing stereo cameras, AI compute and up to 3.7 m/s (Edu).",
    "image_url": null,
@@ -50654,7 +51749,27 @@
     }
    ],
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk"
+   "api_source": "https://github.com/unitreerobotics/unitree_legged_sdk",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go1_description/urdf/go1.urdf",
+     "label": "Go1 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_legged_sdk",
+     "label": "unitree_legged_sdk (C++ SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://www.unitree.com/download/go1/",
+     "label": "Unitree Download Center — Go1 firmware and tools",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-go2-air",
@@ -50744,7 +51859,21 @@
    "terrain_source": "https://www.unitree.com/go2",
    "max_step_height_mm": 150,
    "max_slope_deg": 30,
-   "auto_dock": false
+   "auto_dock": false,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+     "label": "Go2 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco",
+     "label": "unitree_mujoco simulator (Go2 model)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-go2-edu",
@@ -50867,7 +51996,39 @@
    "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
    "ros_source": "https://github.com/unitreerobotics/unitree_ros2",
    "dock_type": "charging dock",
-   "auto_dock": true
+   "auto_dock": true,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+     "label": "Go2 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco",
+     "label": "unitree_mujoco simulator (Go2 model)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd",
+     "label": "Go2 USD asset (unitree_model)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/unitreerobotics/unitree_rl_lab",
+     "label": "unitree_rl_lab (Isaac Lab training environment)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-go2-pro",
@@ -50958,7 +52119,21 @@
    "terrain_source": "https://www.unitree.com/go2",
    "max_step_height_mm": 160,
    "max_slope_deg": 40,
-   "auto_dock": false
+   "auto_dock": false,
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+     "label": "Go2 URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco",
+     "label": "unitree_mujoco simulator (Go2 model)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-laikago",
@@ -51018,6 +52193,14 @@
      "name": "영인모빌리티 (Unitree 한국 공식 파트너)",
      "kind": "distributor",
      "url": "https://www.younginmobility.com/"
+    }
+   ],
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/laikago_description/urdf/laikago.urdf",
+     "label": "Laikago URDF (unitree_ros)",
+     "lang": "en"
     }
    ]
   },
@@ -52165,7 +53348,39 @@
    "dock_type": "charging dock",
    "charge_time_full_min": 90,
    "auto_dock": true,
-   "battery_swappable": true
+   "battery_swappable": true,
+   "downloads": [
+    {
+     "type": "manual",
+     "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+     "label": "Lynx M20 Pro user manual V1.0.2 (PDF)",
+     "lang": "en"
+    },
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf",
+     "label": "M20 URDF (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml",
+     "label": "M20 MJCF model (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd",
+     "label": "M20 USD asset (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+     "label": "DEEP Robotics SDK (sdk_deploy)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "deep-robotics-lynx-p50",
@@ -52310,7 +53525,33 @@
     "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
    },
    "api_access": "open",
-   "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy"
+   "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/urdf/S10.urdf",
+     "label": "S10 URDF (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/mjcf/S10.xml",
+     "label": "S10 MJCF model (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "other",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/usd/S10.usd",
+     "label": "S10 USD asset (deep_robotics_model)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+     "label": "DEEP Robotics SDK (sdk_deploy)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "daxai-qiji-xs",
@@ -53692,7 +54933,15 @@
    "stairs_max_riser_mm": 300,
    "battery_capacity_wh": 648,
    "dock_type": "charging dock",
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2w_description/as2w.urdf",
+     "label": "As2-W URDF (unitree_ros)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-b2-w",
@@ -53788,7 +55037,27 @@
    "max_slope_deg": 45,
    "stairs_max_riser_mm": 200,
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2w_description/urdf/b2w_description.urdf",
+     "label": "B2-W URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2w/b2w.xml",
+     "label": "B2-W MJCF model (unitree_mujoco)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "unitree-go2-w",
@@ -53881,7 +55150,27 @@
    "max_step_height_mm": 700,
    "max_slope_deg": 35,
    "api_access": "open",
-   "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+   "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+   "downloads": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2w_description/urdf/go2w_description.urdf",
+     "label": "Go2-W URDF (unitree_ros)",
+     "lang": "en"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/go2w/go2w.xml",
+     "label": "Go2-W MJCF model (unitree_mujoco)",
+     "lang": "en"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "label": "unitree_sdk2 (C++/Python SDK)",
+     "lang": "en"
+    }
+   ]
   },
   {
    "id": "yuejia-yj30-w",

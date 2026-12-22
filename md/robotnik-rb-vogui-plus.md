@@ -40,6 +40,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Official downloads
+
+- datasheet · en — [RB-VOGUI datasheet (PDF)](https://robotnik.eu/wp-content/uploads/2023/03/Robotnik-RB-VOGUIDatasheet-230301-EN.pdf)
+- urdf · en — [RB-VOGUI URDF (rbvogui_common)](https://github.com/RobotnikAutomation/rbvogui_common/blob/noetic-devel/rbvogui_description/urdf/bases/rbvogui_base.urdf.xacro)
+- other · en — [RB-VOGUI Gazebo simulation (rbvogui_sim)](https://github.com/RobotnikAutomation/rbvogui_sim)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

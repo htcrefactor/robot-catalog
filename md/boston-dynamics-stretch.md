@@ -25,6 +25,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Official downloads
+
+- datasheet · en — [Stretch brochure 2026 (PDF)](https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -37,6 +43,7 @@ Wheeled box-handling mobile manipulator, not legged. Maker page gives no numeric
 
 - Official page: [bostondynamics.com](https://bostondynamics.com/products/stretch/) · [archived copy](https://web.archive.org/web/20261209223140/https://bostondynamics.com/products/stretch/)
 - [bostondynamics.com](https://bostondynamics.com/partners/)
+- [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 

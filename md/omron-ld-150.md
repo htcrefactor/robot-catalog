@@ -41,6 +41,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- datasheet · en — [OMRON LD-150/300 mobile robot datasheet (PDF)](https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 69 values from 3 documents, checked against maker sources on 2026-11-19.

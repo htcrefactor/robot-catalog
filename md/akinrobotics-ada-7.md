@@ -25,6 +25,12 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- manual · en — [ADA-7 user guide (PDF)](https://www.akinrobotics.com/asset/pdf/kilavuz/social-robot-ada-7-manual-user-guide.pdf) · [archived copy](https://web.archive.org/web/20250214195641/https://www.akinrobotics.com/asset/pdf/kilavuz/social-robot-ada-7-manual-user-guide.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

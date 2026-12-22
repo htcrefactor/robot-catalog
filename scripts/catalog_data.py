@@ -21,7 +21,8 @@ CSV_COLUMNS = [
     "fleet_protocols", "integration_interfaces", "interop_source",
     "api_support", "sdk_available", "sdk_name", "onboard_compute",
     "compute_detail", "ros_support", "ros2_support", "ros_distros", "ros_source",
-    "sdk_languages", "sdk_url", "sim_models", "api_access", "api_source", "sensors",
+    "sdk_languages", "sdk_url", "sim_models", "api_access", "api_source",
+    "has_downloads", "download_types", "downloads", "sensors",
     "price_usd", "price_note", "official_url", "summary",
     "sources", "verification", "last_verified", "data_source",
     "archive_url_count",
@@ -89,6 +90,24 @@ def software_cells(record):
     }
 
 
+DOWNLOAD_TYPES = ["datasheet", "manual", "cad", "urdf", "mjcf", "sdk", "other"]
+
+
+def downloads_cells(record):
+    """The `downloads` list (issue #206) flattened into CSV columns: whether the record carries any
+    maker download, the document kinds in the schema's order, and one `type|lang|label|url` entry
+    per download (the label carries no semicolons or newlines, as the catalog writes it)."""
+    dls = [d for d in (record.get("downloads") or []) if isinstance(d, dict) and d.get("url")]
+    types = [t for t in DOWNLOAD_TYPES if any(d.get("type") == t for d in dls)]
+    entries = ["%s|%s|%s|%s" % (d.get("type", ""), d.get("lang", ""), d.get("label", ""), d.get("url", ""))
+               for d in dls]
+    return {
+        "has_downloads": "true" if dls else "false",
+        "download_types": csv_cell(types or None),
+        "downloads": csv_cell(entries or None),
+    }
+
+
 def interop_cells(record):
     """The `interop` block (issue #187) flattened into CSV columns: the fleet protocols and the
     integration interfaces the maker states, and the maker page behind them."""
@@ -107,9 +126,11 @@ def csv_row(record, archive_count=None):
     avail = availability_cells(record)
     soft = software_cells(record)
     interop = interop_cells(record)
+    dls = downloads_cells(record)
     cells = dict(avail)
     cells.update(soft)
     cells.update(interop)
+    cells.update(dls)
     row = [cells[k] if k in cells else csv_cell(record.get(k)) for k in CSV_COLUMNS if k != "archive_url_count"]
     row.append(csv_cell(archive_count or 0))
     return row

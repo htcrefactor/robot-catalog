@@ -2,7 +2,7 @@
  "id": "unitree-h2",
  "name": "H2",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-17",
@@ -102,6 +102,43 @@
      "field": "battery_swappable",
      "from": null,
      "to": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://www.unitree.com/H2/",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h2_description/H2.urdf",
+       "label": "H2 URDF (unitree_ros)",
+       "lang": "en"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml",
+       "label": "H2 MJCF model (unitree_mujoco)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "label": "unitree_sdk2 (C++/Python SDK)",
+       "lang": "en"
+      },
+      {
+       "type": "manual",
+       "url": "https://support.unitree.com/home/en/H2_developer/About_H2",
+       "label": "H2 developer documentation (Unitree Support)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

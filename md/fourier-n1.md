@@ -31,6 +31,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- urdf · en — [N1 URDF (Wiki-GRx-Models)](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/urdf/N1_rotor.urdf)
+- other · en — [N1 USD asset (Wiki-GRx-Models)](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd)
+- sdk · en — [fourier-grx-client SDK (GitHub)](https://github.com/FFTAI/fourier-grx-client)
+- manual · en — [N1 documentation — introduction (Fourier Support)](https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 21 values from 2 documents, checked against maker sources on 2026-11-14.

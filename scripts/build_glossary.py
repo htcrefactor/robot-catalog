@@ -68,6 +68,7 @@ FIELDS = [
     ("battery_swappable", "batt_swappable", ""), ("charge_time_full_min", "batt_charge_time", "min"),
     ("auto_dock", "batt_auto_dock", ""), ("dock_type", "batt_dock_type", ""),
     ("opportunity_charging", "batt_opp_charging", ""), ("battery_certs", "batt_certs", ""),
+    ("downloads", "dl_title", ""),
 ]
 FIELD_UNIT = {f: u for f, _, u in FIELDS}
 

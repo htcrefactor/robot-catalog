@@ -47,6 +47,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Official downloads
+
+- manual · en — [Jackal user manual (Clearpath Robotics docs)](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal) · [archived copy](https://web.archive.org/web/20260718032703/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal)
+- sdk · en — [Clearpath robot packages (clearpath_robot)](https://github.com/clearpathrobotics/clearpath_robot)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 64 values from 3 documents, checked against maker sources on 2026-11-04.

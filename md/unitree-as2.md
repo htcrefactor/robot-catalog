@@ -39,6 +39,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- urdf · en — [As2 URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/urdf/as2.urdf)
+- mjcf · en — [As2 MJCF model (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2_description/as2.xml)
+- sdk · en — [unitree_sdk2 (C++/Python SDK)](https://github.com/unitreerobotics/unitree_sdk2)
+- manual · en — [As2 SDK development guide (Unitree Support)](https://support.unitree.com/home/en/AS2_SDK_Development_Guide)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

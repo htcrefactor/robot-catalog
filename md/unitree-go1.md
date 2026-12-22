@@ -29,6 +29,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- urdf · en — [Go1 URDF (unitree_ros)](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go1_description/urdf/go1.urdf)
+- sdk · en — [unitree_legged_sdk (C++ SDK)](https://github.com/unitreerobotics/unitree_legged_sdk)
+- other · en — [Unitree Download Center — Go1 firmware and tools](https://www.unitree.com/download/go1/)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -45,6 +53,7 @@ Three versions: Air ($2,700, 0–2.5 m/s), Pro ($3,500, 0–3.5 m/s), Edu (conta
 - [github.com](https://github.com/unitreerobotics/unitree_ros)
 - [shop.unitree.com](https://shop.unitree.com/products/unitreeyushutechnologydog-artificial-intelligence-companion-bionic-companion-intelligent-robot-go1-quadruped-robot-dog)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [unitree.com](https://www.unitree.com/download/go1/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

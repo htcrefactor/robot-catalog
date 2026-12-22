@@ -22,6 +22,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- manual · zh — [Alpha 1S 사용자 설명서 (PDF)](https://assets-new.ubtrobot.com/Alpha%201S%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.pdf?download=)
+- other · en — [Alpha1 series Bluetooth protocol (PDF, English)](https://assets-new.ubtrobot.com/Alpha1%E7%B3%BB%E5%88%97%E8%93%9D%E7%89%99%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE%EF%BC%88%E8%8B%B1%E6%96%87%EF%BC%89.pdf?download=)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

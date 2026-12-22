@@ -2,7 +2,7 @@
  "id": "agilex-bunker-pro-2-0",
  "name": "BUNKER PRO 2.0",
  "manufacturer": "AgileX Robotics",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -126,6 +126,31 @@
      "field": "charge_time_full_min",
      "from": null,
      "to": 150
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://global.agilex.ai/products/bunker-pro",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "sdk",
+       "url": "https://github.com/agilexrobotics/ugv_sdk",
+       "label": "ugv_sdk (AgileX SDK)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/agilexrobotics/bunker_ros2",
+       "label": "BUNKER ROS 2 packages (bunker_ros2)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

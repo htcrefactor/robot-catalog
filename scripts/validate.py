@@ -1,6 +1,6 @@
 """Validate catalog data. Fails on bad JSON, duplicate ids, missing required fields, unknown categories, a stale robots.json, robots.csv, feed.xml, feeds/ (per-maker and per-category Atom feeds), sitemap.xml or md/ layer, bad dated price observations, a missing FX table, or an unexplained drop in robot count."""
 import csv, json, glob, os, re, sys, datetime
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalog_data import CSV_COLUMNS, csv_row, archive_url_count  # noqa: E402
@@ -23,6 +23,27 @@ FLEET_PROTOCOLS = ["VDA 5050 v1", "VDA 5050 v2", "VDA 5050 v3", "VDA 5050", "Mas
 INTERFACES = ["REST API", "MQTT", "ROS 2", "PLC I/O", "WMS connector"]
 INTEROP_KEYS = {"fleet_protocols", "integration_interfaces", "source", "sources", "note"}
 INTEROP_CATS = {"AMR", "AGV", "Indoor delivery", "Outdoor delivery", "Mobile platform"}
+# Official downloads (issue #206): the document kinds a record may list, the keys one entry may
+# carry, and the two-level public suffixes used when comparing a download host with the maker's.
+DOWNLOAD_TYPES = ["datasheet", "manual", "cad", "urdf", "mjcf", "sdk", "other"]
+DOWNLOAD_KEYS = {"type", "url", "label", "lang"}
+TWO_LEVEL_SUFFIXES = {
+    "co.kr", "or.kr", "go.kr", "re.kr", "ne.kr", "ms.kr", "es.kr", "sc.kr", "ac.kr",
+    "co.jp", "ne.jp", "or.jp", "ac.jp", "go.jp",
+    "com.cn", "net.cn", "org.cn", "gov.cn", "edu.cn", "ac.cn",
+    "com.tw", "org.tw", "edu.tw", "com.hk", "org.hk", "edu.hk",
+    "com.au", "net.au", "org.au", "edu.au", "co.uk", "org.uk", "ac.uk", "gov.uk",
+    "co.in", "org.in", "net.in", "com.sg", "com.my", "co.id", "co.th", "com.vn", "com.ph",
+    "com.br", "com.mx", "com.ar", "com.co", "com.pe", "com.tr", "com.ua", "com.pl", "com.ru",
+    "co.il", "com.sa", "com.eg", "com.ng", "com.pk", "com.bd", "co.za", "com.nz", "com.hk",
+}
+# Labels that belong to a hosting or CDN platform rather than to a maker: sharing one of these never
+# makes a download host the maker's own site.
+GENERIC_HOST_LABELS = {"github", "githubusercontent", "github.io", "gitlab", "google", "shopify", "hubspot",
+                       "cloudfront", "amazonaws", "aliyuncs", "s3", "storage", "app", "docs", "cdn", "drive",
+                       "readthedocs", "wordpress", "wixsite", "notion", "figma", "spotify", "youtube",
+                       "storyblok", "pardot", "sharepoint", "azureedge", "akamaihd", "fastly", "netlify",
+                       "vercel", "pages", "web", "static", "media", "assets", "files", "images"}
 # Battery and charging (issue #192): optional record fields, the dock-type and certification
 # vocabularies, and sane ranges for the two numeric fields. A record with any of these fields must
 # also list a maker source in `sources`.
@@ -272,6 +293,151 @@ def check_interop(r, rid):
         err.append(f"{rid}: interop states a protocol or an interface without a source URL")
 
 
+def _registrable_domain(host):
+    """The host's site domain: the last two labels, or three under a two-level suffix such as
+    .co.kr or .com.cn (www.example.com -> example.com, www.example.co.kr -> example.co.kr)."""
+    host = (host or "").lower().strip(".")
+    parts = [p for p in host.split(".") if p]
+    if len(parts) >= 3 and ".".join(parts[-2:]) in TWO_LEVEL_SUFFIXES:
+        return ".".join(parts[-3:])
+    return ".".join(parts[-2:]) if len(parts) >= 2 else host
+
+
+def _host_label(host):
+    """The label a site is named after: example for www.example.com / www.example.co.kr."""
+    host = (host or "").lower().strip(".")
+    parts = [p for p in host.split(".") if p]
+    if len(parts) >= 3 and ".".join(parts[-2:]) in TWO_LEVEL_SUFFIXES:
+        return parts[-3]
+    return parts[-2] if len(parts) >= 2 else host
+
+
+def _github_owner(url):
+    """The account behind a maker's own GitHub repository or GitHub Pages site, lowercased; None for
+    any other host."""
+    p = urlsplit(url or "")
+    host = (p.hostname or "").lower()
+    if host in ("github.com", "www.github.com"):
+        segs = [x for x in p.path.split("/") if x]
+        return segs[0].lower() if len(segs) >= 2 else None
+    if host.endswith(".github.io"):
+        return host.split(".")[0].lower() or None
+    return None
+
+
+def _maker_developer_urls(r):
+    """URLs the record already cites as the maker's own: its official page and the maker-published
+    developer fields (sdk, sim_models, open_source_repos, ros2_url, ros_source, api_source)."""
+    urls = []
+    if r.get("official_url"):
+        urls.append(r["official_url"])
+    for k in ("ros2_url", "ros_source", "api_source"):
+        if r.get(k):
+            urls.append(r[k])
+    sdk = r.get("sdk")
+    if isinstance(sdk, dict) and sdk.get("url"):
+        urls.append(sdk["url"])
+    for v in (r.get("sim_models") or {}).values():
+        if isinstance(v, dict) and v.get("url"):
+            urls.append(v["url"])
+    for o in (r.get("open_source_repos") or []):
+        if isinstance(o, dict) and o.get("url"):
+            urls.append(o["url"])
+    return [u for u in urls if is_url(u)]
+
+
+def _maker_domains(r):
+    """Site domains that belong to the maker: the official_url domain and the domains of its
+    developer fields. GitHub hosts are checked by account instead (see _maker_orgs)."""
+    domains, labels = set(), set()
+    for u in _maker_developer_urls(r):
+        host = (urlsplit(u).hostname or "").lower()
+        owner = _github_owner(u)
+        if owner is not None:
+            # A maker's GitHub Pages site (<account>.github.io) names the maker's own label, which
+            # also covers its main site (<label>.com); a github.com repository is checked by org.
+            if host.endswith(".github.io") and owner not in GENERIC_HOST_LABELS:
+                labels.add(owner)
+            continue
+        d = _registrable_domain(host)
+        if not d:
+            continue
+        domains.add(d)
+        lbl = _host_label(host)
+        if lbl and lbl not in GENERIC_HOST_LABELS:
+            labels.add(lbl)
+    return domains, labels
+
+
+def _maker_orgs(r):
+    """GitHub accounts the record itself cites as the maker's (github.com/<owner>/… and
+    <owner>.github.io)."""
+    orgs = set()
+    for u in _maker_developer_urls(r):
+        owner = _github_owner(u)
+        if owner:
+            orgs.add(owner)
+    return orgs
+
+
+def check_downloads(r, rid):
+    """A record's `downloads` list (issue #206): entries of {type, url, label, lang} where type is
+    one of the schema's document kinds, the URL is https and is also listed in the record's
+    `sources`, and the host is the maker's own — the official_url domain or a developer-field
+    domain, or the maker's own GitHub organisation / GitHub Pages account. Mirrors, resellers and
+    third-party aggregators fail; nothing is inferred and nothing is scored."""
+    dls = r.get("downloads")
+    if dls is None:
+        return
+    if not isinstance(dls, list) or not dls:
+        err.append(f"{rid}: downloads must be a non-empty list — omit the field instead")
+        return
+    if not (r.get("sources") or []):
+        err.append(f"{rid}: downloads is set but the record has no source URL")
+    domains, labels = _maker_domains(r)
+    orgs = _maker_orgs(r)
+    seen = set()
+    for n, d in enumerate(dls):
+        at = f"{rid}: downloads[{n}]"
+        if not isinstance(d, dict):
+            err.append(f"{at} is not an object")
+            continue
+        extra = sorted(set(d) - DOWNLOAD_KEYS)
+        if extra:
+            err.append(f"{at} has unknown keys {extra}")
+        missing = sorted({"type", "url", "label"} - set(d))
+        if missing:
+            err.append(f"{at} is missing {missing}")
+        ty = d.get("type")
+        if ty is not None and ty not in DOWNLOAD_TYPES:
+            err.append(f"{at}: type must be one of {DOWNLOAD_TYPES}, got {ty!r}")
+        label = d.get("label")
+        if label is not None and (not isinstance(label, str) or not label.strip() or len(label) > 160):
+            err.append(f"{at}: label must be a non-empty string of at most 160 characters")
+        lang = d.get("lang")
+        if lang is not None and not (isinstance(lang, str) and re.fullmatch(r"[a-z]{2,3}", lang)):
+            err.append(f"{at}: lang must be a lowercase language code such as en, zh or ko, got {lang!r}")
+        u = d.get("url")
+        if not (isinstance(u, str) and u.startswith("https://")):
+            err.append(f"{at}: url must be an https URL, got {u!r}")
+            continue
+        if u in seen:
+            err.append(f"{at}: duplicate download url {u}")
+        seen.add(u)
+        if u not in (r.get("sources") or []):
+            err.append(f"{at}: url {u} is not listed in the record's sources")
+        host = (urlsplit(u).hostname or "").lower()
+        owner = _github_owner(u)
+        if owner is not None:
+            if owner not in orgs:
+                err.append(f"{at}: {host} URL is not the maker's own GitHub organisation (owner {owner!r})")
+        else:
+            dom = _registrable_domain(host)
+            lbl = _host_label(host)
+            if dom not in domains and not (lbl in labels and lbl not in GENERIC_HOST_LABELS):
+                err.append(f"{at}: {host} is not on the maker's own domain (official_url or maker developer fields)")
+
+
 def check_battery(r, rid):
     """A record's battery and charging fields (issue #192): types, units (Wh, min), sane ranges,
     the dock-type and certification vocabularies, and a maker source behind any value. Empty is not
@@ -380,6 +546,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         check_availability(r, i)
         check_interop(r, i)
         check_battery(r, i)
+        check_downloads(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
             v = r.get(k)

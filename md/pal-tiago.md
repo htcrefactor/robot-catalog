@@ -41,6 +41,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Official downloads
+
+- urdf · en — [TIAGo URDF (tiago_robot)](https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro)
+- other · en — [TIAGo simulation (tiago_simulation)](https://github.com/pal-robotics/tiago_simulation)
+- manual · en — [TIAGo hardware documentation (PAL SDK 24.09)](https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

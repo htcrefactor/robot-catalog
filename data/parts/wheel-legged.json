@@ -93,7 +93,27 @@
   "max_slope_deg": 45,
   "stairs_max_riser_mm": 200,
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2w_description/urdf/b2w_description.urdf",
+    "label": "B2-W URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2w/b2w.xml",
+    "label": "B2-W MJCF model (unitree_mujoco)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/unitreerobotics/unitree_sdk2",
+    "label": "unitree_sdk2 (C++/Python SDK)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "unitree-go2-w",
@@ -186,7 +206,27 @@
   "max_step_height_mm": 700,
   "max_slope_deg": 35,
   "api_access": "open",
-  "api_source": "https://github.com/unitreerobotics/unitree_sdk2"
+  "api_source": "https://github.com/unitreerobotics/unitree_sdk2",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2w_description/urdf/go2w_description.urdf",
+    "label": "Go2-W URDF (unitree_ros)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/go2w/go2w.xml",
+    "label": "Go2-W MJCF model (unitree_mujoco)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/unitreerobotics/unitree_sdk2",
+    "label": "unitree_sdk2 (C++/Python SDK)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "unitree-a2-w",
@@ -319,7 +359,15 @@
   "stairs_max_riser_mm": 300,
   "battery_capacity_wh": 648,
   "dock_type": "charging dock",
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2w_description/as2w.urdf",
+    "label": "As2-W URDF (unitree_ros)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "deep-robotics-lynx-m20",
@@ -404,7 +452,39 @@
   "dock_type": "charging dock",
   "charge_time_full_min": 90,
   "auto_dock": true,
-  "battery_swappable": true
+  "battery_swappable": true,
+  "downloads": [
+   {
+    "type": "manual",
+    "url": "https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf",
+    "label": "Lynx M20 Pro user manual V1.0.2 (PDF)",
+    "lang": "en"
+   },
+   {
+    "type": "urdf",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf",
+    "label": "M20 URDF (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml",
+    "label": "M20 MJCF model (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd",
+    "label": "M20 USD asset (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+    "label": "DEEP Robotics SDK (sdk_deploy)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "limx-dynamics-tron-1",
@@ -823,7 +903,33 @@
    "url": "https://github.com/DeepRoboticsLab/sdk_deploy"
   },
   "api_access": "open",
-  "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy"
+  "api_source": "https://github.com/DeepRoboticsLab/sdk_deploy",
+  "downloads": [
+   {
+    "type": "urdf",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/urdf/S10.urdf",
+    "label": "S10 URDF (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "mjcf",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/mjcf/S10.xml",
+    "label": "S10 MJCF model (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "other",
+    "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/S10/usd/S10.usd",
+    "label": "S10 USD asset (deep_robotics_model)",
+    "lang": "en"
+   },
+   {
+    "type": "sdk",
+    "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+    "label": "DEEP Robotics SDK (sdk_deploy)",
+    "lang": "en"
+   }
+  ]
  },
  {
   "id": "magiclab-magicdog-w",

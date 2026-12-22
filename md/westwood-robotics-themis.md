@@ -27,6 +27,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- datasheet · en — [THEMIS 2.5 brochure (PDF)](https://westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf)
+- manual · en — [THEMIS user manual (PDF)](https://docs.westwoodrobotics.io/files/themis/THEMIS-User-Manual.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -40,6 +47,7 @@ Values from THEMIS TH02 Gen2.5 brochure (2026). Earlier THEMIS V2 (2024 sheet): 
 - Official page: [westwoodrobotics.io](https://www.westwoodrobotics.io/themis/)
 - [westwoodrobotics.io](http://westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf)
 - [docs.westwoodrobotics.io](https://docs.westwoodrobotics.io/files/themis/THEMIS-User-Manual.pdf)
+- [westwoodrobotics.io](https://westwoodrobotics.io/wp-content/uploads/2026/05/THEMIS-2.5-Brochure.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 

@@ -2,7 +2,7 @@
  "id": "agilex-scout-mini",
  "name": "SCOUT MINI",
  "manufacturer": "AgileX Robotics",
- "updated": "2026-12-19",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -105,6 +105,31 @@
      "field": "charge_time_full_min",
      "from": null,
      "to": 120
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://global.agilex.ai/products/scout-mini",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "sdk",
+       "url": "https://github.com/agilexrobotics/ugv_sdk",
+       "label": "ugv_sdk (AgileX SDK)",
+       "lang": "en"
+      },
+      {
+       "type": "other",
+       "url": "https://github.com/agilexrobotics/scout_ros",
+       "label": "SCOUT ROS packages (scout_ros)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

@@ -35,6 +35,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Official downloads
+
+- datasheet · en — [REEM-C datasheet (PDF)](https://pal-robotics.com/wp-content/uploads/2024/05/Datasheet-REEMC.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 14 values from 1 document, checked against maker sources on 2026-11-13.

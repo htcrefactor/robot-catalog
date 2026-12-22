@@ -53,6 +53,13 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- manual · en — [Ridgeback user manual (Clearpath Robotics docs)](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback) · [archived copy](https://web.archive.org/web/20260811114652/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback)
+- sdk · en — [Clearpath robot packages (clearpath_robot)](https://github.com/clearpathrobotics/clearpath_robot)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 52 values from 3 documents, checked against maker sources on 2026-11-04.

@@ -2,7 +2,7 @@
  "id": "clearpath-dingo-o",
  "name": "Dingo-O",
  "manufacturer": "Clearpath Robotics (Rockwell Automation)",
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "events": [
   {
    "date": "2026-12-12",
@@ -67,6 +67,31 @@
       "note": "Maker product page: the platform ships with ROS 2; 'Drivers and API' lists ROS 2 Jazzy.",
       "source": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/"
      }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "type": "updated",
+   "source": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/",
+   "changes": [
+    {
+     "field": "downloads",
+     "from": null,
+     "to": [
+      {
+       "type": "manual",
+       "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
+       "label": "Dingo user manual (Clearpath Robotics docs)",
+       "lang": "en"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/clearpathrobotics/clearpath_robot",
+       "label": "Clearpath robot packages (clearpath_robot)",
+       "lang": "en"
+      }
+     ]
     }
    ]
   }

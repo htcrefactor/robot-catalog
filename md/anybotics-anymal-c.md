@@ -28,6 +28,12 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Official downloads
+
+- urdf · en — [ANYmal C URDF (anymal_c_simple_description)](https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf) · [archived copy](https://web.archive.org/web/20250531143730/https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

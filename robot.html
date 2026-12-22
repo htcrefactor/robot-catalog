@@ -20,7 +20,7 @@ const aLink=u=>ARE[u]?` · <a class="small muted" data-lt="archive" href="${esc(
 // on glossary.html / glossary.ko.html. GLF is the same field list as scripts/build_glossary.py FIELDS
 // (scripts/test_glossary.py fails when they drift), and a spec key links by its key.
 const GLBASE=LANG==="ko"?"glossary.ko.html":"glossary.html";
-const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs"]);
+const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs","downloads"]);
 const glHref=id=>`${GLBASE}#${id}`;
 const glLink=(text,id)=>`<a class="glref" href="${glHref(id)}" title="${esc(t("gl_title"))}">${esc(text)}</a>`;
 const fieldLabel=(k,f)=>typeof f==="string"&&GLF.has(f)?glLink(t(k),"f-"+f):t(k);
@@ -58,6 +58,12 @@ const ioPanel=(()=>{if(!io)return "";
  const ioRow=(k,v)=>`<tr><td>${t(k)}</td><td>${v}</td></tr>`;
  const ioRows=(fp.length?ioRow("io_fleet",fp.map(chip).join(" ")):"")+(ifc.length?ioRow("io_ifaces",ifc.map(x=>esc(ifaceLabel(x))).join(", ")):"");
  return `<div class="panel"><h2>${t("io_title")}</h2>${ioRows?`<table>${ioRows}</table>`:""}${io.note?`<p class="small" style="margin:10px 0 0"><b>${t("io_maker_note")}:</b> ${esc(io.note)}</p>`:""}<p class="small muted" style="margin:10px 0 0">${t("io_note")}</p>${interopSource(r)?`<p class="small" style="margin:0"><a href="${esc(interopSource(r))}" target="_blank" rel="noopener">${t("io_source")} ↗</a></p>`:""}</div>`;})();
+// Official downloads (issue #206): documents the maker itself publishes — datasheets, manuals, CAD
+// and simulation models, SDKs. The list is shown as stored (nothing is inferred), and each type
+// links to the same filter in the mega table.
+const dlPanel=(()=>{const dls=downloadList(r);if(!dls.length)return "";
+ const typeChip=d=>`<a class="tag plain" href="table.html?dl=${encodeURIComponent(d.type)}" title="${esc(t("dl_filter"))}">${esc(dlTypeLabel(d.type))}</a>`;
+ return `<div class="panel"><h2>${glLink(t("dl_title"),"f-downloads")}</h2><table>${dls.map(d=>`<tr><td>${typeChip(d)}${d.lang?` <span class="small muted">${esc(d.lang)}</span>`:""}</td><td><a data-lt="download" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label||d.url)}</a></td></tr>`).join("")}</table><p class="small muted">${t("dl_note")}</p></div>`;})();
 const dims=[r.length_mm,r.width_mm,r.height_mm].some(v=>v!=null)?[r.length_mm,r.width_mm,r.height_mm].map(v=>v??"?").join(" × ")+" mm":"—";
 const peers=d.robots.filter(x=>x.category===r.category&&x.id!==r.id);
 // "Suggest a correction" opens the correction issue form with this record's id filled in.
@@ -151,6 +157,7 @@ ${pricePanel(r,fx)}
 ${krPanel}
 ${avPanel}
 ${ioPanel}
+${dlPanel}
 ${r.misc_reason?`<div class="panel small"><b>${t("misc_why")}</b> ${esc(r.misc_reason)}</div>`:""}${(r.variants||[]).length?`<div class="panel"><h2>${t("variants")}</h2><ul class="small">${r.variants.map(v=>`<li><b>${esc(v.name)}</b> — ${esc(LANG==="ko"&&v.note_ko?v.note_ko:v.note)}${v.url?` <a data-lt="variant" href="${esc(v.url)}" target="_blank" rel="noopener">↗</a>`:""}</li>`).join("")}</ul></div>`:""}
 <div id="full"></div>
 <div class="panel"><h2>${t("sources")}</h2>${Object.keys(ARE).length?`<p class="small muted">${t("archived_note")}</p>`:""}${r.official_url?`<p><a data-lt="official" href="${esc(r.official_url)}" target="_blank" rel="noopener">${t("official")}</a></p>`:""}<ul class="small">${(r.sources||[]).map(s=>`<li><a data-lt="source" href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>${aLink(s)}</li>`).join("")}</ul></div>

@@ -43,6 +43,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- datasheet · en — [Lite3 quadruped robot specifications (PDF)](https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf) · [archived copy](https://web.archive.org/web/20251130081043/https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf)
+- manual · en — [Lite3 AI user manual V1.0.3 (PDF)](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf) · [archived copy](https://web.archive.org/web/20251130083758/https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf)
+- urdf · en — [Lite3 URDF (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf) · [archived copy](https://web.archive.org/web/20261113074222/https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf)
+- mjcf · en — [Lite3 MJCF model (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/mjcf/Lite3.xml)
+- other · en — [Lite3 USD asset (deep_robotics_model)](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/usd/Lite3.usd)
+- sdk · en — [Lite3 MotionSDK (GitHub)](https://github.com/DeepRoboticsLab/Lite3_MotionSDK) · [archived copy](https://web.archive.org/web/20261112105233/https://github.com/DeepRoboticsLab/Lite3_MotionSDK)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 89 values from 8 documents, checked against maker sources on 2026-11-04.

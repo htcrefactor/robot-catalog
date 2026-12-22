@@ -110,6 +110,22 @@ def battery_props(r):
     return out
 
 
+def download_props(r):
+    """Official downloads (issue #206) as additionalProperty entries: one per entry the record
+    carries, with the maker URL as the value and the label as the description. A record without the
+    list adds nothing, and no value is inferred."""
+    out = []
+    for d in r.get("downloads") or []:
+        if not isinstance(d, dict) or not d.get("url"):
+            continue
+        prop = {"@type": "PropertyValue", "name": "download: %s" % (d.get("type") or "other"),
+                "value": d["url"]}
+        if d.get("label"):
+            prop["description"] = d["label"]
+        out.append(prop)
+    return out
+
+
 def software_props(r):
     out = []
     sdk = r.get("sdk") or {}
@@ -326,6 +342,8 @@ def robot_node(r):
     props.extend(software_props(r))
     # Battery and charging (issue #192): only the values the record holds, with Wh and min units.
     props.extend(battery_props(r))
+    # Official downloads (issue #206): one PropertyValue per maker document the record lists.
+    props.extend(download_props(r))
     # Fleet interoperability (issue #187): the standards and interfaces the maker states, as two
     # properties. A value the record does not carry is left out, and nothing is inferred.
     interop = r.get("interop") or {}

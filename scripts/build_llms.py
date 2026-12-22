@@ -128,6 +128,31 @@ def battery_rows(r):
     return rows
 
 
+def downloads_rows(r, archive=None):
+    """The record's `downloads` list (issue #206) as Markdown lines: one per entry, with its type,
+    language and label. Only stored entries are printed; nothing is inferred."""
+    rows = []
+    for d in r.get("downloads") or []:
+        if not isinstance(d, dict) or not d.get("url"):
+            continue
+        kind = d.get("type") or "other"
+        lang = d.get("lang") or ""
+        tag = "%s%s" % (kind, (" · " + lang) if lang else "")
+        rows.append("%s — %s%s" % (tag, link(d["url"], plain(d.get("label") or d["url"])),
+                                     archived(d["url"], archive)))
+    return rows
+
+
+def downloads_bits(r):
+    """The record's `downloads` list as short `type label — url` strings for llms-full.txt."""
+    out = []
+    for d in r.get("downloads") or []:
+        if not isinstance(d, dict) or not d.get("url"):
+            continue
+        out.append("%s %s — %s" % (d.get("type") or "other", plain(d.get("label") or ""), d["url"]))
+    return out
+
+
 def load():
     data = json.load(open(os.path.join(ROOT, "data", "robots.json"), encoding="utf-8"))
     specs = {}
@@ -366,6 +391,18 @@ def robot_md(r, meta, spec, archive=None):
           "left out rather than estimated. Nothing is scored or ranked.")
         a("")
 
+    dl_rows = downloads_rows(r, archive)
+    if dl_rows:
+        a("## Official downloads")
+        a("")
+        for line in dl_rows:
+            a("- " + line)
+        a("")
+        a("Only documents the maker publishes on its own site, documentation site or repository are "
+          "listed here. A mirror, reseller or community copy is never linked, and a robot whose maker "
+          "publishes none has no list rather than a guessed link.")
+        a("")
+
     if spec and spec.get("specs"):
         docs = spec.get("documents") or []
         a("## Full spec sheet")
@@ -488,6 +525,7 @@ def build_llms(data, specs):
     with_availability = sum(1 for r in robots if r.get("availability"))
     with_interop = sum(1 for r in robots if r.get("interop"))
     with_battery = sum(1 for r in robots if battery_rows(r))
+    with_downloads = sum(1 for r in robots if downloads_bits(r))
 
     out = []
     a = out.append
@@ -526,6 +564,11 @@ def build_llms(data, specs):
       "opportunity charging, battery certifications); the mega table filters on swappable with "
       "?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none."
       % with_battery)
+    a("- Official downloads: %d records link maker-published documents — datasheets, manuals, CAD and "
+      "simulation models (URDF, MJCF, USD, Isaac Lab), and SDKs. Every link is the maker's own site, "
+      "documentation site or repository, and is also listed in the record's sources; the mega table "
+      "filters on them with ?dl=has|<type>. A record whose maker publishes none has no list."
+      % with_downloads)
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -725,6 +768,9 @@ def build_llms_full(data, specs):
             bring = battery_rows(r)
             if bring:
                 a("- Battery and charging: " + "; ".join(bring))
+            dl_bits = downloads_bits(r)
+            if dl_bits:
+                a("- Official downloads: " + "; ".join(dl_bits))
             av = r.get("availability") or {}
             av_bits = []
             if av.get("sold_in"):

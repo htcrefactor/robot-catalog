@@ -43,6 +43,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- urdf · en — [GR-3 URDF (Wiki-GRx-Models)](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf)
+- mjcf · en — [GR-3 MJCF model (Wiki-GRx-Models)](https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml)
+- sdk · en — [fourier-grx-client SDK (GitHub)](https://github.com/FFTAI/fourier-grx-client)
+- manual · en — [GR-3 documentation — general information (Fourier Support)](https://support.fftai.com/en/gr3/getting-started/general-information)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 78 values from 2 documents, checked against maker sources on 2026-11-04.

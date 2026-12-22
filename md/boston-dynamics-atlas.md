@@ -39,6 +39,12 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Official downloads
+
+- datasheet · en — [Atlas spec sheet (PDF)](https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf) · [archived copy](https://web.archive.org/web/20261112043736/https://bostondynamics.com/wp-content/uploads/2026/01/atlas-spec-sheet.pdf)
+
+Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
+
 ## Full spec sheet
 
 43 values from 6 documents, checked against maker sources on 2026-11-04.
