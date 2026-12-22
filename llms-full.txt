@@ -1,13 +1,13 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1017) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1019) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-21. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-22. No scoring, no ranking.
 
-## AMR (98)
+## AMR (100)
 
 ### 6 River Systems (Ocado Intelligent Automation) Chuck
 
@@ -126,6 +126,16 @@
 - Summary: Commercial logistics AMR with 50 kg payload, 1.2 m/s, app/API/call-button control and 8–15 h runtime.
 - Specs: Length 460 mm; Width 400 mm; Height 1,000 mm; Weight 50 kg; Payload 50 kg; Max speed 1.2 m/s (4.3 km/h); Runtime 8 h; Status Commercial; API yes; SDK yes
 - Sources: https://www.anseboo.com/en/products/amr-robot-load50kg-automatic-robot-logistics-app-api-pc-call-button-mulit-control-easy-deploy-for-pcb-factory-delivery
+
+### Atlas Robotics LeVO
+
+- id: `atlas-robotics-levo`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=atlas-robotics-levo
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/atlas-robotics-levo.md
+- AMR · Wheeled · Commercial · United States
+- Summary: AI-operated autonomous pallet jack for truck loading/unloading, put-away, replenishment and cross-docking in unmodified warehouses, offered as a robots-as-a-service hire.
+- Specs: Payload 2,500 kg; Max speed 2.5 m/s (9.0 km/h); Runtime 12 h; Status Commercial; Sensors 3D LiDAR, Depth camera, Barcode camera array
+- Sources: https://www.atlas-robotics.com/levo, https://www.atlas-robotics.com/news, https://www.atlas-robotics.com/company
 
 ### Bear Robotics Carti 100
 
@@ -290,6 +300,16 @@
 - Summary: Hikrobot's F4 stacking-series forklift AMR rated for 1,000 kg with 1.3-3 m lift heights, for pallet transfer in factories and warehouses.
 - Specs: Length 1,653 mm; Width 990 mm; Height 1,984 mm; Weight 616 kg; Payload 1,000 kg; Status Commercial; Sensors Laser SLAM, Safety LiDAR, Pneumatic bumper
 - Sources: https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification, https://www.hikrobotics.com/en/mobilerobot/FMR
+
+### Hikrobot HIKPAD
+
+- id: `hikrobot-hikpad`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=hikrobot-hikpad
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/hikrobot-hikpad.md
+- AMR · Wheeled · Commercial · China
+- Summary: Low-profile omnidirectional lifting AMR (125 mm chassis) that slides under roller cages and trolleys; India launch announced 21 Dec 2026.
+- Specs: Payload 600 kg; Max speed 2 m/s (7.2 km/h); Status Commercial
+- Sources: https://www.hikrobotics.com/en/news/newsdetail/?id=83, https://www.industrialautomationindia.in/editorschoice/hikrobot-hikpad-omnidirectional-lifting-mobile-robot
 
 ### Hikrobot TP6-50SCH
 

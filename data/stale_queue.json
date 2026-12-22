@@ -1,18 +1,18 @@
 {
  "meta": {
-  "generated": "2026-12-21",
-  "reference_date": "2026-12-21",
-  "total": 1017,
+  "generated": "2026-12-22",
+  "reference_date": "2026-12-22",
+  "total": 1019,
   "buckets": {
-   "lt30": 6,
+   "lt30": 8,
    "d30_90": 0,
    "gt90": 0,
    "never": 1011
   },
   "never_checked": 1011,
-  "dated": 6,
+  "dated": 8,
   "oldest_verified": "2026-12-14",
-  "newest_verified": "2026-12-17",
+  "newest_verified": "2026-12-22",
   "by_category": {
    "AGV": {
     "lt30": 0,
@@ -22,11 +22,11 @@
     "total": 16
    },
    "AMR": {
-    "lt30": 0,
+    "lt30": 2,
     "d30_90": 0,
     "gt90": 0,
     "never": 98,
-    "total": 98
+    "total": 100
    },
    "Humanoid": {
     "lt30": 4,
@@ -78,7 +78,7 @@
     "total": 35
    }
   },
-  "queue_length": 1017,
+  "queue_length": 1019,
   "dead_source": 0,
   "dead_after": 2,
   "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
@@ -9185,12 +9185,30 @@
    "source": "https://www.zoomlion.com/content/details20_34088.html"
   },
   {
+   "id": "atlas-robotics-levo",
+   "name": "LeVO",
+   "manufacturer": "Atlas Robotics",
+   "category": "AMR",
+   "last_verified": "2026-12-22",
+   "age_days": 0,
+   "source": "https://www.atlas-robotics.com/levo"
+  },
+  {
+   "id": "hikrobot-hikpad",
+   "name": "HIKPAD",
+   "manufacturer": "Hikrobot",
+   "category": "AMR",
+   "last_verified": "2026-12-22",
+   "age_days": 0,
+   "source": "https://www.hikrobotics.com/en/news/newsdetail/?id=83"
+  },
+  {
    "id": "deep-robotics-lynx-p50",
    "name": "LYNX P50",
    "manufacturer": "DEEP Robotics",
    "category": "Wheel-legged",
    "last_verified": "2026-12-17",
-   "age_days": 4,
+   "age_days": 5,
    "source": "https://www.deeprobotics.cn/robot/index/deeproboticslynx.html"
   },
   {
@@ -9199,7 +9217,7 @@
    "manufacturer": "Inovance Technology",
    "category": "Humanoid",
    "last_verified": "2026-12-17",
-   "age_days": 4,
+   "age_days": 5,
    "source": "https://ciif.yixunsmart.com/news/2109957381768278017"
   },
   {
@@ -9208,7 +9226,7 @@
    "manufacturer": "Unitree Robotics",
    "category": "Humanoid",
    "last_verified": "2026-12-16",
-   "age_days": 5,
+   "age_days": 6,
    "source": "https://www.unitree.com/H2-X/"
   },
   {
@@ -9217,7 +9235,7 @@
    "manufacturer": "Istituto Italiano di Tecnologia (IIT)",
    "category": "Wheel-legged",
    "last_verified": "2026-12-15",
-   "age_days": 6,
+   "age_days": 7,
    "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
   },
   {
@@ -9226,7 +9244,7 @@
    "manufacturer": "Multiway Robotics",
    "category": "Humanoid",
    "last_verified": "2026-12-15",
-   "age_days": 6,
+   "age_days": 7,
    "source": "https://www.mw-r.com/wheeledhumanoidrobot/45"
   },
   {
@@ -9235,7 +9253,7 @@
    "manufacturer": "WIRobotics",
    "category": "Humanoid",
    "last_verified": "2026-12-14",
-   "age_days": 7,
+   "age_days": 8,
    "source": "https://corp.wirobotics.com/en/product/allex"
   }
  ]

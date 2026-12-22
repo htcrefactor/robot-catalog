@@ -243,4 +243,4 @@ Checked 2026-11-19 against the MiR specification page: 1350x910x322 mm, 240 kg, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*

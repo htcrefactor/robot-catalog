@@ -92,4 +92,4 @@ Maker page and e-manual: about 510 mm, about 3.5 kg without the skin cover, 20 a
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-21). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
