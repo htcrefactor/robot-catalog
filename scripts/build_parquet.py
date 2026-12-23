@@ -66,6 +66,11 @@ CORE_COLUMNS = [
     ("sensors", "list"), ("certifications", "list"), ("safety_standards", "list"), ("ros_distros", "list"),
     ("price_usd", "float"), ("price_note", "string"), ("official_url", "string"), ("summary", "string"),
     ("verification", "string"), ("last_verified", "string"), ("sources", "list"),
+    # Per-spec field sources (issue #222): the field -> source link map flattened as
+    # "field|url|locator|checked|quote|derived|archive|migrated" strings, plus the coverage counts
+    # (a count and a share, never a score; rows stay sorted by id).
+    ("field_sources", "list"), ("sourced_fields", "int"), ("filled_fields", "int"),
+    ("field_source_ratio", "float"),
 ]
 
 # Columns of robot_specs.parquet, in order (all required by the issue are present):
@@ -184,6 +189,27 @@ def value_text(v):
 DOWNLOAD_TYPES = ["datasheet", "manual", "cad", "urdf", "mjcf", "sdk", "other"]
 
 
+def field_source_values(r):
+    """The `field_sources` map (issue #222) flattened for the core columns: one
+    `field|url|locator|checked|quote|derived|archive|migrated` string per source link, sorted by
+    field name, plus the coverage counts the merge stored. A record with no entry
+    gives null and zeros, never a placeholder."""
+    src = r.get("field_sources") or {}
+    entries = []
+    if isinstance(src, dict):
+        for field in sorted(src):
+            e = src.get(field)
+            if not isinstance(e, dict) or not e.get("url"):
+                continue
+            entries.append("|".join("" if v is None else str(v) for v in (
+                field, e.get("url"), e.get("locator"), e.get("checked"), e.get("quote"),
+                e.get("derived"), e.get("archive"), "true" if e.get("migrated") else "")))
+    return {"field_sources": entries or None,
+            "sourced_fields": r.get("sourced_fields"),
+            "filled_fields": r.get("filled_fields"),
+            "field_source_ratio": r.get("field_source_ratio")}
+
+
 def download_values(r):
     """The `downloads` list (issue #206) flattened for the core columns: whether the record carries
     any maker download, the document kinds in the schema's order, and one `type|lang|label|url`
@@ -202,6 +228,7 @@ def core_rows(robots):
         rid = r.get("id")
         row = {}
         derived = download_values(r)
+        derived.update(field_source_values(r))
         for column, kind in CORE_COLUMNS:
             value = derived[column] if column in derived else r.get(column)
             row[column] = _convert(rid, column, kind, value)

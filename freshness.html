@@ -12,6 +12,11 @@
 </div>
 
 <div class="panel">
+<h2 data-i18n="fresh_src_h"></h2><p class="small muted" data-i18n="fresh_src_sub"></p>
+<div class="tablewrap"><table class="mega" id="srccov"></table></div>
+</div>
+
+<div class="panel">
 <h2 data-i18n="fresh_queue_h"></h2><p class="small muted" data-i18n="fresh_queue_sub"></p>
 <div class="controls"><select id="cat" data-i18n-aria="category"></select><label class="small"><input type="checkbox" id="deadonly"> <span data-i18n="fresh_dead_only"></span></label><span class="small muted" id="qn"></span></div>
 <div class="tablewrap"><table class="mega" id="queue"></table></div>
@@ -44,6 +49,15 @@ function drawBuckets(){const m=doc.meta,cats=Object.keys(m.by_category||{}).sort
  const row=(label,c)=>`<tr><td>${label}</td>${BK.map(([k])=>`<td class="num">${c[k]||0}</td>`).join("")}<td class="num">${c.total||0}</td></tr>`;
  const tot={total:m.total};BK.forEach(([k])=>tot[k]=(m.buckets||{})[k]||0);
  document.getElementById("buckets").innerHTML=head+"<tbody>"+cats.map(c=>row(esc(tv(c)),m.by_category[c])).join("")+row(`<b>${t("fresh_b_total")}</b>`,tot)+"</tbody>";}
+// Per-spec source coverage (issue #222): counts and a share per category, from the merge's
+// field_sources. Never a score and never an ordering: the categories stay in the site's order.
+function drawSourceCoverage(){const sc=doc.meta.source_coverage,tb=document.getElementById("srccov");if(!sc||!tb)return;
+ const cats=Object.keys(sc.by_category||{}).sort((a,b)=>catRank(a)-catRank(b)||a.localeCompare(b));
+ const share=b=>b.filled_fields?Math.round(100*b.sourced_fields/b.filled_fields)+"%":"—";
+ const head=`<thead><tr><th>${t("category")}</th><th class="num">${t("fresh_src_col_records")}</th><th class="num">${t("fresh_src_col_with")}</th><th class="num">${t("fresh_src_col_filled")}</th><th class="num">${t("fresh_src_col_sourced")}</th><th class="num">${t("fresh_src_col_share")}</th></tr></thead>`;
+ const row=(label,b)=>`<tr><td>${label}</td><td class="num">${b.records||0}</td><td class="num">${b.records_with_source||0}</td><td class="num">${b.filled_fields||0}</td><td class="num">${b.sourced_fields||0}</td><td class="num">${share(b)}</td></tr>`;
+ const tot=sc.total||{};
+ tb.innerHTML=cats.length?head+"<tbody>"+cats.map(c=>row(esc(tv(c)),sc.by_category[c])).join("")+row(`<b>${t("fresh_src_total")}</b>`,tot)+"</tbody>":`<tbody><tr><td colspan="6" class="muted">${t("fresh_src_none")}</td></tr></tbody>`;}
 function drawQueue(){const rows=doc.queue.filter(e=>(cat==="All"||e.category===cat)&&(!deadOnly||deadLinks(e).length)),shown=rows.slice(0,LIMIT);
  document.getElementById("qn").textContent=!rows.length?t("fresh_queue_none"):(rows.length>LIMIT?t("fresh_queue_n",{n:rows.length,m:shown.length}):t("fresh_queue_one",{n:rows.length}));
  const head=`<thead><tr><th>${t("fresh_col_robot")}</th><th>${t("fresh_col_maker")}</th><th>${t("category")}</th><th>${t("fresh_col_checked")}</th><th class="num">${t("fresh_col_age")}</th><th>${t("fresh_col_source")}</th></tr></thead>`;
@@ -61,7 +75,7 @@ function drawQueue(){const rows=doc.queue.filter(e=>(cat==="All"||e.category===c
  sel.value=cat;sel.setAttribute("aria-label",t("category"));
  const dEl=document.getElementById("deadonly");dEl.disabled=!doc.meta.dead_source;dEl.onchange=()=>{deadOnly=dEl.checked;drawQueue();};
  sel.onchange=()=>{cat=sel.value;const p=new URLSearchParams(location.search);if(cat==="All")p.delete("cat");else p.set("cat",cat);history.replaceState(null,"","?"+p.toString());drawQueue();};
- drawStats();drawBuckets();drawQueue();
+ drawStats();drawBuckets();drawSourceCoverage();drawQueue();
  document.getElementById("foot").innerHTML=footer({updated:doc.meta.generated});
 })();
 </script></body></html>

@@ -100,4 +100,4 @@ Maker product page: 101 kg, maximum component weight 1.5 kg, AMR basis ReBeLMove
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-22). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*

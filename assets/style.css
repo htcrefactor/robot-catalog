@@ -148,3 +148,13 @@ details.glsingle{margin-top:10px}
 details.glsingle>summary{cursor:pointer;font-size:13px;font-weight:600}
 .followrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0;word-break:break-all}
 .followrow a{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+/* Per-spec source links (issue #222): a small ↗ beside a value that links to its maker source;
+   hover, focus or tap opens the host/locator/quote tip. Unlinked values show a muted mark. */
+.fsrc{position:relative;display:inline-block;margin-left:5px;font-size:12px;line-height:1;vertical-align:1px}
+.fsrc>a{color:var(--accent);text-decoration:none;font-weight:600;padding:0 2px}
+.fsrc>a:hover{text-decoration:underline}
+.fsrc-tip{display:none;position:absolute;left:0;top:1.6em;z-index:30;min-width:220px;max-width:340px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;box-shadow:0 4px 14px rgba(0,0,0,.18);font-size:12px;line-height:1.45;white-space:normal;text-align:left;font-weight:400}
+.fsrc-tip b{display:block;font-weight:650}
+.fsrc-tip span{display:block}
+.fsrc:hover .fsrc-tip,.fsrc:focus-within .fsrc-tip,.fsrc.open .fsrc-tip{display:block}
+.fsrc-muted{margin-left:5px;font-size:11px;color:var(--muted);white-space:nowrap}

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated": "2026-12-22",
-  "reference_date": "2026-12-22",
+  "generated": "2026-12-23",
+  "reference_date": "2026-12-23",
   "total": 1019,
   "buckets": {
    "lt30": 8,
@@ -81,6 +81,71 @@
   "queue_length": 1019,
   "dead_source": 0,
   "dead_after": 2,
+  "source_coverage": {
+   "total": {
+    "filled_fields": 6939,
+    "sourced_fields": 804,
+    "records": 1019,
+    "records_with_source": 290
+   },
+   "by_category": {
+    "AGV": {
+     "filled_fields": 101,
+     "sourced_fields": 4,
+     "records": 16,
+     "records_with_source": 4
+    },
+    "AMR": {
+     "filled_fields": 705,
+     "sourced_fields": 108,
+     "records": 100,
+     "records_with_source": 55
+    },
+    "Humanoid": {
+     "filled_fields": 3604,
+     "sourced_fields": 339,
+     "records": 572,
+     "records_with_source": 115
+    },
+    "Indoor delivery": {
+     "filled_fields": 259,
+     "sourced_fields": 22,
+     "records": 58,
+     "records_with_source": 15
+    },
+    "Misc": {
+     "filled_fields": 18,
+     "sourced_fields": 2,
+     "records": 5,
+     "records_with_source": 2
+    },
+    "Mobile platform": {
+     "filled_fields": 540,
+     "sourced_fields": 103,
+     "records": 53,
+     "records_with_source": 27
+    },
+    "Outdoor delivery": {
+     "filled_fields": 133,
+     "sourced_fields": 11,
+     "records": 19,
+     "records_with_source": 8
+    },
+    "Quadruped": {
+     "filled_fields": 1206,
+     "sourced_fields": 155,
+     "records": 161,
+     "records_with_source": 48
+    },
+    "Wheel-legged": {
+     "filled_fields": 373,
+     "sourced_fields": 60,
+     "records": 35,
+     "records_with_source": 16
+    }
+   },
+   "note": "Spec fields that carry a per-field source link (data/field_sources/<id>.json). sourced_fields counts fields with a source entry, filled_fields counts stored spec values; the share is coverage only, never a score or a ranking."
+  },
   "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
   "note": "last_verified records the date a record was checked against a maker source. It is never backfilled: a record without a date has simply not been dated yet. dead_source marks a record whose own link has been dead on two checks in a row (data/link_health.json); the link is shown, never replaced here."
  },
@@ -9190,7 +9255,7 @@
    "manufacturer": "Atlas Robotics",
    "category": "AMR",
    "last_verified": "2026-12-22",
-   "age_days": 0,
+   "age_days": 1,
    "source": "https://www.atlas-robotics.com/levo"
   },
   {
@@ -9199,7 +9264,7 @@
    "manufacturer": "Hikrobot",
    "category": "AMR",
    "last_verified": "2026-12-22",
-   "age_days": 0,
+   "age_days": 1,
    "source": "https://www.hikrobotics.com/en/news/newsdetail/?id=83"
   },
   {
@@ -9208,7 +9273,7 @@
    "manufacturer": "DEEP Robotics",
    "category": "Wheel-legged",
    "last_verified": "2026-12-17",
-   "age_days": 5,
+   "age_days": 6,
    "source": "https://www.deeprobotics.cn/robot/index/deeproboticslynx.html"
   },
   {
@@ -9217,7 +9282,7 @@
    "manufacturer": "Inovance Technology",
    "category": "Humanoid",
    "last_verified": "2026-12-17",
-   "age_days": 5,
+   "age_days": 6,
    "source": "https://ciif.yixunsmart.com/news/2109957381768278017"
   },
   {
@@ -9226,7 +9291,7 @@
    "manufacturer": "Unitree Robotics",
    "category": "Humanoid",
    "last_verified": "2026-12-16",
-   "age_days": 6,
+   "age_days": 7,
    "source": "https://www.unitree.com/H2-X/"
   },
   {
@@ -9235,7 +9300,7 @@
    "manufacturer": "Istituto Italiano di Tecnologia (IIT)",
    "category": "Wheel-legged",
    "last_verified": "2026-12-15",
-   "age_days": 7,
+   "age_days": 8,
    "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
   },
   {
@@ -9244,7 +9309,7 @@
    "manufacturer": "Multiway Robotics",
    "category": "Humanoid",
    "last_verified": "2026-12-15",
-   "age_days": 7,
+   "age_days": 8,
    "source": "https://www.mw-r.com/wheeledhumanoidrobot/45"
   },
   {
@@ -9253,7 +9318,7 @@
    "manufacturer": "WIRobotics",
    "category": "Humanoid",
    "last_verified": "2026-12-14",
-   "age_days": 8,
+   "age_days": 9,
    "source": "https://corp.wirobotics.com/en/product/allex"
   }
  ]

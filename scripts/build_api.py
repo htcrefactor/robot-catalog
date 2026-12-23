@@ -89,6 +89,19 @@ def category_slug(text):
     return _slug(text)
 
 
+def api_record(r):
+    """A record as a maker/category file carries it: the stored record without the generated
+    field-source keys (issue #222: `field_sources`, `sourced_fields`, `filled_fields`,
+    `field_source_ratio`). The full per-field source map and its coverage counts are published
+    once in data/api/field_sources.json, so the Humanoid category file stays under ~1 MB."""
+    if not isinstance(r, dict):
+        return r
+    return {k: v for k, v in r.items() if k not in FS_GENERATED_KEYS}
+
+
+FS_GENERATED_KEYS = ("field_sources", "sourced_fields", "filled_fields", "field_source_ratio")
+
+
 def maker_entries(robots):
     """One entry per manufacturer name, alphabetical, each with a unique slug.
 
@@ -206,7 +219,10 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
                    "data_version": {"type": "string", "description": "Catalog snapshot version (robots.json meta.version)."}}
     robot_schema = {
         "type": "object",
-        "description": "One robot record exactly as stored in data/robots.json (fields are described in data/SCHEMA.md). Nothing is transformed or derived.",
+        "description": ("One robot record exactly as stored in data/robots.json (fields are described in data/SCHEMA.md). "
+                        "Nothing is transformed or derived. The generated field-source keys (issue #222: field_sources, "
+                        "sourced_fields, filled_fields, field_source_ratio) are published in /data/api/field_sources.json "
+                        "rather than repeated in the maker and category files."),
         "required": ["id", "name", "manufacturer", "category"],
         "properties": {
             "id": {"type": "string"},
@@ -262,6 +278,14 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
                 "values": {"type": "array", "items": {"$ref": "#/components/schemas/FieldValue"}, "description": "Only robots whose spec sheet stores the key, sorted by id; both rows are kept when a robot stores two values for the key."},
             }}]},
         "FieldValue": value_schema,
+        "FieldSourcesFile": {"allOf": [{"$ref": "#/components/schemas/Meta"}, {
+            "type": "object", "required": ["count", "robots"],
+            "properties": {
+                "count": {"type": "integer", "description": "Number of robots with at least one per-field source link."},
+                "note": {"type": "string", "description": "Coverage, not a score: every entry is a maker source URL passed through exactly as stored."},
+                "robots": {"type": "object", "additionalProperties": {"type": "object"},
+                           "description": "Robot id -> {sourced_fields, filled_fields, field_source_ratio, fields: spec field -> {url, locator, quote, checked, derived, archive, migrated}} (issue #222)."},
+            }}]},
         "IndexFile": {"allOf": [{"$ref": "#/components/schemas/Meta"}, {
             "type": "object",
             "required": ["name", "description", "license", "count", "counts", "endpoints"],
@@ -300,6 +324,10 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             "parameters": [{"name": "key", "in": "path", "required": True, "schema": {"type": "string"},
                             "description": "Spec key, from index.json endpoints.fields.items[].key."}],
             "responses": {"200": ok_resp("FieldFile")}}},
+        "/data/api/field_sources.json": {"get": {
+            "operationId": "getFieldSources", "summary": "Per-spec field sources",
+            "description": "Every robot's per-spec source links: robot id -> spec field -> {url, locator, quote, checked, derived, archive, migrated}.",
+            "responses": {"200": ok_resp("FieldSourcesFile")}}},
         "/data/api/openapi.json": {"get": {
             "operationId": "getOpenApi", "summary": "This schema description",
             "responses": {"200": {"description": "This OpenAPI 3.0.3 document."}}}},
@@ -360,7 +388,7 @@ def build_all(robots_data, specs, spec_keys, aliases):
         content = {"slug": e["slug"], "manufacturer": e["manufacturer"]}
         if e.get("manufacturer_ko"):
             content["manufacturer_ko"] = e["manufacturer_ko"]
-        content.update({"count": e["count"], "endpoint": url, "robots": e["robots"]})
+        content.update({"count": e["count"], "endpoint": url, "robots": [api_record(r) for r in e["robots"]]})
         out["makers/" + e["slug"] + ".json"] = _file(meta, content)
         maker_items.append({"slug": e["slug"], "manufacturer": e["manufacturer"], "count": e["count"], "url": url})
 
@@ -368,7 +396,7 @@ def build_all(robots_data, specs, spec_keys, aliases):
     for e in cats:
         url = API_BASE + "categories/" + e["slug"] + ".json"
         content = {"slug": e["slug"], "category": e["category"], "count": e["count"],
-                   "endpoint": url, "robots": e["robots"]}
+                   "endpoint": url, "robots": [api_record(r) for r in e["robots"]]}
         out["categories/" + e["slug"] + ".json"] = _file(meta, content)
         cat_items.append({"slug": e["slug"], "category": e["category"], "count": e["count"], "url": url})
 
@@ -382,6 +410,28 @@ def build_all(robots_data, specs, spec_keys, aliases):
         field_items.append({"key": e["key"], "group": e["group"], "label": e["label"],
                             "unit": e["unit"], "count": e["count"], "robot_count": e["robot_count"],
                             "url": url})
+
+    # Per-spec field sources (issue #222): one file with every robot's field -> source link map and
+    # its coverage counts, so the generated keys stay out of the maker/category files (which must
+    # stay under ~1 MB).
+    fs_items = {}
+    for r in sorted(robots, key=lambda x: x.get("id") or ""):
+        if r.get("field_sources"):
+            fs_items[r["id"]] = {
+                "sourced_fields": r.get("sourced_fields"),
+                "filled_fields": r.get("filled_fields"),
+                "field_source_ratio": r.get("field_source_ratio"),
+                "fields": r["field_sources"],
+            }
+    fs_url = API_BASE + "field_sources.json"
+    out["field_sources.json"] = _file(meta, {
+        "count": len(fs_items),
+        "endpoint": fs_url,
+        "note": ("Per-spec field sources (issue #222): for each robot id, the coverage counts and a map of "
+                 "spec field -> {url, locator, quote, checked, derived, archive, migrated}. Only robots "
+                 "with at least one linked field are listed. Coverage is a count, never a score or a ranking."),
+        "robots": fs_items,
+    })
 
     index_content = {
         "name": "Robot Catalog static JSON API",
@@ -401,6 +451,7 @@ def build_all(robots_data, specs, spec_keys, aliases):
             "makers": {"pattern": API_BASE + "makers/{slug}.json", "count": len(makers), "items": maker_items},
             "categories": {"pattern": API_BASE + "categories/{slug}.json", "count": len(cats), "items": cat_items},
             "fields": {"pattern": API_BASE + "fields/{key}.json", "count": len(fields), "items": field_items},
+            "field_sources": {"url": fs_url, "file": "field_sources.json", "count": len(fs_items)},
         },
     }
     out["index.json"] = _file(meta, index_content)
@@ -588,11 +639,21 @@ def check(root=ROOT):
             err.append("data/api/openapi.json: x-count %r does not match robots.json (%d)" % (oa.get("x-count"), len(robots)))
         paths = oa.get("paths") or {}
         for p in ("/data/api/index.json", "/data/api/makers/{slug}.json", "/data/api/categories/{slug}.json",
-                  "/data/api/fields/{key}.json", "/data/api/openapi.json"):
+                  "/data/api/fields/{key}.json", "/data/api/field_sources.json", "/data/api/openapi.json"):
             if p not in paths:
                 err.append("data/api/openapi.json does not describe %s" % p)
         if not (oa.get("components") or {}).get("schemas"):
             err.append("data/api/openapi.json has no component schemas")
+    fs_doc = load_rel("field_sources.json")
+    if isinstance(fs_doc, dict):
+        want_fs = sum(1 for r in robots if r.get("field_sources"))
+        if fs_doc.get("count") != want_fs or len(fs_doc.get("robots") or {}) != want_fs:
+            err.append("data/api/field_sources.json: count %r does not match %d robots with field sources: "
+                       "run python3 scripts/build_api.py" % (fs_doc.get("count"), want_fs))
+        for rid in (fs_doc.get("robots") or {}):
+            if rid not in ids:
+                err.append("data/api/field_sources.json lists unknown robot id %r" % rid)
+                break
 
     # data.html documents the endpoints, and llms.txt links them.
     page_path = os.path.join(root, "data.html")

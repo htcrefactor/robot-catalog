@@ -29,6 +29,13 @@ jobs:
           echo "ALLOW_DROP=${{ contains(github.event.pull_request.labels.*.name, 'count-drop-ok') && '1' || '0' }}" >> $GITHUB_ENV
       - name: Validate
         run: python3 scripts/validate.py
+      # issue #222: warning-only check — a pull request that changes a spec value in data/parts/ should
+      # add or update that field's entry in data/field_sources/<id>.json. scripts/validate.py also
+      # calls the same comparison when GITHUB_BASE_REF is set, so this step just makes the check
+      # explicit in the workflow (it prints WARN lines and exits 0 until the rule is promoted).
+      - name: Field source check (warning only, issue #222)
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/check_field_sources.py --base origin/${{ github.base_ref }}
       # rules 1-2 already fail inside validate.py; this step prints the rules 3-4 warnings
       # (keyboard, contrast) and the summary table (issue #182)
       - name: Accessibility and i18n QA
