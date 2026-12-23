@@ -7,9 +7,8 @@ something compares them, so this test runs the app.js functions through a JavaSc
 (quickjs) against the real records and compares the answer with the Python builder, maker by maker.
 
 It checks five things:
-1. The slug rule and the page threshold: a maker with two models has a page, a maker with one does
-   not, and a maker name with parentheses, punctuation or a non-ASCII letter still gives the same
-   file name on both sides.
+1. The slug rule and the page set: every maker has a brand page (issue #215), and a maker name
+   with parentheses, punctuation or a non-ASCII letter still gives the same file name on both sides.
 2. The one case where two names slugify alike ("UBTECH Robotics" / "UBTech Robotics"): each keeps its
    own page, the later name with a "-2" suffix, and app.js resolves the same file name.
 3. Every page the builder writes equals the file on disk in both languages (the same comparison
@@ -92,16 +91,16 @@ def main():
     eq(js_slugs, py_slugs, "app.js makerPage() and build_makers.py agree on every maker name")
     eq(sorted(n for n, s in py_slugs.items() if s), sorted(e["name"] for e in entries if e["slug"]),
        "a maker with a page is exactly a maker the builder gives a slug")
+    eq(all(e["slug"] for e in entries), True,
+       "every maker has a slug and a brand page (issue #215: all makers, not only 2+)")
     eq(all(e["count"] >= build_makers.MIN_MODELS for e in entries if e["slug"]),
-       True, "every maker with a page has at least MIN_MODELS models")
-    eq(all(e["count"] < build_makers.MIN_MODELS for e in entries if not e["slug"]),
-       True, "a maker with one model has no page of its own")
+       True, "every maker with a page has at least MIN_MODELS (1) models")
 
-    single = next((e for e in entries if not e["slug"]), None)
-    ok(single is not None, "the catalog holds a maker with a single model (index case)")
+    single = next((e for e in entries if e["count"] == 1), None)
+    ok(single is not None, "the catalog holds a maker with a single model (page case)")
     if single:
-        eq(build_makers.entry_link(single, "ko"), "robot.html?id=" + single["robots"][0]["id"],
-           "a maker without a page links to its single model's page")
+        eq(build_makers.entry_link(single, "ko"), "maker/%s.ko.html" % single["slug"],
+           "a single-model maker links to its brand page, not straight to the robot")
 
     pair = [e for e in entries if e["slug"] == "ubtech-robotics-2"]
     ok(bool(pair), "the two spellings of UBTech keep separate pages, the later one with -2")
@@ -159,14 +158,14 @@ def main():
 
     idx = open(os.path.join(mk_dir, "index.html"), encoding="utf-8").read()
     idx_ko = open(os.path.join(mk_dir, "index.ko.html"), encoding="utf-8").read()
-    eq(idx.count('<tr><td><a href="'), len(entries), "the index lists every maker in the catalog")
-    eq(idx_ko.count('<tr><td><a href="'), len(entries), "the KO index lists every maker too")
+    eq(idx.count('<tr data-search="'), len(entries), "the index lists every maker in the catalog")
+    eq(idx_ko.count('<tr data-search="'), len(entries), "the KO index lists every maker too")
     for e in entries:
         if e["slug"] and ('href="maker/%s.html"' % e["slug"]) not in idx:
             ok(False, "the index links %r to its page" % e["name"])
             break
     else:
-        ok(True, "the index links every maker with a page")
+        ok(True, "the index links every maker to its brand page")
 
     # 5. Strings -------------------------------------------------------------------------------
     missing = [(lang, k) for lang in ("en", "ko") for k in build_makers.REQUIRED_I18N
