@@ -44,12 +44,12 @@ document.write(`<header class="top"><a class="brand" href="index.html">🤖 ${t(
 function footer(meta){const ko=LANG==="ko";return `<footer>${t("footer")} ${meta&&meta.updated?t("updated",{d:esc(meta.updated)}):""}<div class="small" style="margin-top:6px"><a href="use/index${ko?".ko":""}.html">${t("nav_use")}</a> · <a href="maker/index${ko?".ko":""}.html">${t("nav_makers")}</a></div></footer>`}
 async function loadData(){return (await fetch("data/robots.json",{cache:"no-cache"})).json();}
 // ---- maker profile pages (issue #174) ----
-// scripts/build_makers.py writes one page per manufacturer with at least MAKER_MIN models, English
-// and Korean. Its file name is the maker name lowercased with every run of other characters turned
-// into one hyphen — the same rule as makerSlug() here. Two names that slugify alike (a spelling
-// difference such as "UBTECH Robotics" / "UBTech Robotics") keep their own page: the one that sorts
-// later gets a "-2" suffix, in the same alphabetical order as the builder.
-const MAKER_MIN=2;
+// scripts/build_makers.py writes one page (brand page) per manufacturer — every maker, issue #215 —
+// in English and Korean. Its file name is the maker name lowercased with every run of other
+// characters turned into one hyphen — the same rule as makerSlug() here. Two names that slugify
+// alike (a spelling difference such as "UBTECH Robotics" / "UBTech Robotics") keep their own page:
+// the one that sorts later gets a "-2" suffix, in the same alphabetical order as the builder.
+const MAKER_MIN=1;
 const makerSlug=n=>String(n||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
 function makerPage(robots,name){const counts={};
  robots.forEach(r=>{if(r.manufacturer)counts[r.manufacturer]=(counts[r.manufacturer]||0)+1});

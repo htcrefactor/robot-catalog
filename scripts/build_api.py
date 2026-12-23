@@ -5,7 +5,8 @@ GitHub Pages has no server, so the catalog publishes small read-only JSON files 
 data/robots.json that a developer can fetch and filter without downloading the whole catalog:
 
   data/api/index.json                the endpoint list: every maker, category and spec-field file
-  data/api/makers/<slug>.json        every record of one manufacturer, exactly as stored
+  data/api/makers/<slug>.json        every record of one manufacturer, exactly as stored, plus its
+                                     brand profile (data/makers/<slug>.json, issue #215) when written
   data/api/categories/<slug>.json    every record of one category, exactly as stored
   data/api/fields/<spec_key>.json    one row per stored spec value: id, value, unit, source
   data/api/openapi.json              OpenAPI 3.0.3 description of every file and field
@@ -30,6 +31,9 @@ import json
 import os
 import re
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import brand_profiles as bp
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://htcrefactor.github.io/robot-catalog/"
@@ -236,6 +240,7 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
                 "slug": {"type": "string", "description": "File name without .json; one of the maker slugs in index.json."},
                 "manufacturer": {"type": "string"},
                 "manufacturer_ko": {"type": "string", "description": "Korean maker name, only when a record stores one."},
+                "profile": {"type": "object", "description": "The company profile from data/makers/<slug>.json when that file exists (name, overview {en, ko}, products_services, sources, checked and optional company facts); omitted when no profile is written. See data/makers/SCHEMA.md."},
                 "count": {"type": "integer", "description": "Number of records in `robots`."},
                 "endpoint": {"type": "string", "format": "uri"},
                 "robots": {"type": "array", "items": {"$ref": "#/components/schemas/RobotRecord"}, "description": "Records sorted by id."},
@@ -345,10 +350,14 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
     return doc
 
 
-def build_all(robots_data, specs, spec_keys, aliases):
-    """Every API file as {path relative to data/api/: text}."""
+def build_all(robots_data, specs, spec_keys, aliases, profiles=None):
+    """Every API file as {path relative to data/api/: text}. `profiles` is the brand profile map
+    (data/makers/<slug>.json, issue #215); loaded from disk when omitted, and a maker without a
+    profile file simply carries no `profile` object."""
     robots = robots_data["robots"]
     meta = robots_data["meta"]
+    if profiles is None:
+        profiles = bp.load_profiles(ROOT)
     makers = maker_entries(robots)
     cats = category_entries(robots)
     fields = field_entries(specs, spec_keys, aliases)
@@ -360,6 +369,9 @@ def build_all(robots_data, specs, spec_keys, aliases):
         content = {"slug": e["slug"], "manufacturer": e["manufacturer"]}
         if e.get("manufacturer_ko"):
             content["manufacturer_ko"] = e["manufacturer_ko"]
+        profile = bp.profile_of(profiles, e["slug"])
+        if profile:
+            content["profile"] = profile
         content.update({"count": e["count"], "endpoint": url, "robots": e["robots"]})
         out["makers/" + e["slug"] + ".json"] = _file(meta, content)
         maker_items.append({"slug": e["slug"], "manufacturer": e["manufacturer"], "count": e["count"], "url": url})
@@ -459,7 +471,7 @@ def check(root=ROOT):
     robots = robots_data["robots"]
     meta = robots_data["meta"]
     ids = {r["id"] for r in robots}
-    expected = build_all(robots_data, specs, spec_keys, aliases)
+    expected = build_all(robots_data, specs, spec_keys, aliases, profiles=bp.load_profiles(root))
     disk = _disk_files(api_dir)
     for rel in sorted(set(expected) - disk):
         err.append("data/api/%s is missing: run python3 scripts/build_api.py" % rel)

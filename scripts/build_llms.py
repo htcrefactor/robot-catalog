@@ -490,9 +490,15 @@ def use_case_count(robots, uc):
 
 
 def maker_entries(robots):
-    """The maker profile pages (issue #174), from the same rule scripts/build_makers.py builds."""
+    """The maker profile pages (issue #174), from the same rule scripts/build_makers.py builds.
+    Issue #215: every maker has a page; a `profile` flag marks a recorded company profile."""
     import build_makers
-    return [e for e in build_makers.maker_entries(robots) if e["slug"]]
+    import brand_profiles
+    profiles = brand_profiles.load_profiles(ROOT)
+    out = [e for e in build_makers.maker_entries(robots) if e["slug"]]
+    for e in out:
+        e["profile"] = bool(brand_profiles.profile_of(profiles, e["slug"]))
+    return out
 
 
 def atom_feed_counts(robots):
@@ -681,17 +687,19 @@ def build_llms(data, specs):
         a("")
         a("## Makers")
         a("")
-        a("One page per manufacturer, built from the catalog's own records: the models the maker "
-          "holds, each model's category, status, release year and published price, its Korean sales "
-          "channels and the official page each record states. A maker with two or more models has a "
-          "page of its own. Alphabetical, no score, no ranking. The Korean page is listed beside "
-          "each English one.")
+        a("One page per brand and company in the catalog, built from the catalog's own records and, "
+          "where recorded, its company profile (data/makers/<slug>.json): the overview, products and "
+          "services grouped by kind, the models the maker holds with each model's category, status, "
+          "release year and published price, its Korean sales channels and the official page each "
+          "record states. Every brand has a page of its own. Alphabetical, no score, no ranking. The "
+          "Korean page is listed beside each English one.")
         a("")
         a("- [Makers index](%smaker/index.html): every maker with its model count — Korean: "
           "%smaker/index.ko.html" % (BASE, BASE))
         for e in maker_pages:
-            a("- [%s](%smaker/%s.html): %d models — [Atom feed](%sfeeds/maker/%s.xml) — Korean: %smaker/%s.ko.html"
-              % (e["name"], BASE, e["slug"], e["count"], BASE, e["slug"], BASE, e["slug"]))
+            a("- [%s](%smaker/%s.html): %d models%s — [Atom feed](%sfeeds/maker/%s.xml) — Korean: %smaker/%s.ko.html"
+              % (e["name"], BASE, e["slug"], e["count"], " — profile" if e.get("profile") else "",
+                 BASE, e["slug"], BASE, e["slug"]))
     a("")
     a("## Robots")
     a("")
@@ -721,10 +729,13 @@ def build_llms(data, specs):
     return "\n".join(out)
 
 
-def build_llms_full(data, specs):
+def build_llms_full(data, specs, profiles=None):
     robots = data["robots"]
     meta = data["meta"]
     cats = [c for c in CATS if any(r["category"] == c for r in robots)]
+    if profiles is None:
+        import brand_profiles
+        profiles = brand_profiles.load_profiles(ROOT)
     out = []
     a = out.append
     a("# Robot Catalog — full catalog")
@@ -739,6 +750,64 @@ def build_llms_full(data, specs):
     a("- Generated from data/robots.json, last merged %s. No scoring, no ranking."
       % (meta.get("updated") or "unknown"))
     a("")
+    # Brand & company profiles (issue #215): the company overview and products/services of every
+    # maker with a data/makers/<slug>.json file. Absent entirely when no profile is written.
+    profile_rows = {}
+    for slug in sorted(profiles or {}):
+        p = profiles.get(slug)
+        if isinstance(p, dict):
+            profile_rows[slug] = p
+    if profile_rows:
+        a("## Brands & companies (%d)" % len(profile_rows))
+        a("")
+        a("Company profiles recorded from the maker's own sources (data/makers/<slug>.json): the "
+          "overview and the products and services the company offers. A catalog product links its "
+          "robot id; other products are listed with the company's own page. No score, no ranking.")
+        a("")
+        for slug in sorted(profile_rows):
+            p = profile_rows[slug]
+            a("### %s" % p.get("name"))
+            a("")
+            a("- Page: %smaker/%s.html — Korean: %smaker/%s.ko.html" % (BASE, slug, BASE, slug))
+            facts = []
+            if p.get("legal_name"):
+                facts.append("legal name %s" % plain(p["legal_name"]))
+            if p.get("founded"):
+                facts.append("founded %s" % p["founded"])
+            hq = ", ".join(x for x in (p.get("hq_city"), p.get("hq_country")) if x)
+            if hq:
+                facts.append("headquarters %s" % hq)
+            if p.get("parent"):
+                facts.append("parent %s" % plain(p["parent"]))
+            if p.get("website"):
+                facts.append("website %s" % p["website"])
+            if facts:
+                a("- " + " · ".join(facts))
+            ov = p.get("overview") or {}
+            if ov.get("en"):
+                a("- Overview (EN): " + plain(ov["en"]))
+            if ov.get("ko"):
+                a("- Overview (KO): " + plain(ov["ko"]))
+            for kind in ("robot", "software", "service", "component", "other"):
+                group = [x for x in (p.get("products_services") or [])
+                         if isinstance(x, dict) and x.get("kind") == kind]
+                for x in group:
+                    bits = ["name: %s" % plain(x.get("name") or "")]
+                    if x.get("in_catalog_id"):
+                        bits.append("robot id: %s" % x["in_catalog_id"])
+                    sm = x.get("summary") or {}
+                    if sm.get("en"):
+                        bits.append("summary: " + plain(sm["en"]))
+                    if sm.get("ko"):
+                        bits.append("summary (KO): " + plain(sm["ko"]))
+                    if x.get("url"):
+                        bits.append("url: %s" % x["url"])
+                    a("- %s — %s" % (kind, "; ".join(bits)))
+            if p.get("sources"):
+                a("- Sources: " + ", ".join(p["sources"]))
+            if p.get("checked"):
+                a("- Profile checked: %s" % p["checked"])
+            a("")
     for c in cats:
         group = sorted((r for r in robots if r["category"] == c),
                        key=lambda r: (r["manufacturer"].lower(), r["name"].lower()))
