@@ -604,6 +604,10 @@ def build_llms(data, specs):
     a("- [Data freshness](%sfreshness.html): when each record was last checked against a maker source, "
       "by age bucket per category, with the oldest records to re-check first — a work queue, not a ranking."
       % BASE)
+    a("- [Recent changes](%schanges.html): the last 12 weeks of recorded changes, grouped by week and "
+      "newest first — added robots, changed spec fields with old → new values and the source, status "
+      "changes, and removed or moved records, each linking to the robot page. No scoring or ranking — "
+      "Korean: %schanges.ko.html" % (BASE, BASE))
     a("- [Full catalog in one file](%sllms-full.txt): every robot's core specs and sources in a single "
       "text file." % BASE)
     a("- [Full spec sheets as JSON](%sdata/specs/): one file per robot, keyed by the same id."

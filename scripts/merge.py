@@ -3,7 +3,8 @@ download: the same records, one row per robot) and record per-robot history.
 
 Every merge compares each record with the previous data/robots.json and appends field-level
 events (old -> new, date, source) to data/history/<id>.json, then rebuilds feed.xml and the
-per-maker and per-category Atom feeds under feeds/ (issue #203) through build_feed.write().
+per-maker and per-category Atom feeds under feeds/ (issue #203) through build_feed.write(), and
+the weekly digest pages changes.html / changes.ko.html (issue #213) through build_changes.write().
 History is additive: a robot's file keeps its past events (newest last, capped at 100) and is
 never rewritten from scratch, so a rename, a filled-in spec or a removal stays on record.
 
@@ -145,10 +146,13 @@ def main(argv):
             w.writerow(csv_row(r, archive_url_count(archive.get(r["id"]))))
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
     import build_feed
+    import build_changes
     import build_stale_queue
     import build_api
     import build_parquet
     feed = build_feed.write()
+    # the weekly digest pages (issue #213) read the history and robots.json just written
+    chg = build_changes.write()
     # the re-verification queue is read from the file just written above
     build_stale_queue.write()
     # the static JSON API (issue #197) is rebuilt from the robots.json just written
@@ -165,6 +169,7 @@ def main(argv):
     except RuntimeError as e:
         print(f"WARNING: data/export/*.parquet not rebuilt: {e}", file=sys.stderr)
     print(f"feeds/: feed.xml + {feed['scoped']} scoped feeds ({feed['makers']} maker, {feed['categories']} category) + feeds/index.json, largest {feed['largest']} ({feed['largest_bytes']} bytes)")
+    print(f"changes.html + changes.ko.html: {chg['weeks']} week(s) with changes, {chg['added']} added, {chg['fields']} field changes, {chg['status']} status changes, {chg['moved']} removed or moved")
 
 
 if __name__ == "__main__":

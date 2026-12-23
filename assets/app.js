@@ -41,7 +41,7 @@ function nav(on){const links=[["index.html","nav_robots"],["korea.html","nav_kor
 document.write(`<header class="top"><a class="brand" href="index.html">🤖 ${t("brand")}</a><nav>${links.map(([h,k])=>`<a href="${h}" class="${on===h?"on":""}">${t(k)}</a>`).join("")}</nav>
 <div class="tools"><div class="seg">${Object.entries(LANGS).map(([k,l])=>`<button class="${k===LANG?"on":""}" onclick="setLang('${k}')">${l}</button>`).join("")}</div>
 <button class="iconbtn" id="themeBtn" title="${t("theme_dark")} / ${t("theme_light")}" onclick="toggleTheme()">${THEME==="dark"?"☀️":"🌙"}</button></div></header>`);}
-function footer(meta){const ko=LANG==="ko";return `<footer>${t("footer")} ${meta&&meta.updated?t("updated",{d:esc(meta.updated)}):""}<div class="small" style="margin-top:6px"><a href="use/index${ko?".ko":""}.html">${t("nav_use")}</a> · <a href="maker/index${ko?".ko":""}.html">${t("nav_makers")}</a></div></footer>`}
+function footer(meta){const ko=LANG==="ko";return `<footer>${t("footer")} ${meta&&meta.updated?t("updated",{d:esc(meta.updated)}):""}<div class="small" style="margin-top:6px"><a href="changes${ko?".ko":""}.html">${t("nav_changes")}</a> · <a href="use/index${ko?".ko":""}.html">${t("nav_use")}</a> · <a href="maker/index${ko?".ko":""}.html">${t("nav_makers")}</a></div></footer>`}
 async function loadData(){return (await fetch("data/robots.json",{cache:"no-cache"})).json();}
 // ---- maker profile pages (issue #174) ----
 // scripts/build_makers.py writes one page per manufacturer with at least MAKER_MIN models, English
