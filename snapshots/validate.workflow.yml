@@ -2,10 +2,11 @@
 # It lives here because the GitHub App that maintains this repository has no `workflows`
 # permission, so a push that updates .github/workflows/validate.yml is refused ("refusing to allow
 # a GitHub App to create or update workflow `.github/workflows/validate.yml` without `workflows`
-# permission"). To turn the accessibility step on, copy this file over .github/workflows/validate.yml
-# — either after granting the app the Workflows permission, or in the web editor. Nothing below
-# needs to change; the extra step only prints the rules 3-4 warnings, because rules 1-2 already fail
-# inside scripts/validate.py (issue #182).
+# permission"). To turn the extra warning steps on (accessibility QA, unit lint), copy this file over
+# .github/workflows/validate.yml — either after granting the app the Workflows permission, or in the
+# web editor. Nothing below needs to change; the extra steps only print warnings, because rules 1-2
+# of check_a11y already fail inside scripts/validate.py (issue #182) and the unit lint is advisory
+# (issue #236).
 name: Validate catalog data
 on:
   pull_request:
@@ -33,3 +34,7 @@ jobs:
       # (keyboard, contrast) and the summary table (issue #182)
       - name: Accessibility and i18n QA
         run: python3 scripts/check_a11y.py
+      # issue #236: unit and magnitude lint. Prints the warning count and always exits 0
+      # (--strict is for local use only), so findings never fail the job.
+      - name: Unit and magnitude lint (warnings only)
+        run: python3 scripts/lint_units.py --check

@@ -1197,6 +1197,11 @@ err += build_parquet.check(root)
 # left on an older data version fails the freshness check).
 import build_changes  # noqa: E402
 err += build_changes.check(root)
+# Optional unit lint (issue #236): `python3 scripts/validate.py --lint-units` prints the warning count.
+# Off by default and advisory only — it never adds to `err` and changes nothing when the flag is absent.
+if "--lint-units" in sys.argv:
+    import lint_units  # noqa: E402
+    print(lint_units.summary_line(lint_units.build_report(root)))
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
