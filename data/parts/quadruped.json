@@ -678,10 +678,11 @@
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://www.younginmobility.com/",
    "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
-   "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd"
+   "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+   "https://www.unitree.com/B2-Ex"
   ],
   "summary": "Heavy industrial quadruped for power inspection, emergency rescue and logistics with 40 kg walking load.",
-  "note": "Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.",
+  "note": "Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°. Explosion-proof B2-Ex added as a variant on 2026-12-23 against unitree.com/B2-Ex (botupyourlife lists it as Unitree B2-Ex).",
   "verification": "official",
   "ros2_support": true,
   "sdk": {
@@ -777,7 +778,20 @@
     "label": "B2 USD asset (unitree_model)",
     "lang": "en"
    }
-  ]
+  ],
+  "seen_on": [
+   "https://botupyourlife.com/en/robots/unitree-b2-ex/"
+  ],
+  "variants": [
+   {
+    "id": "unitree-b2-ex",
+    "name": "B2-Ex",
+    "note": "Explosion-proof variant of B2 for mining and hazardous areas: chassis 1085×685×710 mm, approx. 130 kg, 12 DoF, 60 Ah (3,072 Wh) battery, ≥7 h endurance, 40 kg walking payload (70 kg maximum), 0–1 m/s, 45° slope, 20–25 cm stairs, IP66, Ex db mb IIB T4 Gb. Inspection-solution version 1320×685×965 mm, approx. 170 kg, ≥4 h with 40 kg payload, Ex db eb ib mb IIB T4 Gb.",
+    "note_ko": "B2의 방폭 변형(광산·위험 지역용): 섀시 1085×685×710 mm, 약 130 kg, 12 DoF, 60 Ah(3,072 Wh) 배터리, ≥7 h, 보행 하중 40 kg(최대 70 kg), 0–1 m/s, 경사 45°, 계단 20–25 cm, IP66, Ex db mb IIB T4 Gb. 점검 솔루션 사양은 1320×685×965 mm, 약 170 kg, 40 kg 적재 시 ≥4 h, Ex db eb ib mb IIB T4 Gb.",
+    "url": "https://www.unitree.com/B2-Ex"
+   }
+  ],
+  "last_verified": "2026-12-23"
  },
  {
   "id": "unitree-a2",
@@ -2732,10 +2746,11 @@
   "seen_on": [
    "https://botupyourlife.com/en/robots/fx-aegis-classic/",
    "https://data.robo2u.com/robots/faraday-future-fx-aegis",
-   "https://embodied.guide/robots/faraday-future-fx-aegis/"
+   "https://embodied.guide/robots/faraday-future-fx-aegis/",
+   "https://botupyourlife.com/en/robots/fx-aegis-ultra/"
   ],
   "verification": "official",
-  "note": "Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic - Pro' (12 DoF, 3.7 m/s, IP32, 15 kg, $2,990 sale / $4,490 list). Ultra: 5.0 m/s, IP54, 16 kg, $12,990; Ultra W (wheel-legged, 12+4 DoF): >5.5 m/s, 22 kg, $12,990 - kept here as a variant, not a separate record. SDK/API only on Edu/Ultra trims.",
+  "note": "Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic - Pro' (12 DoF, 3.7 m/s, IP32, 15 kg, $2,990 sale / $4,490 list). Ultra: 5.0 m/s, IP54, 16 kg, $12,990; Ultra W (wheel-legged, 12+4 DoF): >5.5 m/s, 22 kg, $12,990 - kept here as a variant, not a separate record. SDK/API only on Edu/Ultra trims. Ultra trim (FX Aegis Classic Ultra: 12 DoF, 5.0 m/s, 35 cm obstacle, 40° gradient, 16 kg, IP54, SDK/API) added as a variant on 2026-12-23 (competitor page: botupyourlife FX Aegis Ultra).",
   "variants": [
    {
     "id": "faraday-future-fx-aegis-ultra-w",
@@ -2743,6 +2758,13 @@
     "note": "Wheel-legged trim of FX Aegis Classic, released 2026: 22 kg, 12+4 DoF, open SDK/API, $12,990 plus a $3,000 skills package. Speed (>5.5 m/s) and obstacle height (60 vs 65 cm) appear only on third-party sites.",
     "note_ko": "FX Aegis Classic의 휠-레그 트림으로 2026년 출시. 22 kg, 12+4 DoF, SDK/API 공개, $12,990에 스킬 패키지 $3,000 별도. 최고 속도(>5.5 m/s)와 장애물 높이(60 vs 65 cm)는 3자 사이트에만 있습니다.",
     "url": "https://www.ff.com/us/919-ff-eai-robotics/"
+   },
+   {
+    "id": "faraday-future-fx-aegis-ultra",
+    "name": "FX Aegis Classic Ultra",
+    "note": "Quadruped trim of FX Aegis Classic: 12 DOF, 5.0 m/s top speed, 35 cm obstacle height, 40° gradient, 16 kg, 630×360×465 mm, IP54, 120 min runtime, swappable battery, open SDK/API, $12,990 with a $3,000 skills pack. Not a separate model.",
+    "note_ko": "FX Aegis Classic의 사족 보행 트림: 12 DOF, 최고 5.0 m/s, 장애물 35 cm, 경사 40°, 16 kg, 630×360×465 mm, IP54, 120분, 교체형 배터리, SDK/API 공개, $12,990(스킬 팩 $3,000 포함). 별도 모델이 아닙니다.",
+    "url": "https://robotics.ff.com/us/fx-aegis/"
    }
   ],
   "price_observations": [
@@ -2778,7 +2800,8 @@
     "source": "https://shop.ff.com/products/aegis",
     "note": "Aegis Classic Ultra, also the price of Classic Ultra-W"
    }
-  ]
+  ],
+  "last_verified": "2026-12-23"
  },
  {
   "id": "pudu-d5",

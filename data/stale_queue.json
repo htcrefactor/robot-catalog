@@ -1,18 +1,18 @@
 {
  "meta": {
-  "generated": "2026-12-22",
-  "reference_date": "2026-12-22",
-  "total": 1019,
+  "generated": "2026-12-23",
+  "reference_date": "2026-12-23",
+  "total": 1039,
   "buckets": {
-   "lt30": 8,
+   "lt30": 30,
    "d30_90": 0,
    "gt90": 0,
-   "never": 1011
+   "never": 1009
   },
-  "never_checked": 1011,
-  "dated": 8,
+  "never_checked": 1009,
+  "dated": 30,
   "oldest_verified": "2026-12-14",
-  "newest_verified": "2026-12-22",
+  "newest_verified": "2026-12-23",
   "by_category": {
    "AGV": {
     "lt30": 0,
@@ -22,32 +22,32 @@
     "total": 16
    },
    "AMR": {
-    "lt30": 2,
+    "lt30": 14,
     "d30_90": 0,
     "gt90": 0,
     "never": 98,
-    "total": 100
+    "total": 112
    },
    "Humanoid": {
-    "lt30": 4,
+    "lt30": 8,
     "d30_90": 0,
     "gt90": 0,
     "never": 568,
-    "total": 572
+    "total": 576
    },
    "Indoor delivery": {
-    "lt30": 0,
+    "lt30": 1,
     "d30_90": 0,
     "gt90": 0,
     "never": 58,
-    "total": 58
+    "total": 59
    },
    "Misc": {
-    "lt30": 0,
+    "lt30": 1,
     "d30_90": 0,
     "gt90": 0,
     "never": 5,
-    "total": 5
+    "total": 6
    },
    "Mobile platform": {
     "lt30": 0,
@@ -57,17 +57,17 @@
     "total": 53
    },
    "Outdoor delivery": {
-    "lt30": 0,
+    "lt30": 2,
     "d30_90": 0,
     "gt90": 0,
     "never": 19,
-    "total": 19
+    "total": 21
    },
    "Quadruped": {
-    "lt30": 0,
+    "lt30": 2,
     "d30_90": 0,
     "gt90": 0,
-    "never": 161,
+    "never": 159,
     "total": 161
    },
    "Wheel-legged": {
@@ -78,7 +78,7 @@
     "total": 35
    }
   },
-  "queue_length": 1019,
+  "queue_length": 1039,
   "dead_source": 0,
   "dead_after": 2,
   "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
@@ -2433,15 +2433,6 @@
    "last_verified": null,
    "age_days": null,
    "source": "https://robotics.ff.com/us/futurist/"
-  },
-  {
-   "id": "faraday-future-fx-aegis",
-   "name": "FX Aegis (Classic)",
-   "manufacturer": "Faraday Future",
-   "category": "Quadruped",
-   "last_verified": null,
-   "age_days": null,
-   "source": "https://robotics.ff.com/us/fx-aegis/"
   },
   {
    "id": "faraday-future-fx-aegis-hyper",
@@ -7979,15 +7970,6 @@
    "source": "https://www.unitree.com/b1/"
   },
   {
-   "id": "unitree-b2",
-   "name": "B2",
-   "manufacturer": "Unitree Robotics",
-   "category": "Quadruped",
-   "last_verified": null,
-   "age_days": null,
-   "source": "https://www.unitree.com/b2"
-  },
-  {
    "id": "unitree-b2-w",
    "name": "B2-W",
    "manufacturer": "Unitree Robotics",
@@ -9185,12 +9167,210 @@
    "source": "https://www.zoomlion.com/content/details20_34088.html"
   },
   {
+   "id": "anseboo-alfork",
+   "name": "ALFork",
+   "manufacturer": "Anseboo",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.anseboo.com/en/products/intelligent-warehouse-autonomous-robot-forklift-delivery-and-stacking-agv-amr-parallel-connection-mobile-transfer-robot"
+  },
+  {
+   "id": "aubo-amr300",
+   "name": "AMR300",
+   "manufacturer": "AUBO Robotics",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.aubo-robotics.cn/products/AUBO-AMR300"
+  },
+  {
+   "id": "csjbot-panda-amr-f150",
+   "name": "Panda AMR F150",
+   "manufacturer": "CSJBot (Alpha Robotics)",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.alpharobotics.ai/product-detail3/panda-f600.html"
+  },
+  {
+   "id": "csjbot-panda-amr-f600",
+   "name": "Panda AMR F600",
+   "manufacturer": "CSJBot (Alpha Robotics)",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.alpharobotics.ai/product-detail3/panda-f600.html"
+  },
+  {
+   "id": "csjbot-speedybot-omni",
+   "name": "Speedybot Omni",
+   "manufacturer": "CSJBot (Alpha Robotics)",
+   "category": "Outdoor delivery",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://alpha-robot.com.cn/productspeedybot/138/detail/13.html"
+  },
+  {
+   "id": "csjbot-speedybot-ultra",
+   "name": "Speedybot Ultra",
+   "manufacturer": "CSJBot (Alpha Robotics)",
+   "category": "Outdoor delivery",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://alpha-robot.com.cn/productspeedybot/138/detail/13.html"
+  },
+  {
+   "id": "dlr-agile-justin",
+   "name": "Agile Justin",
+   "manufacturer": "German Aerospace Center (DLR)",
+   "category": "Humanoid",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/agile-justin"
+  },
+  {
+   "id": "dlr-david",
+   "name": "David (neoDavid)",
+   "manufacturer": "German Aerospace Center (DLR)",
+   "category": "Humanoid",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/david"
+  },
+  {
+   "id": "faraday-future-fx-aegis",
+   "name": "FX Aegis (Classic)",
+   "manufacturer": "Faraday Future",
+   "category": "Quadruped",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://robotics.ff.com/us/fx-aegis/"
+  },
+  {
+   "id": "kuka-kmf-1500p-cb",
+   "name": "KMF 1500P-CB",
+   "manufacturer": "KUKA",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift"
+  },
+  {
+   "id": "kuka-kmf-1500p-ps",
+   "name": "KMF 1500P-PS",
+   "manufacturer": "KUKA",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift"
+  },
+  {
+   "id": "kuka-kmp-1500p",
+   "name": "KMP 1500P diffDrive",
+   "manufacturer": "KUKA",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-1500p-diffdrive"
+  },
+  {
+   "id": "kuka-kmp-250p",
+   "name": "KMP 250P diffDrive",
+   "manufacturer": "KUKA",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/topload-transport-robots"
+  },
+  {
+   "id": "kuka-kmp-3000p",
+   "name": "KMP 3000P",
+   "manufacturer": "KUKA",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-3000p-omnimove"
+  },
+  {
+   "id": "lg-cloi-guidebot",
+   "name": "CLOi GuideBot (RSCGD20)",
+   "manufacturer": "LG Electronics",
+   "category": "Indoor delivery",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://solutions.lg.com/us/cloi-robots/lg-rscgd20"
+  },
+  {
+   "id": "reeman-waterproof-ant",
+   "name": "Waterproof Ant",
+   "manufacturer": "Reeman",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.reemanrobot.com/forklift/reeman-waterproof-ant-2-ton-outdoor.html"
+  },
+  {
+   "id": "robot-com-r-cargo",
+   "name": "R Cargo",
+   "manufacturer": "Robot.com (formerly Kiwibot)",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://robot.com/r-cargo"
+  },
+  {
+   "id": "spirit-ai-moz2",
+   "name": "Moz2",
+   "manufacturer": "Spirit AI",
+   "category": "Humanoid",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.spirit-ai.com/en/products"
+  },
+  {
+   "id": "star-robotics-watchbot-2",
+   "name": "Watchbot 2",
+   "manufacturer": "Star Robotics",
+   "category": "AMR",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://star-robotics.com/watchbot"
+  },
+  {
+   "id": "telexistence-tx-ghost",
+   "name": "TX GHOST",
+   "manufacturer": "Telexistence",
+   "category": "Misc",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://tx-inc.com/en/productinfo/"
+  },
+  {
+   "id": "unitree-b2",
+   "name": "B2",
+   "manufacturer": "Unitree Robotics",
+   "category": "Quadruped",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.unitree.com/b2"
+  },
+  {
+   "id": "vstone-robovie-pc",
+   "name": "Robovie-PC",
+   "manufacturer": "Vstone",
+   "category": "Humanoid",
+   "last_verified": "2026-12-23",
+   "age_days": 0,
+   "source": "https://www.vstone.co.jp/products/robovie_pc/"
+  },
+  {
    "id": "atlas-robotics-levo",
    "name": "LeVO",
    "manufacturer": "Atlas Robotics",
    "category": "AMR",
    "last_verified": "2026-12-22",
-   "age_days": 0,
+   "age_days": 1,
    "source": "https://www.atlas-robotics.com/levo"
   },
   {
@@ -9199,7 +9379,7 @@
    "manufacturer": "Hikrobot",
    "category": "AMR",
    "last_verified": "2026-12-22",
-   "age_days": 0,
+   "age_days": 1,
    "source": "https://www.hikrobotics.com/en/news/newsdetail/?id=83"
   },
   {
@@ -9208,7 +9388,7 @@
    "manufacturer": "DEEP Robotics",
    "category": "Wheel-legged",
    "last_verified": "2026-12-17",
-   "age_days": 5,
+   "age_days": 6,
    "source": "https://www.deeprobotics.cn/robot/index/deeproboticslynx.html"
   },
   {
@@ -9217,7 +9397,7 @@
    "manufacturer": "Inovance Technology",
    "category": "Humanoid",
    "last_verified": "2026-12-17",
-   "age_days": 5,
+   "age_days": 6,
    "source": "https://ciif.yixunsmart.com/news/2109957381768278017"
   },
   {
@@ -9226,7 +9406,7 @@
    "manufacturer": "Unitree Robotics",
    "category": "Humanoid",
    "last_verified": "2026-12-16",
-   "age_days": 6,
+   "age_days": 7,
    "source": "https://www.unitree.com/H2-X/"
   },
   {
@@ -9235,7 +9415,7 @@
    "manufacturer": "Istituto Italiano di Tecnologia (IIT)",
    "category": "Wheel-legged",
    "last_verified": "2026-12-15",
-   "age_days": 7,
+   "age_days": 8,
    "source": "https://opentalk.iit.it/en/kyon-the-italian-institute-of-technologys-new-modular-quadruped-robot-for-emergency-response/"
   },
   {
@@ -9244,7 +9424,7 @@
    "manufacturer": "Multiway Robotics",
    "category": "Humanoid",
    "last_verified": "2026-12-15",
-   "age_days": 7,
+   "age_days": 8,
    "source": "https://www.mw-r.com/wheeledhumanoidrobot/45"
   },
   {
@@ -9253,7 +9433,7 @@
    "manufacturer": "WIRobotics",
    "category": "Humanoid",
    "last_verified": "2026-12-14",
-   "age_days": 8,
+   "age_days": 9,
    "source": "https://corp.wirobotics.com/en/product/allex"
   }
  ]
