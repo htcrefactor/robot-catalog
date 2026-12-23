@@ -25,6 +25,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Product lineage
+
+- Product family: OP
+- Predecessor: ROBOTIS ROBOTIS OP2 (DARwIn-OP2) (https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-darwin-op2)
+- Maker source: [en.robotis.com](https://en.robotis.com/model/page.php?co_id=prd_op3)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 16 values from 1 document, checked against maker sources on 2026-11-13.
@@ -92,4 +100,4 @@ Maker page and e-manual: about 510 mm, about 3.5 kg without the skin cover, 20 a
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*

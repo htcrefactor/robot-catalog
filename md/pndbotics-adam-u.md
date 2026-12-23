@@ -23,6 +23,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Product lineage
+
+- Product family: Adam
+- Maker source: [wiki.pndbotics.com](https://wiki.pndbotics.com/en/robot/adam_u/)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 13 values from 1 document, checked against maker sources on 2026-11-13.
@@ -80,4 +87,4 @@ PNDbotics wiki (checked 2026-11-17): Adam-U is an upper-body humanoid on a heigh
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -143,6 +143,24 @@ def downloads_rows(r, archive=None):
     return rows
 
 
+def lineage_rows(r, archive=None, names=None):
+    """The record's product-lineage fields (issue #235) as Markdown lines. Only stored values are
+    printed — the maker's own family name and the predecessor/successor links the maker's page
+    states — and a record without them prints nothing. Nothing is inferred."""
+    rows = []
+    if r.get("product_family"):
+        rows.append("Product family: " + plain(r["product_family"]))
+    for key, label in (("predecessor_ids", "Predecessor"), ("successor_ids", "Successor")):
+        ids = r.get(key) or []
+        if ids:
+            names = names or {}
+            rows.append("%s: %s" % (label, ", ".join(
+                "%s (%srobot.html?id=%s)" % (plain(names.get(i) or i), BASE, i) for i in ids)))
+    if r.get("lineage_source"):
+        rows.append("Maker source: %s%s" % (link(r["lineage_source"]), archived(r["lineage_source"], archive)))
+    return rows
+
+
 def downloads_bits(r):
     """The record's `downloads` list as short `type label — url` strings for llms-full.txt."""
     out = []
@@ -315,7 +333,7 @@ def spec_table(spec):
     return out
 
 
-def robot_md(r, meta, spec, archive=None):
+def robot_md(r, meta, spec, archive=None, names=None):
     out = []
     a = out.append
     a("# %s %s" % (r["manufacturer"], r["name"]))
@@ -401,6 +419,18 @@ def robot_md(r, meta, spec, archive=None):
         a("Only documents the maker publishes on its own site, documentation site or repository are "
           "listed here. A mirror, reseller or community copy is never linked, and a robot whose maker "
           "publishes none has no list rather than a guessed link.")
+        a("")
+
+    ln_rows = lineage_rows(r, archive, names)
+    if ln_rows:
+        a("## Product lineage")
+        a("")
+        for line in ln_rows:
+            a("- " + line)
+        a("")
+        a("Only the maker's own product family name and the predecessor/successor models the maker's "
+          "page states are recorded here; a relation the maker does not state is left out. Nothing is "
+          "scored or ranked.")
         a("")
 
     if spec and spec.get("specs"):
@@ -526,6 +556,8 @@ def build_llms(data, specs):
     with_interop = sum(1 for r in robots if r.get("interop"))
     with_battery = sum(1 for r in robots if battery_rows(r))
     with_downloads = sum(1 for r in robots if downloads_bits(r))
+    with_lineage = sum(1 for r in robots if r.get("product_family") or r.get("predecessor_ids") or r.get("successor_ids"))
+    families = len({r.get("product_family") for r in robots if r.get("product_family")})
 
     out = []
     a = out.append
@@ -569,6 +601,11 @@ def build_llms(data, specs):
       "documentation site or repository, and is also listed in the record's sources; the mega table "
       "filters on them with ?dl=has|<type>. A record whose maker publishes none has no list."
       % with_downloads)
+    a("- Product lineage: %d records name the maker's own product family (%d families) and, where the "
+      "maker's page states it, link the previous or next model (predecessor_ids / successor_ids, always "
+      "reciprocal) with the maker page behind it. The robot page shows a Lineage strip only when a record "
+      "carries one of these values, and the mega table filters on the family with ?family=<name>. A "
+      "relation the maker does not state is left empty." % (with_lineage, families))
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -775,6 +812,17 @@ def build_llms_full(data, specs):
             dl_bits = downloads_bits(r)
             if dl_bits:
                 a("- Official downloads: " + "; ".join(dl_bits))
+            if r.get("product_family") or r.get("predecessor_ids") or r.get("successor_ids"):
+                ln_bits = []
+                if r.get("product_family"):
+                    ln_bits.append("family " + plain(r["product_family"]))
+                if r.get("predecessor_ids"):
+                    ln_bits.append("predecessor " + ", ".join(r["predecessor_ids"]))
+                if r.get("successor_ids"):
+                    ln_bits.append("successor " + ", ".join(r["successor_ids"]))
+                if r.get("lineage_source"):
+                    ln_bits.append("source " + r["lineage_source"])
+                a("- Product lineage: " + "; ".join(ln_bits))
             av = r.get("availability") or {}
             av_bits = []
             if av.get("sold_in"):
@@ -814,9 +862,10 @@ def main():
     md_dir = os.path.join(ROOT, "md")
     os.makedirs(md_dir, exist_ok=True)
     written = set()
+    names = {r["id"]: "%s %s" % (r["manufacturer"], r["name"]) for r in robots}
     for r in robots:
         path = os.path.join(md_dir, r["id"] + ".md")
-        write(path, robot_md(r, meta, specs.get(r["id"]), archive.get(r["id"])))
+        write(path, robot_md(r, meta, specs.get(r["id"]), archive.get(r["id"]), names))
         written.add(r["id"] + ".md")
     # Drop Markdown for robots that no longer exist.
     removed = 0

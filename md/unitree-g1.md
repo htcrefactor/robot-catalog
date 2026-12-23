@@ -52,6 +52,13 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Product lineage
+
+- Product family: G1
+- Maker source: [unitree.com](https://www.unitree.com/g1/)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 130 values from 5 documents, checked against maker sources on 2026-11-04.
@@ -296,4 +303,4 @@ Maker page unitree.com/g1 re-checked 2026-11-17: standing 1,320 x 450 x 200 mm (
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -202,7 +202,9 @@
     "label": "ANYmal D URDF (anymal_d_simple_description)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "ANYmal",
+  "lineage_source": "https://www.anybotics.com/robotics/anymal/"
  },
  {
   "id": "anybotics-anymal-x",
@@ -369,7 +371,9 @@
     "label": "unitree_mujoco simulator (Go2 model)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "Go2",
+  "lineage_source": "https://www.unitree.com/go2"
  },
  {
   "id": "unitree-go2-pro",
@@ -474,7 +478,9 @@
     "label": "unitree_mujoco simulator (Go2 model)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "Go2",
+  "lineage_source": "https://www.unitree.com/go2"
  },
  {
   "id": "unitree-go2-edu",
@@ -629,7 +635,9 @@
     "label": "unitree_rl_lab (Isaac Lab training environment)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "Go2",
+  "lineage_source": "https://www.unitree.com/go2"
  },
  {
   "id": "unitree-b2",
@@ -777,7 +785,9 @@
     "label": "B2 USD asset (unitree_model)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "B2",
+  "lineage_source": "https://www.unitree.com/b2"
  },
  {
   "id": "unitree-a2",
@@ -899,7 +909,9 @@
     "label": "unitree_sdk2 (C++/Python SDK)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "A2",
+  "lineage_source": "https://www.unitree.com/A2"
  },
  {
   "id": "deep-robotics-x30-pro",
@@ -998,7 +1010,9 @@
     "label": "DEEP Robotics SDK (sdk_deploy)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "Jueying X",
+  "lineage_source": "https://www.deeprobotics.cn/en/index/product3.html"
  },
  {
   "id": "deep-robotics-lite3",
@@ -1262,7 +1276,12 @@
   "charge_time_full_min": 90,
   "auto_dock": false,
   "battery_swappable": false,
-  "battery_chemistry": "Li-ion polymer"
+  "battery_chemistry": "Li-ion polymer",
+  "product_family": "CyberDog",
+  "predecessor_ids": [
+   "xiaomi-cyberdog"
+  ],
+  "lineage_source": "https://www.mi.com/cyberdog2/specs"
  },
  {
   "id": "rainbow-robotics-rbq-10",
@@ -1775,7 +1794,12 @@
    "https://botupyourlife.com/en/robots/deep-robotics-x10/"
   ],
   "verification": "official",
-  "note": "DEEP Robotics' STAR Market prospectus (Sept 2026) states the Jueying X10 was launched in 2019 as its first industry-grade quadruped, with dynamic narrow-space traversal and autonomous charging, piloted for State Grid/China Southern Grid power inspection; succeeded by X20 (2021) and X30 (2023). No maker spec sheet found; figures circulating on aggregators (42 kg, 20 kg payload, IP66, 8 km/h) are unverified and left out. Not in current product lineup."
+  "note": "DEEP Robotics' STAR Market prospectus (Sept 2026) states the Jueying X10 was launched in 2019 as its first industry-grade quadruped, with dynamic narrow-space traversal and autonomous charging, piloted for State Grid/China Southern Grid power inspection; succeeded by X20 (2021) and X30 (2023). No maker spec sheet found; figures circulating on aggregators (42 kg, 20 kg payload, IP66, 8 km/h) are unverified and left out. Not in current product lineup.",
+  "product_family": "Jueying X",
+  "successor_ids": [
+   "deep-robotics-x20"
+  ],
+  "lineage_source": "https://www.deeprobotics.cn/products/index/2.html"
  },
  {
   "id": "deep-robotics-x20",
@@ -1824,7 +1848,12 @@
    "https://embodied.guide/robots/deep-robotics-x20/"
   ],
   "verification": "official",
-  "note": "DEEP Robotics' STAR Market prospectus (Sept 2026) confirms Jueying X20 launched in 2021 as its 2nd-generation industry-grade quadruped with IP66 protection and fully autonomous inspection. The maker's former X20 spec page (search-index copy only: 950x470x700 mm, 53 kg, 20 kg payload, >=4 m/s, 2-4 h, 15 km) now 404s after the site redesign and could not be opened, so those figures are left out. X20 is no longer in the current lineup (X50/X30/Lite3/M20/S10); status not stated."
+  "note": "DEEP Robotics' STAR Market prospectus (Sept 2026) confirms Jueying X20 launched in 2021 as its 2nd-generation industry-grade quadruped with IP66 protection and fully autonomous inspection. The maker's former X20 spec page (search-index copy only: 950x470x700 mm, 53 kg, 20 kg payload, >=4 m/s, 2-4 h, 15 km) now 404s after the site redesign and could not be opened, so those figures are left out. X20 is no longer in the current lineup (X50/X30/Lite3/M20/S10); status not stated.",
+  "product_family": "Jueying X",
+  "predecessor_ids": [
+   "deep-robotics-x10"
+  ],
+  "lineage_source": "https://www.deeprobotics.cn/en/index/product.html"
  },
  {
   "id": "unitree-aliengo",
@@ -2362,7 +2391,9 @@
     "source": "https://store.agibot.com/products/d1-edu",
     "note": "D1 Edu"
    }
-  ]
+  ],
+  "product_family": "AgiBot D1",
+  "lineage_source": "https://store.agibot.com/products/d1-pro"
  },
  {
   "id": "agibot-d1-ultra",
@@ -2419,7 +2450,9 @@
     "kind": "list",
     "source": "https://store.agibot.com/products/d1-ultra"
    }
-  ]
+  ],
+  "product_family": "AgiBot D1",
+  "lineage_source": "https://www.agibot.com/products/D1Ultra"
  },
  {
   "id": "agibot-d1-max",
@@ -2466,7 +2499,9 @@
    "https://roboticsrankings.com/robots/agibot-d1-max/"
   ],
   "verification": "official",
-  "note": "Official page lists IP67, 25 kg rated payload and ≥5 h runtime; wheel/leg mode switching (wheel-legged, not pure quadruped). Dimensions/weight not in page text."
+  "note": "Official page lists IP67, 25 kg rated payload and ≥5 h runtime; wheel/leg mode switching (wheel-legged, not pure quadruped). Dimensions/weight not in page text.",
+  "product_family": "AgiBot D1",
+  "lineage_source": "https://www.agibot.com/products/D1_Max"
  },
  {
   "id": "agibot-d1-maxpro",
@@ -2513,7 +2548,9 @@
    "https://roboticsrankings.com/robots/agibot-d1-maxpro/",
    "https://embodied.guide/robots/agibot-d1-maxpro/"
   ],
-  "verification": "official"
+  "verification": "official",
+  "product_family": "AgiBot D1",
+  "lineage_source": "https://www.agibot.com/products/D1_MaxPro"
  },
  {
   "id": "yahboom-dogzilla-lite",
@@ -2623,7 +2660,9 @@
    "https://roboticsrankings.com/robots/magiclab-magicdog/"
   ],
   "verification": "official",
-  "note": "Payload ≈5 kg rated (max ≈10 kg). Dimensions standing L×W×H. DoF 12 + 1 head."
+  "note": "Payload ≈5 kg rated (max ≈10 kg). Dimensions standing L×W×H. DoF 12 + 1 head.",
+  "product_family": "MagicDog",
+  "lineage_source": "https://www.magiclabglobal.com/products/magicdog/"
  },
  {
   "id": "magiclab-magicdog-y1",
@@ -2684,7 +2723,9 @@
   "compute_memory_gb": null,
   "compute_source": "https://www.magiclabglobal.com/products/magicdog-y1/",
   "compute_tops": 157,
-  "compute_soc": null
+  "compute_soc": null,
+  "product_family": "MagicDog",
+  "lineage_source": "https://www.magiclabglobal.com/products/magicdog-y1/"
  },
  {
   "id": "faraday-future-fx-aegis",
@@ -2778,7 +2819,9 @@
     "source": "https://shop.ff.com/products/aegis",
     "note": "Aegis Classic Ultra, also the price of Classic Ultra-W"
    }
-  ]
+  ],
+  "product_family": "FX Aegis",
+  "lineage_source": "https://robotics.ff.com/us/fx-aegis/"
  },
  {
   "id": "pudu-d5",
@@ -2848,7 +2891,9 @@
     "US"
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-  }
+  },
+  "product_family": "D5",
+  "lineage_source": "https://www.pudurobotics.com/en/products/d5"
  },
  {
   "id": "weilan-babyalpha",
@@ -3048,7 +3093,9 @@
    "https://embodied.guide/robots/mab-honey-badger-4/"
   ],
   "verification": "official",
-  "note": "DISCONTINUED: maker page states that with the launch of Honey Badger 5.0, sales of Honey Badger 4.0 have officially ended (existing units supported in warranty). Maker spec: 60 x 40 x 15-50 cm (height adjustable 150-500 mm; height_mm set to max 500), 12 kg, payload up to 4 kg, up to 2 h, IP67, 0-40 C, 5G Wi-Fi or optic fibre. Press (heise/IE) quoted 2 kg payload and 1 m/s — maker page says 4 kg; speed not maker-stated here. Introduced 2024."
+  "note": "DISCONTINUED: maker page states that with the launch of Honey Badger 5.0, sales of Honey Badger 4.0 have officially ended (existing units supported in warranty). Maker spec: 60 x 40 x 15-50 cm (height adjustable 150-500 mm; height_mm set to max 500), 12 kg, payload up to 4 kg, up to 2 h, IP67, 0-40 C, 5G Wi-Fi or optic fibre. Press (heise/IE) quoted 2 kg payload and 1 m/s — maker page says 4 kg; speed not maker-stated here. Introduced 2024.",
+  "product_family": "Honey Badger",
+  "lineage_source": "https://www.mabrobotics.pl/honey-badger"
  },
  {
   "id": "petoi-bittle-x",
@@ -3333,7 +3380,12 @@
     "label": "ANYmal C URDF (anymal_c_simple_description)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "ANYmal",
+  "predecessor_ids": [
+   "anybotics-anymal-b"
+  ],
+  "lineage_source": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
  },
  {
   "id": "magiclab-magicdog-t1",
@@ -3379,7 +3431,9 @@
    "https://embodied.guide/robots/magiclab-magicdog-t1/"
   ],
   "verification": "official",
-  "note": "MagicLab official news: unveiled at WAIC 2026 as lightweight modular light-industry inspection quadruped. Weight/payload/IP figures (19 kg, 15 kg, IP54) only in press, left null. Distinct from MagicDog (13-DoF consumer/edu) and MagicDog Y1."
+  "note": "MagicLab official news: unveiled at WAIC 2026 as lightweight modular light-industry inspection quadruped. Weight/payload/IP figures (19 kg, 15 kg, IP54) only in press, left null. Distinct from MagicDog (13-DoF consumer/edu) and MagicDog Y1.",
+  "product_family": "MagicDog",
+  "lineage_source": "https://www.magiclabglobal.com/magicdog-t1-debuts-at-waic-2026-a-single-person-deployable-robot-for-distributed-industrial-and-park-inspection.html"
  },
  {
   "id": "kepler-qilin",
@@ -3489,7 +3543,9 @@
     "kind": "list",
     "source": "https://shop.ff.com/products/fx-aegis-hyper"
    }
-  ]
+  ],
+  "product_family": "FX Aegis",
+  "lineage_source": "https://robotics.ff.com/us/fx-aegis-hyper/"
  },
  {
   "id": "genisom-gangben-l2",
@@ -3541,7 +3597,12 @@
    "https://embodied.guide/robots/genisom-gangben-l2/"
   ],
   "verification": "official",
-  "note": "Official name 'Genisom L2' (钢镚 L2; recorded earlier as 'Gangben/Gangbeng L2'). Speed 3.2 m/s rated, 5 m/s peak. The 70 cm obstacle headline belongs to the wheeled L2-W variant (27 kg) per maker brochure."
+  "note": "Official name 'Genisom L2' (钢镚 L2; recorded earlier as 'Gangben/Gangbeng L2'). Speed 3.2 m/s rated, 5 m/s peak. The 70 cm obstacle headline belongs to the wheeled L2-W variant (27 kg) per maker brochure.",
+  "product_family": "Genisom L",
+  "predecessor_ids": [
+   "genisom-gangben-l1"
+  ],
+  "lineage_source": "https://www.genisomai.com/en/product-robot/L2"
  },
  {
   "id": "daxai-qiji-x1",
@@ -3932,7 +3993,9 @@
     "label": "As2 SDK development guide (Unitree Support)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "As2",
+  "lineage_source": "https://www.unitree.com/As2"
  },
  {
   "id": "kawasaki-corleo",
@@ -4027,7 +4090,9 @@
    "https://embodied.guide/robots/mab-honey-badger-5/"
   ],
   "verification": "official",
-  "note": "Polish quadruped; launched July 2026, replaces HB 4.0. Height 13-50 cm (max used). IP66 per 5.0 page."
+  "note": "Polish quadruped; launched July 2026, replaces HB 4.0. Height 13-50 cm (max used). IP66 per 5.0 page.",
+  "product_family": "Honey Badger",
+  "lineage_source": "https://www.mabrobotics.pl/honey-badger-5"
  },
  {
   "id": "addverb-trakr-20",
@@ -4087,7 +4152,9 @@
     "US"
    ],
    "source": "https://addverb.com/contact-us/"
-  }
+  },
+  "product_family": "Trakr",
+  "lineage_source": "https://addverb.ai/quadruped-robot-trakr"
  },
  {
   "id": "addverb-trakr-5",
@@ -4148,7 +4215,9 @@
     "US"
    ],
    "source": "https://addverb.com/contact-us/"
-  }
+  },
+  "product_family": "Trakr",
+  "lineage_source": "https://addverb.ai/quadruped-robot-trakr"
  },
  {
   "id": "aeroarc-mule",
@@ -4497,7 +4566,12 @@
     "label": "ANYmal B URDF (anymal_b_simple_description)",
     "lang": "en"
    }
-  ]
+  ],
+  "product_family": "ANYmal",
+  "successor_ids": [
+   "anybotics-anymal-c"
+  ],
+  "lineage_source": "https://www.anybotics.com/hazardex_december_2018.pdf"
  },
  {
   "id": "arl-llama",
@@ -5241,7 +5315,9 @@
    "https://embodied.guide/robots/deep-robotics-jueying-x50/"
   ],
   "verification": "official",
-  "note": "Maker product page (X50 / X50 Pro parameter table): 990 x 455 x 685 mm, 57.5 kg with battery, 50 kg continuous running load (200 kg standing limit), 2 h at 50 kg and 3.5 h at 20 kg, IP67, -20 to 55 C, 1.5 m/s working walk, 3 m/s sustained run, 2 km at 50 kg/3 m/s, 25 cm stairs, 35 deg slope, 4 lidars and one wide-angle camera. The 4.5 m/s figure is a laboratory extreme the maker says is not released for use, so it is not recorded. X50 Pro differs in height (705 mm), mass (60 kg) and I/O."
+  "note": "Maker product page (X50 / X50 Pro parameter table): 990 x 455 x 685 mm, 57.5 kg with battery, 50 kg continuous running load (200 kg standing limit), 2 h at 50 kg and 3.5 h at 20 kg, IP67, -20 to 55 C, 1.5 m/s working walk, 3 m/s sustained run, 2 km at 50 kg/3 m/s, 25 cm stairs, 35 deg slope, 4 lidars and one wide-angle camera. The 4.5 m/s figure is a laboratory extreme the maker says is not released for use, so it is not recorded. X50 Pro differs in height (705 mm), mass (60 kg) and I/O.",
+  "product_family": "Jueying X",
+  "lineage_source": "https://www.deeprobotics.cn/products/detail/10.html"
  },
  {
   "id": "dfki-quad-b12",
@@ -5575,7 +5651,9 @@
    "https://embodied.guide/robots/galileo-c1/"
   ],
   "verification": "official",
-  "note": "Specs from Galileo (Tianjin) official product brochure (maker PDF hosted on WRC exhibitor site); product also listed on official site galileotimes.com. max_speed is stated limit (极限) speed; runtime range 3.5–6 h, upper value used; max payload 15 kg. Re-checked 2026-11-17: maker's own product page opened (galileotimes.com, Galileo Tianjin's product site, contacts @galileotime.com). Its current parameter table for this model reads - C1 (legged) column: 765x410x475 mm, 22 kg, 20Ah/960 Wh 48 V, 0-3 m/s, >=30 deg slope, >=20 cm steps, 3-5 h, 12 kg continuous load, ARM 8-core/8 GB/64 GB CPU, IP67, -20~55 C. The stored numbers come from Galileo's 2025 product manual (maker PDF) and are LOWER/lighter than the current page (C1 660x320x470 mm /15 kg vs 765x410x475 mm /22 kg; E1 1000x420x600 mm /38 kg vs 1000x452x550 mm /52 kg; S1 1100x450x700 mm /60 kg vs 1200x550x650 mm /118 kg), i.e. the page appears to describe the 2026 line-up. Stored values kept so this PR does not silently rewrite specs; the current-page figures are recorded here for the owner to choose between."
+  "note": "Specs from Galileo (Tianjin) official product brochure (maker PDF hosted on WRC exhibitor site); product also listed on official site galileotimes.com. max_speed is stated limit (极限) speed; runtime range 3.5–6 h, upper value used; max payload 15 kg. Re-checked 2026-11-17: maker's own product page opened (galileotimes.com, Galileo Tianjin's product site, contacts @galileotime.com). Its current parameter table for this model reads - C1 (legged) column: 765x410x475 mm, 22 kg, 20Ah/960 Wh 48 V, 0-3 m/s, >=30 deg slope, >=20 cm steps, 3-5 h, 12 kg continuous load, ARM 8-core/8 GB/64 GB CPU, IP67, -20~55 C. The stored numbers come from Galileo's 2025 product manual (maker PDF) and are LOWER/lighter than the current page (C1 660x320x470 mm /15 kg vs 765x410x475 mm /22 kg; E1 1000x420x600 mm /38 kg vs 1000x452x550 mm /52 kg; S1 1100x450x700 mm /60 kg vs 1200x550x650 mm /118 kg), i.e. the page appears to describe the 2026 line-up. Stored values kept so this PR does not silently rewrite specs; the current-page figures are recorded here for the owner to choose between.",
+  "product_family": "Galileo C1",
+  "lineage_source": "https://www.galileotimes.com/galileo-intelligent-bionic-quadruped-robot-c1-series-consumer-or-industrial-grade-product/"
  },
  {
   "id": "galileo-e1",
@@ -5626,7 +5704,9 @@
    "https://embodied.guide/robots/galileo-e1/"
   ],
   "verification": "official",
-  "note": "Specs from Galileo (Tianjin) official product brochure (maker PDF hosted on WRC exhibitor site); product also listed on official site galileotimes.com. max_speed is stated limit (极限) speed; runtime range 2–4 h, upper value used; max payload 85 kg. Re-checked 2026-11-17: maker's own product page opened (galileotimes.com, Galileo Tianjin's product site, contacts @galileotime.com). Its current parameter table for this model reads - E1 (legged) column: 1000x452x550 mm, 52 kg, 30Ah/1440 Wh 48 V, 0-3.5 m/s, climb 80 cm platform, 2.5-4.5 h, 30 kg continuous walking load, 100 kg standing load, >16 km, IP67. The stored numbers come from Galileo's 2025 product manual (maker PDF) and are LOWER/lighter than the current page (C1 660x320x470 mm /15 kg vs 765x410x475 mm /22 kg; E1 1000x420x600 mm /38 kg vs 1000x452x550 mm /52 kg; S1 1100x450x700 mm /60 kg vs 1200x550x650 mm /118 kg), i.e. the page appears to describe the 2026 line-up. Stored values kept so this PR does not silently rewrite specs; the current-page figures are recorded here for the owner to choose between."
+  "note": "Specs from Galileo (Tianjin) official product brochure (maker PDF hosted on WRC exhibitor site); product also listed on official site galileotimes.com. max_speed is stated limit (极限) speed; runtime range 2–4 h, upper value used; max payload 85 kg. Re-checked 2026-11-17: maker's own product page opened (galileotimes.com, Galileo Tianjin's product site, contacts @galileotime.com). Its current parameter table for this model reads - E1 (legged) column: 1000x452x550 mm, 52 kg, 30Ah/1440 Wh 48 V, 0-3.5 m/s, climb 80 cm platform, 2.5-4.5 h, 30 kg continuous walking load, 100 kg standing load, >16 km, IP67. The stored numbers come from Galileo's 2025 product manual (maker PDF) and are LOWER/lighter than the current page (C1 660x320x470 mm /15 kg vs 765x410x475 mm /22 kg; E1 1000x420x600 mm /38 kg vs 1000x452x550 mm /52 kg; S1 1100x450x700 mm /60 kg vs 1200x550x650 mm /118 kg), i.e. the page appears to describe the 2026 line-up. Stored values kept so this PR does not silently rewrite specs; the current-page figures are recorded here for the owner to choose between.",
+  "product_family": "Galileo E1",
+  "lineage_source": "https://www.galileotimes.com/galileo-intelligent-bionic-quadruped-robot-e1-w-series-industrial-grade-product/"
  },
  {
   "id": "galileo-s1",
@@ -5677,7 +5757,9 @@
    "https://embodied.guide/robots/galileo-s1/"
   ],
   "verification": "official",
-  "note": "Specs from Galileo (Tianjin) official product brochure (maker PDF hosted on WRC exhibitor site); product also listed on official site galileotimes.com. max_speed is stated limit (极限) speed; runtime range 5 h (20 kg load) – 7.5 h, upper value used; max payload 120 kg. Re-checked 2026-11-17: maker's own product page opened (galileotimes.com, Galileo Tianjin's product site, contacts @galileotime.com). Its current parameter table for this model reads - S1 (legged) column: 1200x550x650 mm, 118 kg, 60Ah/3540 Wh dual battery 59 V, 0-3.5 m/s, 30 cm steps + 80 cm platform, 3.5-5 h, 100 kg continuous walking load, 170 kg standing load, IP67. The stored numbers come from Galileo's 2025 product manual (maker PDF) and are LOWER/lighter than the current page (C1 660x320x470 mm /15 kg vs 765x410x475 mm /22 kg; E1 1000x420x600 mm /38 kg vs 1000x452x550 mm /52 kg; S1 1100x450x700 mm /60 kg vs 1200x550x650 mm /118 kg), i.e. the page appears to describe the 2026 line-up. Stored values kept so this PR does not silently rewrite specs; the current-page figures are recorded here for the owner to choose between."
+  "note": "Specs from Galileo (Tianjin) official product brochure (maker PDF hosted on WRC exhibitor site); product also listed on official site galileotimes.com. max_speed is stated limit (极限) speed; runtime range 5 h (20 kg load) – 7.5 h, upper value used; max payload 120 kg. Re-checked 2026-11-17: maker's own product page opened (galileotimes.com, Galileo Tianjin's product site, contacts @galileotime.com). Its current parameter table for this model reads - S1 (legged) column: 1200x550x650 mm, 118 kg, 60Ah/3540 Wh dual battery 59 V, 0-3.5 m/s, 30 cm steps + 80 cm platform, 3.5-5 h, 100 kg continuous walking load, 170 kg standing load, IP67. The stored numbers come from Galileo's 2025 product manual (maker PDF) and are LOWER/lighter than the current page (C1 660x320x470 mm /15 kg vs 765x410x475 mm /22 kg; E1 1000x420x600 mm /38 kg vs 1000x452x550 mm /52 kg; S1 1100x450x700 mm /60 kg vs 1200x550x650 mm /118 kg), i.e. the page appears to describe the 2026 line-up. Stored values kept so this PR does not silently rewrite specs; the current-page figures are recorded here for the owner to choose between.",
+  "product_family": "Galileo S1",
+  "lineage_source": "https://www.galileotimes.com/galileo-intelligent-bionic-quadruped-robot-s1-series-industrial-grade-product/"
  },
  {
   "id": "galileo-x",
@@ -5820,7 +5902,12 @@
   "compute_memory_gb": null,
   "compute_source": "https://www.genisomai.com/product-robot/L1",
   "compute_tops": 100,
-  "compute_soc": "NVIDIA Jetson Orin NX"
+  "compute_soc": "NVIDIA Jetson Orin NX",
+  "product_family": "Genisom L",
+  "successor_ids": [
+   "genisom-gangben-l2"
+  ],
+  "lineage_source": "https://www.genisomai.com/product-robot/L1"
  },
  {
   "id": "genisom-qiuqiu-sp1",
@@ -6206,7 +6293,9 @@
    "https://embodied.guide/robots/iit-hyq/"
   ],
   "verification": "official",
-  "note": "Maker page (Dynamic Legged Systems): 1.0 x 0.5 x 0.98 m with legs stretched, 80 kg with external hydraulics and 100 kg with the onboard supply, 12 hydraulically actuated DoF, running up to 2 m/s, stereo camera and lidar, PC104 Pentium running real-time Linux. The 2011 design paper gives 70 kg / 91 kg for the same machine, so the maker's page figures are kept and the paper's are recorded here as the conflict."
+  "note": "Maker page (Dynamic Legged Systems): 1.0 x 0.5 x 0.98 m with legs stretched, 80 kg with external hydraulics and 100 kg with the onboard supply, 12 hydraulically actuated DoF, running up to 2 m/s, stereo camera and lidar, PC104 Pentium running real-time Linux. The 2011 design paper gives 70 kg / 91 kg for the same machine, so the maker's page figures are kept and the paper's are recorded here as the conflict.",
+  "product_family": "HyQ",
+  "lineage_source": "https://dls.iit.it/hyq"
  },
  {
   "id": "iit-hyq2max",
@@ -6251,7 +6340,9 @@
    "https://embodied.guide/robots/iit-hyq2max/"
   ],
   "verification": "official",
-  "note": "The maker page describes HyQ2Max only qualitatively - increased hardware reliability and robustness, larger joint range, higher output torque at no weight cost - and publishes no mass, dimensions, speed, payload or runtime table, so all spec fields are left empty."
+  "note": "The maker page describes HyQ2Max only qualitatively - increased hardware reliability and robustness, larger joint range, higher output torque at no weight cost - and publishes no mass, dimensions, speed, payload or runtime table, so all spec fields are left empty.",
+  "product_family": "HyQ",
+  "lineage_source": "https://dls.iit.it/hyq2max"
  },
  {
   "id": "iit-hyqreal",
@@ -6296,7 +6387,9 @@
    "https://embodied.guide/robots/iit-hyqreal/"
   ],
   "verification": "official",
-  "note": "Maker page: 1.35 m long, 90 cm tall, 140 kg, 48 V battery, aluminium roll cage with a Kevlar, glass-fibre and plastic skin, rubber feet. DoF, speed, payload and runtime are not published on the page."
+  "note": "Maker page: 1.35 m long, 90 cm tall, 140 kg, 48 V battery, aluminium roll cage with a Kevlar, glass-fibre and plastic skin, rubber feet. DoF, speed, payload and runtime are not published on the page.",
+  "product_family": "HyQ",
+  "lineage_source": "https://dls.iit.it/hyqreal"
  },
  {
   "id": "iit-minihyq",
@@ -6342,7 +6435,9 @@
    "https://embodied.guide/robots/iit-minihyq/"
   ],
   "verification": "official",
-  "note": "Maker robots page: 35 kg (24 kg with an offboard pump unit), described as the lightest and smallest hydraulic quadruped built, with reconfigurable leg configurations and a self-righting motion from its wide joint range. Dimensions, speed, payload and runtime are not published."
+  "note": "Maker robots page: 35 kg (24 kg with an offboard pump unit), described as the lightest and smallest hydraulic quadruped built, with reconfigurable leg configurations and a self-righting motion from its wide joint range. Dimensions, speed, payload and runtime are not published.",
+  "product_family": "HyQ",
+  "lineage_source": "https://dls.iit.it/robots"
  },
  {
   "id": "itri-quadruped",
@@ -6529,7 +6624,12 @@
   ],
   "verification": "official",
   "note": "RAILAB's robots page describes RAIBO as a middle-sized quadruped for inspection, exploration and patrol with 12 powerful motors, and publishes no mass, dimensions or speed for RAIBO itself. Its successor RAIBO2 is 42 kg, up to 6 m/s and 8 h. Status kept as Discontinued on the strength of the successor being the platform RAION Robotics now takes to market.",
-  "manufacturer_ko": "한국과학기술원"
+  "manufacturer_ko": "한국과학기술원",
+  "product_family": "RAIBO",
+  "successor_ids": [
+   "raion-robotics-raibo2"
+  ],
+  "lineage_source": "https://railab.kaist.ac.kr/sections/robots.html"
  },
  {
   "id": "keybotic-keyper",
@@ -7597,7 +7697,12 @@
     "kind": "direct",
     "url": "https://raionrobotics.com/"
    }
-  ]
+  ],
+  "product_family": "RAIBO",
+  "predecessor_ids": [
+   "kaist-raibo"
+  ],
+  "lineage_source": "https://raionrobotics.com/en/product/Raibo2"
  },
  {
   "id": "roketsan-koz",
@@ -8474,7 +8579,12 @@
   "compute_memory_gb": null,
   "compute_source": null,
   "compute_tops": 21,
-  "compute_soc": "NVIDIA Jetson Xavier NX"
+  "compute_soc": "NVIDIA Jetson Xavier NX",
+  "product_family": "CyberDog",
+  "successor_ids": [
+   "xiaomi-cyberdog-2"
+  ],
+  "lineage_source": "https://www.mi.com/cyberdog"
  },
  {
   "id": "xterra-svan-m2",

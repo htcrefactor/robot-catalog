@@ -26,6 +26,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Product lineage
+
+- Product family: KUAVO
+- Predecessor: Leju Robotics KUAVO 4 Pro (Kuavo MY) (https://htcrefactor.github.io/robot-catalog/robot.html?id=leju-kuavo-4-pro)
+- Maker source: [lejurobot.com](https://lejurobot.com/en/products/kuavo-5)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 15 values from 1 document, checked against maker sources on 2026-11-13.
@@ -95,4 +103,4 @@ Maker (checked 2026-11-17): 607 x 270 x 1730 mm, 63.5 kg, 41 DoF in the dexterou
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*

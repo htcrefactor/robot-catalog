@@ -55,6 +55,13 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Product lineage
+
+- Product family: Jueying X
+- Maker source: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/product3.html) · [archived copy](https://web.archive.org/web/20261019115613/https://www.deeprobotics.cn/en/index/product3.html)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 66 values from 6 documents, checked against maker sources on 2026-11-04.
@@ -229,4 +236,4 @@ Maker X30 page: X30 Pro is ~1000 x 470 x 715 mm and ~59 kg (X30: 695 mm, ~56 kg)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*

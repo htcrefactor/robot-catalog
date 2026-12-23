@@ -20,7 +20,7 @@ const aLink=u=>ARE[u]?` · <a class="small muted" data-lt="archive" href="${esc(
 // on glossary.html / glossary.ko.html. GLF is the same field list as scripts/build_glossary.py FIELDS
 // (scripts/test_glossary.py fails when they drift), and a spec key links by its key.
 const GLBASE=LANG==="ko"?"glossary.ko.html":"glossary.html";
-const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs","downloads"]);
+const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs","downloads","product_family","predecessor_ids","successor_ids"]);
 const glHref=id=>`${GLBASE}#${id}`;
 const glLink=(text,id)=>`<a class="glref" href="${glHref(id)}" title="${esc(t("gl_title"))}">${esc(text)}</a>`;
 const fieldLabel=(k,f)=>typeof f==="string"&&GLF.has(f)?glLink(t(k),"f-"+f):t(k);
@@ -64,6 +64,17 @@ const ioPanel=(()=>{if(!io)return "";
 const dlPanel=(()=>{const dls=downloadList(r);if(!dls.length)return "";
  const typeChip=d=>`<a class="tag plain" href="table.html?dl=${encodeURIComponent(d.type)}" title="${esc(t("dl_filter"))}">${esc(dlTypeLabel(d.type))}</a>`;
  return `<div class="panel"><h2>${glLink(t("dl_title"),"f-downloads")}</h2><table>${dls.map(d=>`<tr><td>${typeChip(d)}${d.lang?` <span class="small muted">${esc(d.lang)}</span>`:""}</td><td><a data-lt="download" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label||d.url)}</a></td></tr>`).join("")}</table><p class="small muted">${t("dl_note")}</p></div>`;})();
+// Product lineage (issue #235): the maker's own product family name and, where the maker's page states
+// it, the previous / next model in the line. Shown only when the record carries a lineage value; a
+// predecessor/successor links to its robot page, and the family links to the same filter in the mega
+// table. Nothing is inferred, and nothing is scored or ranked.
+const lnHtml=(()=>{if(!hasLineage(r))return "";
+ const nameOf=id=>{const x=d.robots.find(q=>q.id===id);return x?`${x.manufacturer} ${x.name}`:id;};
+ const bits=[];
+ if(lineageFamily(r))bits.push(`<a class="tag plain" href="table.html?family=${encodeURIComponent(r.product_family)}" title="${esc(t("lin_family_see"))}">${t("lin_family")}: ${esc(r.product_family)}</a>`);
+ const linkRow=(ids,label)=>ids.length?`<span class="small"><b>${t(label)}:</b> ${ids.map(id=>`<a href="robot.html?id=${encodeURIComponent(id)}">${esc(nameOf(id))}</a>`).join(", ")}</span>`:"";
+ bits.push(linkRow(lineagePrev(r),"lin_prev"));bits.push(linkRow(lineageNext(r),"lin_next"));
+ return `<div class="panel" id="lineage"><h2>${t("lin_title")}</h2><div class="controls"><div class="small" style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">${bits.filter(Boolean).join("")}</div></div><p class="small muted" style="margin:8px 0 0">${t("lin_note")}${r.lineage_source?` <a data-lt="lineage" href="${esc(r.lineage_source)}" target="_blank" rel="noopener">${t("lin_source")} ↗</a>`:""}</p></div>`;})();
 const dims=[r.length_mm,r.width_mm,r.height_mm].some(v=>v!=null)?[r.length_mm,r.width_mm,r.height_mm].map(v=>v??"?").join(" × ")+" mm":"—";
 const peers=d.robots.filter(x=>x.category===r.category&&x.id!==r.id);
 // "Suggest a correction" opens the correction issue form with this record's id filled in.
@@ -142,6 +153,7 @@ m.innerHTML=`<p class="small"><a href="index.html">${t("back")}</a></p>
 <p>${esc(LANG==="ko"&&r.summary_ko?r.summary_ko:r.summary)}${LANG==="ko"&&!r.summary_ko&&r.summary?` <span class="muted small">(${t("summary_lang_note")})</span>`:""}</p>
 ${r.last_verified?`<p class="small muted">${t("checked_on",{d:esc(r.last_verified)})} · <a href="freshness.html">${t("nav_fresh")}</a></p>`:""}
 <p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("suggest_correction")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button></p>
+${lnHtml}
 <div class="panel"><div class="cmphead"><h2>${t("completeness")}</h2><span class="cmpnum">${cm.pct}%</span><span class="small muted">${t("cmp_note",{n:cm.n,d:cm.d})}</span></div>
 <div class="cmpbar"><i style="width:${cm.pct}%"></i></div>
 <p class="small muted" style="margin:0 0 4px">${t("pv_legend")}</p>${pvLegend()}

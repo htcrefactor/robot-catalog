@@ -625,3 +625,44 @@ fails when a page differs from a fresh build.
 - **To rebuild:** `python3 scripts/build_changes.py` (also called by `scripts/merge.py`), then
   `python3 scripts/build_sitemap.py`, `python3 scripts/build_llms.py`, `python3 scripts/validate.py`
   and `python3 scripts/test_changes.py`.
+
+## 18. Product lineage (`product_family`, `predecessor_ids`, `successor_ids`, issue #235)
+
+Buyers ask what came before or after a robot. A record may carry the maker's own product family name
+and, where the maker's page states it, links to the previous and next model. The full rule set is in
+`data/SCHEMA.md` ("Product lineage").
+
+```json
+"product_family": "Digit",
+"predecessor_ids": ["agility-robotics-digit-v4"],
+"successor_ids": ["agility-digit-5"],
+"lineage_source": "https://www.agilityrobotics.com/solutions/digit-5"
+```
+
+- **Official maker pages only**, listed in the record's `sources`; `lineage_source` is the one page
+  behind the values. A reseller, news article, competitor or a guess from the model name is never a
+  source, and a relation the maker does not state is left out.
+- `predecessor_ids` / `successor_ids` are catalog ids, sorted, no duplicates. Links are **reciprocal**
+  (A's successor is B ⇔ B's predecessor is A); the same id cannot be both. `scripts/validate.py`
+  fails on an unknown id, a self-link, an unsorted/duplicated list, a one-sided link, or lineage
+  values without a `lineage_source` in `sources`.
+- Mobile robots only; `verification` is unchanged (an `unconfirmed` record stays `unconfirmed`); no
+  score, rank or "better than" wording.
+
+**Where it shows.** `robot.html` prints a **Lineage** strip only when a record carries a lineage value;
+`table.html` has a Family column and a shareable `?family=<name>` filter; `data/robots.csv`,
+`data/export/robots.parquet`, the static JSON API (records pass through as stored, described in
+`openapi.json`), `md/<id>.md`, `llms.txt`, `llms-full.txt`, `changes.html`/`changes.ko.html` (as field
+changes) and the glossary (`data/glossary.json` fields, EN+KO) carry them. Every UI string is in
+`assets/i18n.js` in both languages (`lin_*`, `col_family`).
+
+**To rebuild:** edit the records in `data/parts/` by id, add the maker page to `sources`, then
+
+```
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_glossary.py
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/validate.py
+python3 scripts/test_lineage.py
+```

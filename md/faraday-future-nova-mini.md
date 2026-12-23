@@ -25,6 +25,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Product lineage
+
+- Product family: Nova
+- Maker source: [shop.ff.com](https://shop.ff.com/products/ff-nova-mini)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 14 values from 1 document, checked against maker sources on 2026-11-13.
@@ -89,4 +96,4 @@ Maker shop listing and quick-start guide: 349 x 176 x 99 mm, 0.94 kg, 17 servo j
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*

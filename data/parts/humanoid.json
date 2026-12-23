@@ -148,7 +148,9 @@
         "label": "G1 developer documentation (Unitree Support)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "G1",
+    "lineage_source": "https://www.unitree.com/g1/"
   },
   {
     "id": "unitree-h1",
@@ -308,7 +310,9 @@
         "label": "H1 developer documentation (Unitree Support)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "H1",
+    "lineage_source": "https://www.unitree.com/h1/"
   },
   {
     "id": "unitree-h2",
@@ -453,7 +457,9 @@
         "label": "H2 developer documentation (Unitree Support)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "H2",
+    "lineage_source": "https://www.unitree.com/H2/"
   },
   {
     "id": "agility-digit-5",
@@ -505,7 +511,12 @@
         "label": "Digit 5 product sheet (PDF)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "Digit",
+    "predecessor_ids": [
+      "agility-robotics-digit-v4"
+    ],
+    "lineage_source": "https://www.agilityrobotics.com/solutions/digit-5"
   },
   {
     "id": "figure-03",
@@ -557,7 +568,12 @@
     "battery_certs": [
       "UN 38.3"
     ],
-    "dock_type": "wireless charging"
+    "dock_type": "wireless charging",
+    "product_family": "Figure",
+    "predecessor_ids": [
+      "figure-02"
+    ],
+    "lineage_source": "https://www.figure.ai/figure"
   },
   {
     "id": "tesla-optimus",
@@ -676,7 +692,9 @@
         "label": "Atlas spec sheet (PDF)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "Atlas",
+    "lineage_source": "https://bostondynamics.com/atlas/"
   },
   {
     "id": "apptronik-apollo-2",
@@ -775,7 +793,9 @@
     "dock_type": "battery swap station",
     "auto_dock": true,
     "battery_swappable": true,
-    "battery_chemistry": "Li-ion"
+    "battery_chemistry": "Li-ion",
+    "product_family": "Walker",
+    "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
   },
   {
     "id": "fourier-gr-3",
@@ -910,7 +930,9 @@
         "label": "GR-3 documentation — general information (Fourier Support)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "GR",
+    "lineage_source": "https://support.fftai.com/en/gr3/getting-started/general-information"
   },
   {
     "id": "agibot-a2-ultra",
@@ -970,7 +992,9 @@
     "terrain_source": "https://www.agibot.com/products/A2_Ultra",
     "max_slope_deg": 10,
     "charge_time_full_min": 120,
-    "battery_swappable": true
+    "battery_swappable": true,
+    "product_family": "AgiBot A2",
+    "lineage_source": "https://www.agibot.com/products/A2_Ultra"
   },
   {
     "id": "1x-neo",
@@ -1416,7 +1440,9 @@
       }
     ],
     "charge_time_full_min": 120,
-    "battery_swappable": true
+    "battery_swappable": true,
+    "product_family": "AgiBot A2",
+    "lineage_source": "https://www.agibot.com.cn/products/A2_Ultra"
   },
   {
     "id": "agibot-a3",
@@ -2803,7 +2829,9 @@
         "source": "https://shop.ff.com/products/ff-nova",
         "note": "Robot device; US$390 developer skills package (from the former price note)"
       }
-    ]
+    ],
+    "product_family": "Nova",
+    "lineage_source": "https://robotics.ff.com/us/nova/"
   },
   {
     "id": "faraday-future-nova-mini",
@@ -2858,7 +2886,9 @@
         "source": "https://shop.ff.com/products/ff-nova-mini",
         "note": "MSRP (from the former price note)"
       }
-    ]
+    ],
+    "product_family": "Nova",
+    "lineage_source": "https://shop.ff.com/products/ff-nova-mini"
   },
   {
     "id": "fauna-robotics-sprout",
@@ -3115,7 +3145,12 @@
         "label": "fourier-grx-client SDK (GitHub)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "GR",
+    "predecessor_ids": [
+      "fourier-gr-1"
+    ],
+    "lineage_source": "https://www.fftai.com/pdf/en/gr2.pdf"
   },
   {
     "id": "fourier-n1",
@@ -3267,7 +3302,9 @@
     "summary": "Galaxea's wheeled dual-arm research platform: the R1 Pro pairs a 6-DoF omni chassis with two 7-DoF arms and a 4-DoF torso for real-world data collection and embodied AI.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): Galaxea R1 - 1700 mm max height, 126 kg with battery, 5 kg peak payload per arm, 86 cm arm radius, per Galaxea's product page. The maker publishes end-effector speed (7.5 m/s) rather than base travel speed, and no total DoF or price, so those fields were emptied. [replaced weight_kg: 96 -> 126; payload_kg: 3.5 -> 5 | emptied (no maker value) dof=24; max_speed_mps=1.5; price_usd=44500; price_note=list 44500 USD (maker), per HumanoidStore, checked 2026-10]",
-    "note": "Maker product page and documentation (R1 series, R1 Pro 2026): the record describes the R1 Pro variant - 1700 x 675 x 126 mm, 126 kg with battery, 26 DoF (7 per arm, 1 gripper, 4 torso, 6 chassis), 3.5 kg rated / 5 kg peak payload per arm at 0.6 m, 0-2000 mm vertical workspace, chassis 1.5 m/s omni-directional, 48 V 35 Ah battery (1680 Wh), NVIDIA Jetson AGX Orin 32GB at 200 TOPS with 1 TB SSD, two head monocular cameras, optional wrist depth/fisheye cameras, chest and chassis IMUs and a 360-degree LiDAR. The same page lists the smaller R1 Lite (1281 x 596 x 670 mm, 96 kg, 23+ DoF, 6-DoF arms, Intel i9-12900HK). The page shows USD 39,999 for the series but states the product is not currently available for direct purchase; the earlier HumanoidStore figure was 44,500."
+    "note": "Maker product page and documentation (R1 series, R1 Pro 2026): the record describes the R1 Pro variant - 1700 x 675 x 126 mm, 126 kg with battery, 26 DoF (7 per arm, 1 gripper, 4 torso, 6 chassis), 3.5 kg rated / 5 kg peak payload per arm at 0.6 m, 0-2000 mm vertical workspace, chassis 1.5 m/s omni-directional, 48 V 35 Ah battery (1680 Wh), NVIDIA Jetson AGX Orin 32GB at 200 TOPS with 1 TB SSD, two head monocular cameras, optional wrist depth/fisheye cameras, chest and chassis IMUs and a 360-degree LiDAR. The same page lists the smaller R1 Lite (1281 x 596 x 670 mm, 96 kg, 23+ DoF, 6-DoF arms, Intel i9-12900HK). The page shows USD 39,999 for the series but states the product is not currently available for direct purchase; the earlier HumanoidStore figure was 44,500.",
+    "product_family": "R1",
+    "lineage_source": "https://galaxea-dynamics.com/products/galaxea-r1-series-pioneering-wheeled-dual-arm-robotics"
   },
   {
     "id": "galbot-g1",
@@ -3866,7 +3903,9 @@
         "US"
       ],
       "source": "https://www.keenon.com/about"
-    }
+    },
+    "product_family": "XMAN",
+    "lineage_source": "https://www.keenon.com/en/product/XMAN-F1"
   },
   {
     "id": "kondo-khr-3hv",
@@ -3994,7 +4033,12 @@
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): KUAVO 5 product manual - 1.73 m, 63.5 kg, 29 body DoF excluding end effectors (41 with 6-DoF hands), 0.4 m/s walk / 5 km/h run, 60 V 6 Ah, about 1 h walking. HumanoidStore's 8 h is the wheeled KUAVO 5-W; Leju's IPO draft gives at least 2 h for the biped, so the manual's 1 h is used. [replaced payload_kg: 20 -> 5; max_speed_mps: 1.28 -> 1.39; dof: 41 -> 29; runtime_h: 2.0 -> 1.0; battery_wh: None -> 360 | emptied (no maker value) price_usd=42500; price_note=list 42500 USD (maker), per HumanoidStore, checked 2026-10]",
     "note": "Maker (checked 2026-11-17): 607 x 270 x 1730 mm, 63.5 kg, 41 DoF in the dexterous-hand configuration, whole-body payload 20 kg (single arm 5 kg), running speed 5 km/h, at least 2 h per battery. Leju's product manual gives about 1 h of walking per battery, so runtime is the published lower bound.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "product_family": "KUAVO",
+    "predecessor_ids": [
+      "leju-kuavo-4-pro"
+    ],
+    "lineage_source": "https://lejurobot.com/en/products/kuavo-5"
   },
   {
     "id": "lg-cloid",
@@ -4673,7 +4717,11 @@
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): Nori A3 - 19 DoF bimanual mobile manipulator, 20.4 kg, 45x45 cm footprint, telescoping lift 69-145 cm (145 taken as max height), 1.5 kg per arm, 24 V 18 Ah (432 Wh) for 6-8 h (6 taken), US$1,688. [replaced battery_wh: None -> 432; price_note: list 1688 USD (maker), per HumanoidStore, checked 2026-10 -> US$1,688, ships assembled]",
     "note": "Maker docs and site (checked 2026-11-17): 19-DoF bimanual mobile manipulator, 20.4 kg, arms 7+1 DoF each with 1.5 kg payload per arm, telescoping lift giving 69-145 cm overall height (recorded as the 1,450 mm maximum), differential base 45 x 45 cm, 24 V 18 Ah battery for 6-8 h (432 Wh computed as V x Ah). Height_mm is the top of the lift range, not a fixed stature.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "predecessor_ids": [
+      "nori-robotics-nori-l2"
+    ],
+    "lineage_source": "https://www.norirobotics.com/"
   },
   {
     "id": "openloong-qinglong",
@@ -5024,7 +5072,9 @@
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): PND Adam - 1.67 m, 60-63 kg by edition (61 kg Standard taken), 25-43 DoF by edition (29 Standard taken), max 1.5 m/s, 1172 Wh from PNDbotics' wiki. HumanoidStore's US$ price removed: PNDbotics quotes per configuration. [replaced weight_kg: 62 -> 61; dof: 41 -> 29; battery_wh: None -> 1172 | emptied (no maker value) price_usd=100000; price_note=list 100000 USD (maker), per HumanoidStore, checked 2026-10]",
     "note": "PNDbotics wiki (checked 2026-11-17) lists four editions: Adam Lite 60 kg and 25 DoF, Adam Standard 61 kg and 29 DoF, Adam SP 62 kg and 41 DoF, Adam Pro 63 kg and 43 DoF, all 1.67 m, walking up to 1.5 m/s on a 1,172 Wh pack. Recorded figures are the Standard, which has 6 DoF per leg, a 3-DoF waist and 7 DoF per arm. Payload, runtime and price are not published by the maker.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "product_family": "Adam",
+    "lineage_source": "https://wiki.pndbotics.com/en/robot/humanoid_robot/"
   },
   {
     "id": "pndbotics-adam-u",
@@ -5068,7 +5118,9 @@
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): Adam-U upper-body robot - adjustable 1.35-1.77 m (1770 taken as max), 26 kg unit + 48 kg lift platform/chassis = 74 kg, 31 DoF (arms 13 each incl. 6 finger DoF, waist 3, head 2), 1172 Wh. [replaced battery_wh: None -> 1172 | emptied (no maker value) price_usd=45000; price_note=list 45000 USD (maker), per HumanoidStore, checked 2026-10]",
     "note": "PNDbotics wiki (checked 2026-11-17): Adam-U is an upper-body humanoid on a height-adjustable column, 1.35-1.77 m (recorded at the top of the range) with no legs, 31 DoF (13 per arm including 6-DoF fingers, 3 waist with brakes, 2 head), 1,188 Wh pack, ROS 2 Humble. The maker gives no weight, payload, speed or runtime for this model.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "product_family": "Adam",
+    "lineage_source": "https://wiki.pndbotics.com/en/robot/adam_u/"
   },
   {
     "id": "pollen-reachy-2",
@@ -5278,7 +5330,8 @@
       "https://rainbowrobotics.github.io/rby1-dev/hardware/overview.html",
       "https://humanoidstore.co/robots/rainbow-rby1",
       "https://rainbow-robotics.com/",
-      "https://rainbow-robotics.com/en/company/contact-location/"
+      "https://rainbow-robotics.com/en/company/contact-location/",
+      "https://rainbow-robotics.com/en/products/rb-y2"
     ],
     "summary": "Rainbow Robotics' wheeled dual-arm humanoid research platform: 24 DOF all-in-one mobile manipulator with 7-DOF arms, 6-DOF leg/torso and a rolling base.",
     "verification": "official",
@@ -5299,7 +5352,12 @@
       "source": "https://rainbow-robotics.com/en/company/contact-location/"
     },
     "kr_note": "국내 판매·데모·기술 상담은 본사와 전문 파트너사를 통해 진행합니다.",
-    "manufacturer_ko": "레인보우로보틱스"
+    "manufacturer_ko": "레인보우로보틱스",
+    "product_family": "RB-Y",
+    "successor_ids": [
+      "rainbow-robotics-rb-y2"
+    ],
+    "lineage_source": "https://rainbow-robotics.com/en/products/rb-y2"
   },
   {
     "id": "richtech-dex",
@@ -5546,7 +5604,12 @@
         "url": "https://www.robotis.com/ko/"
       }
     ],
-    "manufacturer_ko": "로보티즈"
+    "manufacturer_ko": "로보티즈",
+    "product_family": "OP",
+    "predecessor_ids": [
+      "robotis-darwin-op2"
+    ],
+    "lineage_source": "https://en.robotis.com/model/page.php?co_id=prd_op3"
   },
   {
     "id": "robros-igris-c",
@@ -5868,7 +5931,9 @@
     "summary": "Industrial bipedal humanoid from UBTECH for automotive assembly lines, working with autonomous logistics vehicles and AMRs under smart-manufacturing systems; first trained in BYD's Changsha plant.",
     "verification": "official",
     "notes": "Issue #17 (2026-11-17): Walker S1 - 172 cm, 76 kg, 15 kg payload, 41 DoF and about 2 h are UBTECH's published figures. 0.83 m/s (3 km/h) is the walker speed UBTECH quotes for the S1 in its materials; UBTECH publishes no list price, so the HumanoidStore price was removed.",
-    "note": "UBTECH's product page carries its specification panel as an image, so no machine-readable table is available. The figures recorded here are the ones UBTECH stated for Walker S1 at its October 2024 launch and at the BYD plant: 172 cm, 76 kg, and 15 kg carried while walking. Total DoF (catalogues list 41), speed (catalogues list 0.83 m/s), battery, runtime and IP rating are not stated in the maker's own announcement and are left empty."
+    "note": "UBTECH's product page carries its specification panel as an image, so no machine-readable table is available. The figures recorded here are the ones UBTECH stated for Walker S1 at its October 2024 launch and at the BYD plant: 172 cm, 76 kg, and 15 kg carried while walking. Total DoF (catalogues list 41), speed (catalogues list 0.83 m/s), battery, runtime and IP rating are not stated in the maker's own announcement and are left empty.",
+    "product_family": "Walker",
+    "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s1"
   },
   {
     "id": "tien-kung-xingzhe",
@@ -6101,7 +6166,9 @@
         "label": "unitree_sdk2 (C++/Python SDK)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "H1",
+    "lineage_source": "https://www.unitree.com/h1/"
   },
   {
     "id": "unitree-r1",
@@ -6727,7 +6794,12 @@
       "https://botupyourlife.com/en/robots/agility-digit/"
     ],
     "verification": "official",
-    "note": "Maker figures: 5'9\" tall, 140 lb, lifts up to 35 lb (Agility GXO release, Dec 2023); next-gen Digit launched 20 Mar 2023 (ProMat). Agility's site now features Digit 5 (in development; preliminary 23 kg payload) and no longer hosts a v4 spec page, so speed/DoF/runtime/battery not confirmed from maker. Bipedal (legged)."
+    "note": "Maker figures: 5'9\" tall, 140 lb, lifts up to 35 lb (Agility GXO release, Dec 2023); next-gen Digit launched 20 Mar 2023 (ProMat). Agility's site now features Digit 5 (in development; preliminary 23 kg payload) and no longer hosts a v4 spec page, so speed/DoF/runtime/battery not confirmed from maker. Bipedal (legged).",
+    "product_family": "Digit",
+    "successor_ids": [
+      "agility-digit-5"
+    ],
+    "lineage_source": "https://www.agilityrobotics.com/solutions/digit-5"
   },
   {
     "id": "dlr-toro",
@@ -7142,7 +7214,9 @@
       "https://humanoid.guide/product/cruzr-s2/"
     ],
     "verification": "official",
-    "note": "CORRECTION: UBTECH calls Cruzr S2 a 'Full-sized Wheeled Humanoid Robot' (wheeled base, not legged). Page states 15 kg payload across a 0-1.8 m workspace with 0-40 cm lifting range, +/-170° rotation in 0.8 m passages, gen-4 industrial dexterous hands, pure-RGB binocular stereo depth. Spec table is image-only / 'contact us', so dimensions, weight, runtime not captured."
+    "note": "CORRECTION: UBTECH calls Cruzr S2 a 'Full-sized Wheeled Humanoid Robot' (wheeled base, not legged). Page states 15 kg payload across a 0-1.8 m workspace with 0-40 cm lifting range, +/-170° rotation in 0.8 m passages, gen-4 industrial dexterous hands, pure-RGB binocular stereo depth. Spec table is image-only / 'contact us', so dimensions, weight, runtime not captured.",
+    "product_family": "Cruzr",
+    "lineage_source": "https://www.ubtrobot.com/en/commercial/products/cruzr-s2"
   },
   {
     "id": "ubtech-cruzr-y1",
@@ -7191,7 +7265,9 @@
       "https://humanoid.guide/product/cruzr-y1/"
     ],
     "verification": "official",
-    "note": "CORRECTION: listed by UBTECH under its 'Wheeled' humanoid line (not legged). Product page markets it as an 'Industrial Embodied AI Humanoid Robot' with UBTECH's Co-Agent industrial agent for autonomous palletizing, sorting and CNC/molding machine tending. Specification section is not text-readable, so no numeric specs captured."
+    "note": "CORRECTION: listed by UBTECH under its 'Wheeled' humanoid line (not legged). Product page markets it as an 'Industrial Embodied AI Humanoid Robot' with UBTECH's Co-Agent industrial agent for autonomous palletizing, sorting and CNC/molding machine tending. Specification section is not text-readable, so no numeric specs captured.",
+    "product_family": "Cruzr",
+    "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/cruzr-y1"
   },
   {
     "id": "ubtech-walker-c1",
@@ -7240,7 +7316,9 @@
       "https://humanoid.guide/product/walker-c1/"
     ],
     "verification": "official",
-    "note": "UBTECH Walker C1 page: 'world's first full-size humanoid service robot designed for urban symbiosis', CISCE official humanoid representative, built-in motion library, omnidirectional perception, standard interfaces and a comprehensive SDK. No numeric spec text on the C1 page. CAUTION: the official_url in the skeleton (/walker-c) is a different product, Walker C (163 cm, 43 kg, 20 DoF, 48 V 15 Ah) - those values were NOT applied to C1. Locomotion 'Legged' inferred from the Walker biped family/imagery, not stated in text."
+    "note": "UBTECH Walker C1 page: 'world's first full-size humanoid service robot designed for urban symbiosis', CISCE official humanoid representative, built-in motion library, omnidirectional perception, standard interfaces and a comprehensive SDK. No numeric spec text on the C1 page. CAUTION: the official_url in the skeleton (/walker-c) is a different product, Walker C (163 cm, 43 kg, 20 DoF, 48 V 15 Ah) - those values were NOT applied to C1. Locomotion 'Legged' inferred from the Walker biped family/imagery, not stated in text.",
+    "product_family": "Walker",
+    "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-c1"
   },
   {
     "id": "figure-02",
@@ -7293,7 +7371,15 @@
       "https://humanoid.guide/product/figure-02/"
     ],
     "verification": "official",
-    "note": "Figure's own homepage at the time (Wayback snapshot, 31 Dec 2024) lists Figure 02 as 5'6\" (1676 mm), 70 kg, 20 kg payload, 5 h runtime, 1.2 m/s, electric - the maker values stored here. The 6 Aug 2024 press release covers the 2.25 kWh torso battery, 6 onboard RGB cameras, 4th-gen hands with 16 DoF each (per hand, not total), onboard VLM and 3x compute vs Figure 01; tested at BMW Spartanburg. Figure began retiring F.02 after Figure 03 (Oct 2025) and announced fleet decommissioning on 30 Sep 2026 (a few units kept in storage) -> Discontinued. Total body DoF is not published by Figure (aggregators give 35/41) - left empty."
+    "note": "Figure's own homepage at the time (Wayback snapshot, 31 Dec 2024) lists Figure 02 as 5'6\" (1676 mm), 70 kg, 20 kg payload, 5 h runtime, 1.2 m/s, electric - the maker values stored here. The 6 Aug 2024 press release covers the 2.25 kWh torso battery, 6 onboard RGB cameras, 4th-gen hands with 16 DoF each (per hand, not total), onboard VLM and 3x compute vs Figure 01; tested at BMW Spartanburg. Figure began retiring F.02 after Figure 03 (Oct 2025) and announced fleet decommissioning on 30 Sep 2026 (a few units kept in storage) -> Discontinued. Total body DoF is not published by Figure (aggregators give 35/41) - left empty.",
+    "product_family": "Figure",
+    "predecessor_ids": [
+      "figure-01"
+    ],
+    "successor_ids": [
+      "figure-03"
+    ],
+    "lineage_source": "https://www.figure.ai/news/f-02-decommission"
   },
   {
     "id": "unitree-superman",
@@ -7574,7 +7660,9 @@
     "compute_memory_gb": 64,
     "compute_source": "https://www.agibot.com/products/G1",
     "compute_tops": null,
-    "compute_soc": "NVIDIA Jetson AGX Orin 64GB"
+    "compute_soc": "NVIDIA Jetson AGX Orin 64GB",
+    "product_family": "AgiBot G1",
+    "lineage_source": "https://www.agibot.com/products/G1"
   },
   {
     "id": "x-humanoid-tiangong-3",
@@ -7626,7 +7714,12 @@
       "https://humanoid.guide/product/tien-kung-3-0/"
     ],
     "verification": "official",
-    "note": "Official name 具身天工3.0 / Embodied Tien Kung 3.0. Maker news (22 Apr 2026): 1.70 m, 64.5 kg, 43 DoF stated in news text (spec graphic per secondary sources says 31 DoF excl. hands - conflict; used maker news text 43, likely incl. hands). Max joint torque 400 N·m, Mid-360 LiDAR in head, optional six cameras, ran a half marathon. Spec image on product page could not be read as text."
+    "note": "Official name 具身天工3.0 / Embodied Tien Kung 3.0. Maker news (22 Apr 2026): 1.70 m, 64.5 kg, 43 DoF stated in news text (spec graphic per secondary sources says 31 DoF excl. hands - conflict; used maker news text 43, likely incl. hands). Max joint torque 400 N·m, Mid-360 LiDAR in head, optional six cameras, ran a half marathon. Spec image on product page could not be read as text.",
+    "product_family": "Tiangong",
+    "predecessor_ids": [
+      "x-humanoid-tiangong-2"
+    ],
+    "lineage_source": "https://www.x-humanoid.com/detail/jstg.html"
   },
   {
     "id": "magiclab-magicbot-x1",
@@ -7683,7 +7776,9 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.magiclab.top/en/x1",
     "compute_tops": null,
-    "compute_soc": "NVIDIA Jetson Orin NX"
+    "compute_soc": "NVIDIA Jetson Orin NX",
+    "product_family": "MagicBot",
+    "lineage_source": "https://www.magiclab.top/en/x1"
   },
   {
     "id": "akinrobotics-akinci-5",
@@ -7779,7 +7874,12 @@
       "https://humanoid.guide/product/gomate/"
     ],
     "verification": "official",
-    "note": "Maker sources opened 2026-11-17: GAC Group's official WeChat post on the 26 Dec 2024 launch calls GoMate a full-size wheel-legged humanoid ('全尺寸的轮足人形机器人') with 38 DoF and an industry-first variable wheel-foot structure combining four-wheel-foot and two-wheel-foot modes (~1.4 m stable on four, up to 1.75 m standing on two); gacgroup.com history page states 'GoMate行业首创可变轮足'. Runtime up to 6 h on GAC's all-solid-state battery. Locomotion is WHEEL-LEGGED, not bipedal. height_mm left null because it depends on the mode. GoMate Mini is a separate 4th-gen model. | Maker release opened 2026-11-17: GAC Group's own launch article for the 3rd-generation GoMate (2024-12-26, 2024 China Robot Network annual conference) - full-size WHEEL-LEGGED humanoid, 38 DoF, industry-first variable wheel-foot structure (four-wheel mode ~1.4 m, two-wheel standing 1.75 m), solid-state battery, runtime up to 6 h, self-developed hands/drives/motors, about 80% lower energy consumption than comparable products. gacgroup.com/cn/about/history (opened) records the same 2024-12-26 launch. Height stored is the two-wheel standing figure (1.75 m); four-wheel mode is ~1.4 m. DoF = 38 maker-stated. No weight/payload published, so those stay null. Earlier failure of gacgroup.com news detail pages (HTTP 408) is why this record was unconfirmed. GAC also has a 4th-gen 'GoMate Mini' (1.7 m, 27 DoF, 8 h) per its HKEX filing - a different model."
+    "note": "Maker sources opened 2026-11-17: GAC Group's official WeChat post on the 26 Dec 2024 launch calls GoMate a full-size wheel-legged humanoid ('全尺寸的轮足人形机器人') with 38 DoF and an industry-first variable wheel-foot structure combining four-wheel-foot and two-wheel-foot modes (~1.4 m stable on four, up to 1.75 m standing on two); gacgroup.com history page states 'GoMate行业首创可变轮足'. Runtime up to 6 h on GAC's all-solid-state battery. Locomotion is WHEEL-LEGGED, not bipedal. height_mm left null because it depends on the mode. GoMate Mini is a separate 4th-gen model. | Maker release opened 2026-11-17: GAC Group's own launch article for the 3rd-generation GoMate (2024-12-26, 2024 China Robot Network annual conference) - full-size WHEEL-LEGGED humanoid, 38 DoF, industry-first variable wheel-foot structure (four-wheel mode ~1.4 m, two-wheel standing 1.75 m), solid-state battery, runtime up to 6 h, self-developed hands/drives/motors, about 80% lower energy consumption than comparable products. gacgroup.com/cn/about/history (opened) records the same 2024-12-26 launch. Height stored is the two-wheel standing figure (1.75 m); four-wheel mode is ~1.4 m. DoF = 38 maker-stated. No weight/payload published, so those stay null. Earlier failure of gacgroup.com news detail pages (HTTP 408) is why this record was unconfirmed. GAC also has a 4th-gen 'GoMate Mini' (1.7 m, 27 DoF, 8 h) per its HKEX filing - a different model.",
+    "product_family": "GoMate",
+    "successor_ids": [
+      "gac-gomate-mini"
+    ],
+    "lineage_source": "https://mp.weixin.qq.com/s/bPpAhBKxasnUm80UXLTqGA"
   },
   {
     "id": "genesis-ai-eno",
@@ -7921,7 +8021,9 @@
       "https://humanoid.guide/product/omni/"
     ],
     "verification": "official",
-    "note": "Official page is Chinese ('天工 Omni'); base version specs."
+    "note": "Official page is Chinese ('天工 Omni'); base version specs.",
+    "product_family": "Tiangong",
+    "lineage_source": "https://www.x-humanoid.com/detail/omni.html"
   },
   {
     "id": "faraday-future-ff-master",
@@ -8138,7 +8240,12 @@
       "https://humanoid.guide/product/motion-2/"
     ],
     "verification": "official",
-    "note": "Official vinmotion.net spec block for Motion 2: 1,632 x 489 x 253 mm (H x W x D), 63 +/- 1 kg, 29 DoF, arm payload 6 kg, speed 7.2 km/h (=2.0 m/s), runtime ~2 h walking / 3 h standing, knee torque 330 N·m, 1.5 h charge. CONFLICT: press/aggregators cite 178 cm / 75 kg / 31 motors / 40 kg lift - not maker-stated on current site. Bipedal. Vingroup annual report: prototype, mass production targeted end-2026."
+    "note": "Official vinmotion.net spec block for Motion 2: 1,632 x 489 x 253 mm (H x W x D), 63 +/- 1 kg, 29 DoF, arm payload 6 kg, speed 7.2 km/h (=2.0 m/s), runtime ~2 h walking / 3 h standing, knee torque 330 N·m, 1.5 h charge. CONFLICT: press/aggregators cite 178 cm / 75 kg / 31 motors / 40 kg lift - not maker-stated on current site. Bipedal. Vingroup annual report: prototype, mass production targeted end-2026.",
+    "product_family": "Motion",
+    "predecessor_ids": [
+      "vinmotion-motion-1"
+    ],
+    "lineage_source": "https://vinmotion.net/en/products/motion-2/"
   },
   {
     "id": "fourier-gr-1",
@@ -8242,7 +8349,12 @@
         "label": "Fourier GR family product catalogue 2026 (PDF)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "GR",
+    "successor_ids": [
+      "fourier-intelligence-gr-2"
+    ],
+    "lineage_source": "https://fftai.github.io/fourier-grx-GR1/"
   },
   {
     "id": "agibot-g1-max",
@@ -8295,7 +8407,9 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.agibot.com/products/G1_MAX",
     "compute_tops": 275,
-    "compute_soc": null
+    "compute_soc": null,
+    "product_family": "AgiBot G1",
+    "lineage_source": "https://www.agibot.com/products/G1_MAX"
   },
   {
     "id": "noetix-e1",
@@ -8470,7 +8584,9 @@
       "https://humanoid.guide/product/walker-c/"
     ],
     "verification": "official",
-    "note": "Official UBTECH page: full-size electric bipedal service humanoid, 163 cm, 43 kg, 20 DoF, 48 V 15 Ah Li battery (=720 Wh, computed), walking 2 h / standing 4 h / 1.5 h charge, 'steady running pace of 6 km/h' (=1.67 m/s), 2x RGBD + binocular structured-light 3D cameras, IMU, joint-control interface. Expo 2025 Osaka China Pavilion guide."
+    "note": "Official UBTECH page: full-size electric bipedal service humanoid, 163 cm, 43 kg, 20 DoF, 48 V 15 Ah Li battery (=720 Wh, computed), walking 2 h / standing 4 h / 1.5 h charge, 'steady running pace of 6 km/h' (=1.67 m/s), 2x RGBD + binocular structured-light 3D cameras, IMU, joint-control interface. Expo 2025 Osaka China Pavilion guide.",
+    "product_family": "Walker",
+    "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-c"
   },
   {
     "id": "ubtech-walker-x",
@@ -8537,7 +8653,9 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.ubtrobot.com/en/humanoid/products/walker-x",
     "compute_tops": null,
-    "compute_soc": "Intel Core i7-8665U"
+    "compute_soc": "Intel Core i7-8665U",
+    "product_family": "Walker",
+    "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-x"
   },
   {
     "id": "roboparty-roboto-01",
@@ -8593,7 +8711,9 @@
       "https://humanoid.guide/product/rp1/"
     ],
     "verification": "official",
-    "note": "Maker spec table (Shanghai RoboParty): open-source edition 1.35 m, ~39 kg incl. battery, 1350x450x200 mm (H x W x depth; depth mapped to length_mm), 24 DoF (Pro: 30 DoF, ~41 kg), run speed ≤4 m/s, 3 kg payload, 10 Ah battery, 3 h runtime (Wh not stated), RK3588 base compute + optional Jetson Orin NX 16G, ROS 2 middleware + SDK, fully open-source hardware/software (github.com/Roboparty/RP1). Page shows 'pre-order' button; no price shown. Sibling model ROBOTO Origin (RPO) is a separate product."
+    "note": "Maker spec table (Shanghai RoboParty): open-source edition 1.35 m, ~39 kg incl. battery, 1350x450x200 mm (H x W x depth; depth mapped to length_mm), 24 DoF (Pro: 30 DoF, ~41 kg), run speed ≤4 m/s, 3 kg payload, 10 Ah battery, 3 h runtime (Wh not stated), RK3588 base compute + optional Jetson Orin NX 16G, ROS 2 middleware + SDK, fully open-source hardware/software (github.com/Roboparty/RP1). Page shows 'pre-order' button; no price shown. Sibling model ROBOTO Origin (RPO) is a separate product.",
+    "product_family": "ROBOTO 01",
+    "lineage_source": "https://www.roboparty.com/products/RP1"
   },
   {
     "id": "roboparty-roboto-01-pro",
@@ -8647,7 +8767,9 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.roboparty.com/products/RP1",
     "compute_tops": null,
-    "compute_soc": "Rockchip RK3588"
+    "compute_soc": "Rockchip RK3588",
+    "product_family": "ROBOTO 01",
+    "lineage_source": "https://www.roboparty.com/products/RP1"
   },
   {
     "id": "magiclab-magicbot-gen1",
@@ -8710,7 +8832,9 @@
     "compute_memory_gb": null,
     "compute_source": "https://www.magiclabglobal.com/products/magicbot-gen1/",
     "compute_tops": 100,
-    "compute_soc": null
+    "compute_soc": null,
+    "product_family": "MagicBot",
+    "lineage_source": "https://www.magiclabglobal.com/products/magicbot-gen1/"
   },
   {
     "id": "faraday-future-futurist",
@@ -8849,7 +8973,12 @@
     "compute_memory_gb": null,
     "compute_source": "https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/KUAVO_4PRO%20%E8%BF%9B%E9%98%B6%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/",
     "compute_tops": null,
-    "compute_soc": "Intel Core i9-13900 + NVIDIA Jetson Orin NX/AGX Orin"
+    "compute_soc": "Intel Core i9-13900 + NVIDIA Jetson Orin NX/AGX Orin",
+    "product_family": "KUAVO",
+    "successor_ids": [
+      "leju-kuavo-5"
+    ],
+    "lineage_source": "https://kuavo.lejurobot.com/beta_manual/basic_usage/kuavo-ros-control/docs/1%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/KUAVO_4PRO%20%E8%BF%9B%E9%98%B6%E7%89%88%E4%BA%A7%E5%93%81%E4%BB%8B%E7%BB%8D/"
   },
   {
     "id": "leju-roban-2",
@@ -9872,7 +10001,12 @@
       "https://data.robo2u.com/robots/vinmotion-motion1"
     ],
     "verification": "official",
-    "note": "Model confirmed as a maker prototype: Vingroup (parent) 2025 annual report says VinMotion introduced the 'Motion 1 prototype' in 2025, developed in ~3 months (https://ircdn.vingroup.net/storage/Uploads/0_Bao%20cao%20thuong%20nien/2025/ENG%20Vingroup%20AR25.pdf, seen via search excerpt). Current vinmotion.net lists only Motion 2 and MiniMotion; the Motion 1 product page is gone (404) — Motion 1 appears superseded by Motion 2. No maker spec sheet for Motion 1 found; aggregator figures (175 cm, 70 kg, 2 m/s, ROS2) not maker-verified and left out."
+    "note": "Model confirmed as a maker prototype: Vingroup (parent) 2025 annual report says VinMotion introduced the 'Motion 1 prototype' in 2025, developed in ~3 months (https://ircdn.vingroup.net/storage/Uploads/0_Bao%20cao%20thuong%20nien/2025/ENG%20Vingroup%20AR25.pdf, seen via search excerpt). Current vinmotion.net lists only Motion 2 and MiniMotion; the Motion 1 product page is gone (404) — Motion 1 appears superseded by Motion 2. No maker spec sheet for Motion 1 found; aggregator figures (175 cm, 70 kg, 2 m/s, ROS2) not maker-verified and left out.",
+    "product_family": "Motion",
+    "successor_ids": [
+      "vinmotion-motion-2"
+    ],
+    "lineage_source": "https://vinmotion.net/"
   },
   {
     "id": "cartwheel-robotics-yogi",
@@ -9971,7 +10105,9 @@
       "https://humanoid.guide/product/tiangong-ultra/"
     ],
     "verification": "official",
-    "note": "Maker news (2025-04-19) states ~180 cm, ~55 kg, battery quick-swap, UWB-guided autonomous running; won 2025 half-marathon. Peak 12 km/h (3.33 m/s) is stated by Beijing E-Town gov't and Xinhua, not on the maker page opened — left out. CONFLICT: maker's own repost of Reuters (2026-09) covers the 2026 sprint build (100 m in 8.64 s); Reuters text elsewhere says that build weighs 75 kg and exceeds 17 m/s — the 2026 sprint version differs from the 2025 marathon build. No dedicated product page; not sold (delivered to research partners per aggregators, unverified)."
+    "note": "Maker news (2025-04-19) states ~180 cm, ~55 kg, battery quick-swap, UWB-guided autonomous running; won 2025 half-marathon. Peak 12 km/h (3.33 m/s) is stated by Beijing E-Town gov't and Xinhua, not on the maker page opened — left out. CONFLICT: maker's own repost of Reuters (2026-09) covers the 2026 sprint build (100 m in 8.64 s); Reuters text elsewhere says that build weighs 75 kg and exceeds 17 m/s — the 2026 sprint version differs from the 2025 marathon build. No dedicated product page; not sold (delivered to research partners per aggregators, unverified).",
+    "product_family": "Tiangong",
+    "lineage_source": "https://www.x-humanoid.com/news-view-164.html"
   },
   {
     "id": "muks-spaceo-pro",
@@ -10078,7 +10214,11 @@
     "compute_memory_gb": null,
     "compute_source": null,
     "compute_tops": null,
-    "compute_soc": "Raspberry Pi 5"
+    "compute_soc": "Raspberry Pi 5",
+    "successor_ids": [
+      "nori-robotics-nori-a3"
+    ],
+    "lineage_source": "https://www.norirobotics.com/"
   },
   {
     "id": "k-scale-labs-z-bot",
@@ -10221,7 +10361,9 @@
       "https://humanoid.guide/product/toraone/"
     ],
     "verification": "official",
-    "note": "WHEELED humanoid (wheeled chassis, not legged): maker chassis spec max 0.6 m/s, 0.4 rad/s turn, 2 cm obstacles, 7 deg slope. Height variable 1.46 m (waist folded) to 1.86 m (extended) — height_mm set to extended 1860. 53 DoF = 21 body + 32 hands (16/hand, 13 active + 3 passive). Payload = rated 5 kg per arm straight-arm. Battery 40 Ah (voltage not stated, so no Wh), 6 h charge, 8 h runtime. CONFLICT: older maker subdomain (tac-flow.paxini.com) lists 47 DoF, 6 kg/arm, 1 m/s chassis, 7824 tactile channels — current paxini.com/en/robot values used. Sold via maker mall ('contact to buy'); no public price."
+    "note": "WHEELED humanoid (wheeled chassis, not legged): maker chassis spec max 0.6 m/s, 0.4 rad/s turn, 2 cm obstacles, 7 deg slope. Height variable 1.46 m (waist folded) to 1.86 m (extended) — height_mm set to extended 1860. 53 DoF = 21 body + 32 hands (16/hand, 13 active + 3 passive). Payload = rated 5 kg per arm straight-arm. Battery 40 Ah (voltage not stated, so no Wh), 6 h charge, 8 h runtime. CONFLICT: older maker subdomain (tac-flow.paxini.com) lists 47 DoF, 6 kg/arm, 1 m/s chassis, 7824 tactile channels — current paxini.com/en/robot values used. Sold via maker mall ('contact to buy'); no public price.",
+    "product_family": "TORA",
+    "lineage_source": "https://paxini.com/en/robot"
   },
   {
     "id": "robotera-star1",
@@ -10549,7 +10691,9 @@
         "label": "TIAGo Pro simulation (tiago_pro_simulation)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "TIAGo",
+    "lineage_source": "https://pal-robotics.com/robot/tiago-pro/"
   },
   {
     "id": "deep-robotics-dr01",
@@ -10633,7 +10777,8 @@
     "price_note": null,
     "official_url": "https://www.figure.ai/",
     "sources": [
-      "https://web.archive.org/web/2023id_/https://www.figure.ai/"
+      "https://web.archive.org/web/2023id_/https://www.figure.ai/",
+      "https://www.figure.ai/"
     ],
     "summary": "Figure AI's first-generation electric bipedal humanoid, built to prove general-purpose labour in manufacturing and logistics and since replaced by Figure 02/03.",
     "image_url": null,
@@ -10644,7 +10789,12 @@
       "https://humanoidversus.com/robots/figure-01"
     ],
     "verification": "official",
-    "note": "Maker specs read from Figure's own 2023 homepage (via Wayback Machine, figure.ai no longer shows Figure 01): height 5'6\" (1676 mm), 60 kg, 20 kg payload, 5 h runtime, 1.2 m/s, electric. Current figure.ai features Figure 03; Figure 01 superseded by Figure 02 (2024) -> status Discontinued (retired prototype/pilot, never sold). DoF figures in aggregators conflict (16 vs 40+ vs 41) and are not maker-stated - not filled."
+    "note": "Maker specs read from Figure's own 2023 homepage (via Wayback Machine, figure.ai no longer shows Figure 01): height 5'6\" (1676 mm), 60 kg, 20 kg payload, 5 h runtime, 1.2 m/s, electric. Current figure.ai features Figure 03; Figure 01 superseded by Figure 02 (2024) -> status Discontinued (retired prototype/pilot, never sold). DoF figures in aggregators conflict (16 vs 40+ vs 41) and are not maker-stated - not filled.",
+    "product_family": "Figure",
+    "successor_ids": [
+      "figure-02"
+    ],
+    "lineage_source": "https://www.figure.ai/"
   },
   {
     "id": "iit-ergocub",
@@ -10959,7 +11109,9 @@
       "https://humanoidversus.com/robots/aist-hrp-5p"
     ],
     "verification": "official",
-    "note": "AIST press release 2018-09-27 (JP) and English research page. Prototype R&D platform."
+    "note": "AIST press release 2018-09-27 (JP) and English research page. Prototype R&D platform.",
+    "product_family": "HRP",
+    "lineage_source": "https://www.aist.go.jp/aist_e/list/latest_research/2018/20181116/en20181116.html"
   },
   {
     "id": "kinova-movo",
@@ -11201,7 +11353,9 @@
       "https://humanoid.guide/product/magicbot-d1/"
     ],
     "verification": "official",
-    "note": "MagicLab global product page. Wheeled industrial humanoid; height adjustable 1,190-1,800 mm (max used). Per-arm payload, runtime and compute only seen on resellers/aggregators, left null."
+    "note": "MagicLab global product page. Wheeled industrial humanoid; height adjustable 1,190-1,800 mm (max used). Per-arm payload, runtime and compute only seen on resellers/aggregators, left null.",
+    "product_family": "MagicBot",
+    "lineage_source": "https://www.magiclabglobal.com/magicbots/magicbot-d1"
   },
   {
     "id": "matrix-robotics-matrix-3",
@@ -11716,7 +11870,9 @@
       "https://humanoid.guide/product/tora-doubleone/"
     ],
     "verification": "official",
-    "note": "Wheeled-not-legged: humanoid torso on a wheeled chassis (P = dual-steer omni, X = 4WD leg-lifting). Values are the P version from PaXini's brochure (X: 73 kg); 52 DOF includes DexH13 hands (20 body joints without hands). Official store price ¥410,000 (P) / ¥430,000 (X), no USD price. Launched WRC Aug 2025."
+    "note": "Wheeled-not-legged: humanoid torso on a wheeled chassis (P = dual-steer omni, X = 4WD leg-lifting). Values are the P version from PaXini's brochure (X: 73 kg); 52 DOF includes DexH13 hands (20 body joints without hands). Official store price ¥410,000 (P) / ¥430,000 (X), no USD price. Launched WRC Aug 2025.",
+    "product_family": "TORA",
+    "lineage_source": "https://paxini.com/en/robot/doubleOne"
   },
   {
     "id": "robotis-ai-sapiens-k1",
@@ -11903,7 +12059,9 @@
       "https://embodied.guide/robots/ubtech-robotics-walker-s/"
     ],
     "verification": "official",
-    "note": "Official product page states height 1.7 m and 41 servo joints only. Successors Walker S1/S2 are separate models. Weight figures (65/76/77 kg) seen only on third-party sites — left null."
+    "note": "Official product page states height 1.7 m and 41 servo joints only. Successors Walker S1/S2 are separate models. Weight figures (65/76/77 kg) seen only on third-party sites — left null.",
+    "product_family": "Walker",
+    "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s"
   },
   {
     "id": "unitree-g1-d",
@@ -12009,7 +12167,9 @@
         "label": "G1-D developer documentation (Unitree Support)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "G1",
+    "lineage_source": "https://www.unitree.com/G1-D/"
   },
   {
     "id": "unitree-h2-d",
@@ -12119,7 +12279,9 @@
         "label": "unitree_sim_isaaclab (Isaac Lab simulation)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "H2",
+    "lineage_source": "https://www.unitree.com/H2-D/"
   },
   {
     "id": "westwood-robotics-bruce",
@@ -12425,7 +12587,9 @@
         "US"
       ],
       "source": "https://www.keenon.com/about"
-    }
+    },
+    "product_family": "XMAN",
+    "lineage_source": "https://www.keenon.com/en/product/XMAN-R1"
   },
   {
     "id": "addverb-elixis-w",
@@ -12488,7 +12652,9 @@
         "US"
       ],
       "source": "https://addverb.com/contact-us/"
-    }
+    },
+    "product_family": "Elixis",
+    "lineage_source": "https://addverb.ai/humanoid-robot-elixis"
   },
   {
     "id": "agibot-raise-a1",
@@ -12648,7 +12814,9 @@
       "https://humanoidversus.com/robots/aist-hrp-1"
     ],
     "verification": "unconfirmed",
-    "note": "No official AIST/Honda spec page found. HRP-1 was Honda's P3-based platform supplied to the METI Humanoid Robotics Project (AIST exhibit text mentions it), so 'AIST' as manufacturer is questionable — maker is Honda. Left specs null. Re-checked 2026-11-17: AIST's own press releases (2002-03-19 and 2003-02-26, opened) describe HRP-1 as the humanoid platform of the METI/AIST Humanoid Robotics Project, built by Honda R&D (P3-based). AIST thus confirms the platform but publishes no HRP-1 spec table or product page, and the hardware maker is Honda, so the record stays unconfirmed with specs null."
+    "note": "No official AIST/Honda spec page found. HRP-1 was Honda's P3-based platform supplied to the METI Humanoid Robotics Project (AIST exhibit text mentions it), so 'AIST' as manufacturer is questionable — maker is Honda. Left specs null. Re-checked 2026-11-17: AIST's own press releases (2002-03-19 and 2003-02-26, opened) describe HRP-1 as the humanoid platform of the METI/AIST Humanoid Robotics Project, built by Honda R&D (P3-based). AIST thus confirms the platform but publishes no HRP-1 spec table or product page, and the hardware maker is Honda, so the record stays unconfirmed with specs null.",
+    "product_family": "HRP",
+    "lineage_source": "https://www.aist.go.jp/aist_j/press_release/pr2002/pr20020319_1/pr20020319_1.html"
   },
   {
     "id": "aist-hrp-2",
@@ -12695,7 +12863,9 @@
       "https://humanoidversus.com/robots/aist-hrp-2"
     ],
     "verification": "official",
-    "note": "Official name HRP-2 'Promet'; hardware by Kawada Industries with AIST (Kawada lists it as its product). AIST 2002 release covers prototype HRP-2P."
+    "note": "Official name HRP-2 'Promet'; hardware by Kawada Industries with AIST (Kawada lists it as its product). AIST 2002 release covers prototype HRP-2P.",
+    "product_family": "HRP",
+    "lineage_source": "https://www.aist.go.jp/aist_e/list/latest_research/2002/20020919/20020919.html"
   },
   {
     "id": "aist-hrp-3",
@@ -12742,7 +12912,9 @@
       "https://humanoidversus.com/robots/aist-hrp-3"
     ],
     "verification": "official",
-    "note": "Official name HRP-3 Promet Mk-II; developed by Kawada Industries, Kawasaki Heavy Industries and AIST under NEDO. spec: IP52 from AIST researcher's Humanoids 2010 talk slides; 120 min walking time per AIST press release"
+    "note": "Official name HRP-3 Promet Mk-II; developed by Kawada Industries, Kawasaki Heavy Industries and AIST under NEDO. spec: IP52 from AIST researcher's Humanoids 2010 talk slides; 120 min walking time per AIST press release",
+    "product_family": "HRP",
+    "lineage_source": "https://www.aist.go.jp/aist_j/press_release/pr2007/pr20070621/pr20070621.html"
   },
   {
     "id": "aist-hrp-4",
@@ -12789,7 +12961,9 @@
       "https://humanoidversus.com/robots/aist-hrp-4"
     ],
     "verification": "official",
-    "note": "Co-developed: Kawada Industries (hardware) + AIST (control software). Offered to research institutes from Jan 2011. sdk: OpenRTM-aist software platform and OpenHRP3 simulator stated (not entered as sdk_available)"
+    "note": "Co-developed: Kawada Industries (hardware) + AIST (control software). Offered to research institutes from Jan 2011. sdk: OpenRTM-aist software platform and OpenHRP3 simulator stated (not entered as sdk_available)",
+    "product_family": "HRP",
+    "lineage_source": "https://www.aist.go.jp/aist_e/list/latest_research/2010/20101108/20101108.html"
   },
   {
     "id": "aist-hrp-4c",
@@ -12835,7 +13009,9 @@
       "https://humanoidversus.com/robots/aist-hrp-4c"
     ],
     "verification": "official",
-    "note": "'Cybernetic human' nicknamed Miim; female-appearance humanoid by AIST Humanoid Research Group (hardware made by Kawada). dof: 42 DoF reported by press (Robot Watch) but AIST release gives only waist 3/neck 3/face 8 — total left null"
+    "note": "'Cybernetic human' nicknamed Miim; female-appearance humanoid by AIST Humanoid Research Group (hardware made by Kawada). dof: 42 DoF reported by press (Robot Watch) but AIST release gives only waist 3/neck 3/face 8 — total left null",
+    "product_family": "HRP",
+    "lineage_source": "https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html"
   },
   {
     "id": "akinrobotics-ada-7",
@@ -13827,7 +14003,9 @@
         "label": "Fourier GR family product catalogue 2026 (PDF)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "GR",
+    "lineage_source": "https://www.fftai.com/pdf/en/Fourier_GR_Family_Product_Catalog_202610.pdf"
   },
   {
     "id": "fujitsu-hoap",
@@ -15548,7 +15726,9 @@
     ],
     "verification": "official",
     "note": "PL-Universe product page (checked 2026-11-17): height adjustable 165-195 cm (recorded at the top), 300 kg, 7-DoF arms with 954 mm span and about 7 kg per arm, four-wheel omnidirectional base at more than 2.5 m/s, at least 8 h on a 48 V 50 Ah pack (2,400 Wh computed as V x Ah) with 2 h charging, plus or minus 0.05 mm repeatability. Total DoF is not published for the body. The newer ProWhite Robot 2.0 is a different, heavier 400 kg configuration with 2,035 mm height and 6-DoF arms.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "product_family": "ProWhite",
+    "lineage_source": "https://en.pl-universe.com/product/12"
   },
   {
     "id": "qiyuan-primebot-q1",
@@ -15814,7 +15994,12 @@
         "label": "DARwIn-OP getting started (ROBOTIS e-Manual)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "OP",
+    "successor_ids": [
+      "robotis-darwin-op2"
+    ],
+    "lineage_source": "https://en.robotis.com/model/page.php?co_id=prd_op"
   },
   {
     "id": "robotis-darwin-op2",
@@ -15875,7 +16060,15 @@
         "label": "OP2 getting started (ROBOTIS e-Manual)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "OP",
+    "predecessor_ids": [
+      "robotis-darwin-op"
+    ],
+    "successor_ids": [
+      "robotis-op3"
+    ],
+    "lineage_source": "https://en.robotis.com/model/page.php?co_id=prd_op2"
   },
   {
     "id": "shanghai-electric-suyuan-2",
@@ -16865,7 +17058,15 @@
       "https://humanoid.guide/product/tien-kung-2-0/"
     ],
     "verification": "official",
-    "note": "Official English name 'Embodied Tien Kung 2.0' (天工2.0); LITE and PRO variants. Maker site now leads with Tien Kung 3.0. Payload 16 kg = dual-arm. Open-source Tien Kung-Lab RL framework runs on it."
+    "note": "Official English name 'Embodied Tien Kung 2.0' (天工2.0); LITE and PRO variants. Maker site now leads with Tien Kung 3.0. Payload 16 kg = dual-arm. Open-source Tien Kung-Lab RL framework runs on it.",
+    "product_family": "Tiangong",
+    "predecessor_ids": [
+      "x-humanoid-tiangong"
+    ],
+    "successor_ids": [
+      "x-humanoid-tiangong-3"
+    ],
+    "lineage_source": "https://x-humanoid.com/bt.html"
   },
   {
     "id": "x-humanoid-tiangong",
@@ -16911,7 +17112,12 @@
       "https://humanoidversus.com/robots/x-humanoid-tiangong"
     ],
     "verification": "official",
-    "note": "Maker refers to first generation as 天工 / Tien Kung 1.0 (and 1.0 Lite, released April 2024; Tiangong Ultra variant won 2025 half-marathon). No official spec sheet found in quick search."
+    "note": "Maker refers to first generation as 天工 / Tien Kung 1.0 (and 1.0 Lite, released April 2024; Tiangong Ultra variant won 2025 half-marathon). No official spec sheet found in quick search.",
+    "product_family": "Tiangong",
+    "successor_ids": [
+      "x-humanoid-tiangong-2"
+    ],
+    "lineage_source": "https://www.x-humanoid.com/news-view-216.html"
   },
   {
     "id": "x-humanoid-tianyi-2",
@@ -17256,7 +17462,9 @@
       "https://embodied.guide/robots/ubtech-robotics-cruzr-1s/"
     ],
     "verification": "official",
-    "note": "Cloud-based wheeled humanoid service robot; on current UBTECH commercial lineup. Official spec table is image-only; detailed figures (1195 mm, 45 kg, 15 DoF) only from distributors, left null."
+    "note": "Cloud-based wheeled humanoid service robot; on current UBTECH commercial lineup. Official spec table is image-only; detailed figures (1195 mm, 45 kg, 15 DoF) only from distributors, left null.",
+    "product_family": "Cruzr",
+    "lineage_source": "https://www.ubtrobot.com/en/commercial/products/cruzr-1s"
   },
   {
     "id": "addverb-elixis",
@@ -17321,7 +17529,9 @@
         "US"
       ],
       "source": "https://addverb.com/contact-us/"
-    }
+    },
+    "product_family": "Elixis",
+    "lineage_source": "https://addverb.ai/humanoid-robot-elixis"
   },
   {
     "id": "aeirobot-aimy",
@@ -19371,7 +19581,12 @@
       "https://humanoid.guide/product/gomate-mini/"
     ],
     "verification": "official",
-    "note": "GAC official news pages, opened 2026-11-17: gacgroup.com baseid=19183 (21 Aug 2026) calls GoMate Mini '慧仑科技第四代轮足人形机器人' - GAC Huilun Technology's 4th-generation wheel-legged humanoid, and reports ~50 units deployed in Guangzhou, Hong Kong, Xiamen and Tianjin for factory-line and park security inspection; baseid=19068 (7 Jan 2026) calls it the 4th-generation embodied-AI humanoid. Locomotion corrected Legged -> Wheel-legged (轮足 = wheel-foot). No product page or datasheet published; remaining spec fields left empty."
+    "note": "GAC official news pages, opened 2026-11-17: gacgroup.com baseid=19183 (21 Aug 2026) calls GoMate Mini '慧仑科技第四代轮足人形机器人' - GAC Huilun Technology's 4th-generation wheel-legged humanoid, and reports ~50 units deployed in Guangzhou, Hong Kong, Xiamen and Tianjin for factory-line and park security inspection; baseid=19068 (7 Jan 2026) calls it the 4th-generation embodied-AI humanoid. Locomotion corrected Legged -> Wheel-legged (轮足 = wheel-foot). No product page or datasheet published; remaining spec fields left empty.",
+    "product_family": "GoMate",
+    "predecessor_ids": [
+      "gac-gomate"
+    ],
+    "lineage_source": "https://www.gacgroup.com/cn/news/detail?baseid=19182"
   },
   {
     "id": "galaxea-r1-lite",
@@ -19417,7 +19632,9 @@
       "https://embodied.guide/robots/galaxea-dynamics-r1-lite/"
     ],
     "verification": "official",
-    "note": "Galaxea (星海图) R1 Series page; single-arm peak payload 5 kg (rated not stated); 5 m/s is arm end-effector speed, not base speed."
+    "note": "Galaxea (星海图) R1 Series page; single-arm peak payload 5 kg (rated not stated); 5 m/s is arm end-effector speed, not base speed.",
+    "product_family": "R1",
+    "lineage_source": "https://galaxea-ai.com/products/R1"
   },
   {
     "id": "galaxea-r1-pro",
@@ -19464,7 +19681,9 @@
       "https://humanoid.guide/product/r1-pro/"
     ],
     "verification": "official",
-    "note": "Galaxea R1 Series page; single-arm peak payload 5 kg (rated not stated); 7.5 m/s is arm end-effector speed. Official G0Tiny model targets R1 Pro's onboard Orin, but exact module not stated."
+    "note": "Galaxea R1 Series page; single-arm peak payload 5 kg (rated not stated); 7.5 m/s is arm end-effector speed. Official G0Tiny model targets R1 Pro's onboard Orin, but exact module not stated.",
+    "product_family": "R1",
+    "lineage_source": "https://galaxea-ai.com/products/R1-Pro"
   },
   {
     "id": "geekplus-gino-1",
@@ -21324,7 +21543,9 @@
         "US"
       ],
       "source": "https://www.keenon.com/about"
-    }
+    },
+    "product_family": "XMAN",
+    "lineage_source": "https://www.keenon.com/en/product/XMAN-L1"
   },
   {
     "id": "kinetix-ai-kaibot",
@@ -21465,7 +21686,9 @@
     ],
     "verification": "official",
     "note": "Maker (checked 2026-11-17): 700 x 610 x 1650 mm, four-wheel omnidirectional base, 0-1.2 m/s, single-arm gripping load 2 kg, 6 arm joints per arm, operating height 0.4-2 m, 580 mm rotation diameter, 3D laser SLAM. Total DoF and weight are not published; battery life is given only as a 2-3 h range, so runtime_h is left empty.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "product_family": "VB",
+    "lineage_source": "https://www.lanxinrobotics.com/humanoid-robots/vb1/"
   },
   {
     "id": "lanxin-vb1-i",
@@ -21512,7 +21735,9 @@
     ],
     "verification": "official",
     "note": "Maker (checked 2026-11-17): 700 x 610 x 1650 mm, dual-wheel differential drive, 0-1.5 m/s, single-arm gripping load 2 kg, 6 arm joints per arm, operating height 0.2-2 m, 580 mm rotation diameter, 3D laser SLAM. Total DoF and weight are not published; runtime is given only as a 2-3 h range.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "product_family": "VB",
+    "lineage_source": "https://www.lanxinrobotics.com/humanoid-robots/vb1-i/"
   },
   {
     "id": "lanxin-vb2",
@@ -21559,7 +21784,9 @@
     ],
     "verification": "official",
     "note": "Maker (checked 2026-11-17): 580 x 480 x 1700 mm, four-wheel omnidirectional base, 0-1.2 m/s, single-arm gripping load 5 kg, 7 arm joints per arm, operating height 0.4-2 m, 760 mm rotation diameter, 3D laser SLAM. Total DoF and weight are not published; runtime is given only as a 4-6 h range.",
-    "data_source": "Maker sources (verified 2026-11-17)"
+    "data_source": "Maker sources (verified 2026-11-17)",
+    "product_family": "VB",
+    "lineage_source": "https://lanxinrobotics.com/vb2/"
   },
   {
     "id": "liaode-e1-yiyi",
@@ -22523,7 +22750,9 @@
       "https://embodied.guide/robots/pl-universe-prowhite-2/"
     ],
     "verification": "official",
-    "note": "Wheeled (four-wheel omnidirectional) industrial dual-arm robot; payload 7 kg per arm, 12 kg total. Battery stated as 40 V 100 Ah. Speed stated as '>2.5 m/s'."
+    "note": "Wheeled (four-wheel omnidirectional) industrial dual-arm robot; payload 7 kg per arm, 12 kg total. Battery stated as 40 V 100 Ah. Speed stated as '>2.5 m/s'.",
+    "product_family": "ProWhite",
+    "lineage_source": "https://en.pl-universe.com/prowhite/113"
   },
   {
     "id": "promobot-v4",
@@ -22749,7 +22978,12 @@
         "US"
       ],
       "source": "https://rainbow-robotics.com/en/company/contact-location/"
-    }
+    },
+    "product_family": "RB-Y",
+    "predecessor_ids": [
+      "rainbow-rby1"
+    ],
+    "lineage_source": "https://rainbow-robotics.com/en/products/rb-y2"
   },
   {
     "id": "realman-dual-arm-lift",
@@ -25083,7 +25317,9 @@
     "compute_memory_gb": 16,
     "compute_source": "https://x2robot.com/product/quantum1",
     "compute_tops": null,
-    "compute_soc": "Intel Core Ultra 7 155H"
+    "compute_soc": "Intel Core Ultra 7 155H",
+    "product_family": "QUANTA",
+    "lineage_source": "https://x2robot.com/product/quantum1"
   },
   {
     "id": "x-square-robot-quanta-x2",
@@ -25135,7 +25371,9 @@
       "https://humanoid.guide/product/quanta-x2/"
     ],
     "verification": "official",
-    "note": "Official page 量子2号 (Quanta X2): wheeled humanoid. DoF 62 with optional dexterous hands. Payload 12 kg dual-arm."
+    "note": "Official page 量子2号 (Quanta X2): wheeled humanoid. DoF 62 with optional dexterous hands. Payload 12 kg dual-arm.",
+    "product_family": "QUANTA",
+    "lineage_source": "https://x2robot.com/product/quantum2"
   },
   {
     "id": "xgsynbot-z1",
@@ -27293,7 +27531,9 @@
         }
       ],
       "source": "https://bostondynamics.com/partners/"
-    }
+    },
+    "product_family": "Atlas",
+    "lineage_source": "https://www.darpa.mil/news/2013/atlas-robot-unveiled"
   },
   {
     "id": "moon-dynamics-l1",
@@ -28202,7 +28442,9 @@
         }
       ],
       "source": "https://bostondynamics.com/partners/"
-    }
+    },
+    "product_family": "Atlas",
+    "lineage_source": "https://bostondynamics.com/blog/atlas-on-a-roll/"
   },
   {
     "id": "pollen-microduck",
@@ -29294,7 +29536,9 @@
         "label": "unitree_sdk2 (C++/Python SDK)",
         "lang": "en"
       }
-    ]
+    ],
+    "product_family": "H2",
+    "lineage_source": "https://www.unitree.com/H2-X/"
   },
   {
     "id": "inovance-inobot-w1",
