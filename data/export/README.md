@@ -50,7 +50,7 @@ key-value metadata: `robot_catalog_version` (catalog snapshot), `robot_catalog_u
 
 | file | rows | what it holds |
 | --- | --- | --- |
-| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 59 core columns. Same count as `data/robots.json`. |
+| `robots.parquet` | 1,019 | One row per robot, sorted by `id`, with 66 core columns. Same count as `data/robots.json`. |
 | `robot_specs.parquet` | 7,216 (218 robots) | Long-form full-spec-sheet rows: `robot_id`, `key`, `value`, `unit`, `source_url`, `official` and companions. |
 
 ### `robots.parquet` — core columns
@@ -67,6 +67,7 @@ Parquet `list<string>`; an empty list is null.
 | Protection | `ip_rating` (string) |
 | Software and compute | `api_support`, `sdk_available`, `ros2_support` (bool), `sdk_name`, `compute_detail`, `compute_soc`, `api_access` (string), `compute_tops`, `compute_memory_gb` (float64), `onboard_compute`, `ros_support` (string), `ros_distros` (list<string>) |
 | Features and provenance | `sensors`, `certifications`, `safety_standards`, `sources` (list<string>), `price_usd` (float64), `price_note`, `official_url`, `summary`, `verification`, `last_verified` (string) |
+| Field sources (issue #222) | `field_sources` (list<string>), `sourced_fields`, `filled_fields` (int64), `field_source_ratio` (float64) |
 
 Notes on particular columns:
 
@@ -83,6 +84,11 @@ Notes on particular columns:
 - Nested source-catalog objects (`sdk`, `sim_models`, `availability`, `interop`,
   `price_observations`, `variants`) are not flattened into these core columns; they stay in
   `data/robots.json`, the static JSON API (`data/api/`) and the full spec-sheet rows.
+- `field_sources` (issue #222) flattens each robot's per-spec source links, one
+  `field|url|locator|checked|quote|derived|archive|migrated` string per linked spec value, in
+  `data/field_sources/<id>.json`. `sourced_fields` counts values with a source link,
+  `filled_fields` counts stored spec values and `field_source_ratio` is their share (0–1). These
+  are coverage counts, never a score: the file is still sorted by `id` and nothing is ranked.
 
 ### `robot_specs.parquet` — long form
 

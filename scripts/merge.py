@@ -18,6 +18,7 @@ HISTORY_LIMIT = 100
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalog_data import CSV_COLUMNS, csv_row, archive_url_count  # noqa: E402
+import field_sources  # noqa: E402
 
 
 def load(path):
@@ -38,10 +39,17 @@ def merge():
     return robots, previous
 
 
+GENERATED_KEYS = set(field_sources.GENERATED_KEYS)
+
+
 def field_changes(old, new):
-    """Field-level diff of one record: what a reader would want to see change."""
+    """Field-level diff of one record: what a reader would want to see change. The generated
+    field-source keys (issue #222) are left out: adding a source link to a value is not a change
+    of the value, so the history and feed stay quiet when only a field_sources file changes."""
     changes = []
     for key in sorted(set(old) | set(new)):
+        if key in GENERATED_KEYS:
+            continue
         before, after = old.get(key), new.get(key)
         if before == after:
             continue
@@ -118,6 +126,12 @@ def main(argv):
         date = argv[argv.index("--date") + 1]
         datetime.date.fromisoformat(date)  # fail loudly on a bad date
     robots, previous = merge()
+    # Per-spec field sources (issue #222): data/field_sources/<id>.json is merged into each record
+    # as `field_sources` plus the coverage counts `sourced_fields`, `filled_fields` and
+    # `field_source_ratio` (a count, never a score). Zero files is a normal state.
+    fs_docs = field_sources.load_docs(ROOT)
+    robots = {rid: field_sources.with_field_sources(rec, fs_docs.get(rid))
+              for rid, rec in robots.items()}
     out = {
         "meta": {
             "version": date.replace("-", "."),

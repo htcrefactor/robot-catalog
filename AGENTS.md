@@ -25,6 +25,7 @@ Several AI agents (Hark, Codex, Claude Code and others) work on this repo at onc
 - **Misc:** a robot a competitor lists that isn't a standalone mobile robot goes to `misc.json` with `original_category` and `misc_reason`. Don't delete it.
 - **Include every in-scope model any competitor lists**, even if its spec fields stay empty.
 - **Specs come from official maker sources only:** the maker's site, datasheet, press release, manual or lab paper. Never fill a field from a competitor or aggregator. If no official value exists, leave the field empty.
+- **A new or changed spec value ships with its field source:** add or update that field's entry in `data/field_sources/<id>.json` (the official URL, locator, quote and check date, plus `derived` when the value was converted or computed). `scripts/check_field_sources.py` warns on a pull request that changes a spec value without it — warning only for now, promoted to an error after one week. See section 17.
 - **Conflicts:** keep the official maker value and record the other value in `notes`.
 - **`verification`:** use `official` (checked against a maker source), `unconfirmed` (no maker source found) or `null` (unchecked). Never drop an unconfirmed record; keep it and mark it.
 - **Derived values** (for example Wh computed as V×Ah) must say so in `notes`.
@@ -601,3 +602,61 @@ languages.
 **To rebuild:** `python3 scripts/merge.py`, then `python3 scripts/build_jsonld.py`,
 `python3 scripts/build_llms.py`, `python3 scripts/build_glossary.py` and `python3 scripts/validate.py`
 (`python3 scripts/test_downloads.py` checks the data, helpers, page wiring, i18n parity and exports).
+
+## 17. Per-spec field sources (`data/field_sources/`, issue #222)
+
+Every spec value on a robot record can link to the official maker page or document that states it.
+The data is one file per robot, `data/field_sources/<id>.json`, documented in
+`data/field_sources/SCHEMA.md`:
+
+```json
+{"id": "1x-neo",
+ "fields": {
+   "height_mm": {"url": "https://www.1x.tech/neo", "locator": "Specs section",
+                 "quote": "Height 5'6\"", "checked": "2026-12-23"},
+   "max_speed_mps": {"url": "https://…datasheet.pdf#page=3", "locator": "p. 3, table 1",
+                     "quote": null, "checked": "2026-12-23", "derived": "km/h ÷ 3.6"}
+ }}
+```
+
+- **Official maker sources only.** `url` is https, a maker site, datasheet, manual, press release
+  or lab paper — never a competitor catalog (every host a record lists in `seen_on`), aggregator,
+  marketplace or wiki (denylist in `scripts/field_sources.py`). `locator` says where on the page,
+  `quote` is the short original wording with its unit (max ~80 chars), `checked` is `YYYY-MM-DD`.
+  `derived` is required whenever the record's `note`/`notes` says the value was computed, derived
+  or calculated; `archive` is a Wayback copy when `data/archive.json` already holds one;
+  `migrated: true` marks an entry copied from an older group-level `*_source` URL.
+- **A field key is a real spec field that is non-null on the record** (`SPEC_FIELDS` in
+  `scripts/field_sources.py`). A null field or a metadata key fails validation.
+- **No auto-attribution:** a record's single record-level `sources` URL is never copied onto
+  fields. `scripts/migrate_field_sources.py` copies only the existing group-level URLs
+  (`compute_source`, `safety_source`, `terrain_source`, `ros_source`, `api_source`, `image_source`)
+  onto their group's filled fields, marked `migrated: true`, and never overwrites an existing entry.
+- **Merge:** `scripts/merge.py` writes `field_sources` into each `data/robots.json` record plus
+  `sourced_fields` (fields with a link), `filled_fields` (stored spec values) and
+  `field_source_ratio` (their share, 0–1). These are generated keys — never write them to
+  `data/parts/`, and they do not enter per-robot history or the Atom feed. Coverage is a count,
+  **never a score**: nothing is sorted or ranked by it. Zero files under `data/field_sources/` is a
+  valid state.
+- **Where it shows.** `robot.html`: a small ↗ beside every spec value with an entry (hover, focus or
+  tap shows host, locator, quote; click opens the deep URL), and a muted “source not linked yet”
+  mark on a value without one; the full-spec rows show the same mark when they have no source.
+  `specs.html` table: the ↗ link on a value that has an entry. `freshness.html`: per-category
+  source coverage (counts and share, from `data/stale_queue.json` `meta.source_coverage`). Static
+  JSON API: `data/api/field_sources.json` (robot id → counts + field map; the maker/category files
+  omit the generated keys so the Humanoid category file stays under ~1 MB). Parquet
+  `robots.parquet`: `field_sources` (list of `field|url|locator|checked|quote|derived|archive|migrated`),
+  `sourced_fields`, `filled_fields`, `field_source_ratio`. Every UI string is in `assets/i18n.js`
+  in both languages (`fsrc_*`, `fresh_src_*`).
+- **CI check (warning only for now):** `scripts/check_field_sources.py` warns when a PR adds or
+  changes a spec value in `data/parts/` without adding or updating its entry in
+  `data/field_sources/<id>.json`; `scripts/validate.py` runs the same comparison when
+  `GITHUB_BASE_REF` is set, and `snapshots/validate.workflow.yml` carries the explicit step.
+
+**To add or change a field source:** edit `data/field_sources/<id>.json`, then run
+
+```
+python3 scripts/merge.py --notes "<what changed>"
+python3 scripts/validate.py
+python3 scripts/test_field_sources.py
+```

@@ -104,7 +104,7 @@ function viewKey(){const k=KEY[S.k];const P=pool(),ids=new Set(P.map(r=>r.id));c
  $("vals").innerHTML=h;wire(k,rows);}
 function table(rows,numeric){const rs=[...rows];if(numeric)rs.sort((a,b)=>(a.n??a.lo??Infinity)-(b.n??b.lo??Infinity));
  return `<div class="tablewrap"><table class="mega"><thead><tr><th>${t("robot")}</th><th>${t("category")}</th><th>${t("value")}</th><th>${t("note")}</th><th>${t("source")}</th></tr></thead><tbody>
- ${rs.map(x=>{const r=R[x.id]||{name:x.id,manufacturer:"",category:""};return `<tr><td><a href="robot.html?id=${encodeURIComponent(x.id)}">${esc(r.manufacturer)} ${esc(r.name)}</a></td><td>${esc(tv(r.category))}</td><td>${sv(x.value,x.unit)}</td><td class="small">${esc(x.note||"")}</td><td class="small">${x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">${esc(host(x.source))}</a>`:""}</td></tr>`}).join("")}</tbody></table></div>`;}
+ ${rs.map(x=>{const r=R[x.id]||{name:x.id,manufacturer:"",category:""};const fsrc=fieldSourceEntry(R[x.id],x.key);return `<tr><td><a href="robot.html?id=${encodeURIComponent(x.id)}">${esc(r.manufacturer)} ${esc(r.name)}</a></td><td>${esc(tv(r.category))}</td><td>${sv(x.value,x.unit)}</td><td class="small">${esc(x.note||"")}</td><td class="small">${fsrc?fieldSourceHTML(R[x.id],x.key):(x.source?`<a href="${esc(x.source)}" target="_blank" rel="noopener">${esc(host(x.source))}</a>`:"")}</td></tr>`}).join("")}</tbody></table></div>`;}
 function viewFam(){const f=FAM[S.fam];const P=pool(),ids=new Set(P.map(r=>r.id));const fl=LANG==="ko"&&f.label_ko?f.label_ko:f.label;
  const toB=(k,o)=>{const m=KEY[k].f2b||1;return {...o,lo:o.lo*m,hi:o.hi*m,vals:o.vals.map(v=>v*m)}};
  const per=f.keys.map(k=>({k,items:perRobot(k,ids).filter(o=>o.lo!=null).map(o=>toB(k,o))}));

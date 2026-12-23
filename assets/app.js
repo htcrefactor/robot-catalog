@@ -150,6 +150,30 @@ const dlTypeLabel=v=>t(dlTypeKey(v));
 function downloadList(r){return (r&&Array.isArray(r.downloads))?r.downloads.filter(d=>d&&d.url):[];}
 function hasDownloads(r){return downloadList(r).length>0;}
 function downloadTypes(r){const have=new Set(downloadList(r).map(d=>d.type));return DOWNLOAD_TYPES.filter(x=>have.has(x));}
+// ---- per-spec source links (issue #222) ----
+// A record's field_sources map links a spec field to the official maker page or document that
+// states it: {url, locator, quote, checked, derived, archive, migrated}. A value with an entry
+// shows a small ↗ link that opens the deep URL; hover, keyboard focus or tap shows the host,
+// locator and quote. A value with no entry shows the muted "source not linked yet" mark.
+// Nothing here fills, scores or ranks a value.
+function fieldSources(r){const fs=r&&r.field_sources;return fs&&typeof fs==="object"?fs:{};}
+function fieldSourceEntry(r,field){const fs=fieldSources(r),keys=Array.isArray(field)?field:(field?[field]:[]);
+ for(let i=0;i<keys.length;i++){const e=fs[keys[i]];if(e&&e.url)return {field:keys[i],entry:e};}return null;}
+function sourceHost(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(e){return String(u||"").replace(/^https?:\/\//,"").split("/")[0];}}
+function sourceTip(e){const bits=[sourceHost(e.url)];if(e.locator)bits.push(e.locator);if(e.quote)bits.push("\u201c"+e.quote+"\u201d");
+ if(e.derived)bits.push(t("fsrc_derived",{d:e.derived}));if(e.checked)bits.push(t("fsrc_checked",{d:e.checked}));if(e.migrated)bits.push(t("fsrc_migrated"));return bits.join(" \u00b7 ");}
+function fieldSourceHTML(r,field){const hit=fieldSourceEntry(r,field);
+ if(!hit)return ` <span class="fsrc-muted" title="${esc(t("fsrc_not_linked"))}" aria-label="${esc(t("fsrc_not_linked"))}">${esc(t("fsrc_not_linked_short"))}</span>`;
+ const e=hit.entry,host=sourceHost(e.url),tip=sourceTip(e);
+ const rows=[`<b>${esc(host)}</b>`,e.locator?`<span>${esc(e.locator)}</span>`:"",e.quote?`<span>\u201c${esc(e.quote)}\u201d</span>`:"",
+  e.derived?`<span>${esc(t("fsrc_derived",{d:e.derived}))}</span>`:"",e.checked?`<span class="muted">${esc(t("fsrc_checked",{d:e.checked}))}</span>`:"",
+  e.migrated?`<span class="muted">${esc(t("fsrc_migrated"))}</span>`:"",
+  e.archive?`<a href="${esc(e.archive)}" target="_blank" rel="noopener">${esc(t("fsrc_archive"))} \u2197</a>`:""].filter(Boolean).join("");
+ return ` <span class="fsrc" tabindex="0" title="${esc(tip)}"><a href="${esc(e.url)}" target="_blank" rel="noopener" data-lt="field_source" aria-label="${esc(t("fsrc_link_aria",{host:host}))}">\u2197</a><span class="fsrc-tip" role="tooltip">${rows}</span></span>`;}
+// Tap (not on the link itself) opens the tooltip; a click elsewhere closes it.
+document.addEventListener("click",e=>{const s=e.target.closest&&e.target.closest(".fsrc");
+ document.querySelectorAll(".fsrc.open").forEach(x=>{if(x!==s)x.classList.remove("open");});
+ if(s&&!(e.target.closest&&e.target.closest("a")))s.classList.toggle("open");});
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

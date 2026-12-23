@@ -664,6 +664,16 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
 robots_json = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))
 built = robots_json["robots"]
 if len(built) != len(ids): err.append(f"data/robots.json has {len(built)} robots but parts have {len(ids)}: run scripts/merge.py")
+# Per-spec field sources (issue #222): data/field_sources/<id>.json links every spec value to the
+# official maker page or document that states it. Zero files is valid (the data batches land on
+# their own). Every file must name a real robot and a filled spec field, use an https maker URL
+# that is not on the aggregator/competitor denylist, and carry `derived` when the record's note
+# says the value was computed; data/robots.json must carry the merged field_sources and counts.
+import field_sources  # noqa: E402
+_fs_err, _fs_warn = field_sources.validate_dir(records, root)
+err += _fs_err
+warn += _fs_warn
+err += field_sources.check_merged(records, built, root)
 # Source archive (issue #167): data/archive.json holds a Wayback Machine snapshot per source URL and
 # spec-sheet document, keyed by robot id. It is evidence beside the maker's link and never changes a
 # record, so validation checks only that it points at real records with https archive URLs.
@@ -1190,6 +1200,21 @@ err += build_api.check(root)
 # link and name the export in EN and KO.
 import build_parquet  # noqa: E402
 err += build_parquet.check(root)
+# Warning-only CI check (issue #222, task 6): on a pull request, warn when a spec value in
+# data/parts/ was added or changed without adding or updating that field's entry in
+# data/field_sources/<id>.json. Warning only for now (one week), so it appends to `warn`, never
+# `err`. GITHUB_BASE_REF is set by GitHub Actions on pull_request events and the checkout has the
+# base ref fetched (fetch-depth: 0).
+import check_field_sources  # noqa: E402
+_base_ref = os.environ.get("GITHUB_BASE_REF")
+if _base_ref:
+    try:
+        _cf_head = check_field_sources.load_head(root)
+        _cf_base_records, _cf_base_docs = check_field_sources.load_base(root, "origin/" + _base_ref)
+        if _cf_base_records is not None:
+            warn += check_field_sources.compare(_cf_base_records, _cf_head[0], _cf_base_docs, _cf_head[1])
+    except Exception as e:  # noqa: BLE001 - the warning check must never fail validation
+        warn.append(f"field_sources CI check could not run ({e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

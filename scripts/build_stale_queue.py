@@ -31,6 +31,9 @@ OUT = os.path.join(ROOT, "data", "stale_queue.json")
 LINK_HEALTH = os.path.join(ROOT, "data", "link_health.json")
 DEAD_AFTER = 2          # matches scripts/check_links.py: dead on two checks in a row
 
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import field_sources  # noqa: E402
+
 # Age buckets the site shows. <30 days is recent, 30-90 is due, >90 is overdue; a record with no
 # date has never been checked against a maker source and is counted separately.
 BUCKETS = [("lt30", "under 30 days"), ("d30_90", "30 to 90 days"), ("gt90", "over 90 days"),
@@ -134,6 +137,12 @@ def build(data):
                               e["id"] or ""))
 
     dated = [e["last_verified"] for e in queue if e["last_verified"]]
+    # Per-spec source coverage (issue #222): how many filled spec fields carry a field-level source
+    # link. Counts and a share only — never a score, and the categories are not ordered by it.
+    coverage = field_sources.coverage(robots)
+    coverage["note"] = ("Spec fields that carry a per-field source link (data/field_sources/<id>.json). "
+                        "sourced_fields counts fields with a source entry, filled_fields counts stored "
+                        "spec values; the share is coverage only, never a score or a ranking.")
     return {
         "meta": {
             "generated": reference,
@@ -148,6 +157,7 @@ def build(data):
             "queue_length": len(queue),
             "dead_source": len(dead),
             "dead_after": DEAD_AFTER,
+            "source_coverage": coverage,
             "order": ORDER_RULE,
             "note": ("last_verified records the date a record was checked against a maker source. "
                      "It is never backfilled: a record without a date has simply not been dated yet. "
