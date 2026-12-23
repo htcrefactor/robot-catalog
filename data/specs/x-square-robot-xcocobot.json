@@ -1,0 +1,182 @@
+{
+ "id": "x-square-robot-xcocobot",
+ "checked": "2026-12-23",
+ "documents": [
+  {
+   "title": "X Square Robot product page, XCOCOBOT (script-rendered)",
+   "url": "https://x2robot.com/product/xcocobot"
+  },
+  {
+   "title": "IT Home: 自变量发布新一代通用服务机器人“椰仔” (maker launch release, 2026-12-22)",
+   "url": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "title": "Humanoids Daily: X Square unveils XCOCOBOT (2026-12-22)",
+   "url": "https://www.humanoidsdaily.com/news/x-square-xcocobot-wheeled-service-robot-ces-2027"
+  }
+ ],
+ "specs": [
+  {
+   "group": "Dimensions & Mass",
+   "key": "width",
+   "label": "Chassis width",
+   "value": 490,
+   "unit": "mm",
+   "note": "Chassis 490 × 550 × 323 mm",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "length",
+   "label": "Chassis length",
+   "value": 550,
+   "unit": "mm",
+   "note": "Chassis 490 × 550 × 323 mm",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "chassis_height",
+   "label": "Chassis height",
+   "value": 323,
+   "unit": "mm",
+   "note": "Chassis 490 × 550 × 323 mm",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "footprint",
+   "label": "Footprint",
+   "value": "under 0.3 m²",
+   "unit": "",
+   "note": "",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "wheel_count",
+   "label": "Drive wheels",
+   "value": 4,
+   "unit": "",
+   "note": "Four-wheel drive, all wheels steer (omnidirectional, turns on the spot)",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Terrain & Navigation Limits",
+   "key": "max_step_height",
+   "label": "Threshold crossing height",
+   "value": 40,
+   "unit": "mm",
+   "note": "Maximum floor threshold",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Terrain & Navigation Limits",
+   "key": "min_doorway_width",
+   "label": "Narrowest door passed",
+   "value": 0.6,
+   "unit": "m",
+   "note": "60 cm narrow door",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Manipulation",
+   "key": "arm_payload",
+   "label": "Payload per arm",
+   "value": 3,
+   "unit": "kg",
+   "note": "",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Manipulation",
+   "key": "arm_payload_dual",
+   "label": "Payload, both arms together",
+   "value": 6,
+   "unit": "kg",
+   "note": "",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Manipulation",
+   "key": "pick_height_max",
+   "label": "Maximum hand reach height",
+   "value": 1.8,
+   "unit": "m",
+   "note": "Single hand, using lift, waist and arm",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Manipulation",
+   "key": "gripper_type",
+   "label": "End effector",
+   "value": "G-type gripper (standard); TwinDEX 3F three-finger hand (optional)",
+   "unit": "",
+   "note": "",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Manipulation",
+   "key": "hand_dof",
+   "label": "Optional hand DoF",
+   "value": 9,
+   "unit": "",
+   "note": "TwinDEX 3F, per hand",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_chemistry",
+   "label": "Battery chemistry",
+   "value": "LiFePO4",
+   "unit": "",
+   "note": "",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "runtime",
+   "label": "Nominal runtime",
+   "value": 240,
+   "unit": "min",
+   "note": "Maker states \"over 4 hours\" nominal",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Charging & Docking",
+   "key": "charging_method",
+   "label": "Charging",
+   "value": "Automatic return to charging pile",
+   "unit": "",
+   "note": "",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Safety & Compliance",
+   "key": "noise_level",
+   "label": "Operating noise",
+   "value": "below 50",
+   "unit": "dBA",
+   "note": "Maker states \"below 50 dB\"",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Safety & Compliance",
+   "key": "safety_features",
+   "label": "Safety features",
+   "value": "Arm force limiting; self-collision detection; arm and waist brakes lock joints on power loss",
+   "unit": "",
+   "note": "",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "operating_system",
+   "label": "Embodied model",
+   "value": "WALL-B (World Unified Model), with task agent and XR-Harness",
+   "unit": "",
+   "note": "Software stack stated by maker",
+   "source": "https://www.ithome.com/1/045/577.htm"
+  }
+ ]
+}
