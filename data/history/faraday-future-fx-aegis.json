@@ -2,7 +2,7 @@
  "id": "faraday-future-fx-aegis",
  "name": "FX Aegis (Classic)",
  "manufacturer": "Faraday Future",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "events": [
   {
    "date": "2026-12-24",
@@ -18,6 +18,65 @@
      "field": "product_family",
      "from": null,
      "to": "FX Aegis"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "type": "updated",
+   "source": "https://robotics.ff.com/us/fx-aegis/",
+   "changes": [
+    {
+     "field": "last_verified",
+     "from": null,
+     "to": "2026-12-23"
+    },
+    {
+     "field": "note",
+     "from": "Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic - Pro' (12 DoF, 3.7 m/s, IP32, 15 kg, $2,990 sale / $4,490 list). Ultra: 5.0 m/s, IP54, 16 kg, $12,990; Ultra W (wheel-legged, 12+4 DoF): >5.5 m/s, 22 kg, $12,990 - kept here as a variant, not a separate record. SDK/API only on Edu/Ultra trims.",
+     "to": "Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic - Pro' (12 DoF, 3.7 m/s, IP32, 15 kg, $2,990 sale / $4,490 list). Ultra: 5.0 m/s, IP54, 16 kg, $12,990; Ultra W (wheel-legged, 12+4 DoF): >5.5 m/s, 22 kg, $12,990 - kept here as a variant, not a separate record. SDK/API only on Edu/Ultra trims. Ultra trim (FX Aegis Classic Ultra: 12 DoF, 5.0 m/s, 35 cm obstacle, 40° gradient, 16 kg, IP54, SDK/API) added as a variant on 2026-12-23 (competitor page: botupyourlife FX Aegis Ultra)."
+    },
+    {
+     "field": "seen_on",
+     "from": [
+      "https://botupyourlife.com/en/robots/fx-aegis-classic/",
+      "https://data.robo2u.com/robots/faraday-future-fx-aegis",
+      "https://embodied.guide/robots/faraday-future-fx-aegis/"
+     ],
+     "to": [
+      "https://botupyourlife.com/en/robots/fx-aegis-classic/",
+      "https://data.robo2u.com/robots/faraday-future-fx-aegis",
+      "https://embodied.guide/robots/faraday-future-fx-aegis/",
+      "https://botupyourlife.com/en/robots/fx-aegis-ultra/"
+     ]
+    },
+    {
+     "field": "variants",
+     "from": [
+      {
+       "id": "faraday-future-fx-aegis-ultra-w",
+       "name": "FX Aegis Classic Ultra-W",
+       "note": "Wheel-legged trim of FX Aegis Classic, released 2026: 22 kg, 12+4 DoF, open SDK/API, $12,990 plus a $3,000 skills package. Speed (>5.5 m/s) and obstacle height (60 vs 65 cm) appear only on third-party sites.",
+       "note_ko": "FX Aegis Classic의 휠-레그 트림으로 2026년 출시. 22 kg, 12+4 DoF, SDK/API 공개, $12,990에 스킬 패키지 $3,000 별도. 최고 속도(>5.5 m/s)와 장애물 높이(60 vs 65 cm)는 3자 사이트에만 있습니다.",
+       "url": "https://www.ff.com/us/919-ff-eai-robotics/"
+      }
+     ],
+     "to": [
+      {
+       "id": "faraday-future-fx-aegis-ultra-w",
+       "name": "FX Aegis Classic Ultra-W",
+       "note": "Wheel-legged trim of FX Aegis Classic, released 2026: 22 kg, 12+4 DoF, open SDK/API, $12,990 plus a $3,000 skills package. Speed (>5.5 m/s) and obstacle height (60 vs 65 cm) appear only on third-party sites.",
+       "note_ko": "FX Aegis Classic의 휠-레그 트림으로 2026년 출시. 22 kg, 12+4 DoF, SDK/API 공개, $12,990에 스킬 패키지 $3,000 별도. 최고 속도(>5.5 m/s)와 장애물 높이(60 vs 65 cm)는 3자 사이트에만 있습니다.",
+       "url": "https://www.ff.com/us/919-ff-eai-robotics/"
+      },
+      {
+       "id": "faraday-future-fx-aegis-ultra",
+       "name": "FX Aegis Classic Ultra",
+       "note": "Quadruped trim of FX Aegis Classic: 12 DOF, 5.0 m/s top speed, 35 cm obstacle height, 40° gradient, 16 kg, 630×360×465 mm, IP54, 120 min runtime, swappable battery, open SDK/API, $12,990 with a $3,000 skills pack. Not a separate model.",
+       "note_ko": "FX Aegis Classic의 사족 보행 트림: 12 DOF, 최고 5.0 m/s, 장애물 35 cm, 경사 40°, 16 kg, 630×360×465 mm, IP54, 120분, 교체형 배터리, SDK/API 공개, $12,990(스킬 팩 $3,000 포함). 별도 모델이 아닙니다.",
+       "url": "https://robotics.ff.com/us/fx-aegis/"
+      }
+     ]
     }
    ]
   }

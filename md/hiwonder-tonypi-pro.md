@@ -91,4 +91,4 @@ Maker product page: 373 x 186 x 106 mm, about 1800 g, 18 DoF (Standard/Advanced)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*

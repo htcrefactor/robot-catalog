@@ -1,13 +1,13 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1023) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1043) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-24. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-25. No scoring, no ranking.
 
-## AMR (100)
+## AMR (112)
 
 ### 6 River Systems (Ocado Intelligent Automation) Chuck
 
@@ -91,6 +91,17 @@
 - Specs: Released 2022; Status Commercial
 - Sources: https://www.aboutamazon.com/news/operations/amazon-proteus-robot-europe-investment-employee-support
 
+### Anseboo ALFork
+
+- id: `anseboo-alfork`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=anseboo-alfork
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/anseboo-alfork.md
+- AMR · Wheeled · Commercial · China
+- Summary: Autonomous warehouse forklift AMR with a 1.5 t load, lift up to 300 cm, LiDAR + VSLAM positioning and 1.2 m/s top speed.
+- Specs: Length 1,700 mm; Width 850 mm; Height 1,970 mm; Weight 300 kg; Payload 1,500 kg; Max speed 1.2 m/s (4.3 km/h); Max slope 20 °; Max step height 15 mm; Runtime 8 h; Battery 1,440 Wh; Status Commercial; API yes; SDK yes; Sensors LiDAR
+- Battery and charging: Battery chemistry: LiFePO4
+- Sources: https://www.anseboo.com/en/products/intelligent-warehouse-autonomous-robot-forklift-delivery-and-stacking-agv-amr-parallel-connection-mobile-transfer-robot
+
 ### Anseboo FD05
 
 - id: `anseboo-fd05`
@@ -137,6 +148,16 @@
 - Specs: Payload 2,500 kg; Max speed 2.5 m/s (9.0 km/h); Runtime 12 h; Status Commercial; Sensors 3D LiDAR, Depth camera, Barcode camera array
 - Sources: https://www.atlas-robotics.com/levo, https://www.atlas-robotics.com/news, https://www.atlas-robotics.com/company
 
+### AUBO Robotics AMR300
+
+- id: `aubo-amr300`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aubo-amr300
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/aubo-amr300.md
+- AMR · Wheeled · Commercial · China
+- Summary: Dual-wheel differential AMR base of AUBO's Haina series for carrying a collaborative arm, rated 300 kg total load and 1.3 m/s.
+- Specs: Length 1,000 mm; Width 700 mm; Height 600 mm; Weight 250 kg; Payload 300 kg; Max speed 1.3 m/s (4.7 km/h); Wheels 2; Max slope 6 °; Max step height 10 mm; Min turning radius 0 mm; Ground clearance 25 mm; Runtime 6 h; Battery 2,496 Wh; Status Commercial; Sensors 2× laser scanner
+- Sources: https://www.aubo-robotics.cn/products/AUBO-AMR300, http://aubo.com/copy_2_512887_110731.html, http://aubo.com/511623-512887.html
+
 ### Bear Robotics Carti 100
 
 - id: `bear-robotics-carti-100`
@@ -177,6 +198,16 @@
 - Specs: Payload 300 kg; Max speed 2 m/s (7.2 km/h); Runtime 16 h; Released 2025; Status Commercial; Sensors Cameras (AI vision-based autonomy)
 - Sources: https://www.cartken.com/, https://www.cartken.com/press-release/cartken-launches-cartken-hauler---autonomous-robot-for-seamless-indoor-and-outdoor-material-handling
 
+### CSJBot (Alpha Robotics) Panda AMR F150
+
+- id: `csjbot-panda-amr-f150`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-panda-amr-f150
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/csjbot-panda-amr-f150.md
+- AMR · Wheeled · Commercial · China
+- Summary: Light-payload 150 kg industrial delivery AMR for factories and warehouses with LiDAR SLAM, 40 m LiDAR and two depth cameras.
+- Specs: Length 600 mm; Width 430 mm; Height 1,360 mm; Weight 45 kg; Payload 150 kg; Battery 360 Wh; Status Commercial; Sensors 40 m LiDAR, Depth cameras ×2
+- Sources: https://www.alpharobotics.ai/product-detail3/panda-f600.html, https://alpha-robot.com.cn/productnmw/141/detail/15.html
+
 ### CSJBot (Alpha Robotics) Panda AMR F300
 
 - id: `csjbot-panda-amr-f300`
@@ -186,6 +217,16 @@
 - Summary: Mid-payload (300 kg) industrial delivery AMR for factories and warehouses, with LiDAR SLAM, elevator riding and following mode.
 - Specs: Length 885 mm; Width 500 mm; Height 1,350 mm; Weight 90 kg; Payload 300 kg; Wheel diameter 203.2 mm; Battery 960 Wh; Status Commercial; Sensors 40 m LiDAR, Depth cameras ×2
 - Sources: https://www.alpharobotics.ai/product-detail3/panda-f600.html
+
+### CSJBot (Alpha Robotics) Panda AMR F600
+
+- id: `csjbot-panda-amr-f600`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-panda-amr-f600
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/csjbot-panda-amr-f600.md
+- AMR · Wheeled · Commercial · China
+- Summary: Heavy-payload 600 kg industrial delivery AMR with 2 m/s speed, 16 h runtime and LiDAR SLAM for factories and warehouses.
+- Specs: Length 985 mm; Width 600 mm; Height 1,300 mm; Weight 100 kg; Payload 600 kg; Max speed 2 m/s (7.2 km/h); Wheel diameter 203.2 mm; Max step height 30 mm; Min door width 800 mm; Runtime 16 h; Battery 960 Wh; Status Commercial; Sensors 40 m LiDAR, Depth cameras ×2
+- Sources: https://www.alpharobotics.ai/product-detail3/panda-f600.html, https://alpha-robot.com.cn/productnmw/141/detail/15.html
 
 ### Cyngn DriveMod Tugger
 
@@ -361,6 +402,26 @@
 - Availability: sold in AE, CN, HK, JP, KR, NL, US — https://www.keenon.com/about
 - Sources: https://www.keenon.com/en/product/S300, https://www.keenon.com/about
 
+### KUKA KMF 1500P-CB
+
+- id: `kuka-kmf-1500p-cb`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmf-1500p-cb
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/kuka-kmf-1500p-cb.md
+- AMR · Wheeled · Commercial · Germany · released 2026
+- Summary: Autonomous counterbalance forklift for open and closed pallets with 1,500 kg payload, 3 m lift and VDA 5050 interface.
+- Specs: Payload 1,500 kg; Released 2026; Status Commercial
+- Sources: https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift, https://www.kuka.com/en-us/company/press/news/2026/09/kuka-mobile-forklift-launch, https://www.kuka.com/ko-kr/
+
+### KUKA KMF 1500P-PS
+
+- id: `kuka-kmf-1500p-ps`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmf-1500p-ps
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/kuka-kmf-1500p-ps.md
+- AMR · Wheeled · Announced · Germany · released 2027
+- Summary: Compact autonomous pallet stacker for narrow aisles, 1,500 kg payload and 2.5 m lift; KUKA plans to add it to the KMF 1500P series in Q1 2027.
+- Specs: Payload 1,500 kg; Released 2027; Status Announced
+- Sources: https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift, https://www.kuka.com/en-us/company/press/news/2026/09/kuka-mobile-forklift-launch, https://www.kuka.com/ko-kr/
+
 ### KUKA KMP 1500
 
 - id: `kuka-kmp-1500`
@@ -372,6 +433,38 @@
 - Battery and charging: Full charge time: 60 min; Dock type: charging contact plate
 - Official downloads: datasheet KUKA AMR product brochure (PDF) — https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf; other KMP 1500 product presentation (PDF) — https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf
 - Sources: https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US, https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf, https://www.kuka.com/ko-kr/, https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf
+
+### KUKA KMP 1500P diffDrive
+
+- id: `kuka-kmp-1500p`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmp-1500p
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/kuka-kmp-1500p.md
+- AMR · Wheeled · Commercial · Germany
+- Summary: Differential-drive Topload AMR that carries 1.5 t pallet loads up to 1.8 m/s with a 60 mm lift and SLAM/QR navigation.
+- Specs: Payload 1,500 kg; Max speed 1.8 m/s (6.5 km/h); Runtime 8 h; IP rating IP54; Status Commercial; Sensors Laser scanners, 3D cameras, Bumper / safety edge
+- Sources: https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-1500p-diffdrive, https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/mobile-platforms-and-mobile-robots-en.pdf, https://www.kuka.com/ko-kr/
+
+### KUKA KMP 250P diffDrive
+
+- id: `kuka-kmp-250p`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmp-250p
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/kuka-kmp-250p.md
+- AMR · Wheeled · Commercial · Germany · released 2025
+- Summary: Compact differential-drive Topload AMR for 250 kg loads with optional 60 mm lift, 2 m/s speed, 8 h runtime and VDA 5050 interface.
+- Specs: Length 800 mm; Width 520 mm; Height 300 mm; Payload 250 kg; Max speed 2 m/s (7.2 km/h); Runtime 8 h; IP rating IP24; Released 2025; Status Commercial; Sensors 2 diagonal laser scanners, 3D camera
+- Battery and charging: Battery chemistry: LiFePO4
+- Sources: https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/topload-transport-robots, https://www.kuka.com/en-us/company/press/news/2025/08/the-new-kmp-250p, https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/amr-universities-education, https://www.kuka.com/ko-kr/
+
+### KUKA KMP 3000P
+
+- id: `kuka-kmp-3000p`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kuka-kmp-3000p
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/kuka-kmp-3000p.md
+- AMR · Wheeled · Commercial · Germany
+- Summary: Omnidirectional Topload AMR that carries up to 3 t at 1.0 m/s loaded, with 100 mm lift, inductive charging and VDA 5050.
+- Specs: Length 2,200 mm; Width 1,200 mm; Height 370 mm; Payload 3,000 kg; Max speed 1.2 m/s (4.3 km/h); Runtime 6 h; IP rating IP54; Status Commercial; Sensors 2 laser scanners, 4× 3D cameras, QR code camera
+- Battery and charging: Battery chemistry: LiFePO4
+- Sources: https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-3000p-omnimove, https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/mobile-platforms-and-mobile-robots-en.pdf, https://www.kuka.com/ko-kr/
 
 ### Locus Robotics Locus Array
 
@@ -870,6 +963,17 @@
 - Specs: Weight 300 kg; Payload 2,000 kg; Status Commercial
 - Sources: https://www.reemanrobot.com/forklift/titan-mini-autonomous-forklift.html
 
+### Reeman Waterproof Ant
+
+- id: `reeman-waterproof-ant`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=reeman-waterproof-ant
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/reeman-waterproof-ant.md
+- AMR · Wheeled · Commercial · China
+- Summary: Outdoor-capable autonomous forklift with 2,000 kg load, 150 m laser detection, automatic pallet recognition and a waterproof body.
+- Specs: Payload 2,000 kg; Max speed 1.5 m/s (5.4 km/h); Runtime 8 h; Battery 1,440 Wh; Status Commercial; Sensors Multi-line LiDAR (150 m), Front TOF LiDAR
+- Battery and charging: Battery chemistry: LiFePO4
+- Sources: https://www.reemanrobot.com/forklift/reeman-waterproof-ant-2-ton-outdoor.html
+
 ### Reeman X-ant Autonomous Forklift
 
 - id: `reeman-x-ant-autonomous-forklift`
@@ -880,6 +984,16 @@
 - Specs: Payload 2,000 kg; Min turning radius 1,448 mm; Status Commercial; Sensors 360° stereo vision, 50 m single-line LiDAR, 3D obstacle-avoidance camera, Industrial pallet detection
 - Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock
 - Sources: https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html, https://reemanbot.com/products/x-ant-autonomous-forklift
+
+### Robot.com (formerly Kiwibot) R Cargo
+
+- id: `robot-com-r-cargo`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robot-com-r-cargo
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/robot-com-r-cargo.md
+- AMR · Wheeled · Commercial · United States
+- Summary: Autonomous industrial cargo robot that moves boxes, parts and semiconductor wafers across warehouses and outdoor lots under L4 autonomy.
+- Specs: Runtime 8 h; Status Commercial
+- Sources: https://robot.com/r-cargo
 
 ### Robotnik RB-WATCHER
 
@@ -956,6 +1070,16 @@
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/star-robotics-watchbot.md
 - AMR · Wheeled · Spain
 - Sources: none recorded
+
+### Star Robotics Watchbot 2
+
+- id: `star-robotics-watchbot-2`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=star-robotics-watchbot-2
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/star-robotics-watchbot-2.md
+- AMR · Wheeled · Commercial · Spain
+- Summary: Wheeled all-terrain autonomous surveillance and inspection robot with a 360° six-camera observation head and AUROS management platform.
+- Specs: IP rating IP66; Status Commercial; Sensors 2× LiDAR, GPS, Navigation cameras, PTZ camera (30× optical zoom), 360° night-vision cameras, Thermal camera, Microphone, Speaker
+- Sources: https://star-robotics.com/watchbot
 
 ### Syrius Robotics FlexSwift MAX
 
@@ -1201,7 +1325,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (575)
+## Humanoid (579)
 
 ### 1X Technologies EVE
 
@@ -3163,6 +3287,26 @@
 - Summary: Wheeled lifting humanoid development platform with whole-body force control and open control authority for embodied AI and reinforcement learning research.
 - Specs: Length 677 mm; Width 577 mm; Height 2,079 mm; Weight 220 kg; Payload 6 kg; Max speed 1.5 m/s (5.4 km/h); Wheels 4; Degrees of freedom 23; Runtime 4 h; Battery 1,651 Wh; IP rating IP20; Released 2026; On-board compute yes; Compute NVIDIA Jetson Orin 64GB (275 TOPS) standard, Jetson Thor T5000 optional; x86 motion controller; Sensors RGB-D camera (RealSense D435C), Stereo camera, Wrist camera, 3D LiDAR, Ultrasonic sensors, 4-microphone array, Joint torque sensors
 - Sources: https://gentorobotics.ai/products/gento-skye, https://gentorobotics.ai/wp-content/uploads/2026/11/20261031gento-Skye%E4%B8%89%E6%8A%98%E9%A1%B5-EN.pdf
+
+### German Aerospace Center (DLR) Agile Justin
+
+- id: `dlr-agile-justin`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dlr-agile-justin
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/dlr-agile-justin.md
+- Humanoid · Wheeled · Research · Germany
+- Summary: Wheeled humanoid research platform with 53 DoF, tactile skin and 15 kg nominal load for learning-based dexterous manipulation.
+- Specs: Height 1,910 mm; Weight 195 kg; Payload 15 kg; Max speed 2 m/s (7.2 km/h); Degrees of freedom 53; Runtime 1 h; Status Research; On-board compute yes; Compute 4× Intel Xeon Quadcore onboard + GPGPU server & cloud; Sensors 2 stereo cameras, RGB-D cameras, Tactile skin (1–5 cm body, 2 mm hands)
+- Sources: https://www.dlr.de/en/rm/research/robotic-systems/humanoids/agile-justin, https://www.dlr.de/en/rm/downloads/flyer/systeme/agile_justin_flyer_2016_en.pdf/@@download/file
+
+### German Aerospace Center (DLR) David (neoDavid)
+
+- id: `dlr-david`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=dlr-david
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/dlr-david.md
+- Humanoid · Wheeled · Research · Germany
+- Summary: Wheeled humanoid research robot with variable-stiffness joints and dexterous hands on DLR's omnidirectional NEO mobile platform.
+- Specs: Height 1,760 mm; Weight 218 kg; Degrees of freedom 52; Status Research
+- Sources: https://www.dlr.de/en/rm/research/robotic-systems/humanoids/david, https://www.dlr.de/en/rm/downloads/flyer/systeme/david_flyer_2024-02_en.pdf/@@download/file, https://elib.dlr.de/215378/1/MRA3599706_v6.pdf
 
 ### German Aerospace Center (DLR) Rollin' Justin
 
@@ -5640,6 +5784,16 @@
 - Specs: Max speed 0.5 m/s (1.8 km/h); Degrees of freedom 26; IP rating IP40; Released 2025; Status Commercial; SDK yes; SDK name MozRobot SDK; On-board compute yes; Sensors Intel RealSense D455 head camera, 2x Intel RealSense D405 wrist cameras, Livox MID-360 LiDAR
 - Sources: https://www.spirit-ai.com/product, https://docs.spirit-ai.com/moz1/product-intro.html, https://docs.spirit-ai.com/moz1/mechanics.html
 
+### Spirit AI Moz2
+
+- id: `spirit-ai-moz2`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=spirit-ai-moz2
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/spirit-ai-moz2.md
+- Humanoid · Wheeled · Announced · China · released 2026
+- Summary: Wheeled commercial-service humanoid with 32 DoF, 7-DoF bionic arms and three-finger hands for retail, hospitality and office buildings.
+- Specs: Height 1,710 mm; Payload 2 kg; Max speed 1.5 m/s (5.4 km/h); Degrees of freedom 32; Runtime 4 h; Released 2026; Status Announced; Sensors LiDAR, Cameras, Ultrasonic sensors
+- Sources: https://www.spirit-ai.com/en/products, https://www.spirit-ai.com/news/39
+
 ### Standard Robots DARWIN
 
 - id: `standard-robots-darwin`
@@ -6490,6 +6644,16 @@
 - Summary: Vstone's smallest Robovie: a 23 cm, 575 g bipedal kit with 15 servos and the VS-RC003HV controller, programmed with RobovieMaker2.
 - Specs: Length 72 mm; Width 121 mm; Height 230 mm; Weight 0.575 kg; Degrees of freedom 15; Released 2009; Status Commercial; Price JPY 47,000 (tax excluded), assembly kit; SDK yes; On-board compute yes; Compute VS-RC003HV controller board; Sensors Gyro/accelerometer expansion board (option)
 - Sources: https://www.vstone.co.jp/products/robovie_nano/spec.html, https://www.vstone.co.jp/products/robovie_nano/
+
+### Vstone Robovie-PC
+
+- id: `vstone-robovie-pc`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vstone-robovie-pc
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/vstone-robovie-pc.md
+- Humanoid · Legged · Discontinued · Japan
+- Summary: Discontinued biped humanoid robot with an onboard Intel Atom board PC, 20 DoF and a 5 MP USB camera.
+- Specs: Length 115 mm; Width 225 mm; Height 390 mm; Weight 2.2 kg; Degrees of freedom 20; Status Discontinued; On-board compute yes; Compute AXIOMTEK PICO820 board PC (Intel Atom Z530 1.6 GHz, 2 GB RAM, 32 GB CF) + VS-RC003HV sub-CPU (ARM7 60 MHz); Sensors 5 MP USB camera, VS-IX012 3-axis gyro/accelerometer/magnetometer/temperature sensor
+- Sources: https://www.vstone.co.jp/products/robovie_pc/, https://www.vstone.co.jp/products/robovie_pc/spec.html, https://www.vstone.co.jp/products/robovie_pc/option.html
 
 ### Vstone Robovie-R3
 
@@ -8457,7 +8621,7 @@
 - Battery and charging: Battery capacity (maker-stated): 2,250 Wh; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock
 - Official downloads: urdf B2 URDF (unitree_ros) — https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf; mjcf B2 MJCF model (unitree_mujoco) — https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml; sdk unitree_sdk2 (C++/Python SDK) — https://github.com/unitreerobotics/unitree_sdk2; other B2 USD asset (unitree_model) — https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd
 - Product lineage: family B2; source https://www.unitree.com/b2
-- Sources: https://www.unitree.com/b2, https://github.com/unitreerobotics/unitree_sdk2, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description_mujoco/xml/b2.xml, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://github.com/unitreerobotics/unitree_mujoco, https://www.younginmobility.com/, https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml, https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd
+- Sources: https://www.unitree.com/b2, https://github.com/unitreerobotics/unitree_sdk2, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description_mujoco/xml/b2.xml, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://github.com/unitreerobotics/unitree_mujoco, https://www.younginmobility.com/, https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml, https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd, https://www.unitree.com/B2-Ex
 
 ### Unitree Robotics Go1
 
@@ -9098,7 +9262,7 @@
 - Specs: Length 682 mm; Width 354 mm; Height 532 mm; Weight 20 kg; Payload 12 kg; Max speed 5 m/s (18.0 km/h); Runtime 1.5 h; IP rating IP54; Status Commercial
 - Sources: https://www.yuejialingdong.com/yuejiasizuxilie/56.html, https://wrc.cie.org.cn/profile/robot/download/2026/07/22/20260722102923000455_20260722102923A213.pdf
 
-## Indoor delivery (58)
+## Indoor delivery (59)
 
 ### Aethon (ST Engineering) Zena
 
@@ -9383,6 +9547,17 @@
 - Summary: Range of autonomous mobile robots for hospital logistics carrying medicines, medical supplies and containers through corridors and lifts.
 - Specs: Length 620 mm; Width 510 mm; Height 1,350 mm; Weight 45 kg; Payload 35 kg; Max speed 1 m/s (3.6 km/h); Runtime 8 h; Battery 1,500 Wh; Status Commercial; API yes
 - Sources: https://www.kompai.com/kompai-delivery, https://www.kompairobotics.com/en_US/kompai-delivery-top-module, https://drive.google.com/file/d/1mdSAZl4iV0vORtNukKUyQyzPimwwaI6Y/view, https://drive.google.com/file/d/1QpdIXfTpIAdVL3ycar9dRMn6N5Gor8Pa/view, https://www.kompairobotics.com/en_US/kompai-delivery
+
+### LG Electronics CLOi GuideBot (RSCGD20)
+
+- id: `lg-cloi-guidebot`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=lg-cloi-guidebot
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/lg-cloi-guidebot.md
+- Indoor delivery · Wheeled · Discontinued · South Korea · released 2021
+- Summary: Autonomous guidance and advertising robot that escorts visitors, runs security patrols and shows 27-inch front/back touch displays.
+- Specs: Length 510.5 mm; Width 510.5 mm; Height 1501.1 mm; Weight 80 kg; Max speed 1 m/s (3.6 km/h); Runtime 9 h; Released 2021; Status Discontinued; Sensors LiDAR, ToF sensor, Bumper, Magnetic sensor, Depth camera
+- Battery and charging: Full charge time: 300 min; Auto-dock: yes; Dock type: charging dock
+- Sources: https://solutions.lg.com/us/cloi-robots/lg-rscgd20, https://www.lg.com/us/business/press-release/new-lg-cloi-guidebot-an-autonomous-tour-guide-debuts-at-infocomm-2022, https://www.lg.com/jp/business/robot/rscgd21/, https://www.lg.co.kr/media/release/23894, https://www.lge.co.kr/kr/business/product/it/robot-solution
 
 ### LG Electronics CLOi ServeBot (Shelf type, LDLTR30)
 
@@ -9670,7 +9845,7 @@
 - Indoor delivery · Wheeled · Belgium
 - Sources: none recorded
 
-## Outdoor delivery (19)
+## Outdoor delivery (21)
 
 ### Anseboo Alout Outdoor Delivery Robot
 
@@ -9724,6 +9899,16 @@
 - Specs: Length 2,275 mm; Width 1,070 mm; Height 1,820 mm; Payload 300 kg; Max speed 2.78 m/s (10.0 km/h); Runtime 8 h; Status Commercial; Compute NVIDIA Xavier; Sensors 16-line LiDAR ×2, 32-line LiDAR ×1, Binocular camera, Surround cameras ×4, IMU+RTK+GPS, Ultrasonic sensors ×9
 - Sources: https://www.alpha-robot.com.cn/productrwx/139/detail/14.html
 
+### CSJBot (Alpha Robotics) Speedybot Omni
+
+- id: `csjbot-speedybot-omni`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-speedybot-omni
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/csjbot-speedybot-omni.md
+- Outdoor delivery · Wheeled · Commercial · China
+- Summary: Indoor/outdoor delivery robot of the SpeedyBot family with a 6-DoF arm for elevator buttons, doors and item handover, 80 kg payload.
+- Specs: Length 710 mm; Width 560 mm; Height 1,103 mm; Weight 75 kg; Payload 80 kg; Max speed 2 m/s (7.2 km/h); Degrees of freedom 6; Runtime 7 h; Battery 960 Wh; IP rating IP54; Status Commercial; Sensors Multi-line 3D LiDAR (60 m)
+- Sources: https://alpha-robot.com.cn/productspeedybot/138/detail/13.html
+
 ### CSJBot (Alpha Robotics) Speedybot Pro
 
 - id: `csjbot-speedybot-pro`
@@ -9733,6 +9918,16 @@
 - Summary: Indoor/outdoor last-mile delivery robot with L4 autonomous driving, 100 kg payload, elevator and gate integration, about 40 km range.
 - Specs: Length 700 mm; Width 560 mm; Height 715 mm; Weight 65 kg; Payload 100 kg; Max speed 2 m/s (7.2 km/h); Runtime 8 h; Battery 960 Wh; Status Commercial; Sensors Multi-line 3D LiDAR (60 m)
 - Sources: https://www.alpharobotics.ai/product-detail3/speedybot-indoor-and-outdoor-delivery-robot.html
+
+### CSJBot (Alpha Robotics) Speedybot Ultra
+
+- id: `csjbot-speedybot-ultra`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=csjbot-speedybot-ultra
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/csjbot-speedybot-ultra.md
+- Outdoor delivery · Wheeled · Commercial · China
+- Summary: Enhanced indoor/outdoor last-mile delivery robot of the SpeedyBot family with 100 kg payload, 40 km range and 60 m LiDAR.
+- Specs: Length 710 mm; Width 560 mm; Height 715 mm; Weight 65 kg; Payload 100 kg; Max speed 2 m/s (7.2 km/h); Runtime 8 h; Battery 960 Wh; IP rating IP54; Status Commercial; Sensors Multi-line 3D LiDAR (60 m)
+- Sources: https://alpha-robot.com.cn/productspeedybot/138/detail/13.html
 
 ### HYPRLABS Roobot! V4
 
@@ -10425,7 +10620,7 @@
 - Specs: Width 508 mm; Height 1,491 mm; Weight 113.3 kg; Payload 6 kg; Max speed 1 m/s (3.6 km/h); Degrees of freedom 13; Status Commercial; API yes; ROS yes; On-board compute yes; Compute Intel i5 Haswell, 16 GB RAM, 120 GB SSD; Sensors 2D laser (25 m, 220°), RGB-D camera (Primesense Carmine 1.09), 2x 6-DoF IMU
 - Sources: https://docs.fetchrobotics.com/robot_hardware.html, https://docs.fetchrobotics.com/api_overview.html, https://www.amaasia.net/product%20PDF/Fetch_spec_download.pdf
 
-## Misc (5)
+## Misc (6)
 
 ### Geek+ RoboShuttle V5
 
@@ -10466,6 +10661,16 @@
 - Summary: AI-targeted weapon kit on a Ghost Robotics Vision 60 quadruped that gives small special-operations units remote direct-fire and breaching capability.
 - Specs: Weight 66 kg; Max speed 2.92 m/s (10.5 km/h); Runtime 2.25 h; IP rating IP67; Status Pilot; On-board compute yes; Sensors 5x 1080p RGB, 4x depth 640x480, EO 1280x808, LWIR 640x512
 - Sources: https://www.skybornetech.com/codiaq, https://skybornetech.com/wp-content/uploads/2026/08/CODiAQ-DataSheet-Final-1-1.pdf
+
+### Telexistence TX GHOST
+
+- id: `telexistence-tx-ghost`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=telexistence-tx-ghost
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/telexistence-tx-ghost.md
+- Misc · Wheeled · Commercial · Japan
+- Summary: AI robot that restocks beverage shelves inside convenience-store walk-in coolers (TX GHOST with Smart Shelf); runs on a dedicated rail.
+- Specs: Status Commercial
+- Sources: https://tx-inc.com/en/productinfo/, https://tx-inc.com/en/blog/2026/11/19/12836/, https://tx-inc.com/en/blog/2025/09/26/12519/, https://www.smart-hojokin.jp/shoryokuka/categories/12/catalog/324
 
 ### WIRobotics ALLEX
 

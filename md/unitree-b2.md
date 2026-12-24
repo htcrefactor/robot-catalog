@@ -180,9 +180,13 @@ Only the maker's own product family name and the predecessor/successor models th
 
 - [Unitree B2 product page (parameter table)](https://www.unitree.com/b2)
 
+## Variants
+
+- **B2-Ex** — Explosion-proof variant of B2 for mining and hazardous areas: chassis 1085×685×710 mm, approx. 130 kg, 12 DoF, 60 Ah (3,072 Wh) battery, ≥7 h endurance, 40 kg walking payload (70 kg maximum), 0–1 m/s, 45° slope, 20–25 cm stairs, IP66, Ex db mb IIB T4 Gb. Inspection-solution version 1320×685×965 mm, approx. 170 kg, ≥4 h with 40 kg payload, Ex db eb ib mb IIB T4 Gb. ([maker page](https://www.unitree.com/B2-Ex))
+
 ## Notes
 
-Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.
+Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°. Explosion-proof B2-Ex added as a variant on 2026-12-23 against unitree.com/B2-Ex (botupyourlife lists it as Unitree B2-Ex).
 
 ## Sources
 
@@ -197,7 +201,12 @@ Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg 
 - [younginmobility.com](https://www.younginmobility.com/)
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml)
 - [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd)
+- [unitree.com](https://www.unitree.com/B2-Ex)
+
+Listed by these directories (discovery only, never used as a spec source):
+
+- [botupyourlife.com](https://botupyourlife.com/en/robots/unitree-b2-ex/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*

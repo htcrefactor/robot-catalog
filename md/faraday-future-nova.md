@@ -101,4 +101,4 @@ Maker pages (robotics.ff.com/us/nova and the 14 Oct 2026 launch page): 49.7 cm, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*

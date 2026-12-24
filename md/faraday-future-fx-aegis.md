@@ -45,10 +45,11 @@ The full spec sheet for this robot is still being researched; the catalog core f
 ## Variants
 
 - **FX Aegis Classic Ultra-W** — Wheel-legged trim of FX Aegis Classic, released 2026: 22 kg, 12+4 DoF, open SDK/API, $12,990 plus a $3,000 skills package. Speed (>5.5 m/s) and obstacle height (60 vs 65 cm) appear only on third-party sites. ([maker page](https://www.ff.com/us/919-ff-eai-robotics/))
+- **FX Aegis Classic Ultra** — Quadruped trim of FX Aegis Classic: 12 DOF, 5.0 m/s top speed, 35 cm obstacle height, 40° gradient, 16 kg, 630×360×465 mm, IP54, 120 min runtime, swappable battery, open SDK/API, $12,990 with a $3,000 skills pack. Not a separate model. ([maker page](https://robotics.ff.com/us/fx-aegis/))
 
 ## Notes
 
-Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic - Pro' (12 DoF, 3.7 m/s, IP32, 15 kg, $2,990 sale / $4,490 list). Ultra: 5.0 m/s, IP54, 16 kg, $12,990; Ultra W (wheel-legged, 12+4 DoF): >5.5 m/s, 22 kg, $12,990 - kept here as a variant, not a separate record. SDK/API only on Edu/Ultra trims.
+Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic - Pro' (12 DoF, 3.7 m/s, IP32, 15 kg, $2,990 sale / $4,490 list). Ultra: 5.0 m/s, IP54, 16 kg, $12,990; Ultra W (wheel-legged, 12+4 DoF): >5.5 m/s, 22 kg, $12,990 - kept here as a variant, not a separate record. SDK/API only on Edu/Ultra trims. Ultra trim (FX Aegis Classic Ultra: 12 DoF, 5.0 m/s, 35 cm obstacle, 40° gradient, 16 kg, IP54, SDK/API) added as a variant on 2026-12-23 (competitor page: botupyourlife FX Aegis Ultra).
 
 ## Sources
 
@@ -60,7 +61,8 @@ Listed by these directories (discovery only, never used as a spec source):
 - [botupyourlife.com](https://botupyourlife.com/en/robots/fx-aegis-classic/)
 - [data.robo2u.com](https://data.robo2u.com/robots/faraday-future-fx-aegis)
 - [embodied.guide](https://embodied.guide/robots/faraday-future-fx-aegis/)
+- [botupyourlife.com](https://botupyourlife.com/en/robots/fx-aegis-ultra/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*

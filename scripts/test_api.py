@@ -1,17 +1,21 @@
 #!/usr/bin/env python3
-"""Tests for the static JSON API (issue #197).
+"""Tests for the static JSON API (issue #197, #239).
 
 1. Files: data/api/ holds exactly the files a fresh build produces (no missing, stale or orphan
-   maker / category / field file), every file is valid JSON with the four metadata keys
-   (`schema_version`, `version`, `generated_date`, `data_version`), and each is under ~1 MB.
+   maker / category / page / field file), every file is valid JSON with the four metadata keys
+   (`schema_version`, `version`, `generated_date`, `data_version`), each is under ~1 MB and each
+   category page file is under ~600 KB.
 2. Counts and ids: makers and categories partition data/robots.json (every id once, no orphan id),
-   counts match robots.json, and index.json counts match the files on disk.
+   counts match robots.json, a paged category's pages add up to its index count and ids while
+   small categories stay unpaged, and index.json counts and URLs match the files on disk.
 3. Fields: every field file lists only robots whose spec sheet stores that key, and each row's
    value, unit and source equal the stored spec row (duplicates kept, nothing normalised).
 4. Caching: `version` is a content hash — unchanged data rebuilds to the same hash, and changing
-   one robot changes the hash of that robot's maker and category files only.
-5. Docs: openapi.json describes every endpoint, data.html has the curl and Python examples in EN/KO
-   strings (assets/i18n.js parity), and llms.txt links the endpoints.
+   one robot changes the hash of that robot's maker file and its category file (the page file
+   when the category is paged) only; the paged category index keeps its version.
+5. Docs: openapi.json describes every endpoint (including the category page), data.html has the
+   curl and Python examples in EN/KO strings (assets/i18n.js parity), and llms.txt links the
+   endpoints.
 
 Run: python3 scripts/test_api.py
 """
@@ -61,25 +65,80 @@ def main():
             if len(expected[rel].encode("utf-8")) > build_api.MAX_BYTES]
     ok(not over, "every file is under ~1 MB (largest %s)" % max(
         ((len(t.encode("utf-8")), r) for r, t in expected.items()))[1])
+    over_page = [rel for rel in expected if build_api.PAGE_FILE_RE.match(rel)
+                 and len(expected[rel].encode("utf-8")) > build_api.PAGE_BYTES]
+    ok(not over_page, "every category page file is under ~600 KB", ", ".join(over_page[:3]))
     ok(all(d.get("generated_date") == robots_data["meta"]["updated"] for rel, d in docs.items()
            if rel != "openapi.json" and isinstance(d, dict) and "generated_date" in d),
        "generated_date equals robots.json meta.updated")
 
     # 2. Counts and ids ------------------------------------------------------------------------
-    def ids_of(prefix):
-        seen = []
-        for rel in sorted(expected):
-            if rel.startswith(prefix):
-                seen += [r["id"] for r in docs[rel]["robots"]]
-        return seen
+    cat_index_rels = sorted(rel for rel in expected
+                            if rel.startswith("categories/") and not build_api.PAGE_FILE_RE.match(rel))
+    cat_page_rels = sorted(rel for rel in expected if build_api.PAGE_FILE_RE.match(rel))
 
-    for prefix, label in (("makers/", "maker"), ("categories/", "category")):
-        got = ids_of(prefix)
-        ok(len(got) == len(ids) and set(got) == ids and len(set(got)) == len(got),
-           "%s files partition robots.json: every id once, no orphan" % label,
-           "%d rows, %d ids" % (len(got), len(ids)))
-        ok(all(docs[rel]["count"] == len(docs[rel]["robots"]) for rel in sorted(expected) if rel.startswith(prefix)),
-           "%s file counts match their record lists" % label)
+    def robots_of(rel):
+        """All records of one category index: `robots`, or the page files' records when paged."""
+        d = docs[rel]
+        if not d.get("paged"):
+            return d["robots"]
+        out = []
+        for p in d["pages"]:
+            out += docs["categories/" + p["url"].rsplit("/", 1)[-1]]["robots"]
+        return out
+
+    got = []
+    for rel in sorted(expected):
+        if rel.startswith("makers/"):
+            got += [r["id"] for r in docs[rel]["robots"]]
+    ok(len(got) == len(ids) and set(got) == ids and len(set(got)) == len(got),
+       "maker files partition robots.json: every id once, no orphan",
+       "%d rows, %d ids" % (len(got), len(ids)))
+    ok(all(docs[rel]["count"] == len(docs[rel]["robots"])
+           for rel in sorted(expected) if rel.startswith("makers/")),
+       "maker file counts match their record lists")
+
+    got = []
+    for rel in cat_index_rels:
+        got += [r["id"] for r in robots_of(rel)]
+    ok(len(got) == len(ids) and set(got) == ids and len(set(got)) == len(got),
+       "category files and pages partition robots.json: every id once, no orphan",
+       "%d rows, %d ids" % (len(got), len(ids)))
+    bad_cat = []
+    paged = []
+    for rel in cat_index_rels:
+        d = docs[rel]
+        if d.get("paged"):
+            paged.append(rel)
+            pages = d.get("pages") or []
+            if ("robots" in d or d.get("page_count") != len(pages) or not pages
+                    or d.get("count") != sum(p["count"] for p in pages)):
+                bad_cat.append(rel + " (index)")
+            if [rid for p in pages for rid in p["ids"]] != [r["id"] for r in robots_of(rel)]:
+                bad_cat.append(rel + " (pages ids)")
+            for n, p in enumerate(pages, 1):
+                prel = "categories/" + p["url"].rsplit("/", 1)[-1]
+                if prel not in docs:
+                    bad_cat.append(rel + " (missing %s)" % prel)
+                    continue
+                pd = docs[prel]
+                if (p.get("page") != n or pd.get("page") != n or pd.get("page_count") != len(pages)
+                        or not pd.get("paged") or pd.get("slug") != d.get("slug")
+                        or pd.get("category") != d.get("category")
+                        or pd.get("index") != d.get("endpoint")):
+                    bad_cat.append(prel + " (header)")
+                if (p.get("count") != len(pd["robots"])
+                        or p.get("ids") != [r["id"] for r in pd["robots"]]
+                        or pd.get("count") != len(pd["robots"])):
+                    bad_cat.append(prel + " (count/ids)")
+        else:
+            if d.get("count") != len(d["robots"]) or "pages" in d:
+                bad_cat.append(rel + " (unpaged)")
+    ok(not bad_cat, "paged category pages add up to the index count and ids; small categories stay unpaged",
+       ", ".join(bad_cat[:5]))
+    ok(len(cat_page_rels) == sum(len(docs[rel].get("pages") or []) for rel in cat_index_rels),
+       "every category page file belongs to an index (%d page file(s), paged: %s)"
+       % (len(cat_page_rels), ", ".join(paged) or "none"))
     index = docs["index.json"]
     n_makers = len({r["manufacturer"] for r in robots})
     n_cats = len({r["category"] for r in robots})
@@ -96,10 +155,15 @@ def main():
     ok(ep["fields"]["count"] == len(ep["fields"]["items"]) == n_fields and
        len({i["key"] for i in ep["fields"]["items"]}) == n_fields, "index lists every spec field once")
     listed = {i["url"] for i in ep["makers"]["items"]} | {i["url"] for i in ep["categories"]["items"]} | \
-             {i["url"] for i in ep["fields"]["items"]}
+             {i["url"] for i in ep["fields"]["items"]} | \
+             {u for i in ep["categories"]["items"] for u in (i.get("pages") or [])}
     on_disk = {build_api.API_BASE + rel for rel in expected
                if rel.startswith(("makers/", "categories/", "fields/"))}
-    ok(listed == on_disk, "every indexed URL is a file the build writes")
+    ok(listed == on_disk, "every indexed URL (including category pages) is a file the build writes")
+    ok(all((i.get("paged") is True) == ("categories/%s.json" % i["slug"] in paged)
+           and (not i.get("paged") or i.get("page_count") == len(i.get("pages") or []))
+           for i in ep["categories"]["items"]),
+       "index.json marks exactly the paged categories, with their page URLs")
 
     # 3. Fields --------------------------------------------------------------------------------
     want_rows = {}
@@ -134,6 +198,18 @@ def main():
     # 4. Caching -------------------------------------------------------------------------------
     again = build_api.build_all(robots_data, specs, spec_keys, aliases)
     ok(again == expected, "rebuilding unchanged data is byte-identical")
+
+    def category_files_for(slug, robot_id):
+        rel = "categories/%s.json" % slug
+        d = docs[rel]
+        if not d.get("paged"):
+            return [rel]
+        out = [rel]
+        for p in d["pages"]:
+            if robot_id in p["ids"]:
+                out.append("categories/" + p["url"].rsplit("/", 1)[-1])
+        return out
+
     changed = json.loads(json.dumps(robots_data))
     target = changed["robots"][0]
     rid = target["id"]
@@ -142,29 +218,58 @@ def main():
     diff = sorted(rel for rel in expected if rebuilt[rel] != expected[rel])
     m_slug = next(e["slug"] for e in build_api.maker_entries(robots) if e["manufacturer"] == target["manufacturer"])
     c_slug = next(e["slug"] for e in build_api.category_entries(robots) if e["category"] == target["category"])
-    want = sorted(["makers/%s.json" % m_slug, "categories/%s.json" % c_slug])
+    maker_rel = "makers/%s.json" % m_slug
+    want = sorted([maker_rel] + category_files_for(c_slug, rid))
     ok(diff == want,
-       "changing one robot changes only its maker and category files (%s)" % rid, ", ".join(diff))
-    old_v = docs[want[0]]["version"]
-    new_v = json.loads(rebuilt[want[0]])["version"]
+       "changing one robot changes only its maker file and its category file (%s)" % rid, ", ".join(diff))
+    old_v = docs[maker_rel]["version"]
+    new_v = json.loads(rebuilt[maker_rel])["version"]
     ok(old_v != new_v, "the changed file's content-hash version changes")
     untouched = [rel for rel in expected if rel not in want and rel != "index.json"]
     ok(all(json.loads(rebuilt[rel])["version"] == docs[rel]["version"] for rel in untouched
            if rel != "openapi.json"), "every other endpoint keeps its version")
+
+    if paged:
+        p_rel = paged[0]
+        p_doc = docs[p_rel]
+        first_page = "categories/" + p_doc["pages"][0]["url"].rsplit("/", 1)[-1]
+        p_rid = p_doc["pages"][0]["ids"][0]
+        changed2 = json.loads(json.dumps(robots_data))
+        t2 = next(r for r in changed2["robots"] if r["id"] == p_rid)
+        t2["payload_kg"] = (t2.get("payload_kg") or 0) + 1
+        rebuilt2 = build_api.build_all(changed2, specs, spec_keys, aliases)
+        diff2 = sorted(rel for rel in expected if rebuilt2[rel] != expected[rel])
+        m2 = next(e["slug"] for e in build_api.maker_entries(robots) if e["manufacturer"] == t2["manufacturer"])
+        want2 = sorted(["makers/%s.json" % m2, first_page])
+        ok(diff2 == want2,
+           "in a paged category, changing one robot changes its maker file and its page only (%s)" % p_rid,
+           ", ".join(diff2))
+        ok(json.loads(rebuilt2[p_rel])["version"] == docs[p_rel]["version"],
+           "the paged category index keeps its version when only a record changes (%s)" % p_rel)
+        ok(sorted(k for k in expected if k.startswith("categories/") and k not in want2 and
+                  json.loads(rebuilt2[k])["version"] == docs[k]["version"]) ==
+           sorted(k for k in expected if k.startswith("categories/") and k not in want2),
+           "the other page and other categories keep their version")
 
     # 5. Docs ----------------------------------------------------------------------------------
     oa = docs["openapi.json"]
     ok(str(oa.get("openapi", "")).startswith("3.") and oa.get("components", {}).get("schemas"),
        "openapi.json is an OpenAPI 3 document with component schemas")
     for p in ("/data/api/index.json", "/data/api/makers/{slug}.json", "/data/api/categories/{slug}.json",
+              "/data/api/categories/{slug}-p{page}.json",
               "/data/api/fields/{key}.json", "/data/api/openapi.json"):
         ok(p in (oa.get("paths") or {}), "openapi.json describes %s" % p)
+    schemas = (oa.get("components") or {}).get("schemas") or {}
+    ok(all(k in schemas for k in ("CategoryFile", "CategoryIndexFile", "CategoryPageFile", "CategoryPageRef")),
+       "openapi.json carries the unpaged, index and page category schemas")
     ok(oa.get("x-count") == len(robots) and oa.get("x-counts") == index["counts"],
        "openapi.json carries the catalog count and endpoint counts")
     page = open(os.path.join(ROOT, "data.html"), encoding="utf-8").read()
     ok("data/api/index.json" in page and "data/api/openapi.json" in page, "data.html links the API index and schema")
     ok("curl -sL https://htcrefactor.github.io/robot-catalog/data/api/" in page, "data.html has a curl example")
     ok("import json, urllib.request" in page, "data.html has a Python example")
+    ok("data/api/categories/humanoid.json" in page and "data/api/categories/humanoid-p1.json" in page,
+       "data.html shows the category index and a page file")
     ok(all(('data-i18n="%s"' % k) in page for k in ("data_api_h", "data_api_sub", "data_api_curl", "data_api_py")),
        "data.html uses the API string keys")
     import build_usecases
