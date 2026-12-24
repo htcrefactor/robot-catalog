@@ -1261,6 +1261,78 @@ err += build_changes.check(root)
 if "--lint-units" in sys.argv:
     import lint_units  # noqa: E402
     print(lint_units.summary_line(lint_units.build_report(root)))
+# Community corrections (issue #241): GitHub Issue Forms under .github/ISSUE_TEMPLATE/. The three
+# data forms ("Correct a spec", "Add a robot", "Maker update") must exist, be bilingual EN/KO, open
+# with status:ready and type:data, require an official maker source URL, and collect no personal
+# contact fields. The robot page's "Report an error / suggest a fix" link must open correction.yml
+# with the robot id prefilled as robot=<id>, matching the form field id.
+CORR_DIR = os.path.join(root, ".github", "ISSUE_TEMPLATE")
+CORR_FORMS = {
+    "correction.yml": (["robot", "field", "current_value", "proposed_value", "source_url"],
+                       ["robot", "field", "current_value", "proposed_value", "source_url"]),
+    "new_robot.yml": (["name", "maker", "category", "official_url"],
+                      ["name", "maker", "category", "official_url"]),
+    "maker_update.yml": (["maker", "robot", "update_type", "current_value", "proposed_value", "source_url"],
+                         ["maker", "robot", "source_url"]),
+}
+def _issue_form_fields(text):
+    fields = {}
+    for part in re.split(r"(?m)^  - type:\s*", text)[1:]:
+        tm = re.match(r"([a-z]+)", part)
+        im = re.search(r"(?m)^\s{4}id:\s*[\"']?([A-Za-z0-9_-]+)", part)
+        if not im:
+            continue
+        fields[im.group(1)] = (tm.group(1) if tm else "", bool(re.search(r"(?m)^\s+required:\s*true\b", part)))
+    return fields
+for fname, (want_fields, want_required) in CORR_FORMS.items():
+    fpath = os.path.join(CORR_DIR, fname)
+    if not os.path.exists(fpath):
+        err.append(f".github/ISSUE_TEMPLATE/{fname} is missing (issue #241)")
+        continue
+    ftxt = open(fpath, encoding="utf-8").read()
+    for key in ("name", "description", "title", "labels", "body"):
+        if not re.search(r"(?m)^" + key + r":", ftxt):
+            err.append(f".github/ISSUE_TEMPLATE/{fname}: missing top-level {key!r} (issue #241)")
+    lm = re.search(r"(?m)^labels:\s*\[(.*?)\]", ftxt)
+    flabels = set(re.findall(r"[A-Za-z0-9:_.-]+", lm.group(1))) if lm else set()
+    for lab in ("status:ready", "type:data"):
+        if lab not in flabels:
+            err.append(f".github/ISSUE_TEMPLATE/{fname}: labels must include {lab!r} (issue #241)")
+    for key in ("name", "description"):
+        km = re.search(r"(?m)^" + key + r":\s*(.+)$", ftxt)
+        if not km or " / " not in km.group(1) or not re.search(r"[가-힣]", km.group(1)) or not re.search(r"[A-Za-z]", km.group(1)):
+            err.append(f".github/ISSUE_TEMPLATE/{fname}: {key} must be bilingual EN / KO (issue #241)")
+    ffields = _issue_form_fields(ftxt)
+    for fid in want_fields:
+        if fid not in ffields:
+            err.append(f".github/ISSUE_TEMPLATE/{fname}: no field with id {fid!r} (issue #241)")
+    for fid in want_required:
+        if fid in ffields and not ffields[fid][1]:
+            err.append(f".github/ISSUE_TEMPLATE/{fname}: field {fid!r} must set required: true (issue #241)")
+    if not any(fid in ffields and ffields[fid][1] for fid in ("source_url", "official_url")):
+        err.append(f".github/ISSUE_TEMPLATE/{fname}: a required official source URL field is missing (issue #241)")
+    for fid in sorted(ffields):
+        if fid in {"email", "e-mail", "phone", "tel", "contact", "full_name"}:
+            err.append(f".github/ISSUE_TEMPLATE/{fname}: personal-data field {fid!r} is not allowed (issue #241)")
+corr_cfg = os.path.join(CORR_DIR, "config.yml")
+if not os.path.exists(corr_cfg) or "blank_issues_enabled: false" not in open(corr_cfg, encoding="utf-8").read():
+    err.append(".github/ISSUE_TEMPLATE/config.yml must keep blank_issues_enabled: false (issue #241)")
+corr_page = os.path.join(root, "robot.html")
+if not os.path.exists(corr_page):
+    err.append("robot.html is missing (issue #241)")
+else:
+    ct = open(corr_page, encoding="utf-8").read()
+    if "template=correction.yml" not in ct or "&robot=" not in ct or 't("report_issue")' not in ct:
+        err.append("robot.html: the Report an error / suggest a fix link must open correction.yml with robot=<id> prefilled (issue #241)")
+    for needle, why in (("GTM-N5QZLXVX", "the GTM snippet"), ('<meta name="description"', "a meta description")):
+        if needle not in ct:
+            err.append(f"robot.html has no {why} (issue #241)")
+    i18n_txt = open(os.path.join(root, "assets", "i18n.js"), encoding="utf-8").read()
+    k_at = i18n_txt.find("\nko:{")
+    en_part, ko_part = (i18n_txt[:k_at], i18n_txt[k_at:]) if k_at > 0 else (i18n_txt, "")
+    for part, lang in ((en_part, "EN"), (ko_part, "KO")):
+        if not re.search(r'(?<![A-Za-z0-9_])report_issue\s*:', part):
+            err.append(f"assets/i18n.js: no {lang} string for 'report_issue', which robot.html uses (issue #241)")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

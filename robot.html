@@ -77,9 +77,10 @@ const lnHtml=(()=>{if(!hasLineage(r))return "";
  return `<div class="panel" id="lineage"><h2>${t("lin_title")}</h2><div class="controls"><div class="small" style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">${bits.filter(Boolean).join("")}</div></div><p class="small muted" style="margin:8px 0 0">${t("lin_note")}${r.lineage_source?` <a data-lt="lineage" href="${esc(r.lineage_source)}" target="_blank" rel="noopener">${t("lin_source")} ↗</a>`:""}</p></div>`;})();
 const dims=[r.length_mm,r.width_mm,r.height_mm].some(v=>v!=null)?[r.length_mm,r.width_mm,r.height_mm].map(v=>v??"?").join(" × ")+" mm":"—";
 const peers=d.robots.filter(x=>x.category===r.category&&x.id!==r.id);
-// "Suggest a correction" opens the correction issue form with this record's id filled in.
+// "Report an error / suggest a fix" (issue #241) opens correction.yml with this record's id and
+// title prefilled via URL params: ?template=correction.yml&title=…&robot=<id>.
 const ISSUES_NEW="https://github.com/htcrefactor/robot-catalog/issues/new";
-const correctionUrl=()=>ISSUES_NEW+"?template=correction.yml&title="+encodeURIComponent(`[Correction] ${r.manufacturer} ${r.name}`)+"&robot_id="+encodeURIComponent(r.id)+"&robot_name="+encodeURIComponent(`${r.manufacturer} ${r.name}`)+"&robot_page="+encodeURIComponent(location.href);
+const correctionUrl=()=>ISSUES_NEW+"?template=correction.yml&title="+encodeURIComponent(`[Correction] ${r.manufacturer} ${r.name}`)+"&robot="+encodeURIComponent(r.id)+"&robot_name="+encodeURIComponent(`${r.manufacturer} ${r.name}`)+"&robot_page="+encodeURIComponent(location.href);
 // Related robots and same-maker lineup: deterministic ordering from published values only, no score or rank.
 const MAX_REL=6;
 const catKey=x=>x.category==="Misc"&&x.original_category?x.original_category:x.category;
@@ -152,7 +153,7 @@ m.innerHTML=`<p class="small"><a href="index.html">${t("back")}</a></p>
 <p><span class="tag" style="background:${CAT_COLORS[r.category]}22;color:${CAT_COLORS[r.category]}">${esc(tv(r.category))}</span><span class="tag plain">${esc(tv(r.locomotion))}</span><span class="tag plain">${esc(tv(r.status))}</span></p>
 <p>${esc(LANG==="ko"&&r.summary_ko?r.summary_ko:r.summary)}${LANG==="ko"&&!r.summary_ko&&r.summary?` <span class="muted small">(${t("summary_lang_note")})</span>`:""}</p>
 ${r.last_verified?`<p class="small muted">${t("checked_on",{d:esc(r.last_verified)})} · <a href="freshness.html">${t("nav_fresh")}</a></p>`:""}
-<p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("suggest_correction")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button></p>
+<p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("report_issue")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button></p>
 ${lnHtml}
 <div class="panel"><div class="cmphead"><h2>${t("completeness")}</h2><span class="cmpnum">${cm.pct}%</span><span class="small muted">${t("cmp_note",{n:cm.n,d:cm.d})}</span></div>
 <div class="cmpbar"><i style="width:${cm.pct}%"></i></div>

@@ -1,0 +1,100 @@
+name: "Maker update / 제조사 정보 확인"
+description: "A manufacturer confirming or correcting the catalog's data for its own robot. An official maker source URL is required. / 제조사가 자사 로봇의 카탈로그 데이터를 확인하거나 수정할 때. 제조사 공식 출처 URL은 필수입니다."
+title: "[Maker update] "
+labels: ["status:ready", "type:data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a manufacturer's own team confirming or correcting a record in the catalog. / 카탈로그에 실린 레코드를 제조사 본인이 확인하거나 수정할 때 쓰는 양식입니다.
+
+        Each issue covers one robot — open one issue per model. A value is applied only when the maker's own page, datasheet, manual or press release states it; a reseller, competitor or aggregator is not a source. Please do not include personal contact details — this issue is public. / 이슈 하나에는 로봇 한 대만 적어 주세요. 제조사 자체 페이지·데이터시트·매뉴얼·보도자료에 적힌 값만 반영하며, 리셀러·경쟁사·집계 사이트는 출처가 아닙니다. 이 이슈는 공개되므로 개인 연락처는 적지 마세요.
+
+  - type: input
+    id: maker
+    attributes:
+      label: "Maker / 제조사"
+      description: "As the maker writes it. / 제조사가 표기하는 이름 그대로."
+      placeholder: "Unitree Robotics"
+    validations:
+      required: true
+
+  - type: input
+    id: robot
+    attributes:
+      label: "Robot ID / 로봇 ID"
+      description: "The `id=` part of the robot page address, e.g. `unitree-go2-pro`. / 로봇 페이지 주소의 `id=` 값입니다."
+      placeholder: "unitree-go2-pro"
+    validations:
+      required: true
+
+  - type: input
+    id: robot_name
+    attributes:
+      label: "Robot / 로봇"
+      description: "Maker and model, so the record is easy to find. / 제조사와 모델명."
+      placeholder: "Unitree Robotics Go2 Pro"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: update_type
+    attributes:
+      label: "What are you updating? / 어떤 내용인가요?"
+      description: "Pick the closest match. / 가장 가까운 항목을 골라 주세요."
+      options:
+        - "Confirm the record is correct / 레코드 내용 확인"
+        - "Correct a spec / 스펙 수정"
+        - "Update status or release info / 상태·출시 정보 갱신"
+        - "Product family, predecessor or successor / 제품군·이전·다음 모델"
+        - "Add a missing model / 누락 모델 추가"
+        - "Something else / 기타"
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_value
+    attributes:
+      label: "What the catalog shows now / 현재 카탈로그 표기"
+      description: "Copy it from the robot page, with the unit. / 로봇 페이지에 있는 값을 단위까지 그대로."
+      placeholder: "Payload 8 kg"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_value
+    attributes:
+      label: "What the maker states / 제조사가 밝히는 내용"
+      description: "As the maker states it, with the unit. If the maker does not publish this value, write \"not published\" — an empty field is allowed. / 제조사 표기 그대로, 단위 포함. 제조사가 밝히지 않는 값이면 \"미공개\"라고 적어 주세요. 빈 항목은 허용됩니다."
+      placeholder: "Payload 12 kg (standing) / 8 kg (walking)"
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: "Official source URL / 공식 출처 URL"
+      description: "The maker's own page, datasheet, manual or press release that states this. / 이를 밝히는 제조사 자체 페이지·데이터시트·매뉴얼·보도자료."
+      placeholder: "https://www.unitree.com/go2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: note
+    attributes:
+      label: "Additional details / 추가 설명"
+      description: "Anything a reviewer should know, such as a revision date or another maker document that gives a different value. / 리비전 날짜, 다른 제조사 문서에 다른 값이 적혀 있는지 등."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: "Before you submit / 제출 전 확인"
+      options:
+        - label: "I represent the maker or am authorized to share this information on its behalf. / 제조사를 대표하거나 제조사를 대신해 이 정보를 공유할 권한이 있습니다."
+          required: true
+        - label: "The source URL is the maker's own page, datasheet, manual or release. / 출처 URL은 제조사 자체 페이지·데이터시트·매뉴얼·보도자료입니다."
+          required: true
+        - label: "This issue contains no personal contact details. / 이 이슈에는 개인 연락처가 없습니다."
+          required: true
