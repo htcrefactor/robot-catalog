@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1021) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1023) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-23. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-24. No scoring, no ranking.
 
 ## AMR (100)
 
@@ -1184,7 +1184,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (574)
+## Humanoid (575)
 
 ### 1X Technologies EVE
 
@@ -1836,6 +1836,16 @@
 - Summary: Aviation-focused special-purpose humanoid from AVIC's flight-control institute with an electro-hydraulic hybrid drive, shown at WRC 2026 for aircraft manufacturing, ground support and loading work; prototype.
 - Specs: Payload 15 kg; Max speed 0.83 m/s (3.0 km/h); Released 2026; Status Research; On-board compute yes; Compute Self-developed high-performance compute platform (AVIC FACRI)
 - Sources: https://www.thepaper.cn/newsDetail_forward_34327587
+
+### AXIBO Junior
+
+- id: `axibo-junior`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=axibo-junior
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/axibo-junior.md
+- Humanoid · Legged · Pre-order · Canada · released 2027
+- Summary: Compact research humanoid from AXIBO (Waterloo, Canada), first of five humanoids on one shared platform; planned availability January 2027.
+- Specs: Released 2027; Status Pre-order
+- Sources: https://axibo.com
 
 ### Axl Imperial MARK One
 
@@ -8555,7 +8565,7 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (35)
+## Wheel-legged (36)
 
 ### AIROB (Seres) Brio
 
@@ -8795,6 +8805,16 @@
 - Summary: Wheeled quadruped combining legs with pneumatic wheels for research, demos, patrol and surveying; 10 kg payload, 3 m/s.
 - Specs: Length 670 mm; Width 350 mm; Height 650 mm; Weight 22.5 kg; Payload 10 kg; Max speed 3 m/s (10.8 km/h); Wheel diameter 177.8 mm; Wheels 4; Degrees of freedom 16; Runtime 2 h; Status Commercial; API yes; SDK yes; ROS yes; Compute 8-core CPU + high-performance computing accelerator module; Sensors LiDAR, Dual camera, Depth camera, 4K HD camera, Fisheye camera, Ultrasonic sensors, Touch sensors, Microphone array
 - Sources: https://www.magiclabglobal.com/products/magicdog-w/
+
+### MICBOT (Hangzhou Juwei Technology) MOVENEW P3 Air
+
+- id: `microrobotech-movenew-p3-air`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=microrobotech-movenew-p3-air
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/microrobotech-movenew-p3-air.md
+- Wheel-legged · Wheel-legged · Commercial · China · released 2026
+- Summary: Lightweight industrial wheeled quadruped from MICBOT, a slimmed-down P3S variant launched Dec 2026 ahead of China's 29 Dec legged-robot export controls.
+- Specs: Released 2026; Status Commercial
+- Sources: https://www.voc.com.cn/news/202612/34591693.html, https://www.bjnews.com.cn/detail/1798016835129205.html
 
 ### Ogadjet (XGO) XGO-Rider2
 

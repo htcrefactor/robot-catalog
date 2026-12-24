@@ -74,4 +74,4 @@ Wandercraft's Calvin page publishes no height, weight, DoF, payload, runtime, ba
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*

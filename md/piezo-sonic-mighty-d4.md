@@ -75,4 +75,4 @@ Maker spec page: payload 50 kg, towing 200 kg, 15° grade, 12 cm obstacle cleara
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-23). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*
