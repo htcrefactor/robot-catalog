@@ -1257,6 +1257,72 @@ err += build_parquet.check(root)
 # left on an older data version fails the freshness check).
 import build_changes  # noqa: E402
 err += build_changes.check(root)
+# Print-ready spec sheet (issue #240): robot.html adds a "Print / save as PDF" button and a print-only
+# spec sheet (#printSheet) built by assets/print.js, shown by the @media print rules (and the ?print=1
+# view) in assets/style.css. Every string the sheet uses must exist in EN and KO, the group order
+# must match the glossary (scripts/build_glossary.py GROUPS), the head keeps the GTM snippet, meta
+# description and UTF-8 charset, and no pre-rendered PDF is shipped.
+PRINT_JS = os.path.join(root, "assets", "print.js")
+PRINT_I18N = ["print_btn", "print_doc_label", "print_field", "print_value", "print_source",
+              "print_photo_credit", "print_catalog_url", "print_last_verified",
+              "print_last_verified_none", "print_spec_checked", "print_license", "print_note",
+              "print_no_values"]
+print_js = open(PRINT_JS, encoding="utf-8").read() if os.path.exists(PRINT_JS) else ""
+print_page = open(os.path.join(root, "robot.html"), encoding="utf-8").read()
+print_css = open(os.path.join(root, "assets", "style.css"), encoding="utf-8").read()
+print_i18n = open(os.path.join(root, "assets", "i18n.js"), encoding="utf-8").read()
+pi_ko = print_i18n.find("\nko:{")
+pi_en, pi_ko_txt = (print_i18n[:pi_ko], print_i18n[pi_ko:]) if pi_ko > 0 else (print_i18n, "")
+if not print_js:
+    err.append("assets/print.js is missing (issue #240: print-ready spec sheet)")
+else:
+    pm = re.search(r"const PS_GROUPS=\[([^\]]*)\]", print_js)
+    pg = re.findall(r'"([^"]+)"', pm.group(1)) if pm else []
+    if not pm:
+        err.append("assets/print.js: no PS_GROUPS list, so the print sheet does not follow the glossary group order")
+    elif pg != build_glossary.GROUPS:
+        err.append("assets/print.js: PS_GROUPS and scripts/build_glossary.py GROUPS differ — "
+                   "the print sheet groups must match the glossary")
+    if "function printSheetHTML(" not in print_js:
+        err.append("assets/print.js: no printSheetHTML(), so the robot page cannot build the sheet")
+    pused = set(re.findall(r't\("([A-Za-z0-9_]+)"(?!\s*\+)', print_js)) | set(PRINT_I18N)
+    for k in sorted(pused):
+        pat = r'(?<![A-Za-z0-9_])' + re.escape(k) + r'\s*:'
+        if not re.search(pat, pi_en):
+            err.append(f"assets/i18n.js: no EN string for {k!r}, which the print sheet uses")
+        if not re.search(pat, pi_ko_txt):
+            err.append(f"assets/i18n.js: no KO string for {k!r}, which the print sheet uses")
+for needle, why in (("assets/print.js", "the print sheet script"),
+                    ('id="printBtn"', "the Print / save as PDF button"),
+                    ('t("print_btn")', "the button label"),
+                    ('id="printSheet"', "the print sheet container"),
+                    ("printSheetHTML(", "the print sheet builder call"),
+                    ('QS.get("print")', "the ?print=1 view switch"),
+                    ("classList.add(\"printview\")", "the ?print=1 view class"),
+                    ("window.print()", "the print dialog call"),
+                    ("GTM-N5QZLXVX", "the GTM snippet"),
+                    ('<meta name="description"', "a meta description"),
+                    ('<meta charset="utf-8">', "the UTF-8 charset")):
+    if needle not in print_page:
+        err.append(f"robot.html has no {why} (issue #240 print sheet)")
+for needle, why in (("@media print", "a print stylesheet"),
+                    ("@page", "an @page size rule"),
+                    ("header.top", "a rule that hides the top navigation in print"),
+                    (".noprint", "a rule that hides buttons and controls in print"),
+                    ("html.printview", "the ?print=1 view rules"),
+                    ("data-theme=dark", "a rule that clears dark mode in print"),
+                    ("Noto Sans KR", "a Korean font fallback for print")):
+    if needle not in print_css:
+        err.append(f"assets/style.css has no {why} (issue #240 print sheet)")
+print_pdfs = []
+for dp, dns, fns in os.walk(root):
+    dns[:] = [d for d in dns if not d.startswith(".")]
+    for fn in fns:
+        if fn.lower().endswith(".pdf"):
+            print_pdfs.append(os.path.relpath(os.path.join(dp, fn), root).replace(os.sep, "/"))
+if print_pdfs:
+    err.append("pre-rendered PDF files are not part of the print sheet (issue #240): "
+               + ", ".join(print_pdfs[:5]))
 # Optional unit lint (issue #236): `python3 scripts/validate.py --lint-units` prints the warning count.
 # Off by default and advisory only — it never adds to `err` and changes nothing when the flag is absent.
 if "--lint-units" in sys.argv:
