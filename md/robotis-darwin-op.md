@@ -32,6 +32,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Product lineage
+
+- Product family: OP
+- Successor: ROBOTIS ROBOTIS OP2 (DARwIn-OP2) (https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-darwin-op2)
+- Maker source: [en.robotis.com](https://en.robotis.com/model/page.php?co_id=prd_op)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

@@ -21,6 +21,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Product lineage
+
+- Product family: HRP
+- Maker source: [aist.go.jp](https://www.aist.go.jp/aist_e/list/latest_research/2018/20181116/en20181116.html) · [archived copy](https://web.archive.org/web/20261201181806/https://www.aist.go.jp/aist_e/list/latest_research/2018/20181116/en20181116.html)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

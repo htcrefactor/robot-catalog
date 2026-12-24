@@ -25,6 +25,13 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Product lineage
+
+- Product family: Nova
+- Maker source: [shop.ff.com](https://shop.ff.com/products/ff-nova-mini)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 14 values from 1 document, checked against maker sources on 2026-11-13.

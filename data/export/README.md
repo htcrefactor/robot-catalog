@@ -50,7 +50,7 @@ key-value metadata: `robot_catalog_version` (catalog snapshot), `robot_catalog_u
 
 | file | rows | what it holds |
 | --- | --- | --- |
-| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 59 core columns. Same count as `data/robots.json`. |
+| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 63 core columns. Same count as `data/robots.json`. |
 | `robot_specs.parquet` | 7,216 (218 robots) | Long-form full-spec-sheet rows: `robot_id`, `key`, `value`, `unit`, `source_url`, `official` and companions. |
 
 ### `robots.parquet` — core columns
@@ -67,6 +67,7 @@ Parquet `list<string>`; an empty list is null.
 | Protection | `ip_rating` (string) |
 | Software and compute | `api_support`, `sdk_available`, `ros2_support` (bool), `sdk_name`, `compute_detail`, `compute_soc`, `api_access` (string), `compute_tops`, `compute_memory_gb` (float64), `onboard_compute`, `ros_support` (string), `ros_distros` (list<string>) |
 | Features and provenance | `sensors`, `certifications`, `safety_standards`, `sources` (list<string>), `price_usd` (float64), `price_note`, `official_url`, `summary`, `verification`, `last_verified` (string) |
+| Product lineage (issue #235) | `product_family` (string), `predecessor_ids`, `successor_ids` (list<string>), `lineage_source` (string) |
 
 Notes on particular columns:
 
@@ -83,6 +84,10 @@ Notes on particular columns:
 - Nested source-catalog objects (`sdk`, `sim_models`, `availability`, `interop`,
   `price_observations`, `variants`) are not flattened into these core columns; they stay in
   `data/robots.json`, the static JSON API (`data/api/`) and the full spec-sheet rows.
+- `product_family` is the maker's own product family name; `predecessor_ids` / `successor_ids` list
+  catalog ids the maker's page states as the previous / next model (reciprocal links); `lineage_source`
+  is the maker page behind them, also in `sources`. A record the maker's page does not cover leaves
+  these null — nothing is inferred, scored or ranked.
 
 ### `robot_specs.parquet` — long form
 

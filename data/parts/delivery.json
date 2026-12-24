@@ -61,7 +61,9 @@
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
   },
   "charge_time_full_min": 270,
-  "battery_swappable": true
+  "battery_swappable": true,
+  "product_family": "BellaBot",
+  "lineage_source": "https://www.pudurobotics.com/en/products/bellabot"
  },
  {
   "id": "pudu-kettybot",
@@ -125,7 +127,9 @@
   },
   "dock_type": "charging dock",
   "charge_time_full_min": 240,
-  "auto_dock": true
+  "auto_dock": true,
+  "product_family": "KettyBot",
+  "lineage_source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
  },
  {
   "id": "keenon-dinerbot-t8",
@@ -181,7 +185,9 @@
     "US"
    ],
    "source": "https://www.keenon.com/about"
-  }
+  },
+  "product_family": "DINERBOT",
+  "lineage_source": "https://www.keenon.com/en/product/T8"
  },
  {
   "id": "keenon-butlerbot-w3",
@@ -811,7 +817,12 @@
   "summary": "Passengerless electric on-road autonomous delivery vehicle with heated/cooled compartments and an external pedestrian airbag.",
   "verification": "official",
   "note": "Maker spec sheet 'Nuro R3 - Third-generation vehicle' (2022, nuro.ai): 45 mph, 52 kWh battery, gross weight 1,610 kg, payload 225 kg, 0.917 m3 cargo, AC 6.6 kW / DC CCS charging; sensors camera/radar/lidar/thermal; external pedestrian airbag and collapsible front end. Dimensions are not in the specification list - they are the labels on the drawing (3.2 m, 1.44 m, 2.1 m). nuro.ai itself now markets the Nuro Driver rather than this vehicle, so the spec sheet is the only maker document for the R3.",
-  "battery_capacity_wh": 52000
+  "battery_capacity_wh": 52000,
+  "product_family": "Nuro R",
+  "lineage_source": "https://nuro.ai",
+  "predecessor_ids": [
+   "nuro-r2"
+  ]
  },
  {
   "id": "pudu-holabot",
@@ -985,7 +996,9 @@
     "US"
    ],
    "source": "https://www.keenon.com/about"
-  }
+  },
+  "product_family": "DINERBOT",
+  "lineage_source": "https://www.keenon.com/about"
  },
  {
   "id": "pudu-flashbot",
@@ -1049,7 +1062,9 @@
     "US"
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-  }
+  },
+  "product_family": "FlashBot",
+  "lineage_source": "https://www.pudurobotics.com/en/products/flashbot-new"
  },
  {
   "id": "piaggio-gitamini",
@@ -1328,7 +1343,12 @@
    "https://botupyourlife.com/en/robots/nuro-r2/"
   ],
   "verification": "official",
-  "note": "Nuro R2 spec sheet: 2.74 m x 1.1 m x 1.88 m, max speed 25 mph (11.18 m/s), 31 kWh battery, gross weight 1,150 kg, payload 190 kg, 0.634 m3 cargo. Introduced Feb 2020 (first NHTSA exemption). Zero-occupant road vehicle, not a sidewalk robot. Succeeded by R3 (unveiled 2022) and Nuro has since pivoted to licensing its Nuro Driver software; maker does not state R2 is discontinued, so status left blank. release_year 2020 is from Nuro's Feb 2020 R2 announcement blog (seen in search index, not re-opened)."
+  "note": "Nuro R2 spec sheet: 2.74 m x 1.1 m x 1.88 m, max speed 25 mph (11.18 m/s), 31 kWh battery, gross weight 1,150 kg, payload 190 kg, 0.634 m3 cargo. Introduced Feb 2020 (first NHTSA exemption). Zero-occupant road vehicle, not a sidewalk robot. Succeeded by R3 (unveiled 2022) and Nuro has since pivoted to licensing its Nuro Driver software; maker does not state R2 is discontinued, so status left blank. release_year 2020 is from Nuro's Feb 2020 R2 announcement blog (seen in search index, not re-opened).",
+  "product_family": "Nuro R",
+  "lineage_source": "https://nuro.sfo3.digitaloceanspaces.com/Nuro-R2-Spec-Sheet-Letter.pdf",
+  "successor_ids": [
+   "nuro-r3"
+  ]
  },
  {
   "id": "otsaw-camello",
@@ -1484,7 +1504,9 @@
     "US"
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-  }
+  },
+  "product_family": "FlashBot",
+  "lineage_source": "https://www.pudurobotics.com/en/products/flashbot-new"
  },
  {
   "id": "pudu-pudubot-2",
@@ -1608,7 +1630,9 @@
     "US"
    ],
    "source": "https://www.keenon.com/about"
-  }
+  },
+  "product_family": "DINERBOT",
+  "lineage_source": "https://www.keenon.com/en/product/T11"
  },
  {
   "id": "keenon-dinerbot-t9",
@@ -1669,7 +1693,9 @@
     "US"
    ],
    "source": "https://www.keenon.com/about"
-  }
+  },
+  "product_family": "DINERBOT",
+  "lineage_source": "https://www.keenon.com/en/product/T9"
  },
  {
   "id": "keenon-dinerbot-t3",
@@ -1729,7 +1755,9 @@
     "US"
    ],
    "source": "https://www.keenon.com/about"
-  }
+  },
+  "product_family": "DINERBOT",
+  "lineage_source": "https://www.keenon.com/en/product/T3"
  },
  {
   "id": "kompai-delivery",
@@ -2540,7 +2568,9 @@
     "US"
    ],
    "source": "https://www.keenon.com/about"
-  }
+  },
+  "product_family": "DINERBOT",
+  "lineage_source": "https://www.keenon.com/en/product/T10"
  },
  {
   "id": "pudu-flashbot-arm",
@@ -2608,7 +2638,9 @@
     "US"
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-  }
+  },
+  "product_family": "FlashBot",
+  "lineage_source": "https://www.pudurobotics.com/en/products/flashbot-arm"
  },
  {
   "id": "robotis-gaemi-indoor",
@@ -3280,7 +3312,9 @@
     "US"
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-  }
+  },
+  "product_family": "BellaBot",
+  "lineage_source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
  },
  {
   "id": "aldebaran-plato",
@@ -3915,7 +3949,9 @@
    ],
    "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
   },
-  "charge_time_full_min": 210
+  "charge_time_full_min": 210,
+  "product_family": "KettyBot",
+  "lineage_source": "https://www.pudurobotics.com/en/products/kettybot_pro"
  },
  {
   "id": "hyprlabs-roobot",

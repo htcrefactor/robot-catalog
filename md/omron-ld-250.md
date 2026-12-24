@@ -40,6 +40,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Product lineage
+
+- Product family: LD
+- Successor: OMRON LD-150 (https://htcrefactor.github.io/robot-catalog/robot.html?id=omron-ld-150), OMRON LD-300 (https://htcrefactor.github.io/robot-catalog/robot.html?id=omron-ld-300)
+- Maker source: [robotics.omron.com](https://robotics.omron.com/new-ld-series/)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 76 values from 1 document, checked against maker sources on 2026-11-04.
@@ -209,6 +217,7 @@ Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 m
 - [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf)
 - [omron.co.kr](https://www.omron.co.kr/)
 - [robotics.omron.com](https://robotics.omron.com/ko/products/mobile-robots/ld-series/ld-250/)
+- [robotics.omron.com](https://robotics.omron.com/new-ld-series/)
 
 ---
 

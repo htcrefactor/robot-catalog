@@ -213,6 +213,10 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             "name": {"type": "string"},
             "manufacturer": {"type": "string"},
             "category": {"type": "string", "enum": [c["category"] for c in cats]},
+            "product_family": {"type": "string", "description": "Maker's own product family name (issue #235); absent when the maker's page gives none."},
+            "predecessor_ids": {"type": "array", "items": {"type": "string"}, "description": "Catalog ids the maker states as the previous model(s); reciprocal with that record's successor_ids."},
+            "successor_ids": {"type": "array", "items": {"type": "string"}, "description": "Catalog ids the maker states as the next model(s); reciprocal with that record's predecessor_ids."},
+            "lineage_source": {"type": "string", "format": "uri", "description": "Maker page behind the lineage values; also listed in the record's sources."},
         },
         "additionalProperties": True,
     }

@@ -55,6 +55,13 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Product lineage
+
+- Product family: MiR
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/robots/mir600)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 95 values from 1 document, checked against maker sources on 2026-11-19.

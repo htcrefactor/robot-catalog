@@ -69,6 +69,8 @@ FIELDS = [
     ("auto_dock", "batt_auto_dock", ""), ("dock_type", "batt_dock_type", ""),
     ("opportunity_charging", "batt_opp_charging", ""), ("battery_certs", "batt_certs", ""),
     ("downloads", "dl_title", ""),
+    ("product_family", "lin_family", ""), ("predecessor_ids", "lin_prev", ""),
+    ("successor_ids", "lin_next", ""),
 ]
 FIELD_UNIT = {f: u for f, _, u in FIELDS}
 

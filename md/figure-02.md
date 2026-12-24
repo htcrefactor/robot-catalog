@@ -27,6 +27,15 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Product lineage
+
+- Product family: Figure
+- Predecessor: Figure AI Figure 01 (https://htcrefactor.github.io/robot-catalog/robot.html?id=figure-01)
+- Successor: Figure AI Figure 03 (https://htcrefactor.github.io/robot-catalog/robot.html?id=figure-03)
+- Maker source: [figure.ai](https://www.figure.ai/news/f-02-decommission)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

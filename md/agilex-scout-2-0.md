@@ -64,6 +64,13 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Product lineage
+
+- Product family: SCOUT
+- Maker source: [global.agilex.ai](https://global.agilex.ai/products/scout-2-0) · [archived copy](https://web.archive.org/web/20260308064725/https://global.agilex.ai/products/scout-2-0)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 67 values from 2 documents, checked against maker sources on 2026-11-04.

@@ -33,6 +33,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Product lineage
+
+- Product family: DINERBOT
+- Maker source: [keenon.com](https://www.keenon.com/en/product/T8)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 61 values from 3 documents, checked against maker sources on 2026-11-04.

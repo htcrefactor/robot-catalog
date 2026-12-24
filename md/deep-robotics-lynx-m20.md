@@ -58,6 +58,13 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Product lineage
+
+- Product family: Lynx
+- Maker source: [deeprobotics.cn](https://www.deeprobotics.cn/en/index/lynx.html) · [archived copy](https://web.archive.org/web/20261020150110/https://www.deeprobotics.cn/en/index/lynx.html)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 66 values from 2 documents, checked against maker sources on 2026-11-04.

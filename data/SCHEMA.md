@@ -413,6 +413,48 @@ the list as stored; `data/export/robots.parquet` carries the same three columns;
 adds one `PropertyValue` per download; `md/<id>.md`, `llms-full.txt` and the glossary define them.
 Every UI string is in `assets/i18n.js` in both languages.
 
+## Product lineage (`product_family`, `predecessor_ids`, `successor_ids`, issue #235)
+
+Buyers ask what came before or after a robot. Each record may carry the maker's own product family
+name and, where the maker's page states it, links to the previous and next model in that line. All
+four fields are optional; a record the maker's page does not cover omits them.
+
+```json
+"product_family": "Digit",                // the maker's own family name, as its page writes it
+"predecessor_ids": ["agility-robotics-digit-v4"],   // catalog ids of earlier models the maker states
+"successor_ids": ["agility-digit-5"],     // catalog ids of later models the maker states
+"lineage_source": "https://www.agilityrobotics.com/solutions/digit-5"   // maker page behind them; also in `sources`
+```
+
+- **Official maker pages only.** The family name and any relation come from the maker's own product
+  page, series page, launch post or datasheet, and that URL is recorded in `lineage_source` and
+  listed in the record's `sources`. A reseller, competitor, news article or an inference from the
+  model name (a number, a suffix such as `-W`) is never a source.
+- **`product_family`** — the maker's own family / series name (the name its page uses for the models
+  it lists together). A same-family variant (for example a wheel-legged version) belongs to the same
+  family; it is not a predecessor or successor.
+- **`predecessor_ids` / `successor_ids`** — lists of catalog ids, sorted ascending, with no
+  duplicates. Only a relation the maker states (a previous generation, a "next generation" launch, a
+  page that names the predecessor) is recorded; leave the field out when the maker says nothing. A
+  numeric name or a later release year alone is not a stated relation.
+- **Reciprocal.** A's `successor_ids` lists B only when B's `predecessor_ids` lists A, and vice
+  versa; the same id cannot be both a predecessor and a successor of one record. `scripts/validate.py`
+  fails on a link that is not reciprocal, an id that does not exist, a self-link, an unsorted or
+  duplicated list, an `https` lineage source that is not in `sources`, or lineage values without a
+  `lineage_source`.
+- **Mobile robots only, no scores.** Only mobile-robot records carry lineage values, nothing is
+  inferred when the maker is silent, `verification` is unchanged (an `unconfirmed` record stays
+  `unconfirmed`), and no field scores, ranks or recommends a robot.
+
+**Where it shows.** `robot.html` shows a **Lineage** strip only when the record carries a lineage
+value: the family links to the mega table's family filter, and each predecessor/successor links to
+its robot page. `table.html` adds a Family column and a `?family=<name>` filter. `data/robots.csv`
+gains `product_family`, `predecessor_ids`, `successor_ids` and `lineage_source`; `data/export/robots.parquet`
+carries `product_family`, `predecessor_ids`, `successor_ids` and `lineage_source`; the static JSON API
+passes the fields through as stored and documents them in `openapi.json`; `md/<id>.md`, `llms.txt` and
+`llms-full.txt` print them; `changes.html` / `changes.ko.html` list them as field changes with their
+labels; and `glossary.html` / `glossary.ko.html` define the three fields (EN and KO).
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what

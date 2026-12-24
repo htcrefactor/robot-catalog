@@ -105,7 +105,9 @@
   "battery_capacity_wh": 1630,
   "dock_type": "charging dock",
   "auto_dock": true,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "product_family": "MiR",
+  "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir250"
  },
  {
   "id": "mir-mir600",
@@ -211,7 +213,9 @@
   },
   "dock_type": "charging dock",
   "auto_dock": true,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "product_family": "MiR",
+  "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir600"
  },
  {
   "id": "mir-mir1200-pallet-jack",
@@ -316,7 +320,9 @@
   "dock_type": "charging dock",
   "opportunity_charging": true,
   "auto_dock": true,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "product_family": "MiR",
+  "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack"
  },
  {
   "id": "otto-otto-100",
@@ -395,7 +401,9 @@
   },
   "dock_type": "charging dock",
   "opportunity_charging": true,
-  "auto_dock": true
+  "auto_dock": true,
+  "product_family": "OTTO",
+  "lineage_source": "https://ottomotors.com/100/"
  },
  {
   "id": "otto-otto-1500",
@@ -478,7 +486,9 @@
   "dock_type": "charging dock",
   "opportunity_charging": true,
   "auto_dock": true,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "product_family": "OTTO",
+  "lineage_source": "https://ottomotors.com/1500"
  },
  {
   "id": "kuka-kmp-600-s-diffdrive",
@@ -652,7 +662,8 @@
   "sources": [
    "https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf",
    "https://www.omron.co.kr/",
-   "https://robotics.omron.com/ko/products/mobile-robots/ld-series/ld-250/"
+   "https://robotics.omron.com/ko/products/mobile-robots/ld-series/ld-250/",
+   "https://robotics.omron.com/new-ld-series/"
   ],
   "summary": "250 kg natural-feature-navigation AMR for transport between workstations, lines and storage.",
   "safety_note": "ISO 3691-4 except clauses 4.1.15b, 4.8.2.6 items 6–7, 4.12 and 4.14. Safety scanning laser is Class 1 PL d per ISO 13849-1. AMR and docking station are cULus, battery cRUus.",
@@ -698,7 +709,13 @@
   "charge_time_full_min": 130,
   "auto_dock": true,
   "battery_swappable": true,
-  "battery_chemistry": "LiFePO4"
+  "battery_chemistry": "LiFePO4",
+  "product_family": "LD",
+  "lineage_source": "https://robotics.omron.com/new-ld-series/",
+  "successor_ids": [
+   "omron-ld-150",
+   "omron-ld-300"
+  ]
  },
  {
   "id": "omron-hd-1500",
@@ -1591,7 +1608,9 @@
    "https://botupyourlife.com/en/robots/orionstar-carrybot/"
   ],
   "verification": "official",
-  "note": "Official page title calls it 'OrionStar CarryBot 3'; three configurations share one spec table (values from first column). Size '600 x 525 x 1377 mm' unlabeled; mapped L×W×H."
+  "note": "Official page title calls it 'OrionStar CarryBot 3'; three configurations share one spec table (values from first column). Size '600 x 525 x 1377 mm' unlabeled; mapped L×W×H.",
+  "product_family": "CarryBot",
+  "lineage_source": "https://en.orionstar.com/carry.html"
  },
  {
   "id": "orionstar-carrybot-ad",
@@ -1642,7 +1661,9 @@
    "https://botupyourlife.com/en/robots/orionstar-carrybot-ad/"
   ],
   "verification": "official",
-  "note": "Official name is 'CarryBot AD150' (tray type), part of next-gen AD150/AL150/AL300 series; values are AD150's."
+  "note": "Official name is 'CarryBot AD150' (tray type), part of next-gen AD150/AL150/AL300 series; values are AD150's.",
+  "product_family": "CarryBot",
+  "lineage_source": "https://en.orionstar.com/carrybot.html"
  },
  {
   "id": "rainbow-robotics-rbm-s100a",
@@ -2409,7 +2430,9 @@
    ],
    "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
    "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
-  }
+  },
+  "product_family": "OTTO",
+  "lineage_source": "https://ottomotors.com/1200"
  },
  {
   "id": "exotec-skypod",
@@ -3564,7 +3587,9 @@
    ],
    "note": "Maker press release (2026-04-09): OTTO 100, 600, 1200 and 1500 'are now certified with leading VDA 5050-compliant intralogistics software providers, including Idealworks, NAiSE and SYNAOS'; OTTO open-sourced its VDA 5050 connector in 2023.",
    "source": "https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/"
-  }
+  },
+  "product_family": "OTTO",
+  "lineage_source": "https://ottomotors.com/600"
  },
  {
   "id": "otto-otto-lifter",
@@ -3628,7 +3653,9 @@
    "FCC Part 15 Subpart B",
    "ICES-003",
    "ICES-002"
-  ]
+  ],
+  "product_family": "OTTO",
+  "lineage_source": "https://ottomotors.com/lifter"
  },
  {
   "id": "mir-mir1350",
@@ -3736,7 +3763,9 @@
    ],
    "note": "Maker announcement (2025-03-11): the MiR VDA 5050 Adapter 'connects MiR's existing RESTFUL robot interface with the MQTT protocols' for third-party fleet management. A company-wide statement, not a per-model certification.",
    "source": "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050"
-  }
+  },
+  "product_family": "MiR",
+  "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir1350"
  },
  {
   "id": "amazon-robotics-hercules",
@@ -4120,7 +4149,9 @@
    ],
    "note": "Maker: 'All new trucks that customers buy from STILL are prepared for VDA 5050' (STILL interview, 2024-02); the automation brochure states that STILL adapts its control and vehicle software to the VDA 5050 interface. A company-wide statement, not a per-model certificate.",
    "source": "https://www.still.de/en-DE/blog/vda5050-schnittstelle.html"
-  }
+  },
+  "product_family": "iGo",
+  "lineage_source": "https://www.still.de/en-DE/company/news-press/news/detail/still-presents-a-world-first-the-axl-15-igo-automates-the-loading-and-unloading-of-lorries.html"
  },
  {
   "id": "still-exv-cb-igo",
@@ -4180,7 +4211,9 @@
    ],
    "note": "Maker press release (2026-02-12): 'thanks to the standard, integrated VDA 5050 interface, integration into existing systems and connection to other solutions is straightforward'; the truck runs 'in either stand-alone mode or in conjunction with a warehouse management system'.",
    "source": "https://www.still.de/en-DE/company/news-press/news/detail/exv-cb-igo-still-expands-automation-portfolio-with-new-automated-counterbalance-high-lift-pallet-truck.html"
-  }
+  },
+  "product_family": "iGo",
+  "lineage_source": "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf"
  },
  {
   "id": "still-fm-x-igo",
@@ -4238,7 +4271,9 @@
    ],
    "note": "Maker: 'All new trucks that customers buy from STILL are prepared for VDA 5050' (STILL interview, 2024-02); the automation brochure states that STILL adapts its control and vehicle software to the VDA 5050 interface. A company-wide statement, not a per-model certificate.",
    "source": "https://www.still.de/en-DE/blog/vda5050-schnittstelle.html"
-  }
+  },
+  "product_family": "iGo",
+  "lineage_source": "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/FM-X_iGo/pdfs/FM-X-iGo_EN_TD.pdf"
  },
  {
   "id": "linde-i-matic-core",
@@ -6065,7 +6100,12 @@
     "label": "OMRON LD-150/300 mobile robot datasheet (PDF)",
     "lang": "en"
    }
-  ]
+  ],
+  "predecessor_ids": [
+   "omron-ld-250"
+  ],
+  "product_family": "LD",
+  "lineage_source": "https://robotics.omron.com/new-ld-series/"
  },
  {
   "id": "omron-ld-300",
@@ -6153,7 +6193,12 @@
     "label": "OMRON LD-150/300 mobile robot datasheet (PDF)",
     "lang": "en"
    }
-  ]
+  ],
+  "predecessor_ids": [
+   "omron-ld-250"
+  ],
+  "product_family": "LD",
+  "lineage_source": "https://robotics.omron.com/new-ld-series/"
  },
  {
   "id": "reeman-hammer-counterbalanced-autonomous-forklift-2",

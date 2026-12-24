@@ -44,6 +44,13 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
 
+## Product lineage
+
+- Product family: MiR
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/robots/mir1350)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.

@@ -34,6 +34,13 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Product lineage
+
+- Product family: KettyBot
+- Maker source: [pudurobotics.com](https://www.pudurobotics.com/en/products/kettybot_pro)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 10 values from 1 document, checked against maker sources on 2026-11-22.

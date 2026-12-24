@@ -480,6 +480,61 @@ def check_battery(r, rid):
                 err.append(f"{rid}: battery_certs must be listed in the schema's order {BATTERY_CERTS}")
 
 
+# Product lineage (issue #235): optional record fields naming the maker's own product family and the
+# predecessor/successor models the maker states. A record with any of them must cite the maker page
+# behind it in `lineage_source`, which is also in `sources`; ids must exist, never point at the record
+# itself, and every link must be reciprocal (A's successor is B and B's predecessor is A).
+LINEAGE_KEYS = ("product_family", "predecessor_ids", "successor_ids")
+
+def _lineage_ids(rid, key, v, records):
+    if not isinstance(v, list) or not v or not all(isinstance(x, str) and x.strip() for x in v):
+        err.append(f"{rid}: {key} must be a non-empty list of catalog ids")
+        return []
+    if len(set(v)) != len(v):
+        err.append(f"{rid}: {key} lists the same id more than once")
+    if v != sorted(v):
+        err.append(f"{rid}: {key} must be sorted (ascending) so the list is deterministic")
+    for x in v:
+        if x == rid:
+            err.append(f"{rid}: {key} links the record to itself")
+        elif x not in records:
+            err.append(f"{rid}: {key} names unknown catalog id {x!r}")
+    return v
+
+def check_lineage(r, rid, records):
+    """One record's product-lineage fields (issue #235)."""
+    fam, preds, succs = r.get("product_family"), r.get("predecessor_ids"), r.get("successor_ids")
+    present = any(v is not None for v in (fam, preds, succs))
+    if fam is not None:
+        if not isinstance(fam, str) or not fam.strip() or len(fam) > 80:
+            err.append(f"{rid}: product_family must be a non-empty maker family name of at most 80 characters")
+        elif fam != fam.strip():
+            err.append(f"{rid}: product_family has leading or trailing whitespace")
+    preds = _lineage_ids(rid, "predecessor_ids", preds, records) if preds is not None else []
+    succs = _lineage_ids(rid, "successor_ids", succs, records) if succs is not None else []
+    both = set(preds) & set(succs)
+    if both:
+        err.append(f"{rid}: an id cannot be both a predecessor and a successor: {sorted(both)}")
+    for sid in succs:
+        other = records.get(sid)
+        if other is not None and rid not in (other.get("predecessor_ids") or []):
+            err.append(f"{rid}: successor {sid} does not list {rid} in its predecessor_ids (links must be reciprocal)")
+    for pid in preds:
+        other = records.get(pid)
+        if other is not None and rid not in (other.get("successor_ids") or []):
+            err.append(f"{rid}: predecessor {pid} does not list {rid} in its successor_ids (links must be reciprocal)")
+    src = r.get("lineage_source")
+    if src is not None:
+        if not (isinstance(src, str) and src.startswith("https://")):
+            err.append(f"{rid}: lineage_source must be an https URL")
+        elif src not in (r.get("sources") or []):
+            err.append(f"{rid}: lineage_source {src} is not listed in sources")
+        if not present:
+            err.append(f"{rid}: lineage_source is set but no lineage value is recorded")
+    elif present:
+        err.append(f"{rid}: lineage fields set but lineage_source is missing — cite the maker page")
+
+
 def load_fx():
     p = os.path.join(root, "data/fx.json")
     try:
@@ -661,6 +716,10 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
             key = (d, a, c, k, s)
             if key in seen: err.append(f"{at}: duplicate observation {key}")
             seen.add(key)
+# Product lineage (issue #235) is checked after every record is loaded: existence of linked ids and
+# the reciprocal predecessor/successor rule need the whole catalog in view.
+for _rid, _r in records.items():
+    check_lineage(_r, _rid, records)
 robots_json = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))
 built = robots_json["robots"]
 if len(built) != len(ids): err.append(f"data/robots.json has {len(built)} robots but parts have {len(ids)}: run scripts/merge.py")

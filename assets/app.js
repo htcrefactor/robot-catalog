@@ -150,6 +150,14 @@ const dlTypeLabel=v=>t(dlTypeKey(v));
 function downloadList(r){return (r&&Array.isArray(r.downloads))?r.downloads.filter(d=>d&&d.url):[];}
 function hasDownloads(r){return downloadList(r).length>0;}
 function downloadTypes(r){const have=new Set(downloadList(r).map(d=>d.type));return DOWNLOAD_TYPES.filter(x=>have.has(x));}
+// ---- product lineage (issue #235) ----
+// A record's optional lineage values: the maker's own product family name, and the catalog ids the
+// maker's page states as the previous / next model in that line. Nothing is inferred: a record
+// without any of the three shows no lineage strip and matches no family filter.
+function lineageFamily(r){return (r&&typeof r.product_family==="string")?r.product_family:"";}
+function lineagePrev(r){return (r&&Array.isArray(r.predecessor_ids))?r.predecessor_ids:[];}
+function lineageNext(r){return (r&&Array.isArray(r.successor_ids))?r.successor_ids:[];}
+function hasLineage(r){return !!(lineageFamily(r)||lineagePrev(r).length||lineageNext(r).length);}
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

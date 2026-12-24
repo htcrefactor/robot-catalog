@@ -32,6 +32,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Product lineage
+
+- Product family: AgiBot A2
+- Maker source: [agibot.com.cn](https://www.agibot.com.cn/products/A2_Ultra) · [archived copy](https://web.archive.org/web/20261114111823/https://www.agibot.com.cn/products/A2_Ultra)
+
+Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 34 values from 2 documents, checked against maker sources on 2026-11-13.
