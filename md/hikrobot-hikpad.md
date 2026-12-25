@@ -65,4 +65,4 @@ Hikrobot news pages (Mar 2026): 125 mm chassis, 600 kg payload, 2 m/s, omnidirec
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-24). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
