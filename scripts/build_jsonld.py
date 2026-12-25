@@ -110,6 +110,26 @@ def battery_props(r):
     return out
 
 
+def env_props(r):
+    """Environment and compliance values (issue #246) as additionalProperty entries: only what the
+    record carries — the cleanroom class, ESD-safety, food-grade / washdown rating, operating noise
+    level (dB) and export-control note. Nothing is inferred, and a record without the values adds
+    nothing."""
+    out = []
+    if r.get("cleanroom_class"):
+        out.append({"@type": "PropertyValue", "name": "cleanroom class", "value": r["cleanroom_class"]})
+    for key, name in (("esd_safe", "ESD-safe"), ("washdown_food_grade", "food-grade / washdown")):
+        v = r.get(key)
+        if isinstance(v, bool):
+            out.append({"@type": "PropertyValue", "name": name, "value": "yes" if v else "no"})
+    nz = r.get("operating_noise_db")
+    if isinstance(nz, (int, float)) and not isinstance(nz, bool):
+        out.append({"@type": "PropertyValue", "name": "operating noise", "value": nz, "unitText": "dB"})
+    if r.get("export_control_note"):
+        out.append({"@type": "PropertyValue", "name": "export control", "value": r["export_control_note"]})
+    return out
+
+
 def download_props(r):
     """Official downloads (issue #206) as additionalProperty entries: one per entry the record
     carries, with the maker URL as the value and the label as the description. A record without the
@@ -344,6 +364,8 @@ def robot_node(r):
     props.extend(battery_props(r))
     # Official downloads (issue #206): one PropertyValue per maker document the record lists.
     props.extend(download_props(r))
+    # Environment and compliance (issue #246): only the values the record holds, noise in dB.
+    props.extend(env_props(r))
     # Fleet interoperability (issue #187): the standards and interfaces the maker states, as two
     # properties. A value the record does not carry is left out, and nothing is inferred.
     interop = r.get("interop") or {}

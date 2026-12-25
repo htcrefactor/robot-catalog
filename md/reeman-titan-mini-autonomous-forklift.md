@@ -19,6 +19,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Environment & compliance
+
+- Operating noise: 70 dB
+- Maker wording: Maker page: noise <70 dBA (DIN 12053).
+- Maker source: [reemanbot.com](https://reemanbot.com/products/titan-mini-autonomous-forklift)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 34 values from 2 documents, checked against maker sources on 2026-12-23.
@@ -114,6 +122,7 @@ Maker page: 2 T capacity, 300 kg light body, autonomous navigation, elevator int
 ## Sources
 
 - Official page: [reemanrobot.com](https://www.reemanrobot.com/forklift/titan-mini-autonomous-forklift.html)
+- [reemanbot.com](https://reemanbot.com/products/titan-mini-autonomous-forklift)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -121,4 +130,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

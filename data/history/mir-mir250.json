@@ -2,7 +2,7 @@
  "id": "mir-mir250",
  "name": "MiR250",
  "manufacturer": "Mobile Industrial Robots (MiR)",
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "events": [
   {
    "date": "2026-11-19",
@@ -176,6 +176,38 @@
      "field": "product_family",
      "from": null,
      "to": "MiR"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "type": "updated",
+   "source": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "changes": [
+    {
+     "field": "cleanroom_class",
+     "from": null,
+     "to": "ISO 14644-1 Class 4"
+    },
+    {
+     "field": "env_note",
+     "from": null,
+     "to": "Maker specification sheet: optional cleanroom version (Class 4, ISO 14644-1) and an ESD version; maximum noise 42-51 dBA with standard wheels, 44-54 dBA with cleanroom wheels."
+    },
+    {
+     "field": "env_source",
+     "from": null,
+     "to": "https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf"
+    },
+    {
+     "field": "esd_safe",
+     "from": null,
+     "to": true
+    },
+    {
+     "field": "operating_noise_db",
+     "from": null,
+     "to": 51
     }
    ]
   }

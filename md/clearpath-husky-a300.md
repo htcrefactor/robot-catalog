@@ -57,6 +57,14 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Environment & compliance
+
+- Operating noise: 80 dB
+- Maker wording: Maker user manual: may emit noise up to 80 dBA at a distance of 10 cm from the robot.
+- Maker source: [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky) · [archived copy](https://web.archive.org/web/20260811112114/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 140 values from 4 documents, checked against maker sources on 2026-11-04.
@@ -298,4 +306,4 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

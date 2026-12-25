@@ -31,6 +31,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Operating noise: 70 dB
+- Maker wording: Maker page: working noise <=70 dBA.
+- Maker source: [cowarobot.com](https://cowarobot.com/business/sweeper)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 18 values from 2 documents, checked against maker sources on 2026-11-19.
@@ -104,4 +112,4 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

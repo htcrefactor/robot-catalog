@@ -41,6 +41,14 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Environment & compliance
+
+- Operating noise: 75 dB
+- Maker wording: Maker product page: sound level 75 dB(A).
+- Maker source: [my.kuka.com](https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 45 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -184,4 +192,4 @@ Checked 2026-11-19 against KUKA documents: 1,500 kg omniMove platform values mat
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -39,6 +39,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Cleanroom class: ISO 14644-1 Class 5
+- Maker wording: Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR and charging components used together as a complete system).
+- Maker source: [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 81 values from 1 document, checked against maker sources on 2026-11-04.
@@ -216,4 +224,4 @@ Checked 2026-11-19 against OMRON datasheet I855: 506 kg with battery, 1,500 kg, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

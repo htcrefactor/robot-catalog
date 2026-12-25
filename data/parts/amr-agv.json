@@ -107,7 +107,12 @@
   "auto_dock": true,
   "battery_chemistry": "Li-ion",
   "product_family": "MiR",
-  "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir250"
+  "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir250",
+  "cleanroom_class": "ISO 14644-1 Class 4",
+  "esd_safe": true,
+  "operating_noise_db": 51,
+  "env_note": "Maker specification sheet: optional cleanroom version (Class 4, ISO 14644-1) and an ESD version; maximum noise 42-51 dBA with standard wheels, 44-54 dBA with cleanroom wheels.",
+  "env_source": "https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf"
  },
  {
   "id": "mir-mir600",
@@ -261,7 +266,8 @@
    "https://mobile-industrial-robots.com/ko/contacts",
    "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
    "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050",
-   "https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling"
+   "https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling",
+   "https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf"
   ],
   "summary": "Autonomous pallet jack that detects, lifts and delivers EU pallets up to 1,200 kg using AI-based perception.",
   "safety_note": null,
@@ -322,7 +328,10 @@
   "auto_dock": true,
   "battery_chemistry": "Li-ion",
   "product_family": "MiR",
-  "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack"
+  "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack",
+  "operating_noise_db": 77.3,
+  "env_note": "Maker specifications sheet: maximum noise level 77.3 dB.",
+  "env_source": "https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf"
  },
  {
   "id": "otto-otto-100",
@@ -593,7 +602,8 @@
   "sources": [
    "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
    "https://www.kuka.com/ko-kr/",
-   "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf"
+   "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf",
+   "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US"
   ],
   "summary": "Omnidirectional (Mecanum omniMove) 1.5 t platform that navigates freely to move products through flexible production.",
   "kr_distributors": [
@@ -620,7 +630,10 @@
     "label": "KMP 1500 product presentation (PDF)",
     "lang": "en"
    }
-  ]
+  ],
+  "operating_noise_db": 75,
+  "env_note": "Maker product page: sound level 75 dB(A).",
+  "env_source": "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US"
  },
  {
   "id": "omron-ld-250",
@@ -715,7 +728,11 @@
   "successor_ids": [
    "omron-ld-150",
    "omron-ld-300"
-  ]
+  ],
+  "cleanroom_class": "ISO 14644-1 Class 5",
+  "esd_safe": true,
+  "env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR, battery and docking station); LD-250 ESD ordering code listed, compliant to IEC 61340-5-1 for electrostatic-sensitive environments.",
+  "env_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf"
  },
  {
   "id": "omron-hd-1500",
@@ -808,7 +825,10 @@
   "dock_type": "charging dock",
   "auto_dock": true,
   "battery_swappable": true,
-  "battery_chemistry": "LiFePO4"
+  "battery_chemistry": "LiFePO4",
+  "cleanroom_class": "ISO 14644-1 Class 5",
+  "env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR and charging components used together as a complete system).",
+  "env_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf"
  },
  {
   "id": "locus-robotics-locus-origin",
@@ -2638,7 +2658,10 @@
    ],
    "note": "AGILOX FAQ: 'AGILOX offers a solution in the form of a software connector that enables the integration of AGILOX vehicles into the visualization and traffic management of central control systems via VDA 5050. This VDA 5050 connector is based on version 2.1 of the VDA 5050 standard.'",
    "source": "https://www.agilox.net/en/products/"
-  }
+  },
+  "esd_safe": true,
+  "env_note": "Maker datasheet: ESD Protection Basic listed as an option.",
+  "env_source": "https://www.agilox.net/media/agilox-ocf-datasheet-en.pdf"
  },
  {
   "id": "hai-robotics-haipick-a42",
@@ -3380,7 +3403,8 @@
    "https://www.agilox.net/en/product/agilox-one",
    "https://www.agilox.net/media/data_sheet_one_a4_en.pdf",
    "https://www.agilox.net/media/agilox_products-3.pdf",
-   "https://www.agilox.net/en/products/"
+   "https://www.agilox.net/en/products/",
+   "https://www.agilox.net/media/agilox-one-datasheet-en.pdf"
   ],
   "summary": "Compact omnidirectional floor-to-floor autonomous pallet AMR using AGILOX X-SWARM fleet intelligence, lifting up to 1,000 kg.",
   "image_url": null,
@@ -3407,7 +3431,11 @@
    ],
    "note": "AGILOX FAQ: 'AGILOX offers a solution in the form of a software connector that enables the integration of AGILOX vehicles into the visualization and traffic management of central control systems via VDA 5050. This VDA 5050 connector is based on version 2.1 of the VDA 5050 standard.'",
    "source": "https://www.agilox.net/en/products/"
-  }
+  },
+  "cleanroom_class": "ISO 14644-1 Class 6",
+  "esd_safe": true,
+  "env_note": "Maker datasheet: certified for clean room applications (Class 6); ESD Protection Basic listed as an option.",
+  "env_source": "https://www.agilox.net/media/agilox-one-datasheet-en.pdf"
  },
  {
   "id": "jungheinrich-eks-215a",
@@ -4213,7 +4241,10 @@
    "source": "https://www.still.de/en-DE/company/news-press/news/detail/exv-cb-igo-still-expands-automation-portfolio-with-new-automated-counterbalance-high-lift-pallet-truck.html"
   },
   "product_family": "iGo",
-  "lineage_source": "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf"
+  "lineage_source": "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf",
+  "operating_noise_db": 66,
+  "env_note": "Maker datasheet: sound pressure level LpAZ at operator's position <=66 dB(A) (VDI 2198).",
+  "env_source": "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf"
  },
  {
   "id": "still-fm-x-igo",
@@ -4606,7 +4637,8 @@
   "official_url": "https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification",
   "sources": [
    "https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification",
-   "https://www.hikrobotics.com/en/mobilerobot/FMR"
+   "https://www.hikrobotics.com/en/mobilerobot/FMR",
+   "https://productphoto.tecsys.dk/DOCUMENTS/HIK/FMR-datasheet.pdf"
   ],
   "summary": "Hikrobot's F4 stacking-series forklift AMR rated for 1,000 kg with 1.3-3 m lift heights, for pallet transfer in factories and warehouses.",
   "image_url": null,
@@ -4616,7 +4648,10 @@
    "https://data.robo2u.com/robots/hikrobot-f4-1000c"
   ],
   "verification": "official",
-  "note": "Maker writes the model F4-1000-C (F4 stacker series, FMR line). Hikrobot's spec wiki lists five variants; values are the 1.3 m lift / 2D variant (H 1,984 mm, 616 kg); 2 m and 3 m lift variants weigh 704/750 kg."
+  "note": "Maker writes the model F4-1000-C (F4 stacker series, FMR line). Hikrobot's spec wiki lists five variants; values are the 1.3 m lift / 2D variant (H 1,984 mm, 616 kg); 2 m and 3 m lift variants weigh 704/750 kg.",
+  "operating_noise_db": 75,
+  "env_note": "Maker datasheet (MR-F4-1000-C(HI)): noise <=75 dB.",
+  "env_source": "https://productphoto.tecsys.dk/DOCUMENTS/HIK/FMR-datasheet.pdf"
  },
  {
   "id": "hikrobot-tp6-50sch",
@@ -6105,7 +6140,10 @@
    "omron-ld-250"
   ],
   "product_family": "LD",
-  "lineage_source": "https://robotics.omron.com/new-ld-series/"
+  "lineage_source": "https://robotics.omron.com/new-ld-series/",
+  "cleanroom_class": "ISO 14644-1 Class 5",
+  "env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR and charging components used together as a complete system).",
+  "env_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf"
  },
  {
   "id": "omron-ld-300",
@@ -6198,7 +6236,10 @@
    "omron-ld-250"
   ],
   "product_family": "LD",
-  "lineage_source": "https://robotics.omron.com/new-ld-series/"
+  "lineage_source": "https://robotics.omron.com/new-ld-series/",
+  "cleanroom_class": "ISO 14644-1 Class 5",
+  "env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR and charging components used together as a complete system).",
+  "env_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf"
  },
  {
   "id": "reeman-hammer-counterbalanced-autonomous-forklift-2",
@@ -6250,7 +6291,10 @@
   "dock_type": "charging dock",
   "auto_dock": true,
   "battery_swappable": true,
-  "battery_chemistry": "LiFePO4"
+  "battery_chemistry": "LiFePO4",
+  "operating_noise_db": 70,
+  "env_note": "Maker page: driver ear noise <70 dB(A).",
+  "env_source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
  },
  {
   "id": "reeman-titan-mini-autonomous-forklift",
@@ -6290,12 +6334,16 @@
   "note": "Maker page: 2 T capacity, 300 kg light body, autonomous navigation, elevator integration.",
   "sensors": [],
   "sources": [
-   "https://www.reemanrobot.com/forklift/titan-mini-autonomous-forklift.html"
+   "https://www.reemanrobot.com/forklift/titan-mini-autonomous-forklift.html",
+   "https://reemanbot.com/products/titan-mini-autonomous-forklift"
   ],
   "videos": [],
   "seen_on": [
    "https://botupyourlife.com/en/robots/reeman-titan-mini-autonomous-forklift/"
-  ]
+  ],
+  "operating_noise_db": 70,
+  "env_note": "Maker page: noise <70 dBA (DIN 12053).",
+  "env_source": "https://reemanbot.com/products/titan-mini-autonomous-forklift"
  },
  {
   "id": "reeman-x-ant-autonomous-forklift",
@@ -6352,7 +6400,10 @@
   "dock_type": "charging dock",
   "auto_dock": true,
   "battery_swappable": true,
-  "battery_chemistry": "LiFePO4"
+  "battery_chemistry": "LiFePO4",
+  "operating_noise_db": 70,
+  "env_note": "Maker page: driver ear noise <70 dB(A).",
+  "env_source": "https://reemanbot.com/products/x-ant-autonomous-forklift"
  },
  {
   "id": "reeman-rhinoceros-autonomous-forklift-3",
@@ -6464,7 +6515,10 @@
   },
   "battery_capacity_wh": 1502,
   "charge_time_full_min": 77,
-  "battery_chemistry": "Li-ion"
+  "battery_chemistry": "Li-ion",
+  "esd_safe": true,
+  "env_note": "Maker datasheet: certifications CE and ESD; load-surface discharge resistance 10^4 to 10^9 ohm.",
+  "env_source": "https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf"
  },
  {
   "id": "piezo-sonic-mighty-d4",
@@ -6864,7 +6918,10 @@
     "kind": "direct",
     "url": "https://www.kuka.com/ko-kr/"
    }
-  ]
+  ],
+  "esd_safe": true,
+  "env_note": "Maker press release: cleanroom and ESD versions enable use in special areas of application (cleanroom class not stated).",
+  "env_source": "https://www.kuka.com/en-us/company/press/news/2025/08/the-new-kmp-250p"
  },
  {
   "id": "csjbot-panda-amr-f150",

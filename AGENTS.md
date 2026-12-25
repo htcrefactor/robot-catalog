@@ -727,3 +727,54 @@ link and the form must keep the same name.
    maker update is triaged by the same rule: being a maker does not replace the source — the
    submitted value is applied only where the maker's own official page, datasheet, manual or
    release states it.
+
+## 20. Environment and compliance (`cleanroom_class`, `esd_safe`, `washdown_food_grade`, `operating_noise_db`, `export_control_note`, issue #246)
+
+Buyers need the cleanroom class, ESD-safety, food-grade / washdown rating, operating noise level
+and export-control note a maker publishes. Each record may carry these optional fields; the full
+rule set is in `data/SCHEMA.md` ("Environment and compliance").
+
+```json
+"cleanroom_class": "ISO 14644-1 Class 5",
+"esd_safe": true,
+"washdown_food_grade": true,
+"operating_noise_db": 62,
+"export_control_note": "US ECCN: EAR-99; 8479.50.00.00 Industrial Robots (no ITAR restrictions)",
+"env_source": "https://…/datasheet.pdf",
+"env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR, battery and docking station)."
+```
+
+- **Official maker sources only**, listed in the record's `sources`; `env_source` is the one maker
+  document behind the values. Never infer a cleanroom class from a photo or a marketing sentence
+  without a stated rating, never guess an export classification, and leave a field out when the
+  maker says nothing (empty is not "no": a boolean is false only on an explicit maker statement).
+- `cleanroom_class` is normalised to `ISO 14644-1 Class N` (N 1-9) with the maker's own wording in
+  `env_note`; `operating_noise_db` is in dB and keeps the upper bound of a stated range or limit,
+  with the wording in `env_note`. `verification` is unchanged and nothing is scored or ranked.
+- `scripts/validate.py` fails on a bad class, a non-boolean, a noise value outside (0, 140], an
+  over-long note, or values without an `env_source` in `sources`. `scripts/lint_units.py` accepts dB
+  noise figures and the ISO 14644 class formats (`ISO 14644-1 Class N`, `ISO Class N`, `ISO N`,
+  `Class N`, with an optional / Class 100).
+
+**Where it shows.** `robot.html` ("Environment & compliance" panel), `table.html` (Cleanroom,
+ESD-safe, Food-grade, Noise and Export control columns; `?cleanroom=…`, `?esd=1|0`, `?washdown=1|0`,
+`?noise=has|60|70`, `?expctl=has`), `index.html` filter chips (`?env=…`), `data/robots.csv`,
+`data/export/robots.parquet`, the static JSON API (`openapi.json`), `jsonld/<id>.json`,
+`md/<id>.md`, `llms.txt`, `llms-full.txt`, `changes.html` / `changes.ko.html` and the glossary
+(`data/glossary.json` fields + the ISO 14644-1 standard, EN and KO). Every UI string is in
+`assets/i18n.js` in both languages (`env_*`, `envchip_*`, `col_cleanroom`, `col_esd`, `col_washdown`,
+`col_noise`, `col_expctl`, `flt_env`, `f_env_source`).
+
+**To rebuild:** edit the records in `data/parts/` by id, add the maker document to `sources`, then
+
+```
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_glossary.py
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/build_jsonld.py
+python3 scripts/build_makers.py
+python3 scripts/validate.py
+python3 scripts/test_environment.py
+python3 scripts/test_lint_units.py
+```

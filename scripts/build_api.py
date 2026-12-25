@@ -243,6 +243,13 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             "predecessor_ids": {"type": "array", "items": {"type": "string"}, "description": "Catalog ids the maker states as the previous model(s); reciprocal with that record's successor_ids."},
             "successor_ids": {"type": "array", "items": {"type": "string"}, "description": "Catalog ids the maker states as the next model(s); reciprocal with that record's predecessor_ids."},
             "lineage_source": {"type": "string", "format": "uri", "description": "Maker page behind the lineage values; also listed in the record's sources."},
+            "cleanroom_class": {"type": "string", "description": "ISO 14644-1 cleanroom class the maker states (issue #246), written \"ISO 14644-1 Class N\"; absent when the maker states none."},
+            "esd_safe": {"type": "boolean", "description": "True when the maker states the robot or a named version is ESD-safe; absent when the maker says nothing."},
+            "washdown_food_grade": {"type": "boolean", "description": "True when the maker states a food-grade or washdown rating for the robot or its food-contact compartment; absent when the maker says nothing."},
+            "operating_noise_db": {"type": "number", "description": "Operating noise level the maker states, in dB (upper bound when a range or limit is stated); absent when the maker states none."},
+            "export_control_note": {"type": "string", "description": "Export-control statement the maker publishes (ECCN / dual-use note), copied as stated; absent when the maker publishes none."},
+            "env_source": {"type": "string", "format": "uri", "description": "Maker document behind the environment and compliance values; also listed in the record's sources."},
+            "env_note": {"type": "string", "description": "The maker's own wording and qualifier for the environment values (option, range, measurement basis, which part it covers)."},
         },
         "additionalProperties": True,
     }

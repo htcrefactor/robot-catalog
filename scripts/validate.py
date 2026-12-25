@@ -535,6 +535,55 @@ def check_lineage(r, rid, records):
         err.append(f"{rid}: lineage fields set but lineage_source is missing — cite the maker page")
 
 
+# Environment and compliance (issue #246): optional record fields for the maker-stated cleanroom
+# class, ESD-safety, food-grade / washdown rating, operating noise level and export-control note.
+# A record with any of them must cite the maker document behind them in `env_source`, which is also
+# in `sources`. Values are only what the maker states: a boolean is true/false only on an explicit
+# maker statement, the cleanroom class is normalised to "ISO 14644-1 Class N" (N 1-9) with the
+# maker's own wording kept in env_note, and the noise figure is in dB (upper bound of a stated range).
+ENV_KEYS = ("cleanroom_class", "esd_safe", "washdown_food_grade", "operating_noise_db", "export_control_note")
+CLEANROOM_CLASS_RE = re.compile(r"^ISO 14644-1 Class [1-9]$")
+
+def check_environment(r, rid):
+    """One record's environment and compliance fields (issue #246)."""
+    present = [k for k in ENV_KEYS if r.get(k) is not None]
+    src = r.get("env_source")
+    note = r.get("env_note")
+    if src is not None:
+        if not (isinstance(src, str) and src.startswith("https://")):
+            err.append(f"{rid}: env_source must be an https URL")
+        elif src not in (r.get("sources") or []):
+            err.append(f"{rid}: env_source {src} is not listed in sources")
+        if not present:
+            err.append(f"{rid}: env_source is set but no environment value is recorded")
+    elif present:
+        err.append(f"{rid}: environment fields set but env_source is missing — cite the maker document")
+    if note is not None:
+        if not isinstance(note, str) or not note.strip() or len(note) > 400:
+            err.append(f"{rid}: env_note must be a non-empty string of at most 400 characters")
+        elif note != note.strip():
+            err.append(f"{rid}: env_note has leading or trailing whitespace")
+        if not present:
+            err.append(f"{rid}: env_note is set but no environment value is recorded")
+    cc = r.get("cleanroom_class")
+    if cc is not None and not (isinstance(cc, str) and CLEANROOM_CLASS_RE.match(cc)):
+        err.append(f"{rid}: cleanroom_class must be \"ISO 14644-1 Class N\" (N 1-9), got {cc!r}")
+    for k in ("esd_safe", "washdown_food_grade"):
+        v = r.get(k)
+        if v is not None and not isinstance(v, bool):
+            err.append(f"{rid}: {k} must be true or false, got {v!r}")
+    nz = r.get("operating_noise_db")
+    if nz is not None:
+        if isinstance(nz, bool) or not isinstance(nz, (int, float)) or not (0 < nz <= 140):
+            err.append(f"{rid}: operating_noise_db must be a number of dB in (0, 140], got {nz!r}")
+    ec = r.get("export_control_note")
+    if ec is not None:
+        if not isinstance(ec, str) or not ec.strip() or len(ec) > 300:
+            err.append(f"{rid}: export_control_note must be a non-empty string of at most 300 characters")
+        elif ec != ec.strip():
+            err.append(f"{rid}: export_control_note has leading or trailing whitespace")
+
+
 def load_fx():
     p = os.path.join(root, "data/fx.json")
     try:
@@ -602,6 +651,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         check_interop(r, i)
         check_battery(r, i)
         check_downloads(r, i)
+        check_environment(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
             v = r.get(k)

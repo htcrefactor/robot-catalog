@@ -43,6 +43,14 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- ESD-safe: yes
+- Maker wording: Maker datasheet: certifications CE and ESD; load-surface discharge resistance 10^4 to 10^9 ohm.
+- Maker source: [neura-mobile-robots.com](https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 40 values from 3 documents, checked against maker sources on 2026-12-13.
@@ -175,4 +183,4 @@ Series production started and first units are being delivered (NEURA press relea
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

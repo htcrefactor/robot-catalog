@@ -1042,7 +1042,10 @@
   "compute_source": "https://www.1x.tech/neo",
   "compute_tops": null,
   "compute_soc": "NVIDIA Jetson Thor",
-  "battery_capacity_wh": 842
+  "battery_capacity_wh": 842,
+  "operating_noise_db": 22,
+  "env_note": "Maker product page: audible noise 22 dB.",
+  "env_source": "https://www.1x.tech/neo"
  },
  {
   "id": "booster-t1",
@@ -1160,7 +1163,10 @@
     "label": "T1 product manual — specifications (docs.booster.tech)",
     "lang": "en"
    }
-  ]
+  ],
+  "operating_noise_db": 70,
+  "env_note": "Maker manual: walking noise <=70 dB.",
+  "env_source": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
  },
  {
   "id": "engineai-pm01",
@@ -29866,7 +29872,10 @@
   "compute_soc": null,
   "last_verified": "2026-12-23",
   "name_ko": null,
-  "manufacturer_ko": null
+  "manufacturer_ko": null,
+  "operating_noise_db": 50,
+  "env_note": "Maker states operating noise below 50 dB (launch release, 22 Dec 2026; product page is script-rendered).",
+  "env_source": "https://x2robot.com/product/xcocobot"
  },
  {
   "id": "knr-systems-super-humanoid",
