@@ -63,6 +63,16 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Cleanroom class: ISO 14644-1 Class 4
+- ESD-safe: yes
+- Operating noise: 51 dB
+- Maker wording: Maker specification sheet: optional cleanroom version (Class 4, ISO 14644-1) and an ESD version; maximum noise 42-51 dBA with standard wheels, 44-54 dBA with cleanroom wheels.
+- Maker source: [ai.motion.com](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 104 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -256,4 +266,4 @@ Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 25
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

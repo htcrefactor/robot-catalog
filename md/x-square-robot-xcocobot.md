@@ -22,6 +22,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Environment & compliance
+
+- Operating noise: 50 dB
+- Maker wording: Maker states operating noise below 50 dB (launch release, 22 Dec 2026; product page is script-rendered).
+- Maker source: [x2robot.com](https://x2robot.com/product/xcocobot)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 18 values from 3 documents, checked against maker sources on 2026-12-23.
@@ -102,4 +110,4 @@ Unveiled 2026-12-22 (CES 2027 debut, 6-9 Jan, booth 40017 South Hall 3). The mak
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

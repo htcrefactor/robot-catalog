@@ -24,6 +24,8 @@ CSV_COLUMNS = [
     "sdk_languages", "sdk_url", "sim_models", "api_access", "api_source",
     "has_downloads", "download_types", "downloads", "sensors",
     "product_family", "predecessor_ids", "successor_ids", "lineage_source",
+    "cleanroom_class", "esd_safe", "washdown_food_grade", "operating_noise_db",
+    "export_control_note", "env_source", "env_note",
     "price_usd", "price_note", "official_url", "summary",
     "sources", "verification", "last_verified", "data_source",
     "archive_url_count",

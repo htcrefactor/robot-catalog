@@ -62,6 +62,14 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Operating noise: 60 dB
+- Maker wording: DEEP Robotics user manual V2.0.5 (silent gait): standing still <=50 dB, walking noise <=60 dB.
+- Maker source: [cdn.robotshop.com](https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 66 values from 6 documents, checked against maker sources on 2026-11-04.
@@ -236,4 +244,4 @@ Maker X30 page: X30 Pro is ~1000 x 470 x 715 mm and ~59 kg (X30: 695 mm, ~56 kg)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

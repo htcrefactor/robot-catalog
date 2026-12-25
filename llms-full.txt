@@ -5,7 +5,7 @@
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-25. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-26. No scoring, no ranking.
 
 ## AMR (112)
 
@@ -59,6 +59,7 @@
 - AMR · Wheeled · Commercial · Austria · released 2021
 - Summary: Omnidirectional counterbalanced autonomous forklift that lifts pallets and closed load carriers up to 1,500 kg from floor to 1.6 m in narrow aisles, coordinated by AGILOX X-SWARM.
 - Specs: Length 2,795 mm; Width 1,200 mm; Height 2,566 mm; Weight 3,600 kg; Payload 1,500 kg; Max speed 1.4 m/s (5.0 km/h); Released 2021; Status Commercial; Sensors Safety laser scanners (360° safety field), Obstacle avoidance sensors, Optional barcode reader
+- Environment & compliance: ESD-safe yes; source https://www.agilox.net/media/agilox-ocf-datasheet-en.pdf
 - Sources: https://www.agilox.net/en/product/agilox-ocf, https://www.agilox.net/media/agilox-ocf-datasheet-en.pdf, https://www.agilox.net/en/products/
 
 ### AGILOX AGILOX ONE
@@ -69,7 +70,8 @@
 - AMR · Wheeled · Commercial · Austria
 - Summary: Compact omnidirectional floor-to-floor autonomous pallet AMR using AGILOX X-SWARM fleet intelligence, lifting up to 1,000 kg.
 - Specs: Length 1,511 mm; Width 810 mm; Height 1,862 mm; Weight 400 kg; Payload 1,000 kg; Max speed 1.4 m/s (5.0 km/h); Wheels 4; Status Commercial; Sensors Safety laser scanners (360°)
-- Sources: https://www.agilox.net/en/product/agilox-one, https://www.agilox.net/media/data_sheet_one_a4_en.pdf, https://www.agilox.net/media/agilox_products-3.pdf, https://www.agilox.net/en/products/
+- Environment & compliance: cleanroom ISO 14644-1 Class 6; ESD-safe yes; source https://www.agilox.net/media/agilox-one-datasheet-en.pdf
+- Sources: https://www.agilox.net/en/product/agilox-one, https://www.agilox.net/media/data_sheet_one_a4_en.pdf, https://www.agilox.net/media/agilox_products-3.pdf, https://www.agilox.net/en/products/, https://www.agilox.net/media/agilox-one-datasheet-en.pdf
 
 ### Amazon Robotics Hercules (H Drive)
 
@@ -340,7 +342,8 @@
 - AMR · Wheeled · Commercial · China
 - Summary: Hikrobot's F4 stacking-series forklift AMR rated for 1,000 kg with 1.3-3 m lift heights, for pallet transfer in factories and warehouses.
 - Specs: Length 1,653 mm; Width 990 mm; Height 1,984 mm; Weight 616 kg; Payload 1,000 kg; Status Commercial; Sensors Laser SLAM, Safety LiDAR, Pneumatic bumper
-- Sources: https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification, https://www.hikrobotics.com/en/mobilerobot/FMR
+- Environment & compliance: noise 75 dB; source https://productphoto.tecsys.dk/DOCUMENTS/HIK/FMR-datasheet.pdf
+- Sources: https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification, https://www.hikrobotics.com/en/mobilerobot/FMR, https://productphoto.tecsys.dk/DOCUMENTS/HIK/FMR-datasheet.pdf
 
 ### Hikrobot HIKPAD
 
@@ -432,6 +435,7 @@
 - Specs: Length 2,000 mm; Width 800 mm; Height 470 mm; Weight 711 kg; Payload 1,500 kg; Max speed 1 m/s (3.6 km/h); Wheel diameter 310 mm; Runtime 4 h; Battery 4,992 Wh; Status Commercial; Sensors Integrated safety laser scanners
 - Battery and charging: Full charge time: 60 min; Dock type: charging contact plate
 - Official downloads: datasheet KUKA AMR product brochure (PDF) — https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf; other KMP 1500 product presentation (PDF) — https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf
+- Environment & compliance: noise 75 dB; source https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US
 - Sources: https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US, https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf, https://www.kuka.com/ko-kr/, https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf
 
 ### KUKA KMP 1500P diffDrive
@@ -453,6 +457,7 @@
 - Summary: Compact differential-drive Topload AMR for 250 kg loads with optional 60 mm lift, 2 m/s speed, 8 h runtime and VDA 5050 interface.
 - Specs: Length 800 mm; Width 520 mm; Height 300 mm; Payload 250 kg; Max speed 2 m/s (7.2 km/h); Runtime 8 h; IP rating IP24; Released 2025; Status Commercial; Sensors 2 diagonal laser scanners, 3D camera
 - Battery and charging: Battery chemistry: LiFePO4
+- Environment & compliance: ESD-safe yes; source https://www.kuka.com/en-us/company/press/news/2025/08/the-new-kmp-250p
 - Sources: https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/topload-transport-robots, https://www.kuka.com/en-us/company/press/news/2025/08/the-new-kmp-250p, https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/amr-universities-education, https://www.kuka.com/ko-kr/
 
 ### KUKA KMP 3000P
@@ -507,8 +512,9 @@
 - Specs: Length 1,934 mm; Width 820 mm; Height 2,120 mm; Weight 750 kg; Payload 1,200 kg; Max speed 1.5 m/s (5.4 km/h); Runtime 10 h; IP rating IP52; Status Commercial; Sensors 3x SICK safety laser scanners (360°), 5x 3D cameras, 1x 3D LiDAR, 1x ultrasonic sensor (pallet-on-fork check), AI-based pallet detection
 - Battery and charging: Battery chemistry: Li-ion; Auto-dock: yes; Dock type: charging dock; Opportunity charging: yes
 - Product lineage: family MiR; source https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack
+- Environment & compliance: noise 77.3 dB; source https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf
 - Availability: sold in BR, CA, ES, FI, FR, GB, IE, IT, KR, LV, NL, RO, US — https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/ko/contacts
-- Sources: https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack, https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications, https://mobile-industrial-robots.com/ko/contacts, https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050, https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling
+- Sources: https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack, https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack/specifications, https://mobile-industrial-robots.com/ko/contacts, https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050, https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling, https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf
 
 ### Mobile Industrial Robots (MiR) MiR1350
 
@@ -532,6 +538,7 @@
 - Specs: Length 800 mm; Width 580 mm; Height 300 mm; Weight 94 kg; Payload 250 kg; Max speed 2 m/s (7.2 km/h); Wheel diameter 200 mm; Max slope 2.86 °; Ground clearance 25 mm; Runtime 13 h; Battery 1,630 Wh; IP rating IP21; Status Commercial; Sensors 2x SICK nanoScan3 safety laser scanners (360°), 2x 3D cameras, 8x proximity sensors
 - Battery and charging: Battery capacity (maker-stated): 1,630 Wh; Battery chemistry: Li-ion; Auto-dock: yes; Dock type: charging dock
 - Product lineage: family MiR; source https://mobile-industrial-robots.com/products/robots/mir250
+- Environment & compliance: cleanroom ISO 14644-1 Class 4; ESD-safe yes; noise 51 dB; source https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf
 - Availability: sold in BR, CA, ES, FI, FR, GB, IE, IT, KR, LV, NL, RO, US — https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/ko/contacts
 - Sources: https://mobile-industrial-robots.com/products/robots/mir250, https://mobile-industrial-robots.com/products/robots/mir250/specifications, https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf, https://mobile-industrial-robots.com/ko/contacts, https://mobile-industrial-robots.com/contacts/approved-system-integrators, https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050
 
@@ -607,6 +614,7 @@
 - Summary: Narrow (405 mm wide) indoor AMR that picks up floor dollies carrying small load carriers with an integrated 260 kg lifting platform; laser natural-landmark navigation, VDA 5050 fleet support.
 - Specs: Length 1,046 mm; Width 405 mm; Height 912 mm; Weight 88 kg; Payload 260 kg; Max speed 1 m/s (3.6 km/h); Runtime 5.5 h; Battery 1,502 Wh; Released 2026; Status Commercial; Sensors Safety laser scanner (front and rear), 2 stereo cameras (3D obstacle detection), Inductive dolly-detection sensor
 - Battery and charging: Battery capacity (maker-stated): 1,502 Wh; Battery chemistry: Li-ion; Full charge time: 77 min
+- Environment & compliance: ESD-safe yes; source https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf
 - Sources: https://neura-mobile-robots.com/en/automated-guided-vehicles/trolley-move/, https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf, https://www.pressebox.de/pressemitteilung/neura-mobile-robots-gmbh/TROLLEY-MOVE-automatisiert-die-Montageversorgung/boxid/1324438
 
 ### NEURA Robotics MAV (MAV 1500)
@@ -628,6 +636,7 @@
 - Summary: Heavy-duty AMR for pallets and large assemblies up to 1,500 kg with 360° safety coverage.
 - Specs: Weight 506 kg; Payload 1,500 kg; Max speed 1.8 m/s (6.5 km/h); Max slope 5 °; Max step height 10 mm; Min turning radius 0 mm; Runtime 9 h; Battery 3,590 Wh; IP rating IP20; Status Commercial; API yes; Compute Internally mounted OMRON NX102 controller (Ethernet access); Sensors 2x safety laser scanners (360°), 2x low lasers, Optional supplementary laser scanners
 - Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock; Battery certifications: UN 38.3, UL 2271
+- Environment & compliance: cleanroom ISO 14644-1 Class 5; source https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf
 - Sources: https://robotics.omron.com/products/mobile-robots/hd-series/hd-1500, https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf, https://www.omron.co.kr/, https://robotics.omron.com/ko/products/mobile-robots/ld-series/ld-250/
 
 ### OMRON LD-150
@@ -641,6 +650,7 @@
 - Battery and charging: Battery capacity (maker-stated): 1,074 Wh; Battery chemistry: LiFePO4; Auto-dock: yes; Dock type: wireless charging; Battery certifications: UN 38.3, IEC 62619, UL 2271
 - Official downloads: datasheet OMRON LD-150/300 mobile robot datasheet (PDF) — https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
 - Product lineage: family LD; predecessor omron-ld-250; source https://robotics.omron.com/new-ld-series/
+- Environment & compliance: cleanroom ISO 14644-1 Class 5; source https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
 - Sources: https://robotics.omron.com/new-ld-series/, https://robotics.omron.com/news/new-ld-series-amr-launch/, https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
 
 ### OMRON LD-250
@@ -653,6 +663,7 @@
 - Specs: Length 969 mm; Height 383 mm; Weight 148 kg; Payload 250 kg; Max speed 1.2 m/s (4.3 km/h); Max slope 1.7 °; Max step height 10 mm; Runtime 10 h; Battery 1,843 Wh; IP rating IP20; Status Commercial; API yes; Sensors Front safety laser scanner (240°, PLd), Low front laser (126°), Rear ToF sensors, Optional side lasers (270°)
 - Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Full charge time: 130 min; Auto-dock: yes; Dock type: charging dock; Battery certifications: UN 38.3, UL 2271
 - Product lineage: family LD; successor omron-ld-150, omron-ld-300; source https://robotics.omron.com/new-ld-series/
+- Environment & compliance: cleanroom ISO 14644-1 Class 5; ESD-safe yes; source https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf
 - Sources: https://robotics.omron.com/products/mobile-robots/ld-series/ld-250/, https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf, https://www.omron.co.kr/, https://robotics.omron.com/ko/products/mobile-robots/ld-series/ld-250/, https://robotics.omron.com/new-ld-series/
 
 ### OMRON LD-300
@@ -666,6 +677,7 @@
 - Battery and charging: Battery capacity (maker-stated): 1,074 Wh; Battery chemistry: LiFePO4; Auto-dock: yes; Dock type: wireless charging; Battery certifications: UN 38.3, IEC 62619, UL 2271
 - Official downloads: datasheet OMRON LD-150/300 mobile robot datasheet (PDF) — https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
 - Product lineage: family LD; predecessor omron-ld-250; source https://robotics.omron.com/new-ld-series/
+- Environment & compliance: cleanroom ISO 14644-1 Class 5; source https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
 - Sources: https://robotics.omron.com/new-ld-series/, https://robotics.omron.com/news/new-ld-series-amr-launch/, https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf
 
 ### OrionStar CarryBot
@@ -911,6 +923,7 @@
 - Summary: Counterbalanced autonomous pallet forklift with 3D pallet recognition, quick-change battery and automatic charging.
 - Specs: Payload 1,200 kg; Min turning radius 1,130 mm; Status Commercial
 - Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock
+- Environment & compliance: noise 70 dB; source https://reemanbot.com/products/hammer-2-autonomous-forklift
 - Sources: https://www.reemanrobot.com/forklift/stackman-1200-autonomous-forklift-trucks.html, https://reemanbot.com/products/hammer-2-autonomous-forklift
 
 ### Reeman Hussar Pro
@@ -961,7 +974,8 @@
 - AMR · Wheeled · Commercial · China
 - Summary: Compact autonomous forklift for material cart handling with elevator integration for cross-floor delivery.
 - Specs: Weight 300 kg; Payload 2,000 kg; Status Commercial
-- Sources: https://www.reemanrobot.com/forklift/titan-mini-autonomous-forklift.html
+- Environment & compliance: noise 70 dB; source https://reemanbot.com/products/titan-mini-autonomous-forklift
+- Sources: https://www.reemanrobot.com/forklift/titan-mini-autonomous-forklift.html, https://reemanbot.com/products/titan-mini-autonomous-forklift
 
 ### Reeman Waterproof Ant
 
@@ -983,6 +997,7 @@
 - Summary: Compact autonomous forklift with 2-ton capacity, laser SLAM navigation and elevator capability for confined spaces.
 - Specs: Payload 2,000 kg; Min turning radius 1,448 mm; Status Commercial; Sensors 360° stereo vision, 50 m single-line LiDAR, 3D obstacle-avoidance camera, Industrial pallet detection
 - Battery and charging: Battery chemistry: LiFePO4; Swappable battery: yes; Auto-dock: yes; Dock type: charging dock
+- Environment & compliance: noise 70 dB; source https://reemanbot.com/products/x-ant-autonomous-forklift
 - Sources: https://www.reemanrobot.com/forklift/x-ant-autonomous-forklift.html, https://reemanbot.com/products/x-ant-autonomous-forklift
 
 ### Robot.com (formerly Kiwibot) R Cargo
@@ -1252,6 +1267,7 @@
 - Summary: Automated counterbalance high-lift pallet stacker with cantilever forks for picking up pallets and special load carriers at any transfer point, up to 3.8 m.
 - Specs: Length 3,133 mm; Width 920 mm; Height 2,015 mm; Weight 2,486 kg; Payload 1,400 kg; Max speed 2 m/s (7.2 km/h); Released 2026; Status Commercial; Sensors Navigation laser, 360° safety laser scanners, Additional obstacle sensors (EasyProtectPlus option)
 - Product lineage: family iGo; source https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf
+- Environment & compliance: noise 66 dB; source https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf
 - Sources: https://www.still.de/en-DE/trucks/new-trucks/automated-industrial-trucks/exv-cb-igo.html, https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf, https://www.still.de/en-DE/company/news-press/news/detail/exv-cb-igo-still-expands-automation-portfolio-with-new-automated-counterbalance-high-lift-pallet-truck.html
 
 ### STILL FM-X iGo (FM-X 12/17/25 iGo)
@@ -1346,6 +1362,7 @@
 - Summary: Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands IP68, body IP44; imperial specs converted (5'6", 66 lb, 55 lb carry).
 - Specs: Height 1,676 mm; Weight 29.9 kg; Payload 24.9 kg; Max speed 6.2 m/s (22.3 km/h); Degrees of freedom 75; Runtime 4 h; Battery 842 Wh; IP rating IP44; Status Pre-order; Price US$20,000 (Early Access US$20,000 per 1X's order page; a US$499/month subscription option is also listed); On-board compute yes; Compute 1X NEO Cortex (NVIDIA Jetson Thor), up to 2070 FP4 TFLOPS; Sensors Dual 8.85MP 90Hz stereo fisheye cameras, 4 beamforming microphones
 - Battery and charging: Battery capacity (maker-stated): 842 Wh
+- Environment & compliance: noise 22 dB; source https://www.1x.tech/neo
 - Sources: https://www.1x.tech/neo, https://www.1x.tech/order
 
 ### A-SET Training & Research Institutes Manav
@@ -2178,6 +2195,7 @@
 - Specs: Height 1,180 mm; Weight 30 kg; Max speed 1 m/s (3.6 km/h); Degrees of freedom 23; Runtime 2 h; Status Discontinued; API yes; SDK yes; ROS yes; ROS 2 yes; SDK languages C++; Simulation models URDF, MJCF; API access open; On-board compute yes; Compute NVIDIA Jetson AGX Orin (200 TOPS) in Basic; Standard and Customized add an Intel i7 board; Sensors Depth camera, Microphone array, Speaker
 - Battery and charging: Swappable battery: yes; Full charge time: 120 min
 - Official downloads: urdf T1 23-DoF URDF (booster_assets) — https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf; mjcf T1 23-DoF MJCF model (booster_assets) — https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml; sdk Booster Robotics SDK (GitHub) — https://github.com/BoosterRobotics/booster_robotics_sdk; manual T1 product manual — specifications (docs.booster.tech) — https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/
+- Environment & compliance: noise 70 dB; source https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/
 - Sources: https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/, https://www.booster.tech/booster-t1/, https://humanoidstore.co/robots/booster-t1, https://github.com/BoosterRobotics/booster_robotics_sdk, https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf, https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml, https://github.com/BoosterRobotics/booster_assets, https://github.com/BoosterRobotics/booster_robotics_sdk_ros2, https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/
 
 ### Booster Robotics T2
@@ -6844,6 +6862,7 @@
 - Humanoid · Wheeled · Announced · China · released 2026
 - Summary: Wheeled dual-arm service robot (Chinese name Yezai) for hotels, care homes, museums and serviced apartments, on a four-wheel-steer omnidirectional base with a lift and waist joint; first robot to run X Square's WALL-B model natively.
 - Specs: Length 550 mm; Width 490 mm; Payload 3 kg; Wheels 4; Released 2026; Status Announced
+- Environment & compliance: noise 50 dB; source https://x2robot.com/product/xcocobot
 - Sources: https://x2robot.com/product/xcocobot, https://www.ithome.com/1/045/577.htm, https://www.humanoidsdaily.com/news/x-square-xcocobot-wheeled-service-robot-ces-2027
 
 ### XGSynBot Z1
@@ -7630,6 +7649,7 @@
 - Battery and charging: Battery chemistry: Li-ion (ternary); Swappable battery: yes; Full charge time: 180 min; Auto-dock: yes; Dock type: charging dock
 - Official downloads: urdf X30 URDF (deep_robotics_model) — https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf; mjcf X30 MJCF model (deep_robotics_model) — https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml; other X30 USD asset (deep_robotics_model) — https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd; sdk DEEP Robotics SDK (sdk_deploy) — https://github.com/DeepRoboticsLab/sdk_deploy
 - Product lineage: family Jueying X; source https://www.deeprobotics.cn/en/index/product3.html
+- Environment & compliance: noise 60 dB; source https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf
 - Sources: https://www.deeprobotics.cn/en/index/product3.html, https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml, https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd, https://github.com/DeepRoboticsLab/sdk_deploy
 
 ### DFKI Quad B12
@@ -7878,6 +7898,7 @@
 - Summary: Rugged all-weather quadruped UGV for defense, public safety and industrial inspection with modular payloads.
 - Specs: Length 950 mm; Width 570 mm; Height 685 mm; Weight 51 kg; Payload 10 kg; Max speed 2.4 m/s (8.6 km/h); Degrees of freedom 12; Stairs yes; Ground clearance 419 mm; Runtime 3.15 h; IP rating IP67; Status Commercial; API yes; ROS yes; On-board compute yes; Compute NVIDIA Xavier, 32 GB RAM, 2 TB NVMe SSD; Sensors RGB camera ×5 (1080p), Intel RealSense D435 depth ×4, Dual-antenna RTK GPS
 - Battery and charging: Swappable battery: yes; Full charge time: 180 min; Auto-dock: yes; Dock type: wireless charging
+- Environment & compliance: export control: US ECCN: EAR-99; 8479.50.00.00 Industrial Robots (no ITAR restrictions); source https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf
 - Sources: https://www.ghostrobotics.io/vision-60, https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf
 
 ### GreenTrans GT3X
@@ -8977,7 +8998,8 @@
 - Summary: Self-balancing two-wheel-legged open development platform with six direct-drive joints; 4 kg payload standing, 80 kg in crouched mode, near-silent operation.
 - Specs: Length 540 mm; Width 371 mm; Height 491 mm; Weight 22.9 kg; Payload 4 kg; Max speed 2 m/s (7.2 km/h); Wheels 2; Degrees of freedom 6; Max step height 80 mm; Runtime 1.5 h; Battery 178 Wh; Status Commercial; SDK yes; On-board compute yes; Compute Raspberry Pi 4 Model B (Ubuntu 20.04)
 - Battery and charging: Battery capacity (maker-stated): 178 Wh; Full charge time: 60 min
-- Sources: https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306, https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform
+- Environment & compliance: noise 49 dB; source https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot
+- Sources: https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306, https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform, https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot
 
 ### Faraday Future FX Aegis Mega
 
@@ -9368,7 +9390,8 @@
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=bear-robotics-servi
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/bear-robotics-servi.md
 - Indoor delivery · Wheeled · United States
-- Sources: none recorded
+- Environment & compliance: food-grade / washdown yes; source https://www.bearrobotics.ai/faq
+- Sources: https://www.bearrobotics.ai/faq
 
 ### Bear Robotics Servi Plus
 
@@ -9380,7 +9403,8 @@
 - Specs: Length 590 mm; Width 535 mm; Height 1,230 mm; Payload 40 kg; Max speed 1.2 m/s (4.3 km/h); Min speed 0.1 m/s; Max slope 7 °; Max step height 12 mm; Runtime 10 h; Status Commercial; Price battery life stated as 10-12 h; lower bound recorded
 - Battery and charging: Battery chemistry: Li-ion; Full charge time: 360 min; Auto-dock: yes; Dock type: charging dock
 - Official downloads: manual Servi Plus user manual (PDF) — https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf
-- Sources: https://www.bearrobotics.ai/servi-plus, https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf
+- Environment & compliance: food-grade / washdown yes; source https://www.bearrobotics.ai/faq
+- Sources: https://www.bearrobotics.ai/servi-plus, https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf, https://www.bearrobotics.ai/faq
 
 ### Bear Robotics Servi Q
 
@@ -9612,7 +9636,8 @@
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=orionstar-luckibot
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/orionstar-luckibot.md
 - Indoor delivery · Wheeled · China
-- Sources: none recorded
+- Environment & compliance: food-grade / washdown yes; source https://en.orionstar.com/pro_compare.html
+- Sources: https://en.orionstar.com/pro_compare.html
 
 ### OrionStar LuckiBot Pro
 
@@ -9620,7 +9645,8 @@
 - Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=orionstar-luckibot-pro
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/orionstar-luckibot-pro.md
 - Indoor delivery · Wheeled · China
-- Sources: none recorded
+- Environment & compliance: food-grade / washdown yes; source https://en.orionstar.com/pro_compare.html
+- Sources: https://en.orionstar.com/pro_compare.html
 
 ### OrionStar OrionStar Mini
 
@@ -9696,6 +9722,7 @@
 - Indoor delivery · Wheeled · Commercial · China
 - Summary: High-capacity indoor delivery and dish-collection robot with pager calling and voice control for restaurants and hospitals.
 - Specs: Height 1,228 mm; Weight 55 kg; Payload 60 kg; Max speed 1.2 m/s (4.3 km/h); Runtime 12 h; Status Commercial; Sensors LiDAR, RGB-D cameras (upper and lower), 6-microphone array
+- Environment & compliance: food-grade / washdown yes; source https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf
 - Availability: sold in CN, HK, JP, KR, NL, SG, US — https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf
 - Sources: https://www.pudurobotics.com/product/detail/holabot, https://academy.pudutech.com/en/docs/chan-pin-jian-jie-bAmR, https://academy.pudutech.com/en/docs/FAQ-Egsn, https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf
 
@@ -10201,6 +10228,7 @@
 - Summary: Rugged all-terrain 4-wheel skid-steer UGV for outdoor robotics research and field prototyping, shipped with ROS 2.
 - Specs: Length 990 mm; Width 698 mm; Height 372 mm; Weight 80 kg; Payload 100 kg; Max speed 2 m/s (7.2 km/h); Wheel diameter 336 mm; Wheels 4; Max slope 30 °; Max step height 150 mm; Ground clearance 130 mm; Runtime 4 h; Battery 1,024 Wh; IP rating IP54; Released 2024; Status Commercial; API yes; SDK yes; SDK name ROS 2 Jazzy (Clearpath packages); ROS yes; ROS 2 yes; SDK languages C++, Python; API access open; On-board compute yes; Compute Standard Intel i3-13100TE; Performance Intel i7-13700TE (GPU optional); Sensors Wheel encoders
 - Official downloads: manual Husky A300 user manual (Clearpath Robotics docs) — https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky; sdk Clearpath robot packages (clearpath_robot) — https://github.com/clearpathrobotics/clearpath_robot
+- Environment & compliance: noise 80 dB; source https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky
 - Sources: https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/, https://storage.pardot.com/92812/1728925412aC5a34ww/Husky_A300_DataSheet_Oct24.pdf, https://clearpathrobotics.com/husky-spec-comparison/, https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky, https://github.com/clearpathrobotics/clearpath_robot
 
 ### Clearpath Robotics (Rockwell Automation) Jackal
@@ -10414,6 +10442,7 @@
 - Summary: KUKA autonomous mobile cobot combining a SLAM-navigating platform (up to 200 kg) with an LBR iisy arm for machine tending, pick-and-place and cleanroom logistics.
 - Specs: Length 1,120 mm; Width 695 mm; Height 700 mm; Weight 425 kg; Payload 200 kg; Max speed 1.5 m/s (5.4 km/h); Degrees of freedom 6; Runtime 8 h; IP rating IP54; Released 2023; Status Commercial; Sensors Safety laser scanners (LiDAR), 3D cameras (obstacles up to 2 m), Joint torque sensors
 - Official downloads: datasheet KUKA AMR product brochure (PDF) — https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf
+- Environment & compliance: cleanroom ISO 14644-1 Class 3; ESD-safe yes; source https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot
 - Sources: https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot, https://www.kuka.com/en-gb/company/press/news/2023/06/kmr-iisy-and-kmp-1500p, https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf, https://www.kuka.com/ko-kr/
 
 ### KUKA KMR iiwa
@@ -10425,6 +10454,7 @@
 - Summary: Autonomous HRC-capable mobile robot combining KUKA's LBR iiwa 7-axis cobot with an omnidirectional Mecanum-wheel platform.
 - Specs: Length 1,080 mm; Width 630 mm; Height 700 mm; Weight 390 kg; Payload 170 kg; Max speed 1 m/s (3.6 km/h); Wheel diameter 250 mm; Wheels 4; Degrees of freedom 7; Status Commercial; Sensors Laser scanners, Joint torque sensors (7, arm)
 - Official downloads: datasheet KMR iiWA brochure (PDF) — https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf
+- Environment & compliance: cleanroom ISO 14644-1 Class 5; source https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf
 - Sources: https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iiwa, https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf, https://my.kuka.com/s/product/kmr-iiwa-omnimove-c/01t1i000000AQtGAAW?language=en_US, https://www.kuka.com/ko-kr/
 
 ### Kuwa X1
@@ -10436,6 +10466,7 @@
 - Summary: Compact three-wheel autonomous street sweeper for sidewalks, kerbs and narrow service roads.
 - Specs: Length 1,804 mm; Width 850 mm; Height 1,375 mm; Weight 640 kg; Max speed 2.78 m/s (10.0 km/h); Wheels 3; Battery 10,000 Wh; Released 2026; Status Pilot
 - Battery and charging: Battery capacity (maker-stated): 10,000 Wh
+- Environment & compliance: noise 70 dB; source https://cowarobot.com/business/sweeper
 - Sources: https://cowarobot.com/business/sweeper
 
 ### PAL Robotics TIAGo

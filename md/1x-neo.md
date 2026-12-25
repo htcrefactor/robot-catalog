@@ -35,6 +35,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Operating noise: 22 dB
+- Maker wording: Maker product page: audible noise 22 dB.
+- Maker source: [1x.tech](https://www.1x.tech/neo) · [archived copy](https://web.archive.org/web/20261207193924/https://www.1x.tech/neo)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 66 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -198,4 +206,4 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -161,6 +161,49 @@ def lineage_rows(r, archive=None, names=None):
     return rows
 
 
+def environment_rows(r, archive=None):
+    """The record's environment and compliance fields (issue #246) as Markdown lines. Only stored
+    values are printed — the cleanroom class, ESD-safety, food-grade / washdown rating, operating
+    noise level and export-control note the maker states — and a record without them prints
+    nothing. Nothing is inferred."""
+    rows = []
+    if r.get("cleanroom_class"):
+        rows.append("Cleanroom class: " + plain(r["cleanroom_class"]))
+    for key, label in (("esd_safe", "ESD-safe"), ("washdown_food_grade", "Food-grade / washdown")):
+        v = r.get(key)
+        if isinstance(v, bool):
+            rows.append("%s: %s" % (label, "yes" if v else "no"))
+    nz = r.get("operating_noise_db")
+    if isinstance(nz, (int, float)) and not isinstance(nz, bool):
+        rows.append("Operating noise: %s dB" % (("%g" % nz) if isinstance(nz, float) else nz))
+    if r.get("export_control_note"):
+        rows.append("Export-control note: " + plain(r["export_control_note"]))
+    if r.get("env_note"):
+        rows.append("Maker wording: " + plain(r["env_note"]))
+    if r.get("env_source"):
+        rows.append("Maker source: %s%s" % (link(r["env_source"]), archived(r["env_source"], archive)))
+    return rows
+
+
+def environment_bits(r):
+    """Environment and compliance values as short strings for llms-full.txt."""
+    out = []
+    if r.get("cleanroom_class"):
+        out.append("cleanroom " + plain(r["cleanroom_class"]))
+    if isinstance(r.get("esd_safe"), bool):
+        out.append("ESD-safe " + ("yes" if r["esd_safe"] else "no"))
+    if isinstance(r.get("washdown_food_grade"), bool):
+        out.append("food-grade / washdown " + ("yes" if r["washdown_food_grade"] else "no"))
+    nz = r.get("operating_noise_db")
+    if isinstance(nz, (int, float)) and not isinstance(nz, bool):
+        out.append("noise %s dB" % (("%g" % nz) if isinstance(nz, float) else nz))
+    if r.get("export_control_note"):
+        out.append("export control: " + plain(r["export_control_note"]))
+    if r.get("env_source"):
+        out.append("source " + r["env_source"])
+    return out
+
+
 def downloads_bits(r):
     """The record's `downloads` list as short `type label — url` strings for llms-full.txt."""
     out = []
@@ -433,6 +476,18 @@ def robot_md(r, meta, spec, archive=None, names=None):
           "scored or ranked.")
         a("")
 
+    env_rows = environment_rows(r, archive)
+    if env_rows:
+        a("## Environment & compliance")
+        a("")
+        for line in env_rows:
+            a("- " + line)
+        a("")
+        a("Only ratings the maker states in its own datasheet, manual or product page are recorded "
+          "here; a value the maker does not state is left out rather than inferred. Nothing is "
+          "scored or ranked.")
+        a("")
+
     if spec and spec.get("specs"):
         docs = spec.get("documents") or []
         a("## Full spec sheet")
@@ -558,6 +613,7 @@ def build_llms(data, specs):
     with_downloads = sum(1 for r in robots if downloads_bits(r))
     with_lineage = sum(1 for r in robots if r.get("product_family") or r.get("predecessor_ids") or r.get("successor_ids"))
     families = len({r.get("product_family") for r in robots if r.get("product_family")})
+    with_environment = sum(1 for r in robots if environment_bits(r))
 
     out = []
     a = out.append
@@ -606,6 +662,12 @@ def build_llms(data, specs):
       "reciprocal) with the maker page behind it. The robot page shows a Lineage strip only when a record "
       "carries one of these values, and the mega table filters on the family with ?family=<name>. A "
       "relation the maker does not state is left empty." % (with_lineage, families))
+    a("- Environment and compliance: %d records state at least one maker-sourced value — the "
+      "cleanroom class (ISO 14644-1), ESD-safety, food-grade / washdown rating, operating noise "
+      "level in dB, or an export-control note the maker publishes. Each value cites the maker "
+      "document in env_source; the mega table filters on them with ?cleanroom=, ?esd=1|0, "
+      "?washdown=1|0, ?noise=has|60|70 and ?expctl=has. A record whose maker states nothing keeps "
+      "none of these fields." % with_environment)
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -828,6 +890,9 @@ def build_llms_full(data, specs):
                 if r.get("lineage_source"):
                     ln_bits.append("source " + r["lineage_source"])
                 a("- Product lineage: " + "; ".join(ln_bits))
+            env_bits = environment_bits(r)
+            if env_bits:
+                a("- Environment & compliance: " + "; ".join(env_bits))
             av = r.get("availability") or {}
             av_bits = []
             if av.get("sold_in"):

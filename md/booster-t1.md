@@ -48,6 +48,14 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Environment & compliance
+
+- Operating noise: 70 dB
+- Maker wording: Maker manual: walking noise <=70 dB.
+- Maker source: [docs.booster.tech](https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/) · [archived copy](https://web.archive.org/web/20261203074104/https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 66 values from 5 documents, checked against maker sources on 2026-11-04.
@@ -224,4 +232,4 @@ Maker T1 manual (docs.booster.tech > T1 > Specifications): height 1.18 m, ~30 kg
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

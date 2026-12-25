@@ -455,6 +455,71 @@ passes the fields through as stored and documents them in `openapi.json`; `md/<i
 `llms-full.txt` print them; `changes.html` / `changes.ko.html` list them as field changes with their
 labels; and `glossary.html` / `glossary.ko.html` define the three fields (EN and KO).
 
+## Environment and compliance (`cleanroom_class`, `esd_safe`, `washdown_food_grade`, `operating_noise_db`, `export_control_note`, issue #246)
+
+Buyers deploying a robot in a cleanroom, an electronics line, a kitchen or across borders need the
+environment and compliance ratings the maker publishes. Each record may carry any of the five
+optional fields below; a record whose maker states none omits them all. Every field is optional and
+only what the maker's own datasheet, manual, press release or product page states is recorded.
+
+```json
+"cleanroom_class": "ISO 14644-1 Class 5",      // maker-stated ISO 14644-1 class, normalised
+"esd_safe": true,                               // maker states ESD-safe / an ESD version
+"washdown_food_grade": true,                    // maker states food-grade or washdown rating
+"operating_noise_db": 62,                       // dB, upper bound of a stated range or limit
+"export_control_note": "US ECCN: EAR-99; 8479.50.00.00 Industrial Robots (no ITAR restrictions)",
+"env_source": "https://…/datasheet.pdf",        // maker document behind the values; also in `sources`
+"env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR, battery and docking station)."
+```
+
+- **Official maker sources only.** The maker's site, datasheet, manual, press release or lab paper,
+  recorded in `env_source` (an https URL) and listed in the record's `sources`. A reseller,
+  competitor, news article or aggregator is never a source. A rating the maker does not state is
+  left empty; a class is never inferred from a cleanroom photograph, a market claim or a
+  "suitable for cleanrooms" sentence without a stated rating, and an export classification is never
+  guessed or looked up elsewhere.
+- **`cleanroom_class`** — the maker-stated ISO 14644-1 class, normalised to `ISO 14644-1 Class N`
+  (N 1-9). The maker's own wording (for example `ISO 5 / Class 100`, an optional cleanroom version,
+  or the AMR with its charging station) goes in `env_note`. Empty when the maker states no class.
+- **`esd_safe`** — boolean: `true` when the maker states the robot (or a named ESD version) is
+  ESD-safe, certified to an ESD standard such as IEC 61340-5-1 or ANSI/ESD S20.20, or offered as an
+  ESD configuration; `false` only on an explicit maker statement that it is not ESD-rated; omitted
+  when the maker says nothing.
+- **`washdown_food_grade`** — boolean: `true` when the maker states a food-grade or washdown rating
+  for the robot or its food-contact compartment (an NSF/ANSI 169 food-equipment certification,
+  food-grade material, or an IPX washdown-rated compartment); `false` only on an explicit maker
+  statement that it is not; omitted when the maker says nothing. The wording and what it covers
+  stay in `env_note`.
+- **`operating_noise_db`** — number of dB (the maker's A-weighted dB(A) figure where that is what
+  the maker reports). When the maker states a range or an upper limit ("42–51 dBA", "< 70 dB(A)",
+  "<= 75 dB"), the record keeps the upper bound and the exact wording in `env_note`. Never a
+  speaker, buzzer or charging-station noise figure.
+- **`export_control_note`** — the export-control statement the maker publishes (ECCN, dual-use
+  note, no-ITAR statement), copied as stated, at most 300 characters. Only where the maker's own
+  document carries one; otherwise omitted (a missing note is not "no export control").
+- **`env_source`** — the one maker document behind the values (https), also in `sources`; a record
+  with any of the five fields carries it. **`env_note`** — the maker's own wording and qualifier
+  (option, range, measurement basis, which part it covers), at most 400 characters.
+- **No scores.** Nothing here scores, ranks or recommends a robot, `verification` is unchanged (an
+  `unconfirmed` record stays `unconfirmed`), and the robot count stays the same.
+- `scripts/validate.py` fails on a `cleanroom_class` that is not `ISO 14644-1 Class N`, a boolean that
+  is not true/false, a noise value outside (0, 140], an `export_control_note` over 300 characters,
+  an `env_source` that is not https or not in `sources`, or environment values without an
+  `env_source`. `scripts/lint_units.py` accepts dB noise figures and the ISO 14644 class formats
+  (`ISO 14644-1 Class N`, `ISO Class N`, `ISO N`, `Class N`, with an optional / Class 100).
+
+**Where it shows.** `robot.html` adds an **Environment & compliance** panel (rows link to the same
+filters in the mega table, and the maker source is linked); `table.html` adds the Cleanroom, ESD-safe,
+Food-grade, Noise and Export control columns and the filters `?cleanroom=…`, `?esd=1|0`,
+`?washdown=1|0`, `?noise=has|60|70` and `?expctl=has`; `index.html` adds the "Environment & compliance"
+filter chips (`?env=cleanroom,esd,…`); `data/robots.csv` gains `cleanroom_class`, `esd_safe`,
+`washdown_food_grade`, `operating_noise_db`, `export_control_note`, `env_source` and `env_note`;
+`data/export/robots.parquet` carries the same columns; the static JSON API passes the fields through
+as stored and documents them in `openapi.json`; `jsonld/<id>.json` adds one `PropertyValue` per value;
+`md/<id>.md`, `llms.txt` and `llms-full.txt` print them; `changes.html` / `changes.ko.html` list
+value changes as field changes; and `glossary.html` / `glossary.ko.html` define the five fields and
+cite ISO 14644-1.
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what

@@ -42,6 +42,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Export-control note: US ECCN: EAR-99; 8479.50.00.00 Industrial Robots (no ITAR restrictions)
+- Maker wording: Maker specsheet V3.3: Export Control HC — US ECCN: EAR-99; 8479.50.00.00 Industrial Robots (no ITAR restrictions).
+- Maker source: [cdn.prod.website-files.com](https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 84 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -232,4 +240,4 @@ Ghost Robotics' own technical specifications on the Vision 60 page: 51 kg tare, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

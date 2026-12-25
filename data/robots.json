@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "2026.12.25",
-  "updated": "2026-12-25",
+  "version": "2026.12.26",
+  "updated": "2026-12-26",
   "count": 1045,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -545,7 +545,10 @@
     "source": "https://www.still.de/en-DE/company/news-press/news/detail/exv-cb-igo-still-expands-automation-portfolio-with-new-automated-counterbalance-high-lift-pallet-truck.html"
    },
    "product_family": "iGo",
-   "lineage_source": "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf"
+   "lineage_source": "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf",
+   "operating_noise_db": 66,
+   "env_note": "Maker datasheet: sound pressure level LpAZ at operator's position <=66 dB(A) (VDI 2198).",
+   "env_source": "https://data.still.de/assets/products/Vehicles/Automated_industrial_trucks/EXV-CB_iGo/pdfs/EXV-CB-iGo_EN_TD.pdf"
   },
   {
    "id": "still-fm-x-igo",
@@ -1010,7 +1013,10 @@
     ],
     "note": "AGILOX FAQ: 'AGILOX offers a solution in the form of a software connector that enables the integration of AGILOX vehicles into the visualization and traffic management of central control systems via VDA 5050. This VDA 5050 connector is based on version 2.1 of the VDA 5050 standard.'",
     "source": "https://www.agilox.net/en/products/"
-   }
+   },
+   "esd_safe": true,
+   "env_note": "Maker datasheet: ESD Protection Basic listed as an option.",
+   "env_source": "https://www.agilox.net/media/agilox-ocf-datasheet-en.pdf"
   },
   {
    "id": "agilox-one",
@@ -1050,7 +1056,8 @@
     "https://www.agilox.net/en/product/agilox-one",
     "https://www.agilox.net/media/data_sheet_one_a4_en.pdf",
     "https://www.agilox.net/media/agilox_products-3.pdf",
-    "https://www.agilox.net/en/products/"
+    "https://www.agilox.net/en/products/",
+    "https://www.agilox.net/media/agilox-one-datasheet-en.pdf"
    ],
    "summary": "Compact omnidirectional floor-to-floor autonomous pallet AMR using AGILOX X-SWARM fleet intelligence, lifting up to 1,000 kg.",
    "image_url": null,
@@ -1077,7 +1084,11 @@
     ],
     "note": "AGILOX FAQ: 'AGILOX offers a solution in the form of a software connector that enables the integration of AGILOX vehicles into the visualization and traffic management of central control systems via VDA 5050. This VDA 5050 connector is based on version 2.1 of the VDA 5050 standard.'",
     "source": "https://www.agilox.net/en/products/"
-   }
+   },
+   "cleanroom_class": "ISO 14644-1 Class 6",
+   "esd_safe": true,
+   "env_note": "Maker datasheet: certified for clean room applications (Class 6); ESD Protection Basic listed as an option.",
+   "env_source": "https://www.agilox.net/media/agilox-one-datasheet-en.pdf"
   },
   {
    "id": "aubo-amr300",
@@ -2618,7 +2629,8 @@
    "official_url": "https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification",
    "sources": [
     "https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification",
-    "https://www.hikrobotics.com/en/mobilerobot/FMR"
+    "https://www.hikrobotics.com/en/mobilerobot/FMR",
+    "https://productphoto.tecsys.dk/DOCUMENTS/HIK/FMR-datasheet.pdf"
    ],
    "summary": "Hikrobot's F4 stacking-series forklift AMR rated for 1,000 kg with 1.3-3 m lift heights, for pallet transfer in factories and warehouses.",
    "image_url": null,
@@ -2628,7 +2640,10 @@
     "https://data.robo2u.com/robots/hikrobot-f4-1000c"
    ],
    "verification": "official",
-   "note": "Maker writes the model F4-1000-C (F4 stacker series, FMR line). Hikrobot's spec wiki lists five variants; values are the 1.3 m lift / 2D variant (H 1,984 mm, 616 kg); 2 m and 3 m lift variants weigh 704/750 kg."
+   "note": "Maker writes the model F4-1000-C (F4 stacker series, FMR line). Hikrobot's spec wiki lists five variants; values are the 1.3 m lift / 2D variant (H 1,984 mm, 616 kg); 2 m and 3 m lift variants weigh 704/750 kg.",
+   "operating_noise_db": 75,
+   "env_note": "Maker datasheet (MR-F4-1000-C(HI)): noise <=75 dB.",
+   "env_source": "https://productphoto.tecsys.dk/DOCUMENTS/HIK/FMR-datasheet.pdf"
   },
   {
    "id": "hikrobot-hikpad",
@@ -3055,7 +3070,8 @@
    "sources": [
     "https://www.kuka.com/-/media/kuka-corporate/countries/nordic/documents/amr---autonomous-mobile-robotics.pdf",
     "https://www.kuka.com/ko-kr/",
-    "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf"
+    "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf",
+    "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US"
    ],
    "summary": "Omnidirectional (Mecanum omniMove) 1.5 t platform that navigates freely to move products through flexible production.",
    "kr_distributors": [
@@ -3082,7 +3098,10 @@
      "label": "KMP 1500 product presentation (PDF)",
      "lang": "en"
     }
-   ]
+   ],
+   "operating_noise_db": 75,
+   "env_note": "Maker product page: sound level 75 dB(A).",
+   "env_source": "https://my.kuka.com/s/product/kmp-15003-omnimove/01t1i000001WxgqAAC?language=en_US"
   },
   {
    "id": "kuka-kmp-1500p",
@@ -3208,7 +3227,10 @@
      "kind": "direct",
      "url": "https://www.kuka.com/ko-kr/"
     }
-   ]
+   ],
+   "esd_safe": true,
+   "env_note": "Maker press release: cleanroom and ESD versions enable use in special areas of application (cleanroom class not stated).",
+   "env_source": "https://www.kuka.com/en-us/company/press/news/2025/08/the-new-kmp-250p"
   },
   {
    "id": "kuka-kmp-3000p",
@@ -3462,7 +3484,8 @@
     "https://mobile-industrial-robots.com/ko/contacts",
     "https://mobile-industrial-robots.com/contacts/approved-system-integrators",
     "https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050",
-    "https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling"
+    "https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling",
+    "https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf"
    ],
    "summary": "Autonomous pallet jack that detects, lifts and delivers EU pallets up to 1,200 kg using AI-based perception.",
    "safety_note": null,
@@ -3523,7 +3546,10 @@
    "auto_dock": true,
    "battery_chemistry": "Li-ion",
    "product_family": "MiR",
-   "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack"
+   "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir1200-pallet-jack",
+   "operating_noise_db": 77.3,
+   "env_note": "Maker specifications sheet: maximum noise level 77.3 dB.",
+   "env_source": "https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf"
   },
   {
    "id": "mir-mir1350",
@@ -3743,7 +3769,12 @@
    "auto_dock": true,
    "battery_chemistry": "Li-ion",
    "product_family": "MiR",
-   "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir250"
+   "lineage_source": "https://mobile-industrial-robots.com/products/robots/mir250",
+   "cleanroom_class": "ISO 14644-1 Class 4",
+   "esd_safe": true,
+   "operating_noise_db": 51,
+   "env_note": "Maker specification sheet: optional cleanroom version (Class 4, ISO 14644-1) and an ESD version; maximum noise 42-51 dBA with standard wheels, 44-54 dBA with cleanroom wheels.",
+   "env_source": "https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf"
   },
   {
    "id": "mir-mir600",
@@ -4149,7 +4180,10 @@
    },
    "battery_capacity_wh": 1502,
    "charge_time_full_min": 77,
-   "battery_chemistry": "Li-ion"
+   "battery_chemistry": "Li-ion",
+   "esd_safe": true,
+   "env_note": "Maker datasheet: certifications CE and ESD; load-surface discharge resistance 10^4 to 10^9 ohm.",
+   "env_source": "https://neura-mobile-robots.com/wp-content/uploads/2026/11/nmr-trolley-move-datenblatt-de-a4-20261117.pdf"
   },
   {
    "id": "neura-mav",
@@ -4298,7 +4332,10 @@
    "dock_type": "charging dock",
    "auto_dock": true,
    "battery_swappable": true,
-   "battery_chemistry": "LiFePO4"
+   "battery_chemistry": "LiFePO4",
+   "cleanroom_class": "ISO 14644-1 Class 5",
+   "env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR and charging components used together as a complete system).",
+   "env_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf"
   },
   {
    "id": "omron-ld-150",
@@ -4391,7 +4428,10 @@
     "omron-ld-250"
    ],
    "product_family": "LD",
-   "lineage_source": "https://robotics.omron.com/new-ld-series/"
+   "lineage_source": "https://robotics.omron.com/new-ld-series/",
+   "cleanroom_class": "ISO 14644-1 Class 5",
+   "env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR and charging components used together as a complete system).",
+   "env_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf"
   },
   {
    "id": "omron-ld-250",
@@ -4486,7 +4526,11 @@
    "successor_ids": [
     "omron-ld-150",
     "omron-ld-300"
-   ]
+   ],
+   "cleanroom_class": "ISO 14644-1 Class 5",
+   "esd_safe": true,
+   "env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR, battery and docking station); LD-250 ESD ordering code listed, compliant to IEC 61340-5-1 for electrostatic-sensitive environments.",
+   "env_source": "https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf"
   },
   {
    "id": "omron-ld-300",
@@ -4579,7 +4623,10 @@
     "omron-ld-250"
    ],
    "product_family": "LD",
-   "lineage_source": "https://robotics.omron.com/new-ld-series/"
+   "lineage_source": "https://robotics.omron.com/new-ld-series/",
+   "cleanroom_class": "ISO 14644-1 Class 5",
+   "env_note": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR and charging components used together as a complete system).",
+   "env_source": "https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf"
   },
   {
    "id": "otto-otto-1200",
@@ -6019,7 +6066,10 @@
    "dock_type": "charging dock",
    "auto_dock": true,
    "battery_swappable": true,
-   "battery_chemistry": "LiFePO4"
+   "battery_chemistry": "LiFePO4",
+   "operating_noise_db": 70,
+   "env_note": "Maker page: driver ear noise <70 dB(A).",
+   "env_source": "https://reemanbot.com/products/hammer-2-autonomous-forklift"
   },
   {
    "id": "reeman-hussar-pro",
@@ -6246,12 +6296,16 @@
    "note": "Maker page: 2 T capacity, 300 kg light body, autonomous navigation, elevator integration.",
    "sensors": [],
    "sources": [
-    "https://www.reemanrobot.com/forklift/titan-mini-autonomous-forklift.html"
+    "https://www.reemanrobot.com/forklift/titan-mini-autonomous-forklift.html",
+    "https://reemanbot.com/products/titan-mini-autonomous-forklift"
    ],
    "videos": [],
    "seen_on": [
     "https://botupyourlife.com/en/robots/reeman-titan-mini-autonomous-forklift/"
-   ]
+   ],
+   "operating_noise_db": 70,
+   "env_note": "Maker page: noise <70 dBA (DIN 12053).",
+   "env_source": "https://reemanbot.com/products/titan-mini-autonomous-forklift"
   },
   {
    "id": "reeman-waterproof-ant",
@@ -6358,7 +6412,10 @@
    "dock_type": "charging dock",
    "auto_dock": true,
    "battery_swappable": true,
-   "battery_chemistry": "LiFePO4"
+   "battery_chemistry": "LiFePO4",
+   "operating_noise_db": 70,
+   "env_note": "Maker page: driver ear noise <70 dB(A).",
+   "env_source": "https://reemanbot.com/products/x-ant-autonomous-forklift"
   },
   {
    "id": "robot-com-r-cargo",
@@ -7416,7 +7473,10 @@
    "compute_source": "https://www.1x.tech/neo",
    "compute_tops": null,
    "compute_soc": "NVIDIA Jetson Thor",
-   "battery_capacity_wh": 842
+   "battery_capacity_wh": 842,
+   "operating_noise_db": 22,
+   "env_note": "Maker product page: audible noise 22 dB.",
+   "env_source": "https://www.1x.tech/neo"
   },
   {
    "id": "aset-manav",
@@ -11740,7 +11800,10 @@
      "label": "T1 product manual — specifications (docs.booster.tech)",
      "lang": "en"
     }
-   ]
+   ],
+   "operating_noise_db": 70,
+   "env_note": "Maker manual: walking noise <=70 dB.",
+   "env_source": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
   },
   {
    "id": "booster-t2",
@@ -35382,7 +35445,10 @@
    "compute_soc": null,
    "last_verified": "2026-12-23",
    "name_ko": null,
-   "manufacturer_ko": null
+   "manufacturer_ko": null,
+   "operating_noise_db": 50,
+   "env_note": "Maker states operating noise below 50 dB (launch release, 22 Dec 2026; product page is script-rendered).",
+   "env_source": "https://x2robot.com/product/xcocobot"
   },
   {
    "id": "xgsynbot-z1",
@@ -38032,7 +38098,9 @@
    "price_usd": null,
    "price_note": null,
    "official_url": null,
-   "sources": [],
+   "sources": [
+    "https://www.bearrobotics.ai/faq"
+   ],
    "summary": "",
    "image_url": null,
    "image_source": null,
@@ -38040,7 +38108,10 @@
    "seen_on": [
     "https://botupyourlife.com/en/robots/bear-robotics-servi/"
    ],
-   "verification": null
+   "verification": null,
+   "washdown_food_grade": true,
+   "env_note": "Maker FAQ: Servi and Servi Plus are certified by the NSF for local health and compliance codes; spill-proof and water-resistant.",
+   "env_source": "https://www.bearrobotics.ai/faq"
   },
   {
    "id": "bear-robotics-servi-plus",
@@ -38076,7 +38147,8 @@
    "official_url": "https://www.bearrobotics.ai/servi-plus",
    "sources": [
     "https://www.bearrobotics.ai/servi-plus",
-    "https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf"
+    "https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf",
+    "https://www.bearrobotics.ai/faq"
    ],
    "summary": "High-capacity restaurant serving robot with 2-4 trays (10 kg each) and active suspension for soups and drinks.",
    "verification": "official",
@@ -38104,7 +38176,10 @@
      "label": "Servi Plus user manual (PDF)",
      "lang": "en"
     }
-   ]
+   ],
+   "washdown_food_grade": true,
+   "env_note": "Maker FAQ: Servi and Servi Plus are certified by the NSF for local health and compliance codes; spill-proof and water-resistant.",
+   "env_source": "https://www.bearrobotics.ai/faq"
   },
   {
    "id": "bear-robotics-servi-q",
@@ -39314,7 +39389,9 @@
    "price_usd": null,
    "price_note": null,
    "official_url": null,
-   "sources": [],
+   "sources": [
+    "https://en.orionstar.com/pro_compare.html"
+   ],
    "summary": "",
    "image_url": null,
    "image_source": null,
@@ -39322,7 +39399,10 @@
    "seen_on": [
     "https://botupyourlife.com/en/robots/orionstar-luckibot/"
    ],
-   "verification": null
+   "verification": null,
+   "washdown_food_grade": true,
+   "env_note": "Maker specification comparison: body material high-strength PC+ABS (food-grade plastic material).",
+   "env_source": "https://en.orionstar.com/pro_compare.html"
   },
   {
    "id": "orionstar-luckibot-pro",
@@ -39356,7 +39436,9 @@
    "price_usd": null,
    "price_note": null,
    "official_url": null,
-   "sources": [],
+   "sources": [
+    "https://en.orionstar.com/pro_compare.html"
+   ],
    "summary": "",
    "image_url": null,
    "image_source": null,
@@ -39364,7 +39446,10 @@
    "seen_on": [
     "https://botupyourlife.com/en/robots/orionstar-luckibot-pro/"
    ],
-   "verification": null
+   "verification": null,
+   "washdown_food_grade": true,
+   "env_note": "Maker specification comparison: body material high-strength PC+ABS (food-grade plastic material).",
+   "env_source": "https://en.orionstar.com/pro_compare.html"
   },
   {
    "id": "orionstar-mini",
@@ -39796,7 +39881,10 @@
      "US"
     ],
     "source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
-   }
+   },
+   "washdown_food_grade": true,
+   "env_note": "Maker brochure: IPX5 waterproof inner cabin that resists liquid splashes in the working environment.",
+   "env_source": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf"
   },
   {
    "id": "pudu-kettybot",
@@ -41868,7 +41956,10 @@
      "label": "Clearpath robot packages (clearpath_robot)",
      "lang": "en"
     }
-   ]
+   ],
+   "operating_noise_db": 80,
+   "env_note": "Maker user manual: may emit noise up to 80 dBA at a distance of 10 cm from the robot.",
+   "env_source": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky"
   },
   {
    "id": "clearpath-jackal",
@@ -42964,7 +43055,11 @@
      "label": "KUKA AMR product brochure (PDF)",
      "lang": "en"
     }
-   ]
+   ],
+   "cleanroom_class": "ISO 14644-1 Class 3",
+   "esd_safe": true,
+   "env_note": "Maker product page: clean room class 3 and ESD protection to ISO 61340-5-1 and ANSI ESD S20.20.",
+   "env_source": "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot"
   },
   {
    "id": "kuka-kmr-iiwa",
@@ -43030,7 +43125,10 @@
      "label": "KMR iiWA brochure (PDF)",
      "lang": "en"
     }
-   ]
+   ],
+   "cleanroom_class": "ISO 14644-1 Class 5",
+   "env_note": "Maker datasheet: cleanroom class ISO 5 for the KMR iiwa CR (cleanroom) version.",
+   "env_source": "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf"
   },
   {
    "id": "knightscope-k5",
@@ -43305,7 +43403,10 @@
    "summary": "Compact three-wheel autonomous street sweeper for sidewalks, kerbs and narrow service roads.",
    "verification": "official",
    "notes": "Maker (COOWA, formerly Cowarobot) gives kerb weight 640 kg and gross 766 kg, 1804 x 850 x 1375 mm excluding a 1100 mm top section, a 10 kWh battery, 158 L hopper and 46 L clean-water tank, 1260 mm sweeping width, 1-5 km/h working speed and 10 km/h maximum (2.78 m/s, converted), 2320 mm turning diameter, 26% climb and 70 dB working noise. Three-wheel steer-by-wire chassis with independent suspension.",
-   "battery_capacity_wh": 10000
+   "battery_capacity_wh": 10000,
+   "operating_noise_db": 70,
+   "env_note": "Maker page: working noise <=70 dBA.",
+   "env_source": "https://cowarobot.com/business/sweeper"
   },
   {
    "id": "pal-tiago",
@@ -47957,7 +48058,10 @@
     }
    ],
    "product_family": "Jueying X",
-   "lineage_source": "https://www.deeprobotics.cn/en/index/product3.html"
+   "lineage_source": "https://www.deeprobotics.cn/en/index/product3.html",
+   "operating_noise_db": 60,
+   "env_note": "DEEP Robotics user manual V2.0.5 (silent gait): standing still <=50 dB, walking noise <=60 dB.",
+   "env_source": "https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf"
   },
   {
    "id": "dfki-quad-b12",
@@ -49287,7 +49391,10 @@
    "dock_type": "wireless charging",
    "charge_time_full_min": 180,
    "auto_dock": true,
-   "battery_swappable": true
+   "battery_swappable": true,
+   "export_control_note": "US ECCN: EAR-99; 8479.50.00.00 Industrial Robots (no ITAR restrictions)",
+   "env_note": "Maker specsheet V3.3: Export Control HC — US ECCN: EAR-99; 8479.50.00.00 Industrial Robots (no ITAR restrictions).",
+   "env_source": "https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf"
   },
   {
    "id": "greentrans-gt3x",
@@ -55480,7 +55587,8 @@
    "official_url": "https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306",
    "sources": [
     "https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306",
-    "https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform"
+    "https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform",
+    "https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot"
    ],
    "summary": "Self-balancing two-wheel-legged open development platform with six direct-drive joints; 4 kg payload standing, 80 kg in crouched mode, near-silent operation.",
    "note": "Direct Drive Technology Diablo product page (checked 2026-11-17): standing 540 x 371 x 491 mm (crouched 540 x 371 x 270 mm), 22.9 kg incl. docking mechanism, 6 DoF, battery 0.178 kWh (178 Wh), runtime about 1.5 h, charge about 1 h, payload 4 kg standing / 80 kg crouched, 2 m/s, 80 mm jump, Raspberry Pi 4 Model B, Ubuntu 20.04. Terrain (issue #166): 8 cm obstacles on flat ground.",
@@ -55492,7 +55600,10 @@
    "terrain_source": "https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform",
    "max_step_height_mm": 80,
    "battery_capacity_wh": 178,
-   "charge_time_full_min": 60
+   "charge_time_full_min": 60,
+   "operating_noise_db": 49,
+   "env_note": "Maker store page: operating noise <49 dB.",
+   "env_source": "https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot"
   },
   {
    "id": "faraday-future-fx-aegis-mega",

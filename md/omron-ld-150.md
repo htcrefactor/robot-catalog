@@ -55,6 +55,14 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Cleanroom class: ISO 14644-1 Class 5
+- Maker wording: Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR and charging components used together as a complete system).
+- Maker source: [robotics.omron.com](https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 69 values from 3 documents, checked against maker sources on 2026-11-19.
@@ -216,4 +224,4 @@ Announced and opened for orders 2026-11-18 (Americas and Europe first); shipment
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

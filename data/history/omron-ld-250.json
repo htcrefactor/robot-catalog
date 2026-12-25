@@ -2,7 +2,7 @@
  "id": "omron-ld-250",
  "name": "LD-250",
  "manufacturer": "OMRON",
- "updated": "2026-12-24",
+ "updated": "2026-12-26",
  "events": [
   {
    "date": "2026-11-19",
@@ -124,6 +124,33 @@
       "omron-ld-150",
       "omron-ld-300"
      ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "type": "updated",
+   "source": "https://robotics.omron.com/products/mobile-robots/ld-series/ld-250/",
+   "changes": [
+    {
+     "field": "cleanroom_class",
+     "from": null,
+     "to": "ISO 14644-1 Class 5"
+    },
+    {
+     "field": "env_note",
+     "from": null,
+     "to": "Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR, battery and docking station); LD-250 ESD ordering code listed, compliant to IEC 61340-5-1 for electrostatic-sensitive environments."
+    },
+    {
+     "field": "env_source",
+     "from": null,
+     "to": "https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf"
+    },
+    {
+     "field": "esd_safe",
+     "from": null,
+     "to": true
     }
    ]
   }

@@ -42,6 +42,14 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Environment & compliance
+
+- Food-grade / washdown: yes
+- Maker wording: Maker FAQ: Servi and Servi Plus are certified by the NSF for local health and compliance codes; spill-proof and water-resistant.
+- Maker source: [bearrobotics.ai](https://www.bearrobotics.ai/faq)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 67 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -193,7 +201,8 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 - Official page: [bearrobotics.ai](https://www.bearrobotics.ai/servi-plus) · [archived copy](https://web.archive.org/web/20261118065400/https://www.bearrobotics.ai/servi-plus)
 - [bearrobotics.ai](https://www.bearrobotics.ai/s/200-Servi-Plus_User-Manual_EN.pdf)
+- [bearrobotics.ai](https://www.bearrobotics.ai/faq)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

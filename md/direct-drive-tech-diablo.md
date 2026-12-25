@@ -38,6 +38,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Operating noise: 49 dB
+- Maker wording: Maker store page: operating noise <49 dB.
+- Maker source: [shop.directdrive.com](https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot) · [archived copy](https://web.archive.org/web/20261203140347/https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 53 values from 5 documents, checked against maker sources on 2026-11-04.
@@ -181,7 +189,8 @@ Direct Drive Technology Diablo product page (checked 2026-11-17): standing 540 x
 
 - Official page: [robotics.directdrive.com](https://robotics.directdrive.com/en/products/xingtian-robot/1653337674873306)
 - [shop.directdrive.com](https://shop.directdrive.com/blogs/robotics-blog/inside-diablo-direct-drive-self-balancing-wheeled-leg-robot-platform)
+- [shop.directdrive.com](https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot) · [archived copy](https://web.archive.org/web/20261203140347/https://shop.directdrive.com/products/diablo-world-s-first-direct-drive-self-balancing-wheeled-leg-robot)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

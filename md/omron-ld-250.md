@@ -48,6 +48,15 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Environment & compliance
+
+- Cleanroom class: ISO 14644-1 Class 5
+- ESD-safe: yes
+- Maker wording: Maker datasheet: cleanroom rating ISO 5 / Class 100 (AMR, battery and docking station); LD-250 ESD ordering code listed, compliant to IEC 61340-5-1 for electrostatic-sensitive environments.
+- Maker source: [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 76 values from 1 document, checked against maker sources on 2026-11-04.
@@ -221,4 +230,4 @@ Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 m
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

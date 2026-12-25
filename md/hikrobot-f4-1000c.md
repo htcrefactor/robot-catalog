@@ -23,6 +23,14 @@
 
 Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
 
+## Environment & compliance
+
+- Operating noise: 75 dB
+- Maker wording: Maker datasheet (MR-F4-1000-C(HI)): noise <=75 dB.
+- Maker source: [productphoto.tecsys.dk](https://productphoto.tecsys.dk/DOCUMENTS/HIK/FMR-datasheet.pdf)
+
+Only ratings the maker states in its own datasheet, manual or product page are recorded here; a value the maker does not state is left out rather than inferred. Nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -35,6 +43,7 @@ Maker writes the model F4-1000-C (F4 stacker series, FMR line). Hikrobot's spec 
 
 - Official page: [wiki-fmr.rms.hikrobotics.com](https://wiki-fmr.rms.hikrobotics.com/FMR/F4/F4-1000-C/Quick-Start/Specification)
 - [hikrobotics.com](https://www.hikrobotics.com/en/mobilerobot/FMR)
+- [productphoto.tecsys.dk](https://productphoto.tecsys.dk/DOCUMENTS/HIK/FMR-datasheet.pdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -42,4 +51,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
