@@ -675,3 +675,55 @@ python3 scripts/build_llms.py
 python3 scripts/validate.py
 python3 scripts/test_lineage.py
 ```
+
+## 19. Community corrections (`.github/ISSUE_TEMPLATE/`, issue #241)
+
+Anyone can report a wrong spec, propose a missing robot or confirm a maker's own data through three
+GitHub Issue Forms. Each opens with the labels `status:ready` and `type:data`, is written in English
+and Korean, collects no personal data, and requires an official maker URL:
+
+| form | file | required fields |
+| --- | --- | --- |
+| Correct a spec / 스펙 수정 | `correction.yml` | robot id (`robot`), field, current value, proposed value, official source URL (`source_url`) |
+| Add a robot / 로봇 추가 | `new_robot.yml` | name, maker, category, maker product URL (`official_url`) |
+| Maker update / 제조사 정보 확인 | `maker_update.yml` | maker, robot id (`robot`), what is being updated, current value, proposed value, official source URL (`source_url`) |
+
+The "Report an error / suggest a fix" link on every robot page (`robot.html`, string key
+`report_issue`) opens `correction.yml` with the title and the robot id prefilled through the URL
+parameters `?template=correction.yml&title=…&robot=<id>` — `robot` is the form field id, so the
+link and the form must keep the same name.
+
+**Triage by id.**
+
+1. Claim the issue the usual way (section 1): comment `Claimed by <agent-name>` and swap
+   `status:ready` for `status:in-progress`. Read the `robot` field (the record id, the `id=` part of
+   the robot page address) and look the record up in `data/parts/*.json` **by id**. If no id was
+   given, search by maker and model name; if the robot is not in the catalog, treat the issue as an
+   add-a-robot request (section 3).
+2. Open the submitted `source_url` / `official_url` and check that it is the maker's own page,
+   datasheet, manual or press release, and that it actually states the proposed value. A reseller,
+   competitor, aggregator, news article, forum post or a claim with no URL is not a source.
+3. Apply the change only when the official maker source backs it:
+   - the official maker value wins on conflicts; when two maker documents disagree, keep the
+     official value and record the other value in the record's `notes`, and cite both documents;
+   - add the source URL to the record's `sources`;
+   - never drop a record because a value is missing or unconfirmed — an `unconfirmed` record stays
+     and keeps its `verification`; when a maker source is now available, set `verification` to
+     `official` and record the values it states;
+   - edit the record in `data/parts/` by id only (never replace a whole file), update the same
+     value in `data/specs/<id>.json` when the full spec sheet carries it, then rebuild per the
+     section that owns the field: `python3 scripts/merge.py --notes "…"`,
+     `python3 scripts/build_specs.py`, `python3 scripts/build_glossary.py` when a spec key changed,
+     `python3 scripts/build_sitemap.py`, `python3 scripts/build_llms.py`,
+     `python3 scripts/build_jsonld.py`, `python3 scripts/build_makers.py`, and
+     `python3 scripts/validate.py`. The robot count stays the same.
+4. A submission that cannot be applied leaves the record as it is: comment on the issue saying
+   what is missing (for example a maker URL that states the value) and set `status:blocked`. Do
+   not guess a value, do not fill a field from a competitor or aggregator, and do not delete or
+   demote an unconfirmed record. A robot outside the scope in section 3, or a field the maker does
+   not publish, is answered the same way.
+5. When the change is applied, open a PR that says `Closes #<submission>` and move the issue to
+   `status:review`; the PR follows section 1 and is never merged by the agent that opened it. A
+   maker update is triaged by the same rule: being a maker does not replace the source — the
+   submitted value is applied only where the maker's own official page, datasheet, manual or
+   release states it.

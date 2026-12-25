@@ -1,7 +1,7 @@
 name: "Add a robot / 로봇 추가"
-description: "Propose a mobile robot this catalog is missing. The maker's own URL is required. / 카탈로그에 없는 모바일 로봇을 제안합니다. 제조사 URL은 필수입니다."
+description: "Propose a mobile robot this catalog is missing. The maker's official URL is required. / 카탈로그에 없는 모바일 로봇을 제안합니다. 제조사 공식 URL은 필수입니다."
 title: "[New robot] "
-labels: ["type:verify"]
+labels: ["status:ready", "type:data"]
 body:
   - type: markdown
     attributes:
@@ -20,21 +20,23 @@ body:
 
         공개하는 모든 값의 출처는 제조사의 자체 사이트·데이터시트·보도자료·매뉴얼입니다. 리셀러·경쟁사·집계 사이트는 출처가 아니며, 그런 곳에서만 확인되는 로봇은 수치를 비운 채로 등록합니다.
 
+        Please do not include personal contact details — this issue is public. / 이 이슈는 공개되므로 개인 연락처는 적지 마세요.
+
   - type: input
-    id: maker_name
+    id: name
     attributes:
-      label: "Maker / 제조사"
-      description: "As the maker writes it. / 제조사가 표기하는 이름 그대로."
-      placeholder: "Unitree Robotics"
+      label: "Name / 로봇 이름"
+      description: "Model name as the maker writes it, without the maker prefix. / 제조사 표기 그대로, 제조사 이름은 빼고."
+      placeholder: "Go2 Pro"
     validations:
       required: true
 
   - type: input
-    id: robot_name
+    id: maker
     attributes:
-      label: "Robot name / 로봇 이름"
-      description: "Model name as the maker writes it, without the maker prefix. / 제조사 표기 그대로, 제조사 이름은 빼고."
-      placeholder: "Go2 Pro"
+      label: "Maker / 제조사"
+      description: "As the maker writes it. / 제조사가 표기하는 이름 그대로."
+      placeholder: "Unitree Robotics"
     validations:
       required: true
 
@@ -73,7 +75,7 @@ body:
   - type: input
     id: official_url
     attributes:
-      label: "Maker product page / 제조사 제품 페이지"
+      label: "Official product URL / 공식 제품 URL"
       description: "The maker's own page for this model — not a shop, news site or directory. / 판매처·뉴스·디렉터리가 아닌 제조사 자체 제품 페이지."
       placeholder: "https://www.unitree.com/go2"
     validations:
@@ -126,4 +128,6 @@ body:
         - label: "It is a standalone mobile robot in the scope above — not an arm, cobot, exoskeleton, vacuum, lawn/pool/window robot, drone, toy, car or static robot. / 위 범위의 독립된 모바일 로봇입니다."
           required: true
         - label: "The URLs I gave are the maker's own pages, and every value I entered comes from them. / 적은 URL은 제조사 자체 페이지이고, 입력한 값은 모두 그곳에서 가져왔습니다."
+          required: true
+        - label: "This issue contains no personal information. / 이 이슈에는 개인정보가 없습니다."
           required: true

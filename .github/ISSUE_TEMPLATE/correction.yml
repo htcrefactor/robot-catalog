@@ -1,24 +1,22 @@
-name: "Correct a value / 정보 수정"
-description: "A number or fact on a robot page is wrong or out of date. A maker source URL is required. / 로봇 페이지의 값이 틀렸거나 오래되었을 때. 제조사 출처 URL은 필수입니다."
+name: "Correct a spec / 스펙 수정"
+description: "A robot spec is wrong or out of date. An official maker source URL is required. / 로봇 스펙이 틀렸거나 오래되었을 때. 제조사 공식 출처 URL은 필수입니다."
 title: "[Correction] "
-labels: ["type:fix"]
+labels: ["status:ready", "type:data"]
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for checking a value against the maker. / 제조사 자료와 대조해 주셔서 고맙습니다.
 
-        The maker's own page, datasheet, manual or press release is the only authority here. If two maker documents disagree, the catalog keeps one value and records the other in the record's `notes` — so tell us both if you have both.
+        Only the maker's own page, datasheet, manual or press release counts as a source here. If two maker documents disagree, the catalog keeps one value and records the other in the record's `notes`, so include both if you have both. / 여기서는 제조사 자체 페이지·데이터시트·매뉴얼·보도자료만 출처로 인정합니다. 제조사 문서끼리 값이 다르면 한 값을 유지하고 다른 값을 `notes`에 남기니, 두 값이 모두 있으면 함께 적어 주세요.
 
-        여기서는 제조사 자체 페이지·데이터시트·매뉴얼·보도자료만 근거로 인정합니다. 제조사 문서끼리 값이 다르면 한 값을 유지하고 다른 값을 `notes`에 남기니, 두 값이 모두 있으면 함께 적어 주세요.
-
-        One field per issue is easiest to act on. / 이슈 하나에는 한 항목만 적어 주시면 처리하기 쉽습니다.
+        One field per issue is easiest to act on. Please do not include personal contact details — this issue is public. / 이슈 하나에는 한 항목만 적어 주시면 처리하기 쉽습니다. 이 이슈는 공개되므로 개인 연락처는 적지 마세요.
 
   - type: input
-    id: robot_id
+    id: robot
     attributes:
       label: "Robot ID / 로봇 ID"
-      description: "Filled in automatically from the robot page. It is the `id=` part of the page address, e.g. `robot.html?id=unitree-go2-pro`. / 로봇 페이지에서 자동으로 채워집니다. 주소의 `id=` 값입니다."
+      description: "Filled in automatically from the robot page. It is the `id=` part of the page address, e.g. `unitree-go2-pro`. / 로봇 페이지에서 자동으로 채워집니다. 주소의 `id=` 값입니다."
       placeholder: "unitree-go2-pro"
     validations:
       required: true
@@ -44,8 +42,8 @@ body:
   - type: dropdown
     id: field
     attributes:
-      label: "Which value is wrong? / 어떤 값이 잘못되었나요?"
-      description: "The field name in brackets is the record key. / 괄호 안은 레코드 필드 이름입니다."
+      label: "Field / 항목"
+      description: "Which value is wrong? The record key is in brackets. / 어떤 값이 잘못되었나요? 괄호 안은 레코드 필드 이름입니다."
       options:
         - "Name or maker (name, manufacturer)"
         - "Category or locomotion (category, locomotion)"
@@ -60,7 +58,7 @@ body:
         - "Wheel count (wheel_count)"
         - "Degrees of freedom (dof)"
         - "Runtime (runtime_h)"
-        - "Battery (battery_wh)"
+        - "Battery (battery_wh, battery_capacity_wh)"
         - "IP rating (ip_rating)"
         - "Price (price_usd, price_note)"
         - "API / SDK / ROS (api_support, sdk_available, sdk_name, ros_support)"
@@ -75,17 +73,17 @@ body:
   - type: textarea
     id: current_value
     attributes:
-      label: "Value the catalog shows now / 지금 카탈로그에 있는 값"
-      description: "Copy it from the page, with its unit. / 단위까지 그대로."
+      label: "Current value / 현재 값"
+      description: "What the catalog shows now, copied from the page with its unit. / 지금 카탈로그에 있는 값. 단위까지 그대로."
       placeholder: "Payload 8 kg"
     validations:
       required: true
 
   - type: textarea
-    id: correct_value
+    id: proposed_value
     attributes:
-      label: "Correct value / 올바른 값"
-      description: "As the maker states it, with the unit. If the maker says nothing about this field, write \"not published\" — an empty field is allowed and better than a guess. / 제조사 표기 그대로, 단위 포함. 제조사가 밝히지 않았다면 \"미공개\"라고 적어 주세요. 추측보다 빈 항목이 낫습니다."
+      label: "Proposed value / 제안 값"
+      description: "What the maker states, with the unit. If the maker says nothing about this field, write \"not published\" — an empty field is allowed and better than a guess. / 제조사 표기 그대로, 단위 포함. 제조사가 밝히지 않았다면 \"미공개\"라고 적어 주세요. 추측보다 빈 항목이 낫습니다."
       placeholder: "Payload 12 kg (standing) / 8 kg (walking)"
     validations:
       required: true
@@ -93,8 +91,8 @@ body:
   - type: input
     id: source_url
     attributes:
-      label: "Maker source URL / 제조사 출처 URL"
-      description: "The maker page, datasheet or manual that states the value. / 그 값이 적힌 제조사 페이지·데이터시트·매뉴얼."
+      label: "Official source URL / 공식 출처 URL"
+      description: "The maker's own page, datasheet, manual or press release that states the proposed value. / 제안 값이 적힌 제조사 자체 페이지·데이터시트·매뉴얼·보도자료."
       placeholder: "https://www.unitree.com/go2"
     validations:
       required: true
@@ -115,4 +113,6 @@ body:
         - label: "The source URL is the maker's own page, datasheet, manual or release — not a reseller, competitor or aggregator. / 출처 URL은 리셀러·경쟁사·집계 사이트가 아닌 제조사 자체 자료입니다."
           required: true
         - label: "I read both values off the maker's material, not from memory. / 두 값 모두 기억이 아니라 제조사 자료에서 확인했습니다."
+          required: true
+        - label: "This issue contains no personal information. / 이 이슈에는 개인정보가 없습니다."
           required: true
