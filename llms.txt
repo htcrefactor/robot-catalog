@@ -1,17 +1,17 @@
 # Robot Catalog
 
-> Open catalog of 1025 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1045 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
-Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 463 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
+Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 464 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1025. 892 records are verified against a maker source, 223 carry a full spec sheet.
+- Robots: 1045. 912 records are verified against a maker source, 223 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
 - Data last merged: 2026-12-25.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
-- Fleet interoperability: 35 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
-- Battery and charging: 79 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
+- Fleet interoperability: 39 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
+- Battery and charging: 84 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
 - Official downloads: 80 records link maker-published documents — datasheets, manuals, CAD and simulation models (URDF, MJCF, USD, Isaac Lab), and SDKs. Every link is the maker's own site, documentation site or repository, and is also listed in the record's sources; the mega table filters on them with ?dl=has|<type>. A record whose maker publishes none has no list.
 - Product lineage: 180 records name the maker's own product family (64 families) and, where the maker's page states it, link the previous or next model (predecessor_ids / successor_ids, always reciprocal) with the maker page behind it. The robot page shows a Lineage strip only when a record carries one of these values, and the mega table filters on the family with ?family=<name>. A relation the maker does not state is left empty.
 - To cite a spec, link the robot's page and the maker document printed next to the value in its Markdown file.
@@ -35,19 +35,19 @@ Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots b
 
 ## Static JSON API
 
-Small read-only JSON files generated from the same records on every build (issue #197). Every file carries a content-hash `version`, `generated_date` and `data_version`, and stays under 1 MB. Values and source URLs pass through exactly as stored — no derived scores, no rankings, mobile robots only.
+Small read-only JSON files generated from the same records on every build (issue #197). Every file carries a content-hash `version`, `generated_date` and `data_version`, and stays under 1 MB. Values and source URLs pass through exactly as stored — no derived scores, no rankings, mobile robots only. A small category is one file with `robots`; a category whose single file would pass 1 MB is a small index (`paged: true`, `pages` with each page's URL, count and ids) and its records are in `<slug>-p1.json`, `<slug>-p2.json`, … each ~600 KB or less.
 
 - [API endpoint index](https://htcrefactor.github.io/robot-catalog/data/api/index.json): every maker, category and spec-field endpoint with its count and URL.
 - [OpenAPI 3.0 schema](https://htcrefactor.github.io/robot-catalog/data/api/openapi.json): describes the files and their fields.
 - Per manufacturer: https://htcrefactor.github.io/robot-catalog/data/api/makers/<slug>.json — the maker's stored records, sorted by id.
-- Per category: https://htcrefactor.github.io/robot-catalog/data/api/categories/<slug>.json — the category's stored records, sorted by id.
+- Per category: https://htcrefactor.github.io/robot-catalog/data/api/categories/<slug>.json — the category's stored records, sorted by id (or, when the single file would pass 1 MB, a small index with `pages` and the records in <slug>-p1.json, <slug>-p2.json, … each ~600 KB or less).
 - Per spec field: https://htcrefactor.github.io/robot-catalog/data/api/fields/<spec_key>.json — robot id, value, unit and source URL for every robot whose spec sheet stores that key.
 
 ## Parquet export
 
 Two Apache Parquet files for pandas, Polars and notebooks, built from the same records by scripts/build_parquet.py on every merge — no key and no authentication (issue #202). Empty values are omitted rather than filled with placeholders; each spec row keeps its source URL, and `official` is true only where the record is verified against a maker source. No values are added, scored or ranked.
 
-- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1025 rows) with the core columns.
+- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1045 rows) with the core columns.
 - [robot_specs.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robot_specs.parquet): long-form full-spec-sheet rows — robot_id, key, value, unit, source_url, official.
 - [Hugging Face dataset card](https://htcrefactor.github.io/robot-catalog/data/export/README.md): schema, licence (CC BY 4.0), update cadence, data rules and the GitHub Action that pushes the files to Hugging Face.
 - pandas quickstart: [examples/load.py](https://github.com/htcrefactor/robot-catalogexamples/load.py) and [docs/notebook.ipynb](https://github.com/htcrefactor/robot-catalogdocs/notebook.ipynb).
@@ -65,22 +65,22 @@ Atom 1.0 feeds of the changes the catalog records (issue #203), rebuilt on every
   - [Quadruped](https://htcrefactor.github.io/robot-catalog/feeds/category/quadruped.xml): 50 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Quadruped
   - [Wheel-legged](https://htcrefactor.github.io/robot-catalog/feeds/category/wheel-legged.xml): 50 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Wheel-legged
   - [Indoor delivery](https://htcrefactor.github.io/robot-catalog/feeds/category/indoor-delivery.xml): 50 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Indoor%20delivery
-  - [Outdoor delivery](https://htcrefactor.github.io/robot-catalog/feeds/category/outdoor-delivery.xml): 21 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Outdoor%20delivery
+  - [Outdoor delivery](https://htcrefactor.github.io/robot-catalog/feeds/category/outdoor-delivery.xml): 25 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Outdoor%20delivery
   - [Mobile platform](https://htcrefactor.github.io/robot-catalog/feeds/category/mobile-platform.xml): 50 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Mobile%20platform
-  - [Misc](https://htcrefactor.github.io/robot-catalog/feeds/category/misc.xml): 5 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Misc
+  - [Misc](https://htcrefactor.github.io/robot-catalog/feeds/category/misc.xml): 7 changes recorded — page: https://htcrefactor.github.io/robot-catalog/table.html?cat=Misc
 
 ## Use cases
 
 Static landing pages for the task a visitor arrives with. Each page lists every robot whose published specs match one plain-language rule, with the count, the rule in words, the maker source behind each value and the same filters in the mega table. Alphabetical, no score, no ranking. The Korean page is listed beside each English one.
 
 - [Stair-climbing robots](https://htcrefactor.github.io/robot-catalog/use/stair-climbing.html): 18 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/stair-climbing.ko.html
-- [Outdoor inspection robots](https://htcrefactor.github.io/robot-catalog/use/outdoor-inspection.html): 19 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/outdoor-inspection.ko.html
-- [Hospital and hotel delivery robots](https://htcrefactor.github.io/robot-catalog/use/hospital-hotel-delivery.html): 58 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/hospital-hotel-delivery.ko.html
+- [Outdoor inspection robots](https://htcrefactor.github.io/robot-catalog/use/outdoor-inspection.html): 21 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/outdoor-inspection.ko.html
+- [Hospital and hotel delivery robots](https://htcrefactor.github.io/robot-catalog/use/hospital-hotel-delivery.html): 59 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/hospital-hotel-delivery.ko.html
 - [Restaurant serving robots](https://htcrefactor.github.io/robot-catalog/use/restaurant-serving.html): 24 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/restaurant-serving.ko.html
-- [Warehouse AMRs](https://htcrefactor.github.io/robot-catalog/use/warehouse-amr.html): 70 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/warehouse-amr.ko.html
-- [Humanoids for research](https://htcrefactor.github.io/robot-catalog/use/research-humanoids.html): 50 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/research-humanoids.ko.html
+- [Warehouse AMRs](https://htcrefactor.github.io/robot-catalog/use/warehouse-amr.html): 80 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/warehouse-amr.ko.html
+- [Humanoids for research](https://htcrefactor.github.io/robot-catalog/use/research-humanoids.html): 52 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/research-humanoids.ko.html
 - [Education and low-cost robots](https://htcrefactor.github.io/robot-catalog/use/education-low-cost.html): 16 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/education-low-cost.ko.html
-- [Robots from Korean makers](https://htcrefactor.github.io/robot-catalog/use/korean-makers.html): 52 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/korean-makers.ko.html
+- [Robots from Korean makers](https://htcrefactor.github.io/robot-catalog/use/korean-makers.html): 53 robots — Korean: https://htcrefactor.github.io/robot-catalog/use/korean-makers.ko.html
 
 ## Makers
 
@@ -104,7 +104,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [AiMOGA Robotics (Chery)](https://htcrefactor.github.io/robot-catalog/maker/aimoga-robotics-chery.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/aimoga-robotics-chery.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/aimoga-robotics-chery.ko.html
 - [Aldebaran](https://htcrefactor.github.io/robot-catalog/maker/aldebaran.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/aldebaran.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/aldebaran.ko.html
 - [Amazon Robotics](https://htcrefactor.github.io/robot-catalog/maker/amazon-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/amazon-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/amazon-robotics.ko.html
-- [Anseboo](https://htcrefactor.github.io/robot-catalog/maker/anseboo.html): 11 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/anseboo.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/anseboo.ko.html
+- [Anseboo](https://htcrefactor.github.io/robot-catalog/maker/anseboo.html): 12 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/anseboo.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/anseboo.ko.html
 - [Apptronik](https://htcrefactor.github.io/robot-catalog/maker/apptronik.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/apptronik.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/apptronik.ko.html
 - [Astribot](https://htcrefactor.github.io/robot-catalog/maker/astribot.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/astribot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/astribot.ko.html
 - [Bear Robotics](https://htcrefactor.github.io/robot-catalog/maker/bear-robotics.html): 6 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/bear-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/bear-robotics.ko.html
@@ -113,7 +113,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Boston Dynamics](https://htcrefactor.github.io/robot-catalog/maker/boston-dynamics.html): 11 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/boston-dynamics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/boston-dynamics.ko.html
 - [CASBOT](https://htcrefactor.github.io/robot-catalog/maker/casbot.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/casbot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/casbot.ko.html
 - [COOWA](https://htcrefactor.github.io/robot-catalog/maker/coowa.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/coowa.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/coowa.ko.html
-- [CSJBot (Alpha Robotics)](https://htcrefactor.github.io/robot-catalog/maker/csjbot-alpha-robotics.html): 17 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/csjbot-alpha-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/csjbot-alpha-robotics.ko.html
+- [CSJBot (Alpha Robotics)](https://htcrefactor.github.io/robot-catalog/maker/csjbot-alpha-robotics.html): 21 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/csjbot-alpha-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/csjbot-alpha-robotics.ko.html
 - [Cartken](https://htcrefactor.github.io/robot-catalog/maker/cartken.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/cartken.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/cartken.ko.html
 - [Clearpath Robotics (Rockwell Automation)](https://htcrefactor.github.io/robot-catalog/maker/clearpath-robotics-rockwell-automation.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/clearpath-robotics-rockwell-automation.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/clearpath-robotics-rockwell-automation.ko.html
 - [Corenetic](https://htcrefactor.github.io/robot-catalog/maker/corenetic.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/corenetic.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/corenetic.ko.html
@@ -146,7 +146,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Gelanruo Robotics](https://htcrefactor.github.io/robot-catalog/maker/gelanruo-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/gelanruo-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/gelanruo-robotics.ko.html
 - [General Autonomy](https://htcrefactor.github.io/robot-catalog/maker/general-autonomy.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/general-autonomy.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/general-autonomy.ko.html
 - [Gento Robotics (Tianji)](https://htcrefactor.github.io/robot-catalog/maker/gento-robotics-tianji.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/gento-robotics-tianji.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/gento-robotics-tianji.ko.html
-- [German Aerospace Center (DLR)](https://htcrefactor.github.io/robot-catalog/maker/german-aerospace-center-dlr.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/german-aerospace-center-dlr.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/german-aerospace-center-dlr.ko.html
+- [German Aerospace Center (DLR)](https://htcrefactor.github.io/robot-catalog/maker/german-aerospace-center-dlr.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/german-aerospace-center-dlr.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/german-aerospace-center-dlr.ko.html
 - [Ghost Robotics](https://htcrefactor.github.io/robot-catalog/maker/ghost-robotics.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/ghost-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/ghost-robotics.ko.html
 - [GigaAI](https://htcrefactor.github.io/robot-catalog/maker/gigaai.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/gigaai.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/gigaai.ko.html
 - [GreenTrans](https://htcrefactor.github.io/robot-catalog/maker/greentrans.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/greentrans.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/greentrans.ko.html
@@ -171,7 +171,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [K-Scale Labs](https://htcrefactor.github.io/robot-catalog/maker/k-scale-labs.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/k-scale-labs.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/k-scale-labs.ko.html
 - [KAIST](https://htcrefactor.github.io/robot-catalog/maker/kaist.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/kaist.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/kaist.ko.html
 - [KEENON Robotics](https://htcrefactor.github.io/robot-catalog/maker/keenon-robotics.html): 13 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/keenon-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/keenon-robotics.ko.html
-- [KUKA](https://htcrefactor.github.io/robot-catalog/maker/kuka.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/kuka.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/kuka.ko.html
+- [KUKA](https://htcrefactor.github.io/robot-catalog/maker/kuka.html): 9 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/kuka.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/kuka.ko.html
 - [Karlsruhe Institute of Technology (KIT)](https://htcrefactor.github.io/robot-catalog/maker/karlsruhe-institute-of-technology-kit.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/karlsruhe-institute-of-technology-kit.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/karlsruhe-institute-of-technology-kit.ko.html
 - [Kawasaki Heavy Industries](https://htcrefactor.github.io/robot-catalog/maker/kawasaki-heavy-industries.html): 6 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/kawasaki-heavy-industries.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/kawasaki-heavy-industries.ko.html
 - [Kepler Robotics](https://htcrefactor.github.io/robot-catalog/maker/kepler-robotics.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/kepler-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/kepler-robotics.ko.html
@@ -179,7 +179,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Kompai Robotics](https://htcrefactor.github.io/robot-catalog/maker/kompai-robotics.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/kompai-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/kompai-robotics.ko.html
 - [Kondo Kagaku](https://htcrefactor.github.io/robot-catalog/maker/kondo-kagaku.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/kondo-kagaku.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/kondo-kagaku.ko.html
 - [Kuwa](https://htcrefactor.github.io/robot-catalog/maker/kuwa.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/kuwa.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/kuwa.ko.html
-- [LG Electronics](https://htcrefactor.github.io/robot-catalog/maker/lg-electronics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/lg-electronics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/lg-electronics.ko.html
+- [LG Electronics](https://htcrefactor.github.io/robot-catalog/maker/lg-electronics.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/lg-electronics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/lg-electronics.ko.html
 - [Lanxin Robotics](https://htcrefactor.github.io/robot-catalog/maker/lanxin-robotics.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/lanxin-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/lanxin-robotics.ko.html
 - [Leju Robotics](https://htcrefactor.github.io/robot-catalog/maker/leju-robotics.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/leju-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/leju-robotics.ko.html
 - [LimX Dynamics](https://htcrefactor.github.io/robot-catalog/maker/limx-dynamics.html): 6 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/limx-dynamics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/limx-dynamics.ko.html
@@ -224,11 +224,12 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [ROBOTIS](https://htcrefactor.github.io/robot-catalog/maker/robotis.html): 7 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robotis.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robotis.ko.html
 - [Rainbow Robotics](https://htcrefactor.github.io/robot-catalog/maker/rainbow-robotics.html): 9 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/rainbow-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/rainbow-robotics.ko.html
 - [RealMan Robotics](https://htcrefactor.github.io/robot-catalog/maker/realman-robotics.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/realman-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/realman-robotics.ko.html
-- [Reeman](https://htcrefactor.github.io/robot-catalog/maker/reeman.html): 11 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/reeman.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/reeman.ko.html
+- [Reeman](https://htcrefactor.github.io/robot-catalog/maker/reeman.html): 12 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/reeman.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/reeman.ko.html
 - [Richtech Robotics](https://htcrefactor.github.io/robot-catalog/maker/richtech-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/richtech-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/richtech-robotics.ko.html
 - [Robbyant (Ant Group)](https://htcrefactor.github.io/robot-catalog/maker/robbyant-ant-group.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robbyant-ant-group.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robbyant-ant-group.ko.html
 - [RoboParty](https://htcrefactor.github.io/robot-catalog/maker/roboparty.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/roboparty.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/roboparty.ko.html
 - [Robot.com](https://htcrefactor.github.io/robot-catalog/maker/robot-com.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robot-com.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robot-com.ko.html
+- [Robot.com (formerly Kiwibot)](https://htcrefactor.github.io/robot-catalog/maker/robot-com-formerly-kiwibot.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robot-com-formerly-kiwibot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robot-com-formerly-kiwibot.ko.html
 - [RobotEra](https://htcrefactor.github.io/robot-catalog/maker/robotera.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robotera.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robotera.ko.html
 - [Robotnik](https://htcrefactor.github.io/robot-catalog/maker/robotnik.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robotnik.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robotnik.ko.html
 - [SIASUN Robot & Automation](https://htcrefactor.github.io/robot-catalog/maker/siasun-robot-automation.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/siasun-robot-automation.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/siasun-robot-automation.ko.html
@@ -239,7 +240,10 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Shandong Youbaote Intelligent Robot (Yobotics)](https://htcrefactor.github.io/robot-catalog/maker/shandong-youbaote-intelligent-robot-yobotics.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/shandong-youbaote-intelligent-robot-yobotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/shandong-youbaote-intelligent-robot-yobotics.ko.html
 - [Sharpa](https://htcrefactor.github.io/robot-catalog/maker/sharpa.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/sharpa.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/sharpa.ko.html
 - [Sichuan Tianlian Robotics (TliBot)](https://htcrefactor.github.io/robot-catalog/maker/sichuan-tianlian-robotics-tlibot.html): 6 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/sichuan-tianlian-robotics-tlibot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/sichuan-tianlian-robotics-tlibot.ko.html
+- [Spirit AI](https://htcrefactor.github.io/robot-catalog/maker/spirit-ai.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/spirit-ai.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/spirit-ai.ko.html
+- [Star Robotics](https://htcrefactor.github.io/robot-catalog/maker/star-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/star-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/star-robotics.ko.html
 - [StarBot Robotics](https://htcrefactor.github.io/robot-catalog/maker/starbot-robotics.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/starbot-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/starbot-robotics.ko.html
+- [Telexistence](https://htcrefactor.github.io/robot-catalog/maker/telexistence.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/telexistence.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/telexistence.ko.html
 - [Tencent Robotics X](https://htcrefactor.github.io/robot-catalog/maker/tencent-robotics-x.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/tencent-robotics-x.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/tencent-robotics-x.ko.html
 - [Ti5 Robot](https://htcrefactor.github.io/robot-catalog/maker/ti5-robot.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/ti5-robot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/ti5-robot.ko.html
 - [Topstar](https://htcrefactor.github.io/robot-catalog/maker/topstar.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/topstar.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/topstar.ko.html
@@ -256,7 +260,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [VinRobotics (Vingroup)](https://htcrefactor.github.io/robot-catalog/maker/vinrobotics-vingroup.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/vinrobotics-vingroup.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/vinrobotics-vingroup.ko.html
 - [VisionNav Robotics](https://htcrefactor.github.io/robot-catalog/maker/visionnav-robotics.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/visionnav-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/visionnav-robotics.ko.html
 - [Vizum](https://htcrefactor.github.io/robot-catalog/maker/vizum.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/vizum.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/vizum.ko.html
-- [Vstone](https://htcrefactor.github.io/robot-catalog/maker/vstone.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/vstone.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/vstone.ko.html
+- [Vstone](https://htcrefactor.github.io/robot-catalog/maker/vstone.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/vstone.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/vstone.ko.html
 - [WEILAN](https://htcrefactor.github.io/robot-catalog/maker/weilan.html): 6 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/weilan.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/weilan.ko.html
 - [WIRobotics](https://htcrefactor.github.io/robot-catalog/maker/wirobotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/wirobotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/wirobotics.ko.html
 - [Westwood Robotics](https://htcrefactor.github.io/robot-catalog/maker/westwood-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/westwood-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/westwood-robotics.ko.html
@@ -282,7 +286,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 
 ## Robots
 
-### AMR (100)
+### AMR (112)
 
 - [6 River Systems (Ocado Intelligent Automation) Chuck](https://htcrefactor.github.io/robot-catalog/md/6-river-systems-chuck.md): Collaborative person-to-goods picking cart AMR that guides warehouse associates and carries up to 90 kg of…
 - [Addverb Technologies Dynamo](https://htcrefactor.github.io/robot-catalog/md/addverb-dynamo.md): Addverb's natural-navigation AMR family for warehouse material movement, picking and tugging, from 100 kg to…
@@ -292,16 +296,20 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [AGILOX AGILOX ONE](https://htcrefactor.github.io/robot-catalog/md/agilox-one.md): Compact omnidirectional floor-to-floor autonomous pallet AMR using AGILOX X-SWARM fleet intelligence, lifting…
 - [Amazon Robotics Hercules (H Drive)](https://htcrefactor.github.io/robot-catalog/md/amazon-robotics-hercules.md): Amazon's low-profile drive unit that slides under inventory pods, lifts up to 1,250 lb and brings them to…
 - [Amazon Robotics Proteus](https://htcrefactor.github.io/robot-catalog/md/amazon-robotics-proteus.md): Amazon's in-house autonomous mobile robot that lifts and moves heavy GoCarts around people in fulfillment…
+- [Anseboo ALFork](https://htcrefactor.github.io/robot-catalog/md/anseboo-alfork.md): Autonomous warehouse forklift AMR with a 1.5 t load, lift up to 300 cm, LiDAR + VSLAM positioning and 1.2 m/s…
 - [Anseboo FD05](https://htcrefactor.github.io/robot-catalog/md/anseboo-fd05.md): AMR
 - [Anseboo FD06](https://htcrefactor.github.io/robot-catalog/md/anseboo-fd06.md): Factory/warehouse transport AGV with 50 mm lift, 150 kg payload, 1.5 m/s and about 10 h runtime on SLAM…
 - [Anseboo FD08](https://htcrefactor.github.io/robot-catalog/md/anseboo-fd08.md): AMR
 - [Anseboo FD10](https://htcrefactor.github.io/robot-catalog/md/anseboo-fd10.md): Commercial logistics AMR with 50 kg payload, 1.2 m/s, app/API/call-button control and 8–15 h runtime.
 - [Atlas Robotics LeVO](https://htcrefactor.github.io/robot-catalog/md/atlas-robotics-levo.md): AI-operated autonomous pallet jack for truck loading/unloading, put-away, replenishment and cross-docking in…
+- [AUBO Robotics AMR300](https://htcrefactor.github.io/robot-catalog/md/aubo-amr300.md): Dual-wheel differential AMR base of AUBO's Haina series for carrying a collaborative arm, rated 300 kg total…
 - [Bear Robotics Carti 100](https://htcrefactor.github.io/robot-catalog/md/bear-robotics-carti-100.md): Collaborative logistics AMR carrying 100 kg on shelves with LiDAR and camera obstacle detection and…
 - [Bear Robotics Carti Low-Profile](https://htcrefactor.github.io/robot-catalog/md/bear-robotics-carti-low-profile.md): Low-profile lifting AMR family (400–1,500 kg) that docks under carts with 15 cm clearance, 2 m/s, 8 h…
 - [Brightpick Autopicker](https://htcrefactor.github.io/robot-catalog/md/brightpick-autopicker.md): Multi-purpose warehouse mobile manipulator that robotically picks items in the aisles and also handles…
 - [Cartken Cartken Hauler](https://htcrefactor.github.io/robot-catalog/md/cartken-hauler.md): Rugged all-terrain AMR for building-to-building indoor/outdoor material transport, carrying 300 kg or towing…
+- [CSJBot (Alpha Robotics) Panda AMR F150](https://htcrefactor.github.io/robot-catalog/md/csjbot-panda-amr-f150.md): Light-payload 150 kg industrial delivery AMR for factories and warehouses with LiDAR SLAM, 40 m LiDAR and two…
 - [CSJBot (Alpha Robotics) Panda AMR F300](https://htcrefactor.github.io/robot-catalog/md/csjbot-panda-amr-f300.md): Mid-payload (300 kg) industrial delivery AMR for factories and warehouses, with LiDAR SLAM, elevator riding…
+- [CSJBot (Alpha Robotics) Panda AMR F600](https://htcrefactor.github.io/robot-catalog/md/csjbot-panda-amr-f600.md): Heavy-payload 600 kg industrial delivery AMR with 2 m/s speed, 16 h runtime and LiDAR SLAM for factories and…
 - [Cyngn DriveMod Tugger](https://htcrefactor.github.io/robot-catalog/md/cyngn-drivemod-tugger.md): Autonomous tow tractor (Motrec MT-160 with Cyngn DriveMod) that hauls cart trains up to 12,000 lb through…
 - [DOGU IROI](https://htcrefactor.github.io/robot-catalog/md/dogu-iroi.md): AMR
 - [DOGU Patrover](https://htcrefactor.github.io/robot-catalog/md/dogu-patrover.md): AMR
@@ -320,7 +328,12 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [JAKA Robotics JAKA S³](https://htcrefactor.github.io/robot-catalog/md/jaka-s3.md): AMR
 - [KEENON Robotics S100](https://htcrefactor.github.io/robot-catalog/md/keenon-s100.md): Industrial courier robot hauling 100 kg+ with LiDAR SLAM and stereo vision, swappable battery for 24/7…
 - [KEENON Robotics S300](https://htcrefactor.github.io/robot-catalog/md/keenon-s300.md): Heavy-load delivery robot carrying up to 300 kg and shelves up to 1200×1200 mm, using 3D vision, dual LiDAR…
+- [KUKA KMF 1500P-CB](https://htcrefactor.github.io/robot-catalog/md/kuka-kmf-1500p-cb.md): Autonomous counterbalance forklift for open and closed pallets with 1,500 kg payload, 3 m lift and VDA 5050…
+- [KUKA KMF 1500P-PS](https://htcrefactor.github.io/robot-catalog/md/kuka-kmf-1500p-ps.md): Compact autonomous pallet stacker for narrow aisles, 1,500 kg payload and 2.5 m lift; KUKA plans to add it to…
 - [KUKA KMP 1500](https://htcrefactor.github.io/robot-catalog/md/kuka-kmp-1500.md): Omnidirectional (Mecanum omniMove) 1.5 t platform that navigates freely to move products through flexible…
+- [KUKA KMP 1500P diffDrive](https://htcrefactor.github.io/robot-catalog/md/kuka-kmp-1500p.md): Differential-drive Topload AMR that carries 1.5 t pallet loads up to 1.8 m/s with a 60 mm lift and SLAM/QR…
+- [KUKA KMP 250P diffDrive](https://htcrefactor.github.io/robot-catalog/md/kuka-kmp-250p.md): Compact differential-drive Topload AMR for 250 kg loads with optional 60 mm lift, 2 m/s speed, 8 h runtime…
+- [KUKA KMP 3000P](https://htcrefactor.github.io/robot-catalog/md/kuka-kmp-3000p.md): Omnidirectional Topload AMR that carries up to 3 t at 1.0 m/s loaded, with 100 mm lift, inductive charging…
 - [Locus Robotics Locus Array](https://htcrefactor.github.io/robot-catalog/md/locus-robotics-locus-array.md): Autonomous mobile picking robot with an AI-driven soft gripper that picks, puts away and consolidates orders…
 - [Locus Robotics Locus Origin](https://htcrefactor.github.io/robot-catalog/md/locus-robotics-locus-origin.md): Collaborative picking AMR with tote shelving that carries orders for warehouse associates in fulfillment…
 - [Locus Robotics Locus Vector](https://htcrefactor.github.io/robot-catalog/md/locus-robotics-locus-vector.md): Heavy-payload omnidirectional warehouse AMR in lift or shelf configurations, orchestrated by LocusONE…
@@ -367,7 +380,9 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Reeman Mini Autonomous Forklift 2.0](https://htcrefactor.github.io/robot-catalog/md/reeman-mini-autonomous-forklift-2.md): Narrow mini autonomous forklift for 1.1 m aisles with 1-tonne capacity, 3D vision and 24/7 operation.
 - [Reeman Rhinoceros Autonomous Forklift Trucks 3.0](https://htcrefactor.github.io/robot-catalog/md/reeman-rhinoceros-autonomous-forklift-3.md): Reeman autonomous forklift truck (RBOT30F 3.0 line).
 - [Reeman Titan Mini Autonomous Forklift](https://htcrefactor.github.io/robot-catalog/md/reeman-titan-mini-autonomous-forklift.md): Compact autonomous forklift for material cart handling with elevator integration for cross-floor delivery.
+- [Reeman Waterproof Ant](https://htcrefactor.github.io/robot-catalog/md/reeman-waterproof-ant.md): Outdoor-capable autonomous forklift with 2,000 kg load, 150 m laser detection, automatic pallet recognition…
 - [Reeman X-ant Autonomous Forklift](https://htcrefactor.github.io/robot-catalog/md/reeman-x-ant-autonomous-forklift.md): Compact autonomous forklift with 2-ton capacity, laser SLAM navigation and elevator capability for confined…
+- [Robot.com (formerly Kiwibot) R Cargo](https://htcrefactor.github.io/robot-catalog/md/robot-com-r-cargo.md): Autonomous industrial cargo robot that moves boxes, parts and semiconductor wafers across warehouses and…
 - [Robotnik RB-WATCHER](https://htcrefactor.github.io/robot-catalog/md/robotnik-rb-watcher.md): AMR
 - [Robust.AI Carter](https://htcrefactor.github.io/robot-catalog/md/robust-ai-carter-pro.md): Collaborative picking/transport cart robot that runs autonomously or can be pushed and guided by hand via…
 - [Samhyun BOLDUM (HAMR 3-ton)](https://htcrefactor.github.io/robot-catalog/md/samhyun-boldum.md): Heavy-duty indoor/outdoor autonomous mobile robot carrying up to 3 t between and inside factories; 5.7 km/h…
@@ -376,6 +391,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Seegrid Tow Tractor S7 AMR](https://htcrefactor.github.io/robot-catalog/md/seegrid-tow-tractor-s7.md): Seegrid's infrastructure-free autonomous tugger that tows cart trains up to 10,000 lb on long-haul routes.
 - [Simbe Robotics Tally 4.0](https://htcrefactor.github.io/robot-catalog/md/simbe-tally-4.md): AMR
 - [Star Robotics Watchbot](https://htcrefactor.github.io/robot-catalog/md/star-robotics-watchbot.md): AMR
+- [Star Robotics Watchbot 2](https://htcrefactor.github.io/robot-catalog/md/star-robotics-watchbot-2.md): Wheeled all-terrain autonomous surveillance and inspection robot with a 360° six-camera observation head and…
 - [Syrius Robotics FlexSwift MAX](https://htcrefactor.github.io/robot-catalog/md/syrius-flexswift.md): Syrius pick-assist AMR that travels to pickers in warehouses, using vision-based navigation and FlexGalaxy.AI…
 - [Telexistence Model-T](https://htcrefactor.github.io/robot-catalog/md/telexistence-model-t.md): AMR
 - [Vecna Robotics Autonomous Tugger (ATG)](https://htcrefactor.github.io/robot-catalog/md/vecna-autonomous-tugger-atg.md): Self-driving tow tractor for lineside replenishment and long-haul transport, towing cart trains up to 9,920…
@@ -404,7 +420,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [VisionNav Robotics VNR 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnr-20.md): Autonomous reach-truck forklift rated for 2,000 kg with a 7 m standard lift (up to 11.4 m optional).
 - [VisionNav Robotics VNST 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnst-20.md): Slim autonomous pallet mover carrying 2,000 kg at up to 1.8 m/s for ground-to-ground pallet moves.
 
-### Humanoid (577)
+### Humanoid (581)
 
 - [1X Technologies EVE](https://htcrefactor.github.io/robot-catalog/md/1x-technologies-eve.md): Wheeled (bimanual torso on a wheeled base) humanoid from 1X Technologies; b2b only, sold to businesses.
 - [1X Technologies NEO](https://htcrefactor.github.io/robot-catalog/md/1x-neo.md): Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands…
@@ -601,6 +617,8 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [GENISOM AI (ZsiBot) Yinyi NE01](https://htcrefactor.github.io/robot-catalog/md/genisom-yinyi-ne01.md): High-dynamic 37 kg humanoid with 24 DoF, 2.5 m/s top speed and 540 Wh battery for research, performances and…
 - [Gento Robotics (Tianji) Gento Luna](https://htcrefactor.github.io/robot-catalog/md/gento-robotics-gento-luna.md): Gento Robotics' wheeled folding humanoid: a 26-DoF force-controlled body on an omnidirectional four-wheel…
 - [Gento Robotics (Tianji) Gento Skye](https://htcrefactor.github.io/robot-catalog/md/gento-robotics-gento-skye.md): Wheeled lifting humanoid development platform with whole-body force control and open control authority for…
+- [German Aerospace Center (DLR) Agile Justin](https://htcrefactor.github.io/robot-catalog/md/dlr-agile-justin.md): Wheeled humanoid research platform with 53 DoF, tactile skin and 15 kg nominal load for learning-based…
+- [German Aerospace Center (DLR) David (neoDavid)](https://htcrefactor.github.io/robot-catalog/md/dlr-david.md): Wheeled humanoid research robot with variable-stiffness joints and dexterous hands on DLR's omnidirectional…
 - [German Aerospace Center (DLR) Rollin' Justin](https://htcrefactor.github.io/robot-catalog/md/dlr-rollin-justin.md): DLR's wheeled humanoid research robot with torque-controlled arms and hands, used for household and…
 - [German Aerospace Center (DLR) TORO](https://htcrefactor.github.io/robot-catalog/md/dlr-toro.md): DLR's torque-controlled research humanoid (1.74 m, 76 kg, 39 DoF) for balancing, multi-contact and walking…
 - [GigaAI Maker H01](https://htcrefactor.github.io/robot-catalog/md/gigaai-maker-h01.md): GigaAI's wheeled industrial and service humanoid (about 1.6 m, twenty-plus DoF, dual 7-DoF arms) built as the…
@@ -846,6 +864,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Sinovai Robotics Xiaoxin](https://htcrefactor.github.io/robot-catalog/md/sinovai-xiaoxin.md): Xiaoxin (小芯), a cultural-tourism guide humanoid from Chengdu-based Sinovai Robotics, built on the company's…
 - [Sony QRIO](https://htcrefactor.github.io/robot-catalog/md/sony-qrio.md): QRIO (SDR-4XII) was Sony's 58 cm bipedal entertainment humanoid, which in December 2003 became the world's…
 - [Spirit AI Moz1](https://htcrefactor.github.io/robot-catalog/md/spirit-ai-moz1.md): Wheeled, whole-body force-controlled humanoid with dual 7-DoF arms on an omnidirectional base for service…
+- [Spirit AI Moz2](https://htcrefactor.github.io/robot-catalog/md/spirit-ai-moz2.md): Wheeled commercial-service humanoid with 32 DoF, 7-DoF bionic arms and three-finger hands for retail…
 - [Standard Robots DARWIN](https://htcrefactor.github.io/robot-catalog/md/standard-robots-darwin.md): Standard Robots' DARWIN-01 industrial embodied robot: an omnidirectional wheeled base with a folding dual-arm…
 - [Stanford University ToddlerBot](https://htcrefactor.github.io/robot-catalog/md/stanford-robotis-toddlerbot.md): ToddlerBot is Stanford's open-source, 3D-printed 56 cm humanoid for loco-manipulation research, with 30…
 - [StarBot Robotics Astra](https://htcrefactor.github.io/robot-catalog/md/starbot-astra.md): StarBot Astra is a 5 ft, 23-DOF humanoid research platform from StarBot USA for motion control, reinforcement…
@@ -928,6 +947,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Vizum Xiaowei (AGV version)](https://htcrefactor.github.io/robot-catalog/md/vizum-xiaowei-agv.md): Wheeled-base humanoid with lifting torso, stereo vision and dexterous hands for reception, service and light…
 - [VLAI Robotics K1](https://htcrefactor.github.io/robot-catalog/md/vlai-robotics-k1.md): Omnidirectional wheeled dual-arm robot for precision manipulation and embodied-AI development.
 - [Vstone Robovie-nano](https://htcrefactor.github.io/robot-catalog/md/vstone-robovie-nano.md): Vstone's smallest Robovie: a 23 cm, 575 g bipedal kit with 15 servos and the VS-RC003HV controller…
+- [Vstone Robovie-PC](https://htcrefactor.github.io/robot-catalog/md/vstone-robovie-pc.md): Discontinued biped humanoid robot with an onboard Intel Atom board PC, 20 DoF and a 5 MP USB camera.
 - [Vstone Robovie-R3](https://htcrefactor.github.io/robot-catalog/md/vstone-robovie-r3.md): Humanoid
 - [Vstone Vstone Tichno](https://htcrefactor.github.io/robot-catalog/md/vstone-tichno.md): 130 cm biped character/display robot platform from Vstone, customizable for corporate mascots and events; now…
 - [Walden Robotics Walden](https://htcrefactor.github.io/robot-catalog/md/walden-robotics-walden.md): Wheeled dual-arm robot from Walden Robotics (a Toyota Research Institute spin-out) doing machine tending…
@@ -1187,7 +1207,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Unitree Robotics Go2-W](https://htcrefactor.github.io/robot-catalog/md/unitree-go2-w.md): Consumer/education wheel-legged version of Go2 with 7-inch pneumatic in-wheel-motor tyres; runtime stated…
 - [Yuejia Lingdong YJ30 W](https://htcrefactor.github.io/robot-catalog/md/yuejia-yj30-w.md): Wheel-legged
 
-### Indoor delivery (58)
+### Indoor delivery (59)
 
 - [Aethon (ST Engineering) Zena](https://htcrefactor.github.io/robot-catalog/md/aethon-zena.md): Hotel delivery robot with lockable, reconfigurable compartments opened by a PIN sent to the guest's phone.
 - [AI Robotics UGO Runner](https://htcrefactor.github.io/robot-catalog/md/ai-robotics-ugo.md): Indoor delivery
@@ -1218,6 +1238,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [KEENON Robotics Keenon T5](https://htcrefactor.github.io/robot-catalog/md/keenon-t5.md): Indoor delivery
 - [Kompai Robotics KOMPAÏ assist](https://htcrefactor.github.io/robot-catalog/md/kompai-assist.md): Indoor delivery
 - [Kompai Robotics KOMPAÏ delivery (range)](https://htcrefactor.github.io/robot-catalog/md/kompai-delivery.md): Range of autonomous mobile robots for hospital logistics carrying medicines, medical supplies and containers…
+- [LG Electronics CLOi GuideBot (RSCGD20)](https://htcrefactor.github.io/robot-catalog/md/lg-cloi-guidebot.md): Autonomous guidance and advertising robot that escorts visitors, runs security patrols and shows 27-inch…
 - [LG Electronics CLOi ServeBot (Shelf type, LDLTR30)](https://htcrefactor.github.io/robot-catalog/md/lg-cloi-servebot.md): Restaurant and hospitality serving robot with four height-adjustable shelves, weight-sensing trays and…
 - [OrionStar GreetingBot AD](https://htcrefactor.github.io/robot-catalog/md/orionstar-greetingbot-ad.md): Indoor delivery
 - [OrionStar GreetingBot Nova](https://htcrefactor.github.io/robot-catalog/md/orionstar-greetingbot-nova.md): Indoor delivery
@@ -1248,14 +1269,16 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Woowa Brothers Dilly Tower](https://htcrefactor.github.io/robot-catalog/md/woowa-dilly-tower.md): Baemin's indoor last-leg delivery robot that opens lobby doors and rides elevators to bring orders to…
 - [Zora Robotics James](https://htcrefactor.github.io/robot-catalog/md/zorabots-james.md): Indoor delivery
 
-### Outdoor delivery (19)
+### Outdoor delivery (21)
 
 - [Anseboo Alout Outdoor Delivery Robot](https://htcrefactor.github.io/robot-catalog/md/anseboo-alout.md): Outdoor autonomous delivery robot for campuses and industrial parks, up to 20 km/h with 80 km range and open…
 - [Avride Avride Delivery Robot](https://htcrefactor.github.io/robot-catalog/md/avride-delivery-robot.md): Four-wheeled sidewalk courier robot with swappable battery and wireless charging, delivering Uber Eats orders…
 - [Cartken Cartken Courier](https://htcrefactor.github.io/robot-catalog/md/cartken-courier.md): Compact indoor-outdoor autonomous delivery robot for light, secured point-to-point deliveries on sidewalks…
 - [Coco Robotics Coco 2](https://htcrefactor.github.io/robot-catalog/md/coco-robotics-coco-2.md): Urban delivery robot for sidewalks, bike lanes and permitted roads, with swappable battery and room for four…
 - [CSJBot (Alpha Robotics) Renwoxing Unmanned Retail Vehicle](https://htcrefactor.github.io/robot-catalog/md/csjbot-renwoxing.md): L4 driverless unmanned retail vehicle acting as a mobile convenience store for scenic areas, malls…
+- [CSJBot (Alpha Robotics) Speedybot Omni](https://htcrefactor.github.io/robot-catalog/md/csjbot-speedybot-omni.md): Indoor/outdoor delivery robot of the SpeedyBot family with a 6-DoF arm for elevator buttons, doors and item…
 - [CSJBot (Alpha Robotics) Speedybot Pro](https://htcrefactor.github.io/robot-catalog/md/csjbot-speedybot-pro.md): Indoor/outdoor last-mile delivery robot with L4 autonomous driving, 100 kg payload, elevator and gate…
+- [CSJBot (Alpha Robotics) Speedybot Ultra](https://htcrefactor.github.io/robot-catalog/md/csjbot-speedybot-ultra.md): Enhanced indoor/outdoor last-mile delivery robot of the SpeedyBot family with 100 kg payload, 40 km range and…
 - [HYPRLABS Roobot! V4](https://htcrefactor.github.io/robot-catalog/md/hyprlabs-roobot.md): Two-wheeled 'Robo Courier' that drives on roads (up to 40 km/h), sidewalks and indoors, with a folding…
 - [Neubility Neubie](https://htcrefactor.github.io/robot-catalog/md/neubility-neubie.md): LiDAR-free, camera-based 4WD sidewalk delivery robot certified for outdoor operation in Korea, used for app…
 - [Nuro Nuro R2](https://htcrefactor.github.io/robot-catalog/md/nuro-r2.md): Nuro's second-generation zero-occupant autonomous road vehicle for curbside delivery of groceries, food and…
@@ -1326,12 +1349,13 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Yahboom ROSMASTER M3 Pro](https://htcrefactor.github.io/robot-catalog/md/yahboom-rosmaster-m3-pro.md): Mobile platform
 - [Zebra Technologies (Fetch Robotics) Fetch Mobile Manipulator](https://htcrefactor.github.io/robot-catalog/md/zebra-fetch-mobile-manipulator.md): ROS-based research mobile manipulator with telescoping torso, 7-DoF arm and pan-tilt head for indoor…
 
-### Misc (5)
+### Misc (6)
 
 - [Geek+ RoboShuttle V5](https://htcrefactor.github.io/robot-catalog/md/geekplus-roboshuttle-v5.md): Geek+ tote-to-person warehouse system pairing rail and mobile case-handling robots with an AI robot-arm…
 - [Istituto Italiano di Tecnologia (IIT) iRonCub3](https://htcrefactor.github.io/robot-catalog/md/iit-ironcub3.md): IIT's experimental jet-powered humanoid that combines iCub walking and manipulation with turbine flight for…
 - [Noetix Robotics Xiao Nuo (AI robotic head)](https://htcrefactor.github.io/robot-catalog/md/noetix-xiaonuo.md): Stationary lifelike robotic head with 32 active DoF facial expressions and LLM voice interaction for…
 - [Skyborne Technologies CODiAQ](https://htcrefactor.github.io/robot-catalog/md/skyborne-codiaq.md): AI-targeted weapon kit on a Ghost Robotics Vision 60 quadruped that gives small special-operations units…
+- [Telexistence TX GHOST](https://htcrefactor.github.io/robot-catalog/md/telexistence-tx-ghost.md): AI robot that restocks beverage shelves inside convenience-store walk-in coolers (TX GHOST with Smart Shelf)…
 - [WIRobotics ALLEX](https://htcrefactor.github.io/robot-catalog/md/wirobotics-allex.md): WIRobotics' compliant general-purpose humanoid upper body with force-sensitive 15-DoF hands, currently…
 
 ## Optional

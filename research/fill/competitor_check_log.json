@@ -1,0 +1,306 @@
+{
+ "schema": "competitor-check-log/1",
+ "updated": "2026-12-23",
+ "issue": 230,
+ "title": "Coverage: clear the 2026-11-22 competitor backlog (15 unmatched items)",
+ "note": "Outcome of the 15 unmatched items from the 2026-11-22 competitor check (Bot Up Your Life), cleared against data/robots.json on 2026-12-23. Each entry records what was done (added / variant / misc) so the next sweep does not redo it.",
+ "items": [
+  {
+   "task": "1. AUBO AMR300",
+   "models": [
+    {
+     "model": "AMR300",
+     "competitor_url": "https://botupyourlife.com/en/robots/aubo-amr300/",
+     "outcome": "added",
+     "record_id": "aubo-amr300",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.aubo-robotics.cn/products/AUBO-AMR300",
+     "note": "Added as AMR. Maker page gives full specs (1000×700×600 mm, 250 kg base, 300 kg load, 1.3 m/s, 48V 52Ah)."
+    }
+   ]
+  },
+  {
+   "task": "2. Anseboo ALFork",
+   "models": [
+    {
+     "model": "ALFork",
+     "competitor_url": "https://botupyourlife.com/en/robots/anseboo-alfork-autonomous-forklift-robot-for-warehouses/",
+     "outcome": "added",
+     "record_id": "anseboo-alfork",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.anseboo.com/en/products/intelligent-warehouse-autonomous-robot-forklift-delivery-and-stacking-agv-amr-parallel-connection-mobile-transfer-robot",
+     "note": "Added as AMR. Maker page gives 1.5 t load, 1.2 m/s, 170×85×197 cm, 300 kg, LiFePO4 24V/60Ah, lift up to 300 cm."
+    }
+   ]
+  },
+  {
+   "task": "3. CSJBot Speedybot Ultra / Omni",
+   "models": [
+    {
+     "model": "Speedybot Ultra",
+     "competitor_url": "https://botupyourlife.com/en/robots/csjbot-speedybot-ultra/",
+     "outcome": "added",
+     "record_id": "csjbot-speedybot-ultra",
+     "parts_file": "data/parts/delivery.json",
+     "verification": "official",
+     "official_url": "https://alpha-robot.com.cn/productspeedybot/138/detail/13.html",
+     "note": "Added as Outdoor delivery (same family as Speedybot Pro). 100 kg payload, 7.2 km/h, 8 h, 48V20Ah, IP54."
+    },
+    {
+     "model": "Speedybot Omni",
+     "competitor_url": "https://botupyourlife.com/en/robots/csjbot-speedybot-omni/",
+     "outcome": "added",
+     "record_id": "csjbot-speedybot-omni",
+     "parts_file": "data/parts/delivery.json",
+     "verification": "official",
+     "official_url": "https://alpha-robot.com.cn/productspeedybot/138/detail/13.html",
+     "note": "Added as Outdoor delivery. 80 kg payload, 6-DoF arm, 7 h, 48V20Ah, IP54."
+    }
+   ]
+  },
+  {
+   "task": "4. CSJBot Panda F150 / F600",
+   "models": [
+    {
+     "model": "Panda AMR F150",
+     "competitor_url": "https://botupyourlife.com/en/robots/csjbot-panda-f150/",
+     "outcome": "added",
+     "record_id": "csjbot-panda-amr-f150",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+     "note": "Added as AMR. 150 kg payload, 45 kg, 24V15Ah; English/Chinese pages conflict on length (600 vs 640 mm) noted in record."
+    },
+    {
+     "model": "Panda AMR F600",
+     "competitor_url": "https://botupyourlife.com/en/robots/csjbot-panda-f600/",
+     "outcome": "added",
+     "record_id": "csjbot-panda-amr-f600",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+     "note": "Added as AMR. 600 kg payload, 2 m/s, 16 h, 48V20Ah, 985×600×1300 mm."
+    }
+   ]
+  },
+  {
+   "task": "5. KUKA KMP 250P / 1500P / 3000P, KMF 1500P-CB / PS",
+   "models": [
+    {
+     "model": "KMP 250P diffDrive",
+     "competitor_url": "https://botupyourlife.com/en/robots/kuka-kmp-250p-diffdrive/",
+     "outcome": "added",
+     "record_id": "kuka-kmp-250p",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/topload-transport-robots",
+     "note": "Added as AMR. KUKA pages: 800×520×300 mm, 250 kg, 2 m/s, IP24, LiFePO4, 8 h, VDA 5050."
+    },
+    {
+     "model": "KMP 1500P diffDrive",
+     "competitor_url": "https://botupyourlife.com/en/robots/kuka-kmp-1500p-diffdrive/",
+     "outcome": "added",
+     "record_id": "kuka-kmp-1500p",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-1500p-diffdrive",
+     "note": "Added as AMR. 1,500 kg, 1.8 m/s unloaded / 1.5 loaded, IP54, 60 mm lift, 8 h."
+    },
+    {
+     "model": "KMP 3000P",
+     "competitor_url": "https://botupyourlife.com/en/robots/kuka-kmp-3000p-omni/",
+     "outcome": "added",
+     "record_id": "kuka-kmp-3000p",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-3000p-omnimove",
+     "note": "Added as AMR. 2200×1200×370 mm, 3,000 kg, 1.2/1.0 m/s, 6–8 h, IP54, VDA 5050."
+    },
+    {
+     "model": "KMF 1500P-CB",
+     "competitor_url": "https://botupyourlife.com/en/robots/kuka-kmf-1500p-cb/",
+     "outcome": "added",
+     "record_id": "kuka-kmf-1500p-cb",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift",
+     "note": "Added as AMR. 1,500 kg, 3 m lift, LFP, VDA 5050; orderable from Sep 2026."
+    },
+    {
+     "model": "KMF 1500P-PS",
+     "competitor_url": "https://botupyourlife.com/en/robots/kuka-kmf-1500p-ps/",
+     "outcome": "added",
+     "record_id": "kuka-kmf-1500p-ps",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift",
+     "note": "Added as AMR, status Announced. 1,500 kg, 2.5 m lift; KUKA plans it for Q1 2027."
+    }
+   ]
+  },
+  {
+   "task": "6. Reeman Waterproof Ant",
+   "models": [
+    {
+     "model": "Waterproof Ant",
+     "competitor_url": "https://botupyourlife.com/en/robots/reeman-waterproof-ant/",
+     "outcome": "added",
+     "record_id": "reeman-waterproof-ant",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://www.reemanrobot.com/forklift/reeman-waterproof-ant-2-ton-outdoor.html",
+     "note": "Added as AMR. 2,000 kg, 1.5/1.0 m/s, 48V/30Ah, 8 h / 6 h full load, 150 m LiDAR."
+    }
+   ]
+  },
+  {
+   "task": "7. Robot.com R Cargo (Kiwibot)",
+   "models": [
+    {
+     "model": "R Cargo",
+     "competitor_url": "https://botupyourlife.com/en/robots/robot-com-r-cargo/",
+     "outcome": "added",
+     "record_id": "robot-com-r-cargo",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://robot.com/r-cargo",
+     "note": "Added as AMR (industrial cargo robot for warehouses/outdoor lots). Maker page publishes 8 h battery and L4 autonomy only."
+    }
+   ]
+  },
+  {
+   "task": "8. LG CLOi GuideBot",
+   "models": [
+    {
+     "model": "CLOi GuideBot (RSCGD20)",
+     "competitor_url": "https://botupyourlife.com/en/robots/lg-cloi-guidebot/",
+     "outcome": "added",
+     "record_id": "lg-cloi-guidebot",
+     "parts_file": "data/parts/delivery.json",
+     "verification": "official",
+     "official_url": "https://solutions.lg.com/us/cloi-robots/lg-rscgd20",
+     "note": "Added as Indoor delivery, status Discontinued. 80 kg, 9 h, 5 h charge, 1.0 m/s, KC and UL 3300."
+    }
+   ]
+  },
+  {
+   "task": "9. DLR Agile Justin / David",
+   "models": [
+    {
+     "model": "Agile Justin",
+     "competitor_url": "https://botupyourlife.com/en/robots/dlr-agile-justin/",
+     "outcome": "added",
+     "record_id": "dlr-agile-justin",
+     "parts_file": "data/parts/humanoid.json",
+     "verification": "official",
+     "official_url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/agile-justin",
+     "note": "Added as Humanoid (wheeled). 1.91 m, 195 kg, 53 DoF, 15 kg nominal load, 2 m/s."
+    },
+    {
+     "model": "David (neoDavid)",
+     "competitor_url": "https://botupyourlife.com/en/robots/dlr-david-neodavid/",
+     "outcome": "added",
+     "record_id": "dlr-david",
+     "parts_file": "data/parts/humanoid.json",
+     "verification": "official",
+     "official_url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/david",
+     "note": "Added as Humanoid (wheeled). Competitor called it stationary; DLR flyer and IEEE paper confirm a wheeled humanoid (NEO platform), 1.76 m, 218 kg, 52 DoF."
+    }
+   ]
+  },
+  {
+   "task": "10. Vstone Robovie-PC",
+   "models": [
+    {
+     "model": "Robovie-PC",
+     "competitor_url": "https://botupyourlife.com/en/robots/vstone-robovie-pc/",
+     "outcome": "added",
+     "record_id": "vstone-robovie-pc",
+     "parts_file": "data/parts/humanoid.json",
+     "verification": "official",
+     "official_url": "https://www.vstone.co.jp/products/robovie_pc/",
+     "note": "Added as Humanoid, status Discontinued. 390×225×115 mm, 2.2 kg, 20 DoF, Atom Z530 board PC."
+    }
+   ]
+  },
+  {
+   "task": "11. FX Aegis Ultra",
+   "models": [
+    {
+     "model": "FX Aegis Classic Ultra",
+     "competitor_url": "https://botupyourlife.com/en/robots/fx-aegis-ultra/",
+     "outcome": "variant",
+     "record_id": "faraday-future-fx-aegis",
+     "variant_id": "faraday-future-fx-aegis-ultra",
+     "parts_file": "data/parts/quadruped.json",
+     "verification": "official",
+     "official_url": "https://robotics.ff.com/us/fx-aegis/",
+     "note": "Trim of FX Aegis Classic added to the record's variants; competitor URL added to seen_on."
+    }
+   ]
+  },
+  {
+   "task": "12. Spirit AI Moz2",
+   "models": [
+    {
+     "model": "Moz2",
+     "competitor_url": "https://botupyourlife.com/en/robots/spirit-ai-moz2/",
+     "outcome": "added",
+     "record_id": "spirit-ai-moz2",
+     "parts_file": "data/parts/humanoid.json",
+     "verification": "official",
+     "official_url": "https://www.spirit-ai.com/en/products",
+     "note": "Added as Humanoid (wheeled), status Announced. 1.71 m, 32 DoF, ≥4 h, 1.5 m/s."
+    }
+   ]
+  },
+  {
+   "task": "13. Telexistence TX GHOST",
+   "models": [
+    {
+     "model": "TX GHOST",
+     "competitor_url": "https://botupyourlife.com/en/robots/telexistence-tx-ghost/",
+     "outcome": "misc",
+     "record_id": "telexistence-tx-ghost",
+     "parts_file": "data/parts/misc.json",
+     "verification": "official",
+     "official_url": "https://tx-inc.com/en/productinfo/",
+     "note": "Filed under Misc with original_category AMR: the GHOST system moves on a dedicated robot rail (listed in the Japanese SME subsidy catalogue product set), not a standalone free-roaming mobile robot."
+    }
+   ]
+  },
+  {
+   "task": "14. Star Robotics Watchbot 2",
+   "models": [
+    {
+     "model": "Watchbot 2",
+     "competitor_url": "https://botupyourlife.com/en/robots/star-robotics-watchbot-2/",
+     "outcome": "added",
+     "record_id": "star-robotics-watchbot-2",
+     "parts_file": "data/parts/amr-agv.json",
+     "verification": "official",
+     "official_url": "https://star-robotics.com/watchbot",
+     "note": "Added as AMR. IP66, two LiDAR + GPS, six-camera head with 30× zoom and thermal."
+    }
+   ]
+  },
+  {
+   "task": "15. Unitree B2-Ex (variant)",
+   "models": [
+    {
+     "model": "B2-Ex",
+     "competitor_url": "https://botupyourlife.com/en/robots/unitree-b2-ex/",
+     "outcome": "variant",
+     "record_id": "unitree-b2",
+     "variant_id": "unitree-b2-ex",
+     "parts_file": "data/parts/quadruped.json",
+     "verification": "official",
+     "official_url": "https://www.unitree.com/B2-Ex",
+     "note": "Explosion-proof variant of B2 added to the record's variants; unitree.com/B2-Ex added to sources and the competitor URL to seen_on."
+    }
+   ]
+  }
+ ]
+}

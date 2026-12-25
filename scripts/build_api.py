@@ -6,7 +6,9 @@ data/robots.json that a developer can fetch and filter without downloading the w
 
   data/api/index.json                the endpoint list: every maker, category and spec-field file
   data/api/makers/<slug>.json        every record of one manufacturer, exactly as stored
-  data/api/categories/<slug>.json    every record of one category, exactly as stored
+  data/api/categories/<slug>.json    every record of one category, exactly as stored — or, when the
+                                     file would pass ~1 MB, a small index with `pages`
+  data/api/categories/<slug>-p<N>.json  one page of a split category (issue #239)
   data/api/fields/<spec_key>.json    one row per stored spec value: id, value, unit, source
   data/api/openapi.json              OpenAPI 3.0.3 description of every file and field
 
@@ -36,9 +38,11 @@ BASE = "https://htcrefactor.github.io/robot-catalog/"
 API_BASE = BASE + "data/api/"
 OUT_DIR = os.path.join(ROOT, "data", "api")
 SCHEMA_VERSION = "1.0"
-# "Each file under ~1 MB" (issue #197). The largest file is the Humanoid category, kept in compact
-# JSON so it stays below this limit.
+# "Each file under ~1 MB" (issue #197). A category whose file would pass this limit is written as
+# a small index plus page files (issue #239), each page at most PAGE_BYTES (~600 KB).
 MAX_BYTES = 1000000
+PAGE_BYTES = 600000
+PAGE_FILE_RE = re.compile(r"^(?:.*/)?(.+)-p([0-9]+)\.json$")
 
 # Category order used by the site (assets/app.js CATS).
 CATS = ["AMR", "AGV", "Humanoid", "Quadruped", "Wheel-legged",
@@ -46,7 +50,7 @@ CATS = ["AMR", "AGV", "Humanoid", "Quadruped", "Wheel-legged",
 
 # Every string data.html needs for the API panel, in both languages (assets/i18n.js).
 REQUIRED_I18N = ["data_api_h", "data_api_sub", "data_api_index", "data_api_openapi",
-                 "data_api_makers", "data_api_cat", "data_api_field", "data_api_curl",
+                 "data_api_makers", "data_api_cat", "data_api_cat_page", "data_api_field", "data_api_curl",
                  "data_api_py", "data_api_note"]
 
 
@@ -117,6 +121,28 @@ def maker_entries(robots):
         entries.append({"manufacturer": name, "manufacturer_ko": ko, "slug": slug,
                         "robots": rows, "count": len(rows)})
     return entries
+
+
+def split_category(meta, entry):
+    """Split one oversize category's records (already sorted by id) into pages, each page file at
+    most PAGE_BYTES (~600 KB) wherever a single record fits. Deterministic: greedy fill in id order."""
+    pages = []
+    cur = []
+    for r in entry["robots"]:
+        trial = cur + [r]
+        n = len(pages) + 1
+        probe = {"slug": entry["slug"], "category": entry["category"], "paged": True,
+                 "page": n, "page_count": 0, "count": len(trial),
+                 "endpoint": API_BASE + "categories/%s-p%d.json" % (entry["slug"], n),
+                 "index": API_BASE + "categories/%s.json" % entry["slug"], "robots": trial}
+        if cur and len(_file(meta, probe).encode("utf-8")) > PAGE_BYTES:
+            pages.append(cur)
+            cur = [r]
+        else:
+            cur = trial
+    if cur:
+        pages.append(cur)
+    return pages
 
 
 def category_entries(robots):
@@ -231,6 +257,16 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             "source": {"type": "string", "description": "The maker source URL stored on the row."},
         },
     }
+    page_ref_schema = {
+        "type": "object",
+        "required": ["page", "url", "count", "ids"],
+        "properties": {
+            "page": {"type": "integer", "description": "Page number, starting at 1."},
+            "url": {"type": "string", "format": "uri", "description": "URL of the page file (<slug>-p<page>.json)."},
+            "count": {"type": "integer", "description": "Number of records in the page."},
+            "ids": {"type": "array", "items": {"type": "string"}, "description": "Robot ids in the page, sorted by id."},
+        },
+    }
     schemas = {
         "Meta": {"type": "object", "required": list(meta_fields), "properties": meta_fields},
         "RobotRecord": robot_schema,
@@ -246,12 +282,40 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             }}]},
         "CategoryFile": {"allOf": [{"$ref": "#/components/schemas/Meta"}, {
             "type": "object", "required": ["slug", "category", "count", "endpoint", "robots"],
+            "description": "An unpaged category: every record is in `robots`. Small categories keep this format.",
             "properties": {
                 "slug": {"type": "string", "description": "File name without .json; one of the category slugs in index.json."},
                 "category": {"type": "string", "enum": [c["category"] for c in cats]},
                 "count": {"type": "integer", "description": "Number of records in `robots`."},
                 "endpoint": {"type": "string", "format": "uri"},
                 "robots": {"type": "array", "items": {"$ref": "#/components/schemas/RobotRecord"}, "description": "Records sorted by id."},
+            }}]},
+        "CategoryIndexFile": {"allOf": [{"$ref": "#/components/schemas/Meta"}, {
+            "type": "object", "description": "An oversize category (its single file would pass ~1 MB) stays as this small index: no `robots`; the records are in the page files named in `pages`, each ~600 KB or less.",
+            "required": ["slug", "category", "count", "endpoint", "paged", "page_count", "pages"],
+            "properties": {
+                "slug": {"type": "string", "description": "File name without .json; one of the category slugs in index.json."},
+                "category": {"type": "string", "enum": [c["category"] for c in cats]},
+                "count": {"type": "integer", "description": "Number of records in the category, equal to the sum of the page counts."},
+                "endpoint": {"type": "string", "format": "uri"},
+                "paged": {"type": "boolean", "enum": [True]},
+                "page_count": {"type": "integer", "description": "Number of page files."},
+                "pages": {"type": "array", "items": {"$ref": "#/components/schemas/CategoryPageRef"}, "description": "One entry per page, in page order; the ids across the pages are the category's robots."},
+            }}]},
+        "CategoryPageRef": page_ref_schema,
+        "CategoryPageFile": {"allOf": [{"$ref": "#/components/schemas/Meta"}, {
+            "type": "object", "description": "One page of a split category: its records in `robots`, sorted by id.",
+            "required": ["slug", "category", "paged", "page", "page_count", "count", "endpoint", "index", "robots"],
+            "properties": {
+                "slug": {"type": "string", "description": "Category slug, the same as the index."},
+                "category": {"type": "string", "enum": [c["category"] for c in cats]},
+                "paged": {"type": "boolean", "enum": [True]},
+                "page": {"type": "integer", "description": "Page number, starting at 1."},
+                "page_count": {"type": "integer", "description": "Number of page files of the category."},
+                "count": {"type": "integer", "description": "Number of records in `robots`."},
+                "endpoint": {"type": "string", "format": "uri", "description": "URL of this page file."},
+                "index": {"type": "string", "format": "uri", "description": "URL of the category index file (<slug>.json)."},
+                "robots": {"type": "array", "items": {"$ref": "#/components/schemas/RobotRecord"}, "description": "Records of this page, sorted by id."},
             }}]},
         "FieldFile": {"allOf": [{"$ref": "#/components/schemas/Meta"}, {
             "type": "object", "required": ["key", "group", "label", "unit", "count", "robot_count", "endpoint", "values"],
@@ -295,10 +359,21 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
                             "description": "Maker slug, from index.json endpoints.makers.items[].slug."}],
             "responses": {"200": ok_resp("MakerFile")}}},
         "/data/api/categories/{slug}.json": {"get": {
-            "operationId": "getCategory", "summary": "One category's records",
+            "operationId": "getCategory", "summary": "One category's records, or its page index when split",
+            "description": "A small category is one CategoryFile with `robots`. When the category would pass ~1 MB, this file is a CategoryIndexFile (`paged: true`, `pages`) and the records are in the page files.",
             "parameters": [{"name": "slug", "in": "path", "required": True, "schema": {"type": "string"},
                             "description": "Category slug, from index.json endpoints.categories.items[].slug."}],
-            "responses": {"200": ok_resp("CategoryFile")}}},
+            "responses": {"200": {"description": "The file, as generated, unpaged or paged.",
+                                "content": {"application/json": {"schema": {"oneOf": [
+                                    {"$ref": "#/components/schemas/CategoryFile"},
+                                    {"$ref": "#/components/schemas/CategoryIndexFile"}]}}}}}}},
+        "/data/api/categories/{slug}-p{page}.json": {"get": {
+            "operationId": "getCategoryPage", "summary": "One page of a split category",
+            "parameters": [{"name": "slug", "in": "path", "required": True, "schema": {"type": "string"},
+                            "description": "Category slug."},
+                            {"name": "page", "in": "path", "required": True, "schema": {"type": "integer"},
+                             "description": "Page number (1-based), from the index file's pages[].url."}],
+            "responses": {"200": ok_resp("CategoryPageFile")}}},
         "/data/api/fields/{key}.json": {"get": {
             "operationId": "getField", "summary": "One spec field's values",
             "parameters": [{"name": "key", "in": "path", "required": True, "schema": {"type": "string"},
@@ -316,7 +391,10 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             "description": ("Read-only static JSON files generated from the Robot Catalog's data (data/robots.json "
                             "and data/specs/*.json). GitHub Pages has no server, so there are no query parameters: "
                             "fetch the file you need (index.json lists every maker, category and spec-field file) "
-                            "and filter it yourself. Values and source URLs are passed through exactly as stored: "
+                            "and filter it yourself. A small category is one file with `robots`; a category whose "
+                            "single file would pass ~1 MB stays a small index (`paged: true`, `pages: [{page, url, "
+                            "count, ids}]`) and its records are in `<slug>-p1.json`, `<slug>-p2.json`, … each ~600 KB "
+                            "or less. Values and source URLs are passed through exactly as stored: "
                             "no derived scores, no rankings, mobile robots only. A field file lists only the robots "
                             "whose spec sheet stores that key."),
             "license": {"name": robots_data["meta"].get("license", "CC BY 4.0"),
@@ -373,8 +451,30 @@ def build_all(robots_data, specs, spec_keys, aliases):
         url = API_BASE + "categories/" + e["slug"] + ".json"
         content = {"slug": e["slug"], "category": e["category"], "count": e["count"],
                    "endpoint": url, "robots": e["robots"]}
-        out["categories/" + e["slug"] + ".json"] = _file(meta, content)
-        cat_items.append({"slug": e["slug"], "category": e["category"], "count": e["count"], "url": url})
+        unpaged = _file(meta, content)
+        if len(unpaged.encode("utf-8")) <= MAX_BYTES:
+            out["categories/" + e["slug"] + ".json"] = unpaged
+            cat_items.append({"slug": e["slug"], "category": e["category"], "count": e["count"],
+                              "url": url})
+            continue
+        # Oversize category (issue #239): a small index in <slug>.json and records in pages.
+        pages = split_category(meta, e)
+        page_items = []
+        for n, page in enumerate(pages, 1):
+            page_url = API_BASE + "categories/%s-p%d.json" % (e["slug"], n)
+            page_content = {"slug": e["slug"], "category": e["category"], "paged": True,
+                            "page": n, "page_count": len(pages), "count": len(page),
+                            "endpoint": page_url, "index": url, "robots": page}
+            out["categories/%s-p%d.json" % (e["slug"], n)] = _file(meta, page_content)
+            page_items.append({"page": n, "url": page_url, "count": len(page),
+                               "ids": [r["id"] for r in page]})
+        index_content = {"slug": e["slug"], "category": e["category"], "count": e["count"],
+                         "endpoint": url, "paged": True, "page_count": len(pages),
+                         "pages": page_items}
+        out["categories/" + e["slug"] + ".json"] = _file(meta, index_content)
+        cat_items.append({"slug": e["slug"], "category": e["category"], "count": e["count"],
+                          "url": url, "paged": True, "page_count": len(pages),
+                          "pages": [p["url"] for p in page_items]})
 
     field_items = []
     for e in fields:
@@ -448,10 +548,11 @@ def write_all(root=ROOT):
 
 
 def check(root=ROOT):
-    """Validation for scripts/validate.py (issue #197): every API file equals a fresh build, the
-    file set matches the data (no missing, stale or orphan maker / category / field file), counts
-    and ids agree with data/robots.json, files stay under ~1 MB, and data.html and llms.txt link
-    the endpoints with EN/KO strings."""
+    """Validation for scripts/validate.py (issue #197, #239): every API file equals a fresh build, the
+    file set matches the data (no missing, stale or orphan maker / category / page / field file),
+    counts and ids agree with data/robots.json, a paged category's pages add up to its index count
+    and ids, files stay under ~1 MB (pages ~600 KB or less), and data.html and llms.txt link the
+    endpoints with EN/KO strings."""
     err = []
     api_dir = os.path.join(root, "data", "api")
     if not os.path.isdir(api_dir):
@@ -477,6 +578,8 @@ def check(root=ROOT):
         size = len(raw.encode("utf-8"))
         if size > MAX_BYTES:
             err.append("data/api/%s is %d bytes, over the ~1 MB limit" % (rel, size))
+        elif PAGE_FILE_RE.match(rel) and size > PAGE_BYTES:
+            err.append("data/api/%s is %d bytes, over the ~600 KB page target" % (rel, size))
 
     # Counts and ids against robots.json: makers and categories partition the catalog, field rows
     # only name real records.
@@ -524,7 +627,102 @@ def check(root=ROOT):
         return seen
 
     makers_seen = partition("makers/", "makers/", "manufacturer")
-    cats_seen = partition("categories/", "categories/", "category")
+
+    # Categories (issue #197, #239): a small category is one file with `robots`; a category whose
+    # single file would pass ~1 MB is a small index (`paged: true`, `page_count`, `pages` with
+    # url/count/ids) and the records are in <slug>-p<N>.json page files. The pages must add up to
+    # the index's count and ids and to the category's robots, with no duplicate or orphan id.
+    cat_seen = {}
+    cat_dups = []
+    cat_orphan = []
+    referenced_pages = set()
+    for rel in sorted(disk):
+        if not rel.startswith("categories/") or not rel.endswith(".json"):
+            continue
+        if PAGE_FILE_RE.match(rel):
+            continue  # checked through the index that names it
+        doc = load_rel(rel)
+        if not isinstance(doc, dict):
+            continue
+        slug = doc.get("slug")
+        if doc.get("paged"):
+            pages = doc.get("pages")
+            if not isinstance(pages, list) or not pages:
+                err.append("data/api/%s: paged category index has no pages" % rel)
+                continue
+            if "robots" in doc:
+                err.append("data/api/%s: a paged category index must not carry records in `robots`" % rel)
+            if doc.get("page_count") != len(pages):
+                err.append("data/api/%s: page_count %r does not match its %d pages"
+                           % (rel, doc.get("page_count"), len(pages)))
+            page_ids_all = []
+            page_counts = 0
+            for n, p in enumerate(pages, 1):
+                if not isinstance(p, dict):
+                    err.append("data/api/%s: page entry %d is not an object" % (rel, n))
+                    continue
+                want_url = API_BASE + "categories/%s-p%d.json" % (slug, n)
+                if p.get("page") != n or p.get("url") != want_url:
+                    err.append("data/api/%s: page entry %d must name page %d at %s"
+                               % (rel, n, n, want_url))
+                    continue
+                prel = "categories/%s-p%d.json" % (slug, n)
+                referenced_pages.add(prel)
+                pdoc = load_rel(prel)
+                if not isinstance(pdoc, dict):
+                    continue
+                prow = pdoc.get("robots") if isinstance(pdoc.get("robots"), list) else []
+                if pdoc.get("count") != len(prow):
+                    err.append("data/api/%s: count %r does not match its %d records"
+                               % (prel, pdoc.get("count"), len(prow)))
+                if (not pdoc.get("paged") or pdoc.get("page") != n
+                        or pdoc.get("page_count") != len(pages)):
+                    err.append("data/api/%s: page/page_count/paged do not match the index %s" % (prel, rel))
+                if pdoc.get("slug") != slug or pdoc.get("category") != doc.get("category"):
+                    err.append("data/api/%s: slug/category do not match the index %s" % (prel, rel))
+                pids = [r.get("id") if isinstance(r, dict) else None for r in prow]
+                if p.get("count") != len(prow) or p.get("ids") != pids:
+                    err.append("data/api/%s: pages[%d] count/ids do not match page file %s"
+                               % (rel, n - 1, prel))
+                page_counts += len(prow)
+                page_ids_all.extend(p.get("ids") or [])
+                for rid in pids:
+                    if rid not in ids:
+                        cat_orphan.append("%s in %s" % (rid, prel))
+                    elif rid in cat_seen:
+                        cat_dups.append("%s in %s and %s" % (rid, cat_seen[rid], prel))
+                    else:
+                        cat_seen[rid] = prel
+            if doc.get("count") != page_counts:
+                err.append("data/api/%s: count %r does not match the %d records across its pages"
+                           % (rel, doc.get("count"), page_counts))
+            if doc.get("count") != len(page_ids_all) or len(set(page_ids_all)) != len(page_ids_all):
+                err.append("data/api/%s: the ids across its pages are duplicated or disagree with count" % rel)
+        else:
+            rows = doc.get("robots") if isinstance(doc.get("robots"), list) else []
+            if doc.get("count") != len(rows):
+                err.append("data/api/%s: count %r does not match its %d records" % (rel, doc.get("count"), len(rows)))
+            for r in rows:
+                rid = r.get("id") if isinstance(r, dict) else None
+                if rid not in ids:
+                    cat_orphan.append("%s in %s" % (rid, rel))
+                elif rid in cat_seen:
+                    cat_dups.append("%s in %s and %s" % (rid, cat_seen[rid], rel))
+                else:
+                    cat_seen[rid] = rel
+    for rel in sorted(disk):
+        if rel.startswith("categories/") and PAGE_FILE_RE.match(rel) and rel not in referenced_pages:
+            err.append("data/api/%s is a category page file no index names" % rel)
+    missing = sorted(ids - set(cat_seen))
+    if missing:
+        err.append("category files have no entry for %d robot(s): %s — run python3 scripts/build_api.py"
+                   % (len(missing), ", ".join(missing[:5])))
+    if cat_orphan:
+        err.append("category files list %d robot id(s) that are not in data/robots.json: %s — run python3 scripts/build_api.py"
+                   % (len(cat_orphan), ", ".join(cat_orphan[:5])))
+    if cat_dups:
+        err.append("category files list %d robot id(s) more than once: %s — run python3 scripts/build_api.py"
+                   % (len(cat_dups), ", ".join(cat_dups[:5])))
 
     field_rows = 0
     f_bad_ids = []
@@ -572,6 +770,20 @@ def check(root=ROOT):
         if index.get("generated_date") != meta.get("updated"):
             err.append("data/api/index.json: generated_date %r is not the merge date %r"
                        % (index.get("generated_date"), meta.get("updated")))
+        cat_eps = (index.get("endpoints") or {}).get("categories") or {}
+        for item in cat_eps.get("items") or []:
+            if not isinstance(item, dict) or not item.get("paged"):
+                continue
+            urls = item.get("pages")
+            if not isinstance(urls, list) or item.get("page_count") != len(urls) or not urls:
+                err.append("data/api/index.json: paged category %r must list page_count page URLs"
+                           % item.get("slug"))
+                continue
+            for u in urls:
+                prel = "categories/" + str(u).rsplit("/", 1)[-1]
+                if str(u) != API_BASE + prel or prel not in expected or not PAGE_FILE_RE.match(prel):
+                    err.append("data/api/index.json: category %r names page URL %r that is not a built page file"
+                               % (item.get("slug"), u))
     for rel in sorted(disk):
         if rel in ("openapi.json",) or not rel.endswith(".json"):
             continue

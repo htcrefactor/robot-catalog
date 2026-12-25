@@ -2,7 +2,7 @@
  "meta": {
   "version": "2026.12.25",
   "updated": "2026-12-25",
-  "count": 1025,
+  "count": 1045,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "homepage": "https://htcrefactor.github.io/robot-catalog/data.html"
@@ -1080,6 +1080,61 @@
    }
   },
   {
+   "id": "aubo-amr300",
+   "name": "AMR300",
+   "manufacturer": "AUBO Robotics",
+   "country": "China",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 1000,
+   "width_mm": 700,
+   "height_mm": 600,
+   "weight_kg": 250,
+   "payload_kg": 300,
+   "max_speed_mps": 1.3,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": 2,
+   "dof": null,
+   "runtime_h": 6,
+   "battery_wh": 2496,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "2× laser scanner"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.aubo-robotics.cn/products/AUBO-AMR300",
+   "sources": [
+    "https://www.aubo-robotics.cn/products/AUBO-AMR300",
+    "http://aubo.com/copy_2_512887_110731.html",
+    "http://aubo.com/511623-512887.html"
+   ],
+   "summary": "Dual-wheel differential AMR base of AUBO's Haina series for carrying a collaborative arm, rated 300 kg total load and 1.3 m/s.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/aubo-amr300/"
+   ],
+   "verification": "official",
+   "note": "Maker pages (aubo-robotics.cn and aubo.com English page): 1000×700×600 mm and 250 kg are excluding the arm; 300 kg max load includes arm and carrier weight; 48V 52Ah lithium battery (=2496 Wh, derived); 6 h at 300 kg full load; charging 3 h from 15% to 95%, manual or automatic (max 15 A); turning radius 0 mm, rotation radius 550 mm; slope 6°, obstacle 10 mm, gap 30 mm, ground clearance 25 mm, travel aisle ≥900 mm; station positioning ±10 mm; 2 laser sensors; optional AUBO arms (i5H/i10H/i12H/i16H/i20).",
+   "last_verified": "2026-12-23",
+   "max_slope_deg": 6,
+   "max_step_height_mm": 10,
+   "min_turning_radius_mm": 0,
+   "ground_clearance_mm": 25,
+   "terrain_source": "https://www.aubo-robotics.cn/products/AUBO-AMR300"
+  },
+  {
    "id": "addverb-dynamo",
    "name": "Dynamo",
    "manufacturer": "Addverb Technologies",
@@ -1373,6 +1428,58 @@
    ],
    "verification": "official",
    "note": "Amazon's own newsroom confirms Proteus (first fully autonomous AMR, unveiled June 2022) and a next-generation Proteus announced 4 Jun 2026 (natural-language tasking, piloting in labs, Europe deployment planned H1 2027). In-house robot, not sold to third parties (status 'Commercial' = in production use at 25 US fulfillment centers). No payload spec published: Amazon says original moves GoCarts 'close to 400 kg'; next-gen 'goods up to 1,300 lb' appears in Amazon's Q2 2026 earnings release (excerpt only, not opened) - payload left out. No dimensions/speed published."
+  },
+  {
+   "id": "anseboo-alfork",
+   "name": "ALFork",
+   "manufacturer": "Anseboo",
+   "country": "China",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 1700,
+   "width_mm": 850,
+   "height_mm": 1970,
+   "weight_kg": 300,
+   "payload_kg": 1500,
+   "max_speed_mps": 1.2,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 8,
+   "battery_wh": 1440,
+   "ip_rating": null,
+   "api_support": true,
+   "sdk_available": true,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "LiDAR"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.anseboo.com/en/products/intelligent-warehouse-autonomous-robot-forklift-delivery-and-stacking-agv-amr-parallel-connection-mobile-transfer-robot",
+   "sources": [
+    "https://www.anseboo.com/en/products/intelligent-warehouse-autonomous-robot-forklift-delivery-and-stacking-agv-amr-parallel-connection-mobile-transfer-robot"
+   ],
+   "summary": "Autonomous warehouse forklift AMR with a 1.5 t load, lift up to 300 cm, LiDAR + VSLAM positioning and 1.2 m/s top speed.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/anseboo-alfork-autonomous-forklift-robot-for-warehouses/"
+   ],
+   "verification": "official",
+   "note": "Maker page: overall 170×85×197 cm, 300 kg, load 1.5 t, max 1.2 m/s, LiFePO4 24V/60Ah (=1440 Wh, derived), battery life 8–15 h (FAQ says about 8 h), lift up to 300 cm with expansion, positioning Lidar + VSLAM ±10 mm, pass width >1.4 m, climbing ≤20°, step 15 mm, Android 10.1, Wi-Fi or 4G, open SDK/API. Page also lists model date 2024-10.",
+   "last_verified": "2026-12-23",
+   "battery_chemistry": "LiFePO4",
+   "max_slope_deg": 20,
+   "max_step_height_mm": 15,
+   "terrain_source": "https://www.anseboo.com/en/products/intelligent-warehouse-autonomous-robot-forklift-delivery-and-stacking-agv-amr-parallel-connection-mobile-transfer-robot"
   },
   {
    "id": "anseboo-fd05",
@@ -1765,6 +1872,56 @@
    ]
   },
   {
+   "id": "csjbot-panda-amr-f150",
+   "name": "Panda AMR F150",
+   "manufacturer": "CSJBot (Alpha Robotics)",
+   "country": "China",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 600,
+   "width_mm": 430,
+   "height_mm": 1360,
+   "weight_kg": 45,
+   "payload_kg": 150,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": 360,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "40 m LiDAR",
+    "Depth cameras ×2"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+   "sources": [
+    "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+    "https://alpha-robot.com.cn/productnmw/141/detail/15.html"
+   ],
+   "summary": "Light-payload 150 kg industrial delivery AMR for factories and warehouses with LiDAR SLAM, 40 m LiDAR and two depth cameras.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/csjbot-panda-f150/"
+   ],
+   "verification": "official",
+   "note": "Maker page (alpharobotics.ai Panda AMR F600 page, comparison table for F150/F300/F600): 600×430×1360 mm, 45 kg, 150 kg payload, 24V 15Ah battery (=360 Wh, derived), 13.3-inch 1080p screen, 40 m LiDAR, 2 depth cameras, 2 emergency stop switches, automatic/following/power-assisted modes, IoT gate access/elevator riding/remote calling. The Chinese CSJBot page lists the F150 length as 640 mm (640×430×1360). Maker does not state speed or runtime for the F150; the 2 m/s and 16 h on the page belong to the F600.",
+   "last_verified": "2026-12-23"
+  },
+  {
    "id": "csjbot-panda-amr-f300",
    "name": "Panda AMR F300",
    "manufacturer": "CSJBot (Alpha Robotics)",
@@ -1811,6 +1968,59 @@
    ],
    "verification": "official",
    "note": "Official URL in record is the Panda AMR F600 page, which carries a comparison table incl. F300. Headline 2 m/s / 16 h figures on that page refer to F600, so speed/runtime left null for F300. Battery 48V 20Ah (=960 Wh). 8-inch drive wheels."
+  },
+  {
+   "id": "csjbot-panda-amr-f600",
+   "name": "Panda AMR F600",
+   "manufacturer": "CSJBot (Alpha Robotics)",
+   "country": "China",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 985,
+   "width_mm": 600,
+   "height_mm": 1300,
+   "weight_kg": 100,
+   "payload_kg": 600,
+   "max_speed_mps": 2.0,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": 203.2,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 16,
+   "battery_wh": 960,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "40 m LiDAR",
+    "Depth cameras ×2"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+   "sources": [
+    "https://www.alpharobotics.ai/product-detail3/panda-f600.html",
+    "https://alpha-robot.com.cn/productnmw/141/detail/15.html"
+   ],
+   "summary": "Heavy-payload 600 kg industrial delivery AMR with 2 m/s speed, 16 h runtime and LiDAR SLAM for factories and warehouses.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/csjbot-panda-f600/"
+   ],
+   "verification": "official",
+   "note": "Maker page: 985×600×1300 mm, 100 kg, 600 kg payload, 2 m/s, 16 h, 48V 20Ah (=960 Wh, derived), 40 m LiDAR + 2 depth cameras, 13.3-inch screen, 8-inch drive wheels, 30 mm thresholds and 40 mm grooves, min passage 80 cm, automatic/following/power-assisted modes, IoT gate access/elevator riding/remote calling. The Chinese CSJBot page's body text says 24V40Ah for the F600 while its table (and the English page) states 48V20Ah — both 960 Wh; 48V20Ah recorded.",
+   "last_verified": "2026-12-23",
+   "max_step_height_mm": 30,
+   "min_door_width_mm": 800,
+   "terrain_source": "https://www.alpharobotics.ai/product-detail3/panda-f600.html"
   },
   {
    "id": "cartken-hauler",
@@ -2685,6 +2895,130 @@
    }
   },
   {
+   "id": "kuka-kmf-1500p-cb",
+   "name": "KMF 1500P-CB",
+   "manufacturer": "KUKA",
+   "country": "Germany",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": 2026,
+   "status": "Commercial",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": 1500,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift",
+   "sources": [
+    "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift",
+    "https://www.kuka.com/en-us/company/press/news/2026/09/kuka-mobile-forklift-launch",
+    "https://www.kuka.com/ko-kr/"
+   ],
+   "summary": "Autonomous counterbalance forklift for open and closed pallets with 1,500 kg payload, 3 m lift and VDA 5050 interface.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/kuka-kmf-1500p-cb/"
+   ],
+   "verification": "official",
+   "note": "KUKA press release (10 Sep 2026) and product page: 1,500 kg, lift height up to 3 m, LFP battery with conductive charging, 360° safety concept, meets the EU Machinery Regulation applying Jan 2027; orderable from Sep 2026, deliveries from Dec 2026. Dimensions, weight and speed are not published on KUKA's pages.",
+   "last_verified": "2026-12-23",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "source": "https://www.kuka.com/en-us/company/press/news/2026/09/kuka-mobile-forklift-launch",
+    "note": "Press release: 'With the VDA 5050 interface, the series can also be connected to other fleet management systems.'"
+   },
+   "kr_distributors": [
+    {
+     "name": "쿠카로보틱스코리아 (KUKA Robotics Korea Co., Ltd.)",
+     "kind": "direct",
+     "url": "https://www.kuka.com/ko-kr/"
+    }
+   ]
+  },
+  {
+   "id": "kuka-kmf-1500p-ps",
+   "name": "KMF 1500P-PS",
+   "manufacturer": "KUKA",
+   "country": "Germany",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": 2027,
+   "status": "Announced",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": 1500,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift",
+   "sources": [
+    "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/autonomous-forklift",
+    "https://www.kuka.com/en-us/company/press/news/2026/09/kuka-mobile-forklift-launch",
+    "https://www.kuka.com/ko-kr/"
+   ],
+   "summary": "Compact autonomous pallet stacker for narrow aisles, 1,500 kg payload and 2.5 m lift; KUKA plans to add it to the KMF 1500P series in Q1 2027.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/kuka-kmf-1500p-ps/"
+   ],
+   "verification": "official",
+   "note": "KUKA product page and press release: KMF 1500P-PS pallet stacker for open pallets and containers, 1,500 kg payload, 2.5 m lift height, compact design for narrow aisles; KUKA says the KMF 1500P series will be expanded with the PS in Q1 2027.",
+   "last_verified": "2026-12-23",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "source": "https://www.kuka.com/en-us/company/press/news/2026/09/kuka-mobile-forklift-launch",
+    "note": "Press release: 'With the VDA 5050 interface, the series can also be connected to other fleet management systems.'"
+   },
+   "kr_distributors": [
+    {
+     "name": "쿠카로보틱스코리아 (KUKA Robotics Korea Co., Ltd.)",
+     "kind": "direct",
+     "url": "https://www.kuka.com/ko-kr/"
+    }
+   ]
+  },
+  {
    "id": "kuka-kmp-1500",
    "name": "KMP 1500",
    "manufacturer": "KUKA",
@@ -2747,6 +3081,199 @@
      "url": "https://www.kuka.com/-/media/kuka-corporate/documents/products/20160616_productpresentation_kmp-1500_en.pdf",
      "label": "KMP 1500 product presentation (PDF)",
      "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "kuka-kmp-1500p",
+   "name": "KMP 1500P diffDrive",
+   "manufacturer": "KUKA",
+   "country": "Germany",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": 1500,
+   "max_speed_mps": 1.8,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 8,
+   "battery_wh": null,
+   "ip_rating": "IP54",
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "Laser scanners",
+    "3D cameras",
+    "Bumper / safety edge"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-1500p-diffdrive",
+   "sources": [
+    "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-1500p-diffdrive",
+    "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/mobile-platforms-and-mobile-robots-en.pdf",
+    "https://www.kuka.com/ko-kr/"
+   ],
+   "summary": "Differential-drive Topload AMR that carries 1.5 t pallet loads up to 1.8 m/s with a 60 mm lift and SLAM/QR navigation.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/kuka-kmp-1500p-diffdrive/"
+   ],
+   "verification": "official",
+   "note": "KUKA product page: 1,500 kg, lifting height 60 mm, 1.8 m/s without load / 1.5 m/s loaded, IP54, QR positioning ±5 mm, '2 h charge for 8 h of use' (1 h for 20–80 %), laser scanners, 3D cameras and bumper/safety edge, 4 emergency stops, conductive charging dock with inductive option; KUKA's 2024 brochure lists KMP 1500P as a differential-drive platform up to 1.5 t.",
+   "last_verified": "2026-12-23",
+   "kr_distributors": [
+    {
+     "name": "쿠카로보틱스코리아 (KUKA Robotics Korea Co., Ltd.)",
+     "kind": "direct",
+     "url": "https://www.kuka.com/ko-kr/"
+    }
+   ]
+  },
+  {
+   "id": "kuka-kmp-250p",
+   "name": "KMP 250P diffDrive",
+   "manufacturer": "KUKA",
+   "country": "Germany",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": 2025,
+   "status": "Commercial",
+   "length_mm": 800,
+   "width_mm": 520,
+   "height_mm": 300,
+   "weight_kg": null,
+   "payload_kg": 250,
+   "max_speed_mps": 2.0,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 8,
+   "battery_wh": null,
+   "ip_rating": "IP24",
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "2 diagonal laser scanners",
+    "3D camera"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/topload-transport-robots",
+   "sources": [
+    "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/topload-transport-robots",
+    "https://www.kuka.com/en-us/company/press/news/2025/08/the-new-kmp-250p",
+    "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/amr-universities-education",
+    "https://www.kuka.com/ko-kr/"
+   ],
+   "summary": "Compact differential-drive Topload AMR for 250 kg loads with optional 60 mm lift, 2 m/s speed, 8 h runtime and VDA 5050 interface.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/kuka-kmp-250p-diffdrive/"
+   ],
+   "verification": "official",
+   "note": "KUKA pages: 800×520×300 mm, 250 kg rated load, max 2 m/s, IP24, LiFePO4 battery, max operating time 8 h, optional 60 mm lifting system, two diagonal laser scanners with 3D camera, positioning up to ±5 mm ±0.5°, <75 dB(A). Introduced Aug 2025, orderable from Dec 2025; a KMP 250P-T tugger variant (300 kg towing) follows in 2026. Weight and loaded speed are not on KUKA's own pages.",
+   "last_verified": "2026-12-23",
+   "battery_chemistry": "LiFePO4",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "source": "https://www.kuka.com/en-us/company/press/news/2025/08/the-new-kmp-250p",
+    "note": "Press release: 'can be intuitively controlled using the fleet manager KUKA.AMR Fleet and the standard communication interface VDA 5050.'"
+   },
+   "kr_distributors": [
+    {
+     "name": "쿠카로보틱스코리아 (KUKA Robotics Korea Co., Ltd.)",
+     "kind": "direct",
+     "url": "https://www.kuka.com/ko-kr/"
+    }
+   ]
+  },
+  {
+   "id": "kuka-kmp-3000p",
+   "name": "KMP 3000P",
+   "manufacturer": "KUKA",
+   "country": "Germany",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 2200,
+   "width_mm": 1200,
+   "height_mm": 370,
+   "weight_kg": null,
+   "payload_kg": 3000,
+   "max_speed_mps": 1.2,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 6,
+   "battery_wh": null,
+   "ip_rating": "IP54",
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "2 laser scanners",
+    "4× 3D cameras",
+    "QR code camera"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-3000p-omnimove",
+   "sources": [
+    "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-3000p-omnimove",
+    "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/mobile-platforms-and-mobile-robots-en.pdf",
+    "https://www.kuka.com/ko-kr/"
+   ],
+   "summary": "Omnidirectional Topload AMR that carries up to 3 t at 1.0 m/s loaded, with 100 mm lift, inductive charging and VDA 5050.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/kuka-kmp-3000p-omni/"
+   ],
+   "verification": "official",
+   "note": "KUKA product page: 2200×1200×370 mm, 3,000 kg, 1.2 m/s without payload / 1.0 m/s with payload, 6–8 h operating time, 3,000 W charging power, inductive charging, <2 h charge (10–90 %), IP54, lift height 100 mm (30 mm/s), 2 laser scanners and 4 3D cameras, 6 emergency stops, positioning up to ±10 mm ±1° (SLAM) / ±5 mm ±0.5° (QR), turning radius on the spot 1.3 m.",
+   "last_verified": "2026-12-23",
+   "battery_chemistry": "LiFePO4",
+   "interop": {
+    "fleet_protocols": [
+     "VDA 5050"
+    ],
+    "source": "https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-platforms/kmp-3000p-omnimove",
+    "note": "Maker page: 'VDA/VDMA-5050 interface for easy integration into 3rd party fleet management solutions.'"
+   },
+   "kr_distributors": [
+    {
+     "name": "쿠카로보틱스코리아 (KUKA Robotics Korea Co., Ltd.)",
+     "kind": "direct",
+     "url": "https://www.kuka.com/ko-kr/"
     }
    ]
   },
@@ -5727,6 +6254,56 @@
    ]
   },
   {
+   "id": "reeman-waterproof-ant",
+   "name": "Waterproof Ant",
+   "manufacturer": "Reeman",
+   "country": "China",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": 2000,
+   "max_speed_mps": 1.5,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 8,
+   "battery_wh": 1440,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "Multi-line LiDAR (150 m)",
+    "Front TOF LiDAR"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.reemanrobot.com/forklift/reeman-waterproof-ant-2-ton-outdoor.html",
+   "sources": [
+    "https://www.reemanrobot.com/forklift/reeman-waterproof-ant-2-ton-outdoor.html"
+   ],
+   "summary": "Outdoor-capable autonomous forklift with 2,000 kg load, 150 m laser detection, automatic pallet recognition and a waterproof body.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/reeman-waterproof-ant/"
+   ],
+   "verification": "official",
+   "note": "Maker page: 2,000 kg rated load, 1.5 m/s unloaded / 1.0 m/s loaded, 48V/30Ah LiFePO4 (=1440 Wh, derived), about 8 h unloaded or 6 h at full load, 150 m multi-line laser (IP67-tested) with whole-vehicle waterproof design, automatic pallet detection and precise fork alignment, max fork lift height 208 mm, laser navigation without magnetic strips or QR codes, automatic/manual charging, API integration with WMS/MES/ERP. FAQ lists an estimated price around US$13,900 (estimate, not recorded as a price).",
+   "last_verified": "2026-12-23",
+   "battery_chemistry": "LiFePO4"
+  },
+  {
    "id": "reeman-x-ant-autonomous-forklift",
    "name": "X-ant Autonomous Forklift",
    "manufacturer": "Reeman",
@@ -5782,6 +6359,52 @@
    "auto_dock": true,
    "battery_swappable": true,
    "battery_chemistry": "LiFePO4"
+  },
+  {
+   "id": "robot-com-r-cargo",
+   "name": "R Cargo",
+   "manufacturer": "Robot.com (formerly Kiwibot)",
+   "country": "United States",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": null,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 8,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://robot.com/r-cargo",
+   "sources": [
+    "https://robot.com/r-cargo"
+   ],
+   "summary": "Autonomous industrial cargo robot that moves boxes, parts and semiconductor wafers across warehouses and outdoor lots under L4 autonomy.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/robot-com-r-cargo/"
+   ],
+   "verification": "official",
+   "note": "Maker page: 8 h battery, outdoor/indoor hybrid operations, L4 autonomy for warehouse environments, obstacle detection, NVIDIA-powered, self-charging stations, wireless charging available, API in 48 h; no dimensions, weight, payload or speed published on the page.",
+   "last_verified": "2026-12-23"
   },
   {
    "id": "robotnik-rb-watcher",
@@ -6191,6 +6814,67 @@
     "https://botupyourlife.com/en/robots/star-robotics-watchbot/"
    ],
    "verification": null
+  },
+  {
+   "id": "star-robotics-watchbot-2",
+   "name": "Watchbot 2",
+   "manufacturer": "Star Robotics",
+   "country": "Spain",
+   "category": "AMR",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": null,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": "IP66",
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "2× LiDAR",
+    "GPS",
+    "Navigation cameras",
+    "PTZ camera (30× optical zoom)",
+    "360° night-vision cameras",
+    "Thermal camera",
+    "Microphone",
+    "Speaker"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://star-robotics.com/watchbot",
+   "sources": [
+    "https://star-robotics.com/watchbot"
+   ],
+   "summary": "Wheeled all-terrain autonomous surveillance and inspection robot with a 360° six-camera observation head and AUROS management platform.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/star-robotics-watchbot-2/"
+   ],
+   "verification": "official",
+   "note": "Maker page: wheeled all-terrain chassis, IP66, −30 to 45 °C in rain, 1.2 m passages, slopes up to 10°, gaps up to 32 cm; two LiDAR + GPS + navigation cameras; rotating observation module with 30× optical zoom PTZ camera, 360° night-vision cameras, radiometric thermal camera, speaker, microphone, LED spotlight and 360° RGB light; AI visual analytics; CE, FCC, ISO 9001, Cyber Essentials, GDPR. Weight, speed and runtime are not published.",
+   "last_verified": "2026-12-23",
+   "certifications": [
+    "CE",
+    "FCC"
+   ],
+   "safety_source": "https://star-robotics.com/watchbot",
+   "safety_note": "Maker lists CE, FCC, ISO 9001, Cyber Essentials and GDPR compliance for the robot."
   },
   {
    "id": "syrius-flexswift",
@@ -16977,6 +17661,105 @@
    "compute_source": "https://gentorobotics.ai/products/gento-skye",
    "compute_tops": 275,
    "compute_soc": "NVIDIA Jetson Orin 64GB"
+  },
+  {
+   "id": "dlr-agile-justin",
+   "name": "Agile Justin",
+   "manufacturer": "German Aerospace Center (DLR)",
+   "country": "Germany",
+   "category": "Humanoid",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Research",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": 1910,
+   "weight_kg": 195,
+   "payload_kg": 15,
+   "max_speed_mps": 2.0,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": 53,
+   "runtime_h": 1,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": true,
+   "compute_detail": "4× Intel Xeon Quadcore onboard + GPGPU server & cloud",
+   "ros_support": null,
+   "sensors": [
+    "2 stereo cameras",
+    "RGB-D cameras",
+    "Tactile skin (1–5 cm body, 2 mm hands)"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/agile-justin",
+   "sources": [
+    "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/agile-justin",
+    "https://www.dlr.de/en/rm/downloads/flyer/systeme/agile_justin_flyer_2016_en.pdf/@@download/file"
+   ],
+   "summary": "Wheeled humanoid research platform with 53 DoF, tactile skin and 15 kg nominal load for learning-based dexterous manipulation.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/dlr-agile-justin/"
+   ],
+   "verification": "official",
+   "note": "DLR page: adult-human size 1.91 m, 45 kg upper body + 150 kg platform (=195 kg), 53 DoF (platform 8, arms 2×7, hands 2×12+1, torso 3, neck 2), nominal load 15 kg, battery >60 min, 2 m/s, working space floor to 2.7 m, torque sensors in all joints, 1 kHz whole-body control, head with 2 stereo cameras and RGB-D cameras, tactile skin (1–5 cm body, 2 mm hands), 4× Intel Xeon Quadcore onboard plus GPGPU server and cloud; earliest predecessor Table Justin presented 2006.",
+   "last_verified": "2026-12-23"
+  },
+  {
+   "id": "dlr-david",
+   "name": "David (neoDavid)",
+   "manufacturer": "German Aerospace Center (DLR)",
+   "country": "Germany",
+   "category": "Humanoid",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Research",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": 1760,
+   "weight_kg": 218,
+   "payload_kg": null,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": 52,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/david",
+   "sources": [
+    "https://www.dlr.de/en/rm/research/robotic-systems/humanoids/david",
+    "https://www.dlr.de/en/rm/downloads/flyer/systeme/david_flyer_2024-02_en.pdf/@@download/file",
+    "https://elib.dlr.de/215378/1/MRA3599706_v6.pdf"
+   ],
+   "summary": "Wheeled humanoid research robot with variable-stiffness joints and dexterous hands on DLR's omnidirectional NEO mobile platform.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/dlr-david-neodavid/"
+   ],
+   "verification": "official",
+   "note": "DLR page: anthropomorphic upper body 'David' (formerly DLR Hand Arm System), 55 kg, 44 DoF, 83 brushless DC motors, 173 position sensors, variable stiffness actuators, first shown as one arm and hand in 2010. DLR flyer (2024): David has two arms, a torso, a neck, a head and an omnidirectional mobile platform NEO (163 kg, 8 DoF, Neobotix MPO-700); 55 kg + 163 kg = 218 kg, 44 + 8 DoF. DLR IEEE RAM paper (2025): neoDavid 1.76 m, 218 kg, 52 DoF.",
+   "last_verified": "2026-12-23"
   },
   {
    "id": "dlr-rollin-justin",
@@ -29077,6 +29860,57 @@
    "note": "Official Spirit AI (千寻智能) manual: Moz1 is a WHEELED humanoid (legs replaced by a 4-wheel omnidirectional mobile platform) - not bipedal. 26 joints = 4 base + 6 leg-waist + 7+7 arms + 2 neck; base Cartesian speed 500 mm/s; IP40; two-finger grippers standard; Intel D455 head cam, 2x D405 wrist cams, Livox MID-360 LiDAR. MozRobot SDK and Isaac/MuJoCo sim published. Launched June 2025. Height/weight not stated in pages opened (130 kg / 180 cm appear only on a retailer listing)."
   },
   {
+   "id": "spirit-ai-moz2",
+   "name": "Moz2",
+   "manufacturer": "Spirit AI",
+   "country": "China",
+   "category": "Humanoid",
+   "locomotion": "Wheeled",
+   "release_year": 2026,
+   "status": "Announced",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": 1710,
+   "weight_kg": null,
+   "payload_kg": 2,
+   "max_speed_mps": 1.5,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": 32,
+   "runtime_h": 4,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "LiDAR",
+    "Cameras",
+    "Ultrasonic sensors"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.spirit-ai.com/en/products",
+   "sources": [
+    "https://www.spirit-ai.com/en/products",
+    "https://www.spirit-ai.com/news/39"
+   ],
+   "summary": "Wheeled commercial-service humanoid with 32 DoF, 7-DoF bionic arms and three-finger hands for retail, hospitality and office buildings.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/spirit-ai-moz2/"
+   ],
+   "verification": "official",
+   "note": "Spirit AI product page (Commercial Service section): 1.71 m, 32 DoF (7-DoF bionic arms, 4-DoF three-finger grippers), ≥4 h continuous operation with automatic recharging, end-effector repeatability 0.05 mm, single-arm full-pose payload ≥2 kg (peak 3 kg), max 1.5 m/s omnidirectional movement, working height 0–2 m. WAIC news (17 Jul 2026): first public appearance; omnidirectional wheeled chassis with folding leg structure, magnetic expansion points, LiDAR/vision/ultrasonic sensing; focus is commercial-service interaction validation.",
+   "last_verified": "2026-12-23"
+  },
+  {
    "id": "standard-robots-darwin",
    "name": "DARWIN",
    "manufacturer": "Standard Robots",
@@ -33575,6 +34409,57 @@
    ],
    "verification": "official",
    "note": "Maker: Beijing Vizum Technology (北京伟景智能). Specs from Vizum's own 2025-02 brochure (hosted on WRC expo site); a 2026 brochure states 55 body DoF and 600 mm lift, so specs vary by revision. Height 1330–1800 mm (lifting); max speed from '0.3–1 m/s adjustable'. battery_wh computed from stated packs 24V×17.5Ah + 25.6V×25Ah. Wheeled humanoid upper body, not legged."
+  },
+  {
+   "id": "vstone-robovie-pc",
+   "name": "Robovie-PC",
+   "manufacturer": "Vstone",
+   "country": "Japan",
+   "category": "Humanoid",
+   "locomotion": "Legged",
+   "release_year": null,
+   "status": "Discontinued",
+   "length_mm": 115,
+   "width_mm": 225,
+   "height_mm": 390,
+   "weight_kg": 2.2,
+   "payload_kg": null,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": 20,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": true,
+   "compute_detail": "AXIOMTEK PICO820 board PC (Intel Atom Z530 1.6 GHz, 2 GB RAM, 32 GB CF) + VS-RC003HV sub-CPU (ARM7 60 MHz)",
+   "ros_support": null,
+   "sensors": [
+    "5 MP USB camera",
+    "VS-IX012 3-axis gyro/accelerometer/magnetometer/temperature sensor"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.vstone.co.jp/products/robovie_pc/",
+   "sources": [
+    "https://www.vstone.co.jp/products/robovie_pc/",
+    "https://www.vstone.co.jp/products/robovie_pc/spec.html",
+    "https://www.vstone.co.jp/products/robovie_pc/option.html"
+   ],
+   "summary": "Discontinued biped humanoid robot with an onboard Intel Atom board PC, 20 DoF and a 5 MP USB camera.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/vstone-robovie-pc/"
+   ],
+   "verification": "official",
+   "note": "Vstone spec page: 390×225×115 mm (H×W×D), about 2.2 kg with battery, 20 DoF (head 2, arms 3×2, legs 6×2), AXIOMTEK PICO820 board PC (Intel Atom Z530 1.6 GHz, 2 GB RAM, 32 GB CF), VS-RC003HV sub-CPU (ARM7 60 MHz), 5 MP USB camera, VS-IX012 3-axis gyro/accelerometer/magnetometer/temperature sensor, 7.2 V NiMH, USB 2.0 ×2/VGA/LAN, Windows XP–8.1/Linux; price ¥380,000 (tax excl.) base, HHT ¥570,000, FHT ¥710,000; discontinued (production and sales ended). HHT (2.4 kg) and FHT (2.6 kg) are high-torque variants.",
+   "last_verified": "2026-12-23"
   },
   {
    "id": "vstone-robovie-r3",
@@ -38177,6 +39062,81 @@
    "note": "Values are the maker's KOMPAÏ delivery Top module data sheet (FR and EN PDFs linked from kompairobotics.com; re-checked 2026-11-17): 620 x 510 x 1350 mm (LxWxH), 45 kg empty, up to 35 kg of goods, 2.0 m/s maximum clamped to 1 m/s (stored as 1.0), 8 h battery life with 4 h full recharge, 1.5 kWh 40 Ah battery, LIDAR + cameras, indoor only, CE marking. KOMPAÏ delivery is a RANGE: these are the Top module (medium cabinet) figures - Top module +, Transfer, Transfer +, Tractor and Container differ, and their data sheets could not be reached (the Top module + link on the range page returns 404). The Top module page text also says '6h non-stop', conflicting with the data sheet's 8 h; the data sheet value is kept. No IP rating published. Maker HQ Anglet, France."
   },
   {
+   "id": "lg-cloi-guidebot",
+   "name": "CLOi GuideBot (RSCGD20)",
+   "manufacturer": "LG Electronics",
+   "country": "South Korea",
+   "category": "Indoor delivery",
+   "locomotion": "Wheeled",
+   "release_year": 2021,
+   "status": "Discontinued",
+   "length_mm": 510.5,
+   "width_mm": 510.5,
+   "height_mm": 1501.1,
+   "weight_kg": 80,
+   "payload_kg": null,
+   "max_speed_mps": 1.0,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 9,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "LiDAR",
+    "ToF sensor",
+    "Bumper",
+    "Magnetic sensor",
+    "Depth camera"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://solutions.lg.com/us/cloi-robots/lg-rscgd20",
+   "sources": [
+    "https://solutions.lg.com/us/cloi-robots/lg-rscgd20",
+    "https://www.lg.com/us/business/press-release/new-lg-cloi-guidebot-an-autonomous-tour-guide-debuts-at-infocomm-2022",
+    "https://www.lg.com/jp/business/robot/rscgd21/",
+    "https://www.lg.co.kr/media/release/23894",
+    "https://www.lge.co.kr/kr/business/product/it/robot-solution"
+   ],
+   "summary": "Autonomous guidance and advertising robot that escorts visitors, runs security patrols and shows 27-inch front/back touch displays.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/lg-cloi-guidebot/"
+   ],
+   "verification": "official",
+   "note": "LG US product page (marked Discontinued) and 2022 press release: 510.5×1501.1×510.5 mm (W×H×D), 80 kg, 9 h continuous operation, 5 h automatic charging, battery listed as 1,250 W (625 W × 2), sensors LiDAR, ToF, bumper, magnetic, depth camera and IMU, max 2.2 mph (1 m/s per LG's press release and Japanese page), min drive width 800 mm, 27-inch touch LCDs front and back, 9.2-inch head LCD, KC and UL 3300. Debuted at InfoComm June 2022. Korean launch announced 27 Sep 2021 ('LG 클로이 가이드봇' new model, pilot at COEX Mall from Oct 2021 per LG전자 newsroom); US InfoComm debut June 2022.",
+   "last_verified": "2026-12-23",
+   "charge_time_full_min": 300,
+   "auto_dock": true,
+   "dock_type": "charging dock",
+   "certifications": [
+    "KC",
+    "UL 3300"
+   ],
+   "safety_source": "https://solutions.lg.com/us/cloi-robots/lg-rscgd20",
+   "safety_note": "Page footnote: UL 3300 (safe robot operation in commercial environments); Japanese page also lists KC and the Korean elevator safety inspection certification.",
+   "name_ko": "LG 클로이 가이드봇",
+   "manufacturer_ko": "LG전자",
+   "kr_distributors": [
+    {
+     "name": "LG전자 (로봇 구매·구독)",
+     "kind": "direct",
+     "url": "https://www.lge.co.kr/kr/business/product/it/robot-solution"
+    }
+   ],
+   "kr_note": "LG전자 B2B 로봇 포트폴리오에 'LG 클로이 가이드봇(안내로봇)'으로 소개되며 구매·견적 상담으로 공급합니다."
+  },
+  {
    "id": "lg-cloi-servebot",
    "name": "CLOi ServeBot (Shelf type, LDLTR30)",
    "manufacturer": "LG Electronics",
@@ -39933,6 +40893,57 @@
    "note": "Scope/identity flag: CODiAQ is an armed 'lethality kit' (Skyborne targeting box + HAVOC 40mm / CHAOS 12GA weapon) integrated on a Ghost Robotics Vision 60 quadruped; the walking platform is Ghost Robotics', not Skyborne's - risk of duplicating Vision 60 in the catalogue. Datasheet: 66 kg operational mass (with HAVOC), <=2 h 15 min runtime, 10.5 km/h (2.92 m/s), IP67, MIL-STD-810H, TRL 8, ATEC safety release; 14 systems delivering to SOF (maker one-pager excerpt). Status Pilot (operational test & combat evaluation). Country left out: datasheet lists Virginia USA + Brisbane AU.",
    "original_category": "Quadruped",
    "misc_reason": "Weapon payload kit mounted on Ghost Robotics Vision 60; not a separate robot."
+  },
+  {
+   "id": "telexistence-tx-ghost",
+   "name": "TX GHOST",
+   "manufacturer": "Telexistence",
+   "country": "Japan",
+   "category": "Misc",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": null,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": null,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://tx-inc.com/en/productinfo/",
+   "sources": [
+    "https://tx-inc.com/en/productinfo/",
+    "https://tx-inc.com/en/blog/2026/11/19/12836/",
+    "https://tx-inc.com/en/blog/2025/09/26/12519/",
+    "https://www.smart-hojokin.jp/shoryokuka/categories/12/catalog/324"
+   ],
+   "summary": "AI robot that restocks beverage shelves inside convenience-store walk-in coolers (TX GHOST with Smart Shelf); runs on a dedicated rail.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/telexistence-tx-ghost/"
+   ],
+   "verification": "official",
+   "note": "Maker pages: beverage shelf-stocking robot for convenience-store backrooms, up to about 1,800 items/day, mostly autonomous with teleoperation for edge cases, installs without store refurbishment; planned FamilyMart rollout from Jan 2027 (pilot at 7-Eleven from Sep 2025). Scope flag: the GHOST system moves on a dedicated robot rail — the Japanese SME productivity-subsidy catalogue lists 'ロボットレール×1' (robot rail) in the product set and the predecessor TX SCARA moves along a dedicated rail; not a standalone free-roaming mobile robot.",
+   "last_verified": "2026-12-23",
+   "original_category": "AMR",
+   "misc_reason": "Rail-guided beverage shelf-stocking robot inside a store walk-in cooler; not a standalone free-roaming mobile robot."
   },
   {
    "id": "wirobotics-allex",
@@ -43747,6 +44758,54 @@
    "compute_soc": "NVIDIA Jetson Xavier"
   },
   {
+   "id": "csjbot-speedybot-omni",
+   "name": "Speedybot Omni",
+   "manufacturer": "CSJBot (Alpha Robotics)",
+   "country": "China",
+   "category": "Outdoor delivery",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 710,
+   "width_mm": 560,
+   "height_mm": 1103,
+   "weight_kg": 75,
+   "payload_kg": 80,
+   "max_speed_mps": 2.0,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": 6,
+   "runtime_h": 7,
+   "battery_wh": 960,
+   "ip_rating": "IP54",
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "Multi-line 3D LiDAR (60 m)"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://alpha-robot.com.cn/productspeedybot/138/detail/13.html",
+   "sources": [
+    "https://alpha-robot.com.cn/productspeedybot/138/detail/13.html"
+   ],
+   "summary": "Indoor/outdoor delivery robot of the SpeedyBot family with a 6-DoF arm for elevator buttons, doors and item handover, 80 kg payload.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/csjbot-speedybot-omni/"
+   ],
+   "verification": "official",
+   "note": "CSJBot page (SpeedyBot table): 710×560×1103 mm, about 75 kg, 80 kg payload, 7.2 km/h (=2 m/s), 7 h, 48V/20Ah (=960 Wh, derived), 30 km, 60 L compartment, IP54, 6-DoF arm rated 3 kg (arm body 10 kg, repeatability ±0.05 mm, joints 180°/s, replaceable gripper; page lists working radius as 90 mm), 60 m LiDAR, internal road + open road (non-motorised lane).",
+   "last_verified": "2026-12-23"
+  },
+  {
    "id": "csjbot-speedybot-pro",
    "name": "Speedybot Pro",
    "manufacturer": "CSJBot (Alpha Robotics)",
@@ -43792,6 +44851,54 @@
    ],
    "verification": "official",
    "note": "Official page is Alpha Robotics (CSJBot / Suzhou Chuanshanjia). Battery 48V 20Ah (=960 Wh). Page gives compartment as both 100 L and 80 L. Speed 7.2 km/h."
+  },
+  {
+   "id": "csjbot-speedybot-ultra",
+   "name": "Speedybot Ultra",
+   "manufacturer": "CSJBot (Alpha Robotics)",
+   "country": "China",
+   "category": "Outdoor delivery",
+   "locomotion": "Wheeled",
+   "release_year": null,
+   "status": "Commercial",
+   "length_mm": 710,
+   "width_mm": 560,
+   "height_mm": 715,
+   "weight_kg": 65,
+   "payload_kg": 100,
+   "max_speed_mps": 2.0,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 8,
+   "battery_wh": 960,
+   "ip_rating": "IP54",
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "Multi-line 3D LiDAR (60 m)"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://alpha-robot.com.cn/productspeedybot/138/detail/13.html",
+   "sources": [
+    "https://alpha-robot.com.cn/productspeedybot/138/detail/13.html"
+   ],
+   "summary": "Enhanced indoor/outdoor last-mile delivery robot of the SpeedyBot family with 100 kg payload, 40 km range and 60 m LiDAR.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/csjbot-speedybot-ultra/"
+   ],
+   "verification": "official",
+   "note": "CSJBot page (SpeedyBot Pro/Ultra/Omni table): 710×560×715 mm, about 65 kg, 100 kg payload, 7.2 km/h (=2 m/s), 8 h, 48V/20Ah (=960 Wh, derived), 40 km, 80 L compartment, LiDAR 60 m, IP54, 10 cm wading depth, ≤15° climb, internal road + open road (non-motorised lane), 4-wheel drive 4-wheel steer chassis.",
+   "last_verified": "2026-12-23"
   },
   {
    "id": "cartken-courier",
@@ -47288,10 +48395,11 @@
    "seen_on": [
     "https://botupyourlife.com/en/robots/fx-aegis-classic/",
     "https://data.robo2u.com/robots/faraday-future-fx-aegis",
-    "https://embodied.guide/robots/faraday-future-fx-aegis/"
+    "https://embodied.guide/robots/faraday-future-fx-aegis/",
+    "https://botupyourlife.com/en/robots/fx-aegis-ultra/"
    ],
    "verification": "official",
-   "note": "Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic - Pro' (12 DoF, 3.7 m/s, IP32, 15 kg, $2,990 sale / $4,490 list). Ultra: 5.0 m/s, IP54, 16 kg, $12,990; Ultra W (wheel-legged, 12+4 DoF): >5.5 m/s, 22 kg, $12,990 - kept here as a variant, not a separate record. SDK/API only on Edu/Ultra trims.",
+   "note": "Page lists four FX Aegis Classic trims; values here are the base 'Aegis Classic - Pro' (12 DoF, 3.7 m/s, IP32, 15 kg, $2,990 sale / $4,490 list). Ultra: 5.0 m/s, IP54, 16 kg, $12,990; Ultra W (wheel-legged, 12+4 DoF): >5.5 m/s, 22 kg, $12,990 - kept here as a variant, not a separate record. SDK/API only on Edu/Ultra trims. Ultra trim (FX Aegis Classic Ultra: 12 DoF, 5.0 m/s, 35 cm obstacle, 40° gradient, 16 kg, IP54, SDK/API) added as a variant on 2026-12-23 (competitor page: botupyourlife FX Aegis Ultra).",
    "variants": [
     {
      "id": "faraday-future-fx-aegis-ultra-w",
@@ -47299,6 +48407,13 @@
      "note": "Wheel-legged trim of FX Aegis Classic, released 2026: 22 kg, 12+4 DoF, open SDK/API, $12,990 plus a $3,000 skills package. Speed (>5.5 m/s) and obstacle height (60 vs 65 cm) appear only on third-party sites.",
      "note_ko": "FX Aegis Classic의 휠-레그 트림으로 2026년 출시. 22 kg, 12+4 DoF, SDK/API 공개, $12,990에 스킬 패키지 $3,000 별도. 최고 속도(>5.5 m/s)와 장애물 높이(60 vs 65 cm)는 3자 사이트에만 있습니다.",
      "url": "https://www.ff.com/us/919-ff-eai-robotics/"
+    },
+    {
+     "id": "faraday-future-fx-aegis-ultra",
+     "name": "FX Aegis Classic Ultra",
+     "note": "Quadruped trim of FX Aegis Classic: 12 DOF, 5.0 m/s top speed, 35 cm obstacle height, 40° gradient, 16 kg, 630×360×465 mm, IP54, 120 min runtime, swappable battery, open SDK/API, $12,990 with a $3,000 skills pack. Not a separate model.",
+     "note_ko": "FX Aegis Classic의 사족 보행 트림: 12 DOF, 최고 5.0 m/s, 장애물 35 cm, 경사 40°, 16 kg, 630×360×465 mm, IP54, 120분, 교체형 배터리, SDK/API 공개, $12,990(스킬 팩 $3,000 포함). 별도 모델이 아닙니다.",
+     "url": "https://robotics.ff.com/us/fx-aegis/"
     }
    ],
    "price_observations": [
@@ -47336,7 +48451,8 @@
     }
    ],
    "product_family": "FX Aegis",
-   "lineage_source": "https://robotics.ff.com/us/fx-aegis/"
+   "lineage_source": "https://robotics.ff.com/us/fx-aegis/",
+   "last_verified": "2026-12-23"
   },
   {
    "id": "faraday-future-fx-aegis-hyper",
@@ -52227,10 +53343,11 @@
     "https://github.com/unitreerobotics/unitree_mujoco",
     "https://www.younginmobility.com/",
     "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
-    "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd"
+    "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+    "https://www.unitree.com/B2-Ex"
    ],
    "summary": "Heavy industrial quadruped for power inspection, emergency rescue and logistics with 40 kg walking load.",
-   "note": "Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°.",
+   "note": "Unitree B2 page (checked 2026-11-17): standing about 1098 x 450 x 645 mm, 60 kg with battery, battery 45 Ah (2250 Wh) at 58 V, 4-6 h, >6 m/s in special configurations, IP67, -20 to 55 C, standing load >=120 kg and walking load >40 kg (40 kg recorded is the walking figure). The page states no degrees of freedom. Terrain (issue #166): continuous stair climbing stated as 20–25 cm, kept at the lower bound; slope stated as > 45°. Explosion-proof B2-Ex added as a variant on 2026-12-23 against unitree.com/B2-Ex (botupyourlife lists it as Unitree B2-Ex).",
    "verification": "official",
    "ros2_support": true,
    "sdk": {
@@ -52328,7 +53445,20 @@
     }
    ],
    "product_family": "B2",
-   "lineage_source": "https://www.unitree.com/b2"
+   "lineage_source": "https://www.unitree.com/b2",
+   "last_verified": "2026-12-23",
+   "seen_on": [
+    "https://botupyourlife.com/en/robots/unitree-b2-ex/"
+   ],
+   "variants": [
+    {
+     "id": "unitree-b2-ex",
+     "name": "B2-Ex",
+     "note": "Explosion-proof variant of B2 for mining and hazardous areas: chassis 1085×685×710 mm, approx. 130 kg, 12 DoF, 60 Ah (3,072 Wh) battery, ≥7 h endurance, 40 kg walking payload (70 kg maximum), 0–1 m/s, 45° slope, 20–25 cm stairs, IP66, Ex db mb IIB T4 Gb. Inspection-solution version 1320×685×965 mm, approx. 170 kg, ≥4 h with 40 kg payload, Ex db eb ib mb IIB T4 Gb.",
+     "note_ko": "B2의 방폭 변형(광산·위험 지역용): 섀시 1085×685×710 mm, 약 130 kg, 12 DoF, 60 Ah(3,072 Wh) 배터리, ≥7 h, 보행 하중 40 kg(최대 70 kg), 0–1 m/s, 경사 45°, 계단 20–25 cm, IP66, Ex db mb IIB T4 Gb. 점검 솔루션 사양은 1320×685×965 mm, 약 170 kg, 40 kg 적재 시 ≥4 h, Ex db eb ib mb IIB T4 Gb.",
+     "url": "https://www.unitree.com/B2-Ex"
+    }
+   ]
   },
   {
    "id": "unitree-go1",
