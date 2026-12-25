@@ -55,9 +55,17 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 12 months from date of sale
+- Warranty scope: Products free from defects in materials and workmanship for 12 months from the date of sale by OMRON; remedy is repair, replacement or credit at OMRON's option
+- Maker source: [robotics.omron.com](https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-69 values from 3 documents, checked against maker sources on 2026-11-19.
+71 values from 3 documents, checked against maker sources on 2026-11-19.
 
 ### Identity
 
@@ -198,6 +206,13 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Shipments begin | January 2027 |  | [robotics.omron.com](https://robotics.omron.com/news/new-ld-series-amr-launch/) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months from date of sale |  | [robotics.omron.com](https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf) |
+| Warranty scope | Products free from defects in materials and workmanship for 12 months from the date of sale by OMRON; remedy is repair, replacement or credit at OMRON's option |  | [robotics.omron.com](https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf) |
+
 ## Documents
 
 - [LD-150 & LD-300 datasheet M146-E-01 Rev A (OMRON, Nov 2026)](https://robotics.omron.com/wp-content/uploads/2026/11/M146-E-01_LD-150-300_Datasheet_RevA.pdf)
@@ -216,4 +231,4 @@ Announced and opened for orders 2026-11-18 (Americas and Europe first); shipment
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

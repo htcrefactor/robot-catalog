@@ -58,9 +58,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 8 months (H2); 12 months (H2 EDU)
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/H2)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-111 values from 5 documents, checked against maker sources on 2026-11-04.
+112 values from 5 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -227,8 +236,6 @@ Only the maker's own product family name and the predecessor/successor models th
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Price | 29,900 USD | H2, tax and shipping excluded; H2 EDU contact sales | [unitree.com](https://www.unitree.com/H2) |
-| Warranty | 8 months | H2 | [unitree.com](https://www.unitree.com/H2) |
-| Warranty | 12 months | H2 EDU | [unitree.com](https://www.unitree.com/H2) |
 | Sales status | shipping-now | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-h2) |
 | Who can buy | anyone | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-h2) |
 | Price | 29,900 USD | list price (maker price); HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-h2) |
@@ -252,6 +259,14 @@ Only the maker's own product family name and the predecessor/successor models th
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Rated payload | 7 kg | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-h2) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 8 months (H2); 12 months (H2 EDU) |  | [unitree.com](https://www.unitree.com/H2) |
+| Warranty scope | Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms) |  | [unitree.com](https://www.unitree.com/terms/) |
+| Service model | Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console |  | [unitree.com](https://www.unitree.com/terms/) |
 
 ## Documents
 
@@ -284,7 +299,8 @@ Maker figures: 1820 x 456 x 218 mm, about 70 kg, 31 DoF (6 per leg, 7 per arm, 3
 - [younginmobility.com](https://www.younginmobility.com/)
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml)
 - [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd)
+- [unitree.com](https://www.unitree.com/terms/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

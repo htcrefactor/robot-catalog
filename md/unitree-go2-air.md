@@ -50,9 +50,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 6 months
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/go2)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-61 values from 2 documents, checked against maker sources on 2026-11-04.
+63 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -192,8 +201,15 @@ Only the maker's own product family name and the predecessor/successor models th
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Regional note | 4G function of non-Chinese-mainland version supports only 43 European countries (except Ukraine) and some Asian regions | footnote [10] | [unitree.com](https://www.unitree.com/go2) |
-| Warranty period | 6 months | see product warranty brochure | [unitree.com](https://www.unitree.com/go2) |
 | Price | 1,600 USD | tax and freight excluded | [unitree.com](https://www.unitree.com/go2) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 6 months | see product warranty brochure | [unitree.com](https://www.unitree.com/go2) |
+| Warranty scope | Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms) |  | [unitree.com](https://www.unitree.com/terms/) |
+| Service model | Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console |  | [unitree.com](https://www.unitree.com/terms/) |
 
 ## Documents
 
@@ -212,7 +228,8 @@ Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 
 - [github.com](https://github.com/unitreerobotics/unitree_ros)
 - [shop.unitree.com](https://shop.unitree.com/products/unitree-go2)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [unitree.com](https://www.unitree.com/terms/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

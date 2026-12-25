@@ -51,6 +51,12 @@ BATTERY_KEYS = ("battery_capacity_wh", "battery_chemistry", "battery_swappable",
                 "auto_dock", "dock_type", "opportunity_charging", "battery_certs")
 DOCK_TYPES = ["charging dock", "battery swap station", "wireless charging", "cable", "contact plate"]
 BATTERY_CERTS = ["UN 38.3", "IEC 62133", "IEC 62619", "UL 2271", "UL 2054", "GB 31241-2014"]
+# Support & warranty (issue #245): optional maker-stated record fields, the spec-sheet group they
+# sit in, and the longest single value the catalog accepts.
+SUPPORT_KEYS = ("warranty_period", "warranty_scope", "service_model", "software_support_policy",
+                "spare_parts_availability")
+SUPPORT_GROUP = "Support & warranty"
+SUPPORT_MAX = 400
 ISO_COUNTRY = set("""AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS
 BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET
 FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO
@@ -535,6 +541,57 @@ def check_lineage(r, rid, records):
         err.append(f"{rid}: lineage fields set but lineage_source is missing — cite the maker page")
 
 
+def check_support(r, rid):
+    """One record's support & warranty fields (issue #245): maker-stated text values only, with the
+    maker page behind them in `support_source` — an http(s) URL that is also listed in `sources`.
+    Nothing is inferred here and a record with no value keeps none of the keys."""
+    present = [k for k in SUPPORT_KEYS if r.get(k) is not None]
+    if not present:
+        if r.get("support_source") is not None:
+            err.append(f"{rid}: support_source is set but no support & warranty value is recorded")
+        return
+    for k in present:
+        v = r.get(k)
+        if not isinstance(v, str) or not v.strip():
+            err.append(f"{rid}: {k} must be a non-empty string")
+        elif len(v) > SUPPORT_MAX:
+            err.append(f"{rid}: {k} is {len(v)} characters; keep the maker statement within {SUPPORT_MAX}")
+        elif v != v.strip():
+            err.append(f"{rid}: {k} has leading or trailing whitespace")
+    src = r.get("support_source")
+    if not src:
+        err.append(f"{rid}: support & warranty fields set but support_source is missing — cite the maker page")
+    elif not is_url(src):
+        err.append(f"{rid}: support_source must be an http(s) URL")
+    elif src not in (r.get("sources") or []):
+        err.append(f"{rid}: support_source {src} is not listed in sources")
+
+
+def check_support_specs(records):
+    """The Support & warranty rows in the full spec sheets (issue #245): each sits in the group, carries
+    its own maker source URL, and matches the record field so the page and the record cannot disagree."""
+    for path in sorted(glob.glob(os.path.join(root, "data", "specs", "*.json"))):
+        try:
+            sp = json.load(open(path, encoding="utf-8"))
+        except Exception as e:
+            err.append(f"data/specs/{os.path.basename(path)}: cannot read ({e})")
+            continue
+        rid = sp.get("id")
+        rec = records.get(rid) or {}
+        for s in sp.get("specs") or []:
+            if s.get("key") not in SUPPORT_KEYS:
+                continue
+            key = s["key"]
+            if s.get("group") != SUPPORT_GROUP:
+                err.append(f"data/specs/{rid}.json: {key} row must sit in the {SUPPORT_GROUP!r} group, got {s.get('group')!r}")
+            if not is_url(s.get("source")):
+                err.append(f"data/specs/{rid}.json: {key} row has no maker source URL")
+            if rec.get(key) is None:
+                err.append(f"data/specs/{rid}.json: {key} row exists but the record carries no {key}")
+            elif s.get("value") != rec.get(key):
+                err.append(f"data/specs/{rid}.json: {key} row value differs from the record field — keep them equal")
+
+
 def load_fx():
     p = os.path.join(root, "data/fx.json")
     try:
@@ -602,6 +659,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         check_interop(r, i)
         check_battery(r, i)
         check_downloads(r, i)
+        check_support(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
             v = r.get(k)
@@ -720,6 +778,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
 # the reciprocal predecessor/successor rule need the whole catalog in view.
 for _rid, _r in records.items():
     check_lineage(_r, _rid, records)
+check_support_specs(records)
 robots_json = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))
 built = robots_json["robots"]
 if len(built) != len(ids): err.append(f"data/robots.json has {len(built)} robots but parts have {len(ids)}: run scripts/merge.py")

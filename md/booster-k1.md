@@ -38,9 +38,16 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 3 months (Geek Edition); 1 year (Education, Professional); extended warranty available
+- Maker source: [booster.tech](https://www.booster.tech/booster-k1) · [archived copy](https://web.archive.org/web/20260914015012/https://www.booster.tech/booster-k1)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-35 values from 3 documents, checked against maker sources on 2026-11-14.
+36 values from 3 documents, checked against maker sources on 2026-11-14.
 
 ### Identity
 
@@ -122,6 +129,12 @@ Only documents the maker publishes on its own site, documentation site or reposi
 | Sellers listed | 6 | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/booster-k1) |
 | Documented uses | Robotics R&D; Teaching / education; Learn and tinker; Demo / showpiece | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/booster-k1) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 3 months (Geek Edition); 1 year (Education, Professional); extended warranty available | Warranty information per edition | [booster.tech](https://www.booster.tech/booster-k1) |
+
 ## Documents
 
 - [HumanoidStore datasheet – Booster Robotics K1 (CC BY 4.0)](https://humanoidstore.co/robots/booster-k1) · [archived copy](https://web.archive.org/web/20261026204534/https://humanoidstore.co/robots/booster-k1)
@@ -139,4 +152,4 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

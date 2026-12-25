@@ -60,9 +60,19 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 12 months from date of receipt
+- Warranty scope: Conformity with the quoted specifications; excludes materials consumed or degraded in normal operation such as tires, batteries and weather stripping; void on misuse, unauthorised resale or non-payment
+- Service model: Repair or replacement at Clearpath's option, using new or refurbished parts, when a claim is notified before the period ends
+- Software support policy: Maintenance releases and patches issued by the manufacturer are provided at no cost during the warranty period to correct software problems
+- Maker source: [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-52 values from 3 documents, checked against maker sources on 2026-11-04.
+56 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -196,6 +206,15 @@ Only documents the maker publishes on its own site, documentation site or reposi
 | Compatible accessories | Franka Panda, UR10, SICK LMS-111 lidar, rear lidar |  | [clearpathrobotics.com](https://clearpathrobotics.com/ridgeback-indoor-robot-platform/) |
 | Price | Contact sales for pricing |  | [storage.pardot.com](https://storage.pardot.com/92812/1748526548LF9RMqfY/RIDGEBACK_DATA_SHEET_May2025.pdf) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months from date of receipt |  | [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf) · §7 |
+| Warranty scope | Conformity with the quoted specifications; excludes materials consumed or degraded in normal operation such as tires, batteries and weather stripping; void on misuse, unauthorised resale or non-payment |  | [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf) · §7 |
+| Service model | Repair or replacement at Clearpath's option, using new or refurbished parts, when a claim is notified before the period ends |  | [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf) · §7 |
+| Software support policy | Maintenance releases and patches issued by the manufacturer are provided at no cost during the warranty period to correct software problems |  | [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf) · §7 |
+
 ## Documents
 
 - [Ridgeback Data Sheet (May 2025)](https://storage.pardot.com/92812/1748526548LF9RMqfY/RIDGEBACK_DATA_SHEET_May2025.pdf)
@@ -208,7 +227,8 @@ Only documents the maker publishes on its own site, documentation site or reposi
 - [storage.pardot.com](https://storage.pardot.com/92812/1748526548LF9RMqfY/RIDGEBACK_DATA_SHEET_May2025.pdf)
 - [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback) · [archived copy](https://web.archive.org/web/20260811114652/https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback)
 - [github.com](https://github.com/clearpathrobotics/clearpath_robot)
+- [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

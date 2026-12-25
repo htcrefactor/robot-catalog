@@ -62,9 +62,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year main unit; 6 months battery & joints
+- Warranty scope: Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty
+- Service model: Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect)
+- Maker source: [deeprobotics.us](https://www.deeprobotics.us/products/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-66 values from 6 documents, checked against maker sources on 2026-11-04.
+67 values from 6 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -209,8 +218,14 @@ Only the maker's own product family name and the predecessor/successor models th
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Product list | Robot (without battery), Intelligent Controller, controller, charger, replaceable battery, 8 aviation plugs, antistatic cloth, certificate, warranty card, user manual |  | [cdn.robotshop.com](https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf) · §1.2 |
-| Warranty (joint module, upper/lower legs) | 6 months | from acceptance date | [cdn.robotshop.com](https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf) · §6.2 |
-| Warranty (battery, laser radar, wide-angle cameras, hosts) | 12 months | shell, feet, wear parts, transport case not covered | [cdn.robotshop.com](https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf) · §6.2 |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year main unit; 6 months battery & joints | X30 manual §6.2: upper/lower legs 6 months; laser radar, wide-angle cameras, hosts 12 months (from acceptance date) | [deeprobotics.us](https://www.deeprobotics.us/products/) |
+| Warranty scope | Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty |  | [deeprobotics.us](https://www.deeprobotics.us/products/) |
+| Service model | Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect) |  | [cdn.robotshop.com](https://cdn.robotshop.com/media/D/DER/RB-Der-02/pdf/deep-robotics-x30-user-manual.pdf) · §6 |
 
 ## Documents
 
@@ -233,7 +248,8 @@ Maker X30 page: X30 Pro is ~1000 x 470 x 715 mm and ~59 kg (X30: 695 mm, ~56 kg)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd)
 - [github.com](https://github.com/DeepRoboticsLab/sdk_deploy)
+- [deeprobotics.us](https://www.deeprobotics.us/products/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -46,9 +46,19 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year
+- Warranty scope: Commercial robot core components 12 months (screen, motherboard, chassis motor, microphone array, depth camera, audio system, lidar, lithium battery, charging pile, sensors, boards, cables); consumable parts (steering gear, electronic hand, universal wheel) 12 months; paid repairs carry a 90-day warranty on replaced UBTECH components
+- Service model: Contact the UBTECH customer service hotline for technical support, or request free repairs and software services within 1 year from UBTECH or authorised service providers; out-of-warranty repair costs borne by the customer
+- Software support policy: Software services for UBTECH-developed software are included with free repairs within 1 year of purchase
+- Maker source: [commercial.ubtrobot.com](http://www.commercial.ubtrobot.com/en/after-sales-policy.html)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-140 values from 3 documents, checked against maker sources on 2026-11-04.
+144 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -260,6 +270,15 @@ Only the maker's own product family name and the predecessor/successor models th
 | Deployment stage | pilot | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/ubtech-walker-s2) |
 | Documented uses | Real work / logistics | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/ubtech-walker-s2) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year | UBTECH commercial robotics after-sales policy | [commercial.ubtrobot.com](http://www.commercial.ubtrobot.com/en/after-sales-policy.html) |
+| Warranty scope | Commercial robot core components 12 months (screen, motherboard, chassis motor, microphone array, depth camera, audio system, lidar, lithium battery, charging pile, sensors, boards, cables); consumable parts (steering gear, electronic hand, universal wheel) 12 months; paid repairs carry a 90-day warranty on replaced UBTECH components |  | [commercial.ubtrobot.com](http://www.commercial.ubtrobot.com/en/after-sales-policy.html) |
+| Service model | Contact the UBTECH customer service hotline for technical support, or request free repairs and software services within 1 year from UBTECH or authorised service providers; out-of-warranty repair costs borne by the customer |  | [commercial.ubtrobot.com](http://www.commercial.ubtrobot.com/en/after-sales-policy.html) |
+| Software support policy | Software services for UBTECH-developed software are included with free repairs within 1 year of purchase |  | [commercial.ubtrobot.com](http://www.commercial.ubtrobot.com/en/after-sales-policy.html) |
+
 ## Documents
 
 - [UBTECH Walker S2 SDK Secondary Development Document [External] V1.0 (2025-10-31)](https://a.storyblok.com/f/298593/x/1329253096/ubtech-walker-s2-sdk-secondary-development-document-external.pdf)
@@ -277,7 +296,8 @@ Maker figures (product page and Walker S2 Product Manual V1.0, 2025-09-23): 176 
 - [ubtrobot.com](https://www.ubtrobot.com/cn/humanoid/products/walker-s2)
 - [cdn.robotshop.com](https://cdn.robotshop.com/media/U/Ubt/RB-Ubt-37/pdf/ubtech-walker-s2-product%20manual.pdf)
 - [humanoidstore.co](https://humanoidstore.co/robots/ubtech-walker-s2)
+- [commercial.ubtrobot.com](http://www.commercial.ubtrobot.com/en/after-sales-policy.html)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

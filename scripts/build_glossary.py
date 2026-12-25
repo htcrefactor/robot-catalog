@@ -42,7 +42,7 @@ GROUPS = ["Identity", "Dimensions & Mass", "Mobility & Performance", "Terrain & 
           "Power & Battery", "Charging & Docking", "Environment & Protection", "Sensors & Perception",
           "Compute & Software", "Connectivity & Interfaces", "Payload & Mounting", "Manipulation",
           "Actuation & Joints", "Safety & Compliance", "Controls & Operation", "Audio, Lights & HMI",
-          "Transport & Storage", "Commercial"]
+          "Transport & Storage", "Commercial", "Support & warranty"]
 
 # Record fields whose labels a robot page shows, with the i18n key of the label and the unit the
 # record stores. scripts/validate.py checks that this map and assets/app.js agree, and that every
@@ -71,6 +71,9 @@ FIELDS = [
     ("downloads", "dl_title", ""),
     ("product_family", "lin_family", ""), ("predecessor_ids", "lin_prev", ""),
     ("successor_ids", "lin_next", ""),
+    ("warranty_period", "sup_warranty_period", ""), ("warranty_scope", "sup_warranty_scope", ""),
+    ("service_model", "sup_service_model", ""), ("software_support_policy", "sup_software_support", ""),
+    ("spare_parts_availability", "sup_spare_parts", ""),
 ]
 FIELD_UNIT = {f: u for f, _, u in FIELDS}
 

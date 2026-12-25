@@ -64,9 +64,19 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 12 months (consumables and purchased parts 90 days)
+- Warranty scope: Defects in material and workmanship that materially affect operation or performance; consumable or wearable components and purchased parts 90 days; prohibited uses void the warranty
+- Service model: No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description)
+- Software support policy: Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions
+- Maker source: [bostondynamics.com](https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-319 values from 4 documents, checked against maker sources on 2026-11-04.
+320 values from 4 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -243,7 +253,6 @@ Only documents the maker publishes on its own site, documentation site or reposi
 | Admin Console | Web server hosted locally on Spot; browser-based (Chrome) system settings; accessible from Spot App | Pages: User Management, Network Setup, Software Update, Spot License, Logs, About, Payloads, General Settings, Battery, WiFi Dashboard, Visualizer | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §4.5 p.64; §4.5.2 p.65-66 |
 | Admin Console functions | User management; network setup and diagnostics; software update; license install; log management/upload, image logging toggle; rename; cumulative runtime data; payload config; auto log upload toggle; fiducial size/ranges; factory reset; battery health metrics; WiFi connection history; limb/payload visualizer |  | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §4.5.2 p.65-66 |
 | Spot license | License files required for Spot operation, installed via Admin Console |  | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §4.5.2 p.65 |
-| Software support policy | Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions | Do not skip intermediate major/minor releases | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §4.8 p.69 |
 | Software update method | Upload .bde file via Admin Console (Spot on Dock or Power Supply); tablet Spot App updates bundled with robot software | Downloads at support.bostondynamics.com/s/spot/downloads | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §4.8.1 p.70; §4.8.2 p.70 |
 | Tablet app software | Spot App (.apk) for Android; updates bundled with robot software or manual install via USB/download |  | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §4.8.2 p.70-71 |
 | Attachment software updates | Per-attachment versions with compatibility chart on Spot Downloads page |  | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §4.8.3 p.71 |
@@ -471,11 +480,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
-| Service and repair | No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description) | https://support.bostondynamics.com/s/contactsupport | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §6.1 p.133 |
 | Included accessories (per IFU) | Spot tablet controller (ships in robot case); camera calibration panel |  | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §3.1.1 p.43; §5.2.1 p.79; §6.3 p.135 |
 | Optional accessories (per IFU) | Spot Dock; Spot Power Supply; Spot Arm; Spot CAM; EAP2 (lidar payload); Spot Station; LTE and mesh radio hardware; additional E-Stop devices |  | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §2.5.4 p.20; §4.6 p.67; §4.9.1 p.71; §5.9.2.2 p.125; Appendix A p.144 |
 | Robots in customer hands | Over 1,500 | As stated on product page (accessed 2026-11-04) | [bostondynamics.com](https://bostondynamics.com/products/spot/) · 'Reliable' section |
-| Warranty | One-year limited warranty; premium service via Spot Care subscription |  | [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf) · p.1 Learn with Training and Support |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months (consumables and purchased parts 90 days) | One-year limited warranty; premium service via Spot Care subscription | [bostondynamics.com](https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf) · §5.1.1 |
+| Warranty scope | Defects in material and workmanship that materially affect operation or performance; consumable or wearable components and purchased parts 90 days; prohibited uses void the warranty |  | [bostondynamics.com](https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf) · §5.1.1, §5.2 |
+| Service model | No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description) | https://support.bostondynamics.com/s/contactsupport | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §6.1 p.133 |
+| Software support policy | Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions | Do not skip intermediate major/minor releases | [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf) · §4.8 p.69 |
 
 ## Documents
 
@@ -498,7 +514,9 @@ Maker product page specifications: length 1100 mm, width 500 mm, walking height 
 - [d3cjkvgbik1jtv.cloudfront.net](https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf)
 - [bostondynamics.com](https://bostondynamics.com/partners/)
 - [bostondynamics.com](https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf) · [archived copy](https://web.archive.org/web/20261026222047/https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf)
+- [bostondynamics.com](https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf)
+- [bostondynamics.com](https://www.bostondynamics.com/wp-content/uploads/2020/10/spot-care-terms-and-conditions.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

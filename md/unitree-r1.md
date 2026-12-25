@@ -43,9 +43,18 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 6 months (R1 AIR); 8 months (R1); 12 months (R1 EDU)
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/R1/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-30 values from 3 documents, checked against maker sources on 2026-11-13.
+33 values from 3 documents, checked against maker sources on 2026-11-13.
 
 ### Identity
 
@@ -117,6 +126,14 @@ Only documents the maker publishes on its own site, documentation site or reposi
 |---|---|---|---|
 | Rated payload | 2 kg | configuration: R1; HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-r1) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 6 months (R1 AIR); 8 months (R1); 12 months (R1 EDU) |  | [unitree.com](https://www.unitree.com/R1/) |
+| Warranty scope | Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms) |  | [unitree.com](https://www.unitree.com/terms/) |
+| Service model | Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console |  | [unitree.com](https://www.unitree.com/terms/) |
+
 ## Documents
 
 - [HumanoidStore datasheet – Unitree Robotics R1 (CC BY 4.0)](https://humanoidstore.co/robots/unitree-r1)
@@ -144,7 +161,8 @@ Maker figures: 1230 x 357 x 190 mm, about 29 kg for R1 (about 25 kg for R1 AIR o
 - [shop.unitree.com](https://shop.unitree.com/products/unitree-r1)
 - [younginmobility.com](https://www.younginmobility.com/)
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml)
+- [unitree.com](https://www.unitree.com/terms/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

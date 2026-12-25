@@ -65,9 +65,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year main unit; 6 months battery & joints
+- Warranty scope: Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty
+- Service model: Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect)
+- Maker source: [deeprobotics.us](https://www.deeprobotics.us/products/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-66 values from 2 documents, checked against maker sources on 2026-11-04.
+69 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -220,6 +229,14 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Price | Price on request |  | [deeprobotics.us](https://www.deeprobotics.us/products/lynx-m20) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year main unit; 6 months battery & joints | LYNX M20 manual: joint module 6 months; replaceable battery, cameras, lidar, control system 1 year (from date of receipt) | [deeprobotics.us](https://www.deeprobotics.us/products/) |
+| Warranty scope | Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty |  | [deeprobotics.us](https://www.deeprobotics.us/products/) |
+| Service model | Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect) |  | [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Lynx-M20-Pro-User-Manual-V1.0.2-0.pdf) · §6 |
+
 ## Documents
 
 - [DEEP Robotics LYNX M20 product page (US partner site, spec list)](https://www.deeprobotics.us/products/lynx-m20) · [archived copy](https://web.archive.org/web/20260226113131/https://www.deeprobotics.us/products/lynx-m20)
@@ -238,7 +255,8 @@ DEEP Robotics Lynx M20 product page (checked 2026-11-17): standing 820 x 430 x 5
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml)
 - [github.com](https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd)
 - [github.com](https://github.com/DeepRoboticsLab/sdk_deploy)
+- [deeprobotics.us](https://www.deeprobotics.us/products/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

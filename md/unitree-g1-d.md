@@ -48,6 +48,15 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 12 months
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/G1-D/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -64,6 +73,7 @@ Wheeled dual-arm G1 variant on a lifting column; Standard (manual push base) vs 
 - [younginmobility.com](https://www.younginmobility.com/)
 - [github.com](https://github.com/unitreerobotics/unitree_sdk2)
 - [github.com](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d_with_dex1_1.urdf)
+- [unitree.com](https://www.unitree.com/terms/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -72,4 +82,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

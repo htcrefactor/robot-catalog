@@ -54,9 +54,19 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 12 months from date of receipt
+- Warranty scope: Conformity with the quoted specifications; excludes materials consumed or degraded in normal operation such as tires, batteries and weather stripping; void on misuse, unauthorised resale or non-payment
+- Service model: Repair or replacement at Clearpath's option, using new or refurbished parts, when a claim is notified before the period ends
+- Software support policy: Maintenance releases and patches issued by the manufacturer are provided at no cost during the warranty period to correct software problems
+- Maker source: [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-64 values from 3 documents, checked against maker sources on 2026-11-04.
+68 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -202,6 +212,15 @@ Only documents the maker publishes on its own site, documentation site or reposi
 | Packages | Manipulation (Kinova Gen3 lite, Intel D435); Vision (ZED 2i, 3D lidar); OutdoorNav Starter Kit (2x D435f, Phidget IMU, u-blox ZED-F9P); IndoorNav (2x 2D lidar); Wireless Charging Kit |  | [clearpathrobotics.com](https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/) · Packages |
 | Price | Contact sales for pricing |  | [storage.pardot.com](https://storage.pardot.com/92812/1748526832JH1SIJ41/JACKAL_DATA_SHEET_May2025.pdf) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months from date of receipt |  | [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf) · §7 |
+| Warranty scope | Conformity with the quoted specifications; excludes materials consumed or degraded in normal operation such as tires, batteries and weather stripping; void on misuse, unauthorised resale or non-payment |  | [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf) · §7 |
+| Service model | Repair or replacement at Clearpath's option, using new or refurbished parts, when a claim is notified before the period ends |  | [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf) · §7 |
+| Software support policy | Maintenance releases and patches issued by the manufacturer are provided at no cost during the warranty period to correct software problems |  | [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf) · §7 |
+
 ## Documents
 
 - [Jackal Data Sheet (May 2025)](https://storage.pardot.com/92812/1748526832JH1SIJ41/JACKAL_DATA_SHEET_May2025.pdf)
@@ -215,7 +234,8 @@ Only documents the maker publishes on its own site, documentation site or reposi
 - [docs.clearpathrobotics.com](https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal) · [archived copy](https://web.archive.org/web/20260718032703/https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal)
 - [github.com](https://github.com/clearpathrobotics/clearpath_robot)
 - [clearpathrobotics.com](https://clearpathrobotics.com/husky-spec-comparison/) · [archived copy](https://web.archive.org/web/20261119151242/https://clearpathrobotics.com/husky-spec-comparison/)
+- [clearpathrobotics.com](https://www.clearpathrobotics.com/assets/Clearpath_Terms&Conditions.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

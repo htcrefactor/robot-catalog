@@ -55,6 +55,13 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year on hardware (extendable)
+- Maker source: [pal-robotics.com](https://pal-robotics.com/who-we-are/faq/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -72,6 +79,7 @@ Category correction: TIAGo Pro is a WHEELED mobile manipulator (omnidirectional 
 - [github.com](https://github.com/pal-robotics/tiago_pro_simulation)
 - [pal-robotics.com](https://pal-robotics.com/contact/)
 - [pal-robotics.com](https://pal-robotics.com/wp-content/uploads/2026/10/2026-Datasheet-TIAGo-Pro.pdf)
+- [pal-robotics.com](https://pal-robotics.com/who-we-are/faq/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -82,4 +90,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -41,9 +41,19 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 12 months from delivery (purchase contract); the term of the RaaS contract under a RaaS contract
+- Warranty scope: Conformity with the user documentation; excludes wear and tear, consumables, non-ANYbotics parts and unauthorised modification or repair; void if modified or transferred without consent
+- Service model: Service Programs delivered by ANYbotics service personnel; repair or replace at ANYbotics' option
+- Spare parts availability: ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them
+- Maker source: [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-71 values from 2 documents, checked against maker sources on 2026-11-04.
+75 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -191,6 +201,15 @@ Only documents the maker publishes on its own site, documentation site or reposi
 | Intended service life | 3 years | post-sale, for the robot and safety-relevant components | [info.anybotics.com](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf) · p.10 |
 | Solution components | Docking station, charger, nitrogen refill station, ATEX-rated control tablet and ANYbotics Shift |  | [anybotics.com](https://www.anybotics.com/robotics/anymal-x/) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months from delivery (purchase contract); the term of the RaaS contract under a RaaS contract |  | [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf) · §6.1 |
+| Warranty scope | Conformity with the user documentation; excludes wear and tear, consumables, non-ANYbotics parts and unauthorised modification or repair; void if modified or transferred without consent |  | [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf) · §6.1–6.3 |
+| Service model | Service Programs delivered by ANYbotics service personnel; repair or replace at ANYbotics' option |  | [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf) · §5.1, §6.8 |
+| Spare parts availability | ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them |  | [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf) · §1.1, §4.3 |
+
 ## Documents
 
 - [ANYmal X brochure & technical specifications (V1, 10/2026, preliminary)](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
@@ -204,7 +223,8 @@ Maker page: ATEX-certified for Zones 1 and 2 (IIB, T4, category 2G) with IECEx t
 
 - Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal-x/) · [archived copy](https://web.archive.org/web/20261112043743/https://www.anybotics.com/robotics/anymal-x/)
 - [info.anybotics.com](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
+- [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

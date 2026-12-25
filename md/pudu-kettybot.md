@@ -52,9 +52,20 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1-year warranty for free (warranty periods may vary by component)
+- Warranty scope: Free warranty service from the date of product sale for quality issues during the warranty period; inspection, labour, replacement parts, test fees and courier charges are covered (warranty periods differ by component)
+- Service model: After-sales service hotline; remote technical support and on-site service when necessary; 24-hour speed maintenance
+- Software support policy: Remote upgrade for free
+- Spare parts availability: Free replacement parts during the warranty period; after it, parts and repair are charged at standard prices
+- Maker source: [pudurobotics.com](https://www.pudurobotics.com/uk/support)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-49 values from 1 document, checked against maker sources on 2026-11-04.
+54 values from 1 document, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -180,6 +191,16 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Service life | 5 years |  | [academy.pudutech.com](https://academy.pudutech.com/en/docs/chan-pin-jian-jie) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1-year warranty for free (warranty periods may vary by component) | Pudu support page (UK): 1-year warranty for free; warranty periods differ by component | [pudurobotics.com](https://www.pudurobotics.com/uk/support) |
+| Warranty scope | Free warranty service from the date of product sale for quality issues during the warranty period; inspection, labour, replacement parts, test fees and courier charges are covered (warranty periods differ by component) |  | [pudurobotics.com](https://www.pudurobotics.com/uk/support) |
+| Service model | After-sales service hotline; remote technical support and on-site service when necessary; 24-hour speed maintenance |  | [pudurobotics.com](https://www.pudurobotics.com/uk/support) |
+| Software support policy | Remote upgrade for free |  | [pudurobotics.com](https://www.pudurobotics.com/uk/support) |
+| Spare parts availability | Free replacement parts during the warranty period; after it, parts and repair are charged at standard prices |  | [pudurobotics.com](https://www.pudurobotics.com/uk/support) |
+
 ## Documents
 
 - [Product Introduction to KettyBot (PUDU Academy)](https://academy.pudutech.com/en/docs/chan-pin-jian-jie)
@@ -189,7 +210,8 @@ Only the maker's own product family name and the predecessor/successor models th
 - Official page: [pudurobotics.com](https://www.pudurobotics.com/en/products/kettybot)
 - [academy.pudutech.com](https://academy.pudutech.com/en/docs/chan-pin-jian-jie)
 - [cdn.pudutech.com](https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf)
+- [pudurobotics.com](https://www.pudurobotics.com/uk/support)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

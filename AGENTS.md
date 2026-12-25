@@ -727,3 +727,54 @@ link and the form must keep the same name.
    maker update is triaged by the same rule: being a maker does not replace the source — the
    submitted value is applied only where the maker's own official page, datasheet, manual or
    release states it.
+
+## 20. Support & warranty (`warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`, `spare_parts_availability`, issue #245)
+
+Buyers comparing robots cannot see what the maker promises after purchase: warranty length, what it
+covers, the service model, the software-support horizon and spare-part availability. Each record
+may carry up to five optional, maker-stated text values plus the maker page behind them; a record
+whose maker states nothing omits all of them. The full rule set is in `data/SCHEMA.md` ("Support &
+warranty").
+
+```json
+"warranty_period": "12 months",
+"warranty_scope": "Defects in material and workmanship ...; consumable or wearable components and purchased parts 90 days; prohibited uses void the warranty",
+"service_model": "No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description)",
+"software_support_policy": "Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions",
+"spare_parts_availability": "ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them",
+"support_source": "https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf"
+```
+
+- **Official maker sources only**, listed in the record's `sources`; `support_source` is the one URL
+  behind the values and every value is a trimmed text of at most 400 characters. Empty when absent;
+  the official value wins on conflict (put the other maker value in the spec row's `note`).
+- **Full spec sheet rows.** The same five keys also sit in `data/specs/<id>.json` under the group
+  `Support & warranty`, each row with its own `source` URL and the same value as the record field,
+  so the keys appear in `data/spec_keys.json`, the glossary and `data/api/fields/<key>.json`.
+  `scripts/validate.py` fails on a row outside the group, a row without a source URL, or a row that
+  differs from the record.
+- **No scoring or ranking.** The fields say what the maker states, nothing about whether a robot is
+  worth buying; `verification` is unchanged.
+
+**Where it shows.** `robot.html` adds a "Support & warranty" panel (and a spec-sheet group of the
+same name); `table.html` adds a Warranty column and a shareable `?warranty=1` filter; `index.html`
+adds a "Warranty stated" filter chip; `data/robots.csv` and `data/export/robots.parquet` add the six
+columns; the static JSON API passes the record fields through and documents them in `openapi.json`;
+`jsonld/<id>.json`, `md/<id>.md`, `llms.txt` and `llms-full.txt` print the values; the glossary
+defines the five keys and fields in EN and KO (`sup_*` strings in `assets/i18n.js`).
+
+**To change a value:** edit the record in `data/parts/` by id, add the URL to its `sources`, update
+the matching row in `data/specs/<id>.json`, then
+
+```
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_specs.py
+python3 scripts/build_glossary.py
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/build_jsonld.py
+python3 scripts/build_makers.py
+python3 scripts/build_api.py
+python3 scripts/validate.py
+python3 scripts/test_support.py
+```

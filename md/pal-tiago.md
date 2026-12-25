@@ -56,6 +56,13 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year on hardware (extendable)
+- Maker source: [pal-robotics.com](https://pal-robotics.com/robot/tiago/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -73,6 +80,8 @@ PAL product page, 2024 datasheet and PAL OS docs. Height = top of torso-lift ran
 - [github.com](https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro)
 - [github.com](https://github.com/pal-robotics/tiago_simulation)
 - [pal-robotics.com](https://pal-robotics.com/contact/)
+- [pal-robotics.com](https://pal-robotics.com/robot/tiago/)
+- [pal-robotics.com](https://pal-robotics.com/who-we-are/faq/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -82,4 +91,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

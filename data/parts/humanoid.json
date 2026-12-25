@@ -53,7 +53,8 @@
    "https://www.younginmobility.com/",
    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml",
    "https://github.com/unitreerobotics/unitree_model/blob/main/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd",
-   "https://github.com/unitreerobotics/unitree_rl_lab"
+   "https://github.com/unitreerobotics/unitree_rl_lab",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Unitree's small full-body humanoid for research and development, with 23 joints on the base model, expandable to 43 on the EDU version with dexterous hands.",
   "note": "Maker page unitree.com/g1 re-checked 2026-11-17: standing 1,320 x 450 x 200 mm (H x W x T), folded 690 x 450 x 300 mm, 35 kg with battery, 23 DoF base (23-43 EDU), arm load about 2 kg (3 kg EDU), about 2 h, US$13.5K base (tax and shipping excluded). The stored height is the maker's standing figure; an earlier G1 manual and the May-2024 launch coverage give 1,270 mm (127 cm), which the current maker page does not state. | Maker figures: 1320 x 450 x 200 mm standing (690 x 450 x 300 folded), ~35 kg, 23 DoF (G1) or 23-43 (G1 EDU), 6 per leg, 1 waist (+2 optional), 5 per arm, optional 7-DoF three-finger hand, 90 Nm knee (120 Nm on EDU), about 2 kg arm load (3 kg on EDU), 9000 mAh quick-release pack, about 2 h, depth camera plus 3D LiDAR, 4-microphone array, 5 W speaker, Wi-Fi 6 and Bluetooth 5.2, 8-core CPU; trotting speed above 2 m/s. Price US$13,500 for G1.",
@@ -150,7 +151,11 @@
    }
   ],
   "product_family": "G1",
-  "lineage_source": "https://www.unitree.com/g1/"
+  "lineage_source": "https://www.unitree.com/g1/",
+  "warranty_period": "8 months (G1); 18 months (G1 EDU)",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/g1"
  },
  {
   "id": "unitree-h1",
@@ -365,7 +370,8 @@
    "https://shop.unitree.com/products/unitree-h2",
    "https://www.younginmobility.com/",
    "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml",
-   "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd"
+   "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Unitree's 1.82 m humanoid with a bionic head and 31 DoF, built for heavier industrial and research work with 360 Nm leg joints.",
   "verification": "official",
@@ -459,7 +465,11 @@
    }
   ],
   "product_family": "H2",
-  "lineage_source": "https://www.unitree.com/H2/"
+  "lineage_source": "https://www.unitree.com/H2/",
+  "warranty_period": "8 months (H2); 12 months (H2 EDU)",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/H2"
  },
  {
   "id": "agility-digit-5",
@@ -780,7 +790,8 @@
    "https://a.storyblok.com/f/298593/x/1329253096/ubtech-walker-s2-sdk-secondary-development-document-external.pdf",
    "https://www.ubtrobot.com/cn/humanoid/products/walker-s2",
    "https://cdn.robotshop.com/media/U/Ubt/RB-Ubt-37/pdf/ubtech-walker-s2-product%20manual.pdf",
-   "https://humanoidstore.co/robots/ubtech-walker-s2"
+   "https://humanoidstore.co/robots/ubtech-walker-s2",
+   "http://www.commercial.ubtrobot.com/en/after-sales-policy.html"
   ],
   "summary": "UBTECH's second-generation industrial humanoid, the first able to swap its own battery for 24/7 work, aimed at automotive and smart-factory tasks with a 15 kg dual-arm payload across a 0-1.8 m workspace.",
   "verification": "official",
@@ -795,7 +806,12 @@
   "battery_swappable": true,
   "battery_chemistry": "Li-ion",
   "product_family": "Walker",
-  "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+  "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
+  "warranty_period": "1 year",
+  "warranty_scope": "Commercial robot core components 12 months (screen, motherboard, chassis motor, microphone array, depth camera, audio system, lidar, lithium battery, charging pile, sensors, boards, cables); consumable parts (steering gear, electronic hand, universal wheel) 12 months; paid repairs carry a 90-day warranty on replaced UBTECH components",
+  "service_model": "Contact the UBTECH customer service hotline for technical support, or request free repairs and software services within 1 year from UBTECH or authorised service providers; out-of-warranty repair costs borne by the customer",
+  "software_support_policy": "Software services for UBTECH-developed software are included with free repairs within 1 year of purchase",
+  "support_source": "http://www.commercial.ubtrobot.com/en/after-sales-policy.html"
  },
  {
   "id": "fourier-gr-3",
@@ -1042,7 +1058,9 @@
   "compute_source": "https://www.1x.tech/neo",
   "compute_tops": null,
   "compute_soc": "NVIDIA Jetson Thor",
-  "battery_capacity_wh": 842
+  "battery_capacity_wh": 842,
+  "warranty_period": "3 years (with ownership option)",
+  "support_source": "https://www.1x.tech/order"
  },
  {
   "id": "booster-t1",
@@ -2116,7 +2134,9 @@
     "label": "K1 product manual — specifications (docs.booster.tech)",
     "lang": "en"
    }
-  ]
+  ],
+  "warranty_period": "3 months (Geek Edition); 1 year (Education, Professional); extended warranty available",
+  "support_source": "https://www.booster.tech/booster-k1"
  },
  {
   "id": "booster-t2",
@@ -2216,7 +2236,9 @@
     "label": "T2 제품 매뉴얼 — 사양 (docs.booster.tech)",
     "lang": "zh"
    }
-  ]
+  ],
+  "warranty_period": "1 year (extended warranty available)",
+  "support_source": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications"
  },
  {
   "id": "lingbao-casbot-casbot-01",
@@ -5331,7 +5353,9 @@
    "https://humanoidstore.co/robots/rainbow-rby1",
    "https://rainbow-robotics.com/",
    "https://rainbow-robotics.com/en/company/contact-location/",
-   "https://rainbow-robotics.com/en/products/rb-y2"
+   "https://rainbow-robotics.com/en/products/rb-y2",
+   "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/",
+   "https://rainbow-robotics.com/en/customer-support/technical-support/as-support/"
   ],
   "summary": "Rainbow Robotics' wheeled dual-arm humanoid research platform: 24 DOF all-in-one mobile manipulator with 7-DOF arms, 6-DOF leg/torso and a rolling base.",
   "verification": "official",
@@ -5357,7 +5381,10 @@
   "lineage_source": "https://rainbow-robotics.com/en/products/rb-y2",
   "successor_ids": [
    "rainbow-robotics-rb-y2"
-  ]
+  ],
+  "warranty_period": "1 year free after-sales service (pre-order period)",
+  "service_model": "A/S support: request → service team review → remote support or on-site service → repair or replacement",
+  "support_source": "https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/"
  },
  {
   "id": "richtech-dex",
@@ -5926,14 +5953,20 @@
   "official_url": "https://www.ubtrobot.com/en/humanoid/products/walker-s1",
   "sources": [
    "https://www.ubtrobot.com/en/humanoid/products/walker-s1",
-   "https://www.ubtrobot.com/cn/humanoid/products/walker-s1"
+   "https://www.ubtrobot.com/cn/humanoid/products/walker-s1",
+   "http://www.commercial.ubtrobot.com/en/after-sales-policy.html"
   ],
   "summary": "Industrial bipedal humanoid from UBTECH for automotive assembly lines, working with autonomous logistics vehicles and AMRs under smart-manufacturing systems; first trained in BYD's Changsha plant.",
   "verification": "official",
   "notes": "Issue #17 (2026-11-17): Walker S1 - 172 cm, 76 kg, 15 kg payload, 41 DoF and about 2 h are UBTECH's published figures. 0.83 m/s (3 km/h) is the walker speed UBTECH quotes for the S1 in its materials; UBTECH publishes no list price, so the HumanoidStore price was removed.",
   "note": "UBTECH's product page carries its specification panel as an image, so no machine-readable table is available. The figures recorded here are the ones UBTECH stated for Walker S1 at its October 2024 launch and at the BYD plant: 172 cm, 76 kg, and 15 kg carried while walking. Total DoF (catalogues list 41), speed (catalogues list 0.83 m/s), battery, runtime and IP rating are not stated in the maker's own announcement and are left empty.",
   "product_family": "Walker",
-  "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s1"
+  "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s1",
+  "warranty_period": "1 year",
+  "warranty_scope": "Commercial robot core components 12 months (screen, motherboard, chassis motor, microphone array, depth camera, audio system, lidar, lithium battery, charging pile, sensors, boards, cables); consumable parts (steering gear, electronic hand, universal wheel) 12 months; paid repairs carry a 90-day warranty on replaced UBTECH components",
+  "service_model": "Contact the UBTECH customer service hotline for technical support, or request free repairs and software services within 1 year from UBTECH or authorised service providers; out-of-warranty repair costs borne by the customer",
+  "software_support_policy": "Software services for UBTECH-developed software are included with free repairs within 1 year of purchase",
+  "support_source": "http://www.commercial.ubtrobot.com/en/after-sales-policy.html"
  },
  {
   "id": "tien-kung-xingzhe",
@@ -6220,7 +6253,8 @@
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://shop.unitree.com/products/unitree-r1",
    "https://www.younginmobility.com/",
-   "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml"
+   "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Unitree's lightweight companion humanoid: 123 cm and about 29 kg with 26 DoF, a 2-DoF waist and head, and a multimodal voice and image model.",
   "verification": "official",
@@ -6303,7 +6337,11 @@
     "label": "unitree_sdk2 (C++/Python SDK)",
     "lang": "en"
    }
-  ]
+  ],
+  "warranty_period": "6 months (R1 AIR); 8 months (R1); 12 months (R1 EDU)",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/R1/"
  },
  {
   "id": "vstone-robovie-nano",
@@ -7200,7 +7238,8 @@
   "price_note": null,
   "official_url": "https://www.ubtrobot.com/en/commercial/products/cruzr-s2",
   "sources": [
-   "https://www.ubtrobot.com/en/commercial/products/cruzr-s2"
+   "https://www.ubtrobot.com/en/commercial/products/cruzr-s2",
+   "http://www.commercial.ubtrobot.com/en/after-sales-policy.html"
   ],
   "summary": "UBTECH's full-size wheeled humanoid with a lifting, bending torso and dexterous hands for industrial handling and sorting.",
   "image_url": null,
@@ -7216,7 +7255,12 @@
   "verification": "official",
   "note": "CORRECTION: UBTECH calls Cruzr S2 a 'Full-sized Wheeled Humanoid Robot' (wheeled base, not legged). Page states 15 kg payload across a 0-1.8 m workspace with 0-40 cm lifting range, +/-170° rotation in 0.8 m passages, gen-4 industrial dexterous hands, pure-RGB binocular stereo depth. Spec table is image-only / 'contact us', so dimensions, weight, runtime not captured.",
   "product_family": "Cruzr",
-  "lineage_source": "https://www.ubtrobot.com/en/commercial/products/cruzr-s2"
+  "lineage_source": "https://www.ubtrobot.com/en/commercial/products/cruzr-s2",
+  "warranty_period": "1 year",
+  "warranty_scope": "Commercial robot core components 12 months (screen, motherboard, chassis motor, microphone array, depth camera, audio system, lidar, lithium battery, charging pile, sensors, boards, cables); consumable parts (steering gear, electronic hand, universal wheel) 12 months; paid repairs carry a 90-day warranty on replaced UBTECH components",
+  "service_model": "Contact the UBTECH customer service hotline for technical support, or request free repairs and software services within 1 year from UBTECH or authorised service providers; out-of-warranty repair costs borne by the customer",
+  "software_support_policy": "Software services for UBTECH-developed software are included with free repairs within 1 year of purchase",
+  "support_source": "http://www.commercial.ubtrobot.com/en/after-sales-policy.html"
  },
  {
   "id": "ubtech-cruzr-y1",
@@ -8625,7 +8669,8 @@
   "official_url": "https://www.ubtrobot.com/en/humanoid/products/walker-x",
   "sources": [
    "https://www.ubtrobot.com/en/humanoid/products/walker-x",
-   "https://www.ubtrobot.com/en/humanoid/products/panda-robot"
+   "https://www.ubtrobot.com/en/humanoid/products/panda-robot",
+   "http://www.commercial.ubtrobot.com/en/after-sales-policy.html"
   ],
   "summary": "UBTECH's bipedal service humanoid with 41 servo joints, hand-eye coordination and U-SLAM navigation for commercial and home service.",
   "image_url": "https://owebsite-cdn.ubtrobot.com/en/uploadfiles/products/WalkerX/WalkerXNew.jpg",
@@ -8655,7 +8700,12 @@
   "compute_tops": null,
   "compute_soc": "Intel Core i7-8665U",
   "product_family": "Walker",
-  "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-x"
+  "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-x",
+  "warranty_period": "1 year",
+  "warranty_scope": "Commercial robot core components 12 months (screen, motherboard, chassis motor, microphone array, depth camera, audio system, lidar, lithium battery, charging pile, sensors, boards, cables); consumable parts (steering gear, electronic hand, universal wheel) 12 months; paid repairs carry a 90-day warranty on replaced UBTECH components",
+  "service_model": "Contact the UBTECH customer service hotline for technical support, or request free repairs and software services within 1 year from UBTECH or authorised service providers; out-of-warranty repair costs borne by the customer",
+  "software_support_policy": "Software services for UBTECH-developed software are included with free repairs within 1 year of purchase",
+  "support_source": "http://www.commercial.ubtrobot.com/en/after-sales-policy.html"
  },
  {
   "id": "roboparty-roboto-01",
@@ -10621,7 +10671,8 @@
    "https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro",
    "https://github.com/pal-robotics/tiago_pro_simulation",
    "https://pal-robotics.com/contact/",
-   "https://pal-robotics.com/wp-content/uploads/2026/10/2026-Datasheet-TIAGo-Pro.pdf"
+   "https://pal-robotics.com/wp-content/uploads/2026/10/2026-Datasheet-TIAGo-Pro.pdf",
+   "https://pal-robotics.com/who-we-are/faq/"
   ],
   "summary": "Open-source ROS 2 dual-arm mobile manipulator with an omnidirectional base and expressive head for embodied-AI and HRI research and applied development.",
   "image_url": "https://pal-robotics.com/wp-content/uploads/2025/01/TIAGoPro_Sided1_Mobile-Manipulator_PAL-Robotics-921x1024.webp",
@@ -10693,7 +10744,9 @@
    }
   ],
   "product_family": "TIAGo",
-  "lineage_source": "https://pal-robotics.com/robot/tiago-pro/"
+  "lineage_source": "https://pal-robotics.com/robot/tiago-pro/",
+  "warranty_period": "1 year on hardware (extendable)",
+  "support_source": "https://pal-robotics.com/who-we-are/faq/"
  },
  {
   "id": "deep-robotics-dr01",
@@ -12108,7 +12161,8 @@
    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d.urdf",
    "https://www.younginmobility.com/",
    "https://github.com/unitreerobotics/unitree_sdk2",
-   "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d_with_dex1_1.urdf"
+   "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_d_description/g1_d_with_dex1_1.urdf",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Wheeled dual-arm humanoid platform with a lifting column for embodied-AI data collection, training and deployment.",
   "image_url": null,
@@ -12169,7 +12223,11 @@
    }
   ],
   "product_family": "G1",
-  "lineage_source": "https://www.unitree.com/G1-D/"
+  "lineage_source": "https://www.unitree.com/G1-D/",
+  "warranty_period": "12 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/G1-D/"
  },
  {
   "id": "unitree-h2-d",
@@ -12216,7 +12274,8 @@
    "https://www.younginmobility.com/",
    "https://github.com/unitreerobotics/unitree_sdk2",
    "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd",
-   "https://github.com/unitreerobotics/unitree_sim_isaaclab"
+   "https://github.com/unitreerobotics/unitree_sim_isaaclab",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Dual-arm humanoid on a lifting column and mobile chassis for industrial mobile manipulation and embodied-AI training.",
   "image_url": null,
@@ -12281,7 +12340,11 @@
    }
   ],
   "product_family": "H2",
-  "lineage_source": "https://www.unitree.com/H2-D/"
+  "lineage_source": "https://www.unitree.com/H2-D/",
+  "warranty_period": "12 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/H2-D/"
  },
  {
   "id": "westwood-robotics-bruce",
@@ -29503,7 +29566,8 @@
    "https://www.unitree.com/H2-X/",
    "https://www.unitree.com/cn/H2-X",
    "https://www.stdaily.com/web/English/2026-12/15/content_629613.html",
-   "https://github.com/unitreerobotics/unitree_sdk2"
+   "https://github.com/unitreerobotics/unitree_sdk2",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Unitree's next-generation full-size security humanoid (about 170 cm, 65+ kg, 31 DoF) with dual hot-swappable batteries and a head LED display.",
   "image_url": null,
@@ -29538,7 +29602,11 @@
    }
   ],
   "product_family": "H2",
-  "lineage_source": "https://www.unitree.com/H2-X/"
+  "lineage_source": "https://www.unitree.com/H2-X/",
+  "warranty_period": "8 months (H2-X); 12 months (H2-X EDU)",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/H2-X/"
  },
  {
   "id": "inovance-inobot-w1",

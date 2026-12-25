@@ -54,9 +54,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 8 months (H2-X); 12 months (H2-X EDU)
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/H2-X/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-50 values from 3 documents, checked against maker sources on 2026-12-16.
+52 values from 3 documents, checked against maker sources on 2026-12-16.
 
 ### Identity
 
@@ -170,8 +179,15 @@ Only the maker's own product family name and the predecessor/successor models th
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Product list | Charger; body charging adapter; smart quick-release battery; manual controller |  | [unitree.com](https://www.unitree.com/H2-X/) |
-| Warranty | 8 months | H2-X; EDU 12 months | [unitree.com](https://www.unitree.com/H2-X/) |
 | Price | 25,400 USD | H2-X list price, tax and shipping excluded; EDU by quote | [unitree.com](https://www.unitree.com/H2-X/) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 8 months (H2-X); 12 months (H2-X EDU) |  | [unitree.com](https://www.unitree.com/H2-X/) |
+| Warranty scope | Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms) |  | [unitree.com](https://www.unitree.com/terms/) |
+| Service model | Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console |  | [unitree.com](https://www.unitree.com/terms/) |
 
 ## Documents
 
@@ -189,7 +205,8 @@ Maker page: 1725x455x245 mm standing, 65+ kg with battery (varies by configurati
 - [unitree.com](https://www.unitree.com/cn/H2-X)
 - [stdaily.com](https://www.stdaily.com/web/English/2026-12/15/content_629613.html)
 - [github.com](https://github.com/unitreerobotics/unitree_sdk2)
+- [unitree.com](https://www.unitree.com/terms/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

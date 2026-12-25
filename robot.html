@@ -20,7 +20,7 @@ const aLink=u=>ARE[u]?` · <a class="small muted" data-lt="archive" href="${esc(
 // on glossary.html / glossary.ko.html. GLF is the same field list as scripts/build_glossary.py FIELDS
 // (scripts/test_glossary.py fails when they drift), and a spec key links by its key.
 const GLBASE=LANG==="ko"?"glossary.ko.html":"glossary.html";
-const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs","downloads","product_family","predecessor_ids","successor_ids"]);
+const GLF=new Set(["payload_kg","weight_kg","max_speed_mps","min_speed_mps","runtime_h","battery_wh","ip_rating","release_year","dof","wheel_diameter_mm","wheel_count","max_slope_deg","max_step_height_mm","stairs","stairs_max_riser_mm","min_turning_radius_mm","ground_clearance_mm","min_door_width_mm","certifications","safety_standards","safety_pl","api_support","api_access","sdk_available","ros_support","ros2_support","ros_distros","onboard_compute","compute_detail","compute_soc","compute_tops","compute_memory_gb","battery_capacity_wh","battery_chemistry","battery_swappable","charge_time_full_min","auto_dock","dock_type","opportunity_charging","battery_certs","downloads","product_family","predecessor_ids","successor_ids","warranty_period","warranty_scope","service_model","software_support_policy","spare_parts_availability"]);
 const glHref=id=>`${GLBASE}#${id}`;
 const glLink=(text,id)=>`<a class="glref" href="${glHref(id)}" title="${esc(t("gl_title"))}">${esc(text)}</a>`;
 const fieldLabel=(k,f)=>typeof f==="string"&&GLF.has(f)?glLink(t(k),"f-"+f):t(k);
@@ -75,6 +75,13 @@ const lnHtml=(()=>{if(!hasLineage(r))return "";
  const linkRow=(ids,label)=>ids.length?`<span class="small"><b>${t(label)}:</b> ${ids.map(id=>`<a href="robot.html?id=${encodeURIComponent(id)}">${esc(nameOf(id))}</a>`).join(", ")}</span>`:"";
  bits.push(linkRow(lineagePrev(r),"lin_prev"));bits.push(linkRow(lineageNext(r),"lin_next"));
  return `<div class="panel" id="lineage"><h2>${t("lin_title")}</h2><div class="controls"><div class="small" style="display:flex;gap:14px;flex-wrap:wrap;align-items:center">${bits.filter(Boolean).join("")}</div></div><p class="small muted" style="margin:8px 0 0">${t("lin_note")}${r.lineage_source?` <a data-lt="lineage" href="${esc(r.lineage_source)}" target="_blank" rel="noopener">${t("lin_source")} ↗</a>`:""}</p></div>`;})();
+// Support & warranty (issue #245): the maker-stated warranty period, warranty scope, service model,
+// software-support policy and spare-part availability. Shown only when the record carries one of
+// them, with the maker page behind the values; nothing is inferred, and nothing is scored or ranked.
+const supPanel=(()=>{const rows=[];const add=(k,f)=>{if(hasVal(r[f]))rows.push(row(k,esc(r[f]),f));};
+ add("sup_warranty_period","warranty_period");add("sup_warranty_scope","warranty_scope");add("sup_service_model","service_model");add("sup_software_support","software_support_policy");add("sup_spare_parts","spare_parts_availability");
+ if(!rows.length)return "";
+ return `<div class="panel" id="support"><h2>${t("sup_title")}</h2><table>${rows.join("")}</table><p class="small muted">${t("sup_note")}</p>${r.support_source?`<p class="small"><a data-lt="support" href="${esc(r.support_source)}" target="_blank" rel="noopener">${t("sup_source")} ↗</a></p>`:""}</div>`;})();
 const dims=[r.length_mm,r.width_mm,r.height_mm].some(v=>v!=null)?[r.length_mm,r.width_mm,r.height_mm].map(v=>v??"?").join(" × ")+" mm":"—";
 const peers=d.robots.filter(x=>x.category===r.category&&x.id!==r.id);
 // "Report an error / suggest a fix" (issue #241) opens correction.yml with this record's id and
@@ -171,6 +178,7 @@ ${krPanel}
 ${avPanel}
 ${ioPanel}
 ${dlPanel}
+${supPanel}
 ${r.misc_reason?`<div class="panel small"><b>${t("misc_why")}</b> ${esc(r.misc_reason)}</div>`:""}${(r.variants||[]).length?`<div class="panel"><h2>${t("variants")}</h2><ul class="small">${r.variants.map(v=>`<li><b>${esc(v.name)}</b> — ${esc(LANG==="ko"&&v.note_ko?v.note_ko:v.note)}${v.url?` <a data-lt="variant" href="${esc(v.url)}" target="_blank" rel="noopener">↗</a>`:""}</li>`).join("")}</ul></div>`:""}
 <div id="full"></div>
 <div class="panel"><h2>${t("sources")}</h2>${Object.keys(ARE).length?`<p class="small muted">${t("archived_note")}</p>`:""}${r.official_url?`<p><a data-lt="official" href="${esc(r.official_url)}" target="_blank" rel="noopener">${t("official")}</a></p>`:""}<ul class="small">${(r.sources||[]).map(s=>`<li><a data-lt="source" href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a>${aLink(s)}</li>`).join("")}</ul></div>

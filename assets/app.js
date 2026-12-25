@@ -158,6 +158,15 @@ function lineageFamily(r){return (r&&typeof r.product_family==="string")?r.produ
 function lineagePrev(r){return (r&&Array.isArray(r.predecessor_ids))?r.predecessor_ids:[];}
 function lineageNext(r){return (r&&Array.isArray(r.successor_ids))?r.successor_ids:[];}
 function hasLineage(r){return !!(lineageFamily(r)||lineagePrev(r).length||lineageNext(r).length);}
+// ---- support & warranty (issue #245) ----
+// A record's optional, maker-stated support & warranty fields: warranty period, warranty scope,
+// service model, software-support policy and spare-part availability. Only what the maker's own
+// page or document states is stored; nothing is inferred, and a record without a warranty period
+// shows no 「warranty stated」 match.
+const SUPPORT_FIELDS=["warranty_period","warranty_scope","service_model","software_support_policy","spare_parts_availability"];
+function hasWarranty(r){return !!(r&&hasVal(r.warranty_period));}
+function hasSupportInfo(r){return !!(r&&SUPPORT_FIELDS.some(k=>hasVal(r[k])));}
+const SUPPORT_FILTERS=[["warranty",r=>hasWarranty(r)]];
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

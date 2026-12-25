@@ -39,9 +39,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 12 months from date of sale
+- Warranty scope: Products free from defects in materials and workmanship for 12 months from the date of sale by OMRON; remedy is repair, replacement or credit at OMRON's option
+- Maker source: [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-81 values from 1 document, checked against maker sources on 2026-11-04.
+82 values from 1 document, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -197,7 +205,13 @@ Only battery and charging values the maker states are recorded here. Capacity is
 |---|---|---|---|
 | Included items | Labels; USB drive with docs/software; printed safety/unpacking/declaration docs; lift kit (straps and hardware) |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf) |
 | Optional items | Supplementary laser scanner kit 68945-030; Mobile I/O Box 23419-802; top plate kit 68950-000; pendant 68940-000L; power supply box 73990-000; docking target 68910-000; battery 68330-000; antenna extension kit 68955-000; HAPS |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf) |
-| Warranty | 12 months from date of sale |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months from date of sale |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf) |
+| Warranty scope | Products free from defects in materials and workmanship for 12 months from the date of sale by OMRON; remedy is repair, replacement or credit at OMRON's option |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i855_hd-series_mobile_robot_datasheet_en.pdf) |
 
 ## Documents
 
@@ -216,4 +230,4 @@ Checked 2026-11-19 against OMRON datasheet I855: 506 kg with battery, 1,500 kg, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

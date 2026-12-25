@@ -41,7 +41,9 @@
    "https://spot.clobot.co.kr/",
    "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
    "https://bostondynamics.com/partners/",
-   "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf"
+   "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
+   "https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf",
+   "https://www.bostondynamics.com/wp-content/uploads/2020/10/spot-care-terms-and-conditions.pdf"
   ],
   "summary": "Agile industrial quadruped for autonomous inspection, data capture and hazardous-area response, extendable with payloads and an arm.",
   "verification": "official",
@@ -114,7 +116,12 @@
     "label": "Spot SDK documentation (dev.bostondynamics.com)",
     "lang": "en"
    }
-  ]
+  ],
+  "warranty_period": "12 months (consumables and purchased parts 90 days)",
+  "warranty_scope": "Defects in material and workmanship that materially affect operation or performance; consumable or wearable components and purchased parts 90 days; prohibited uses void the warranty",
+  "service_model": "No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description)",
+  "software_support_policy": "Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions",
+  "support_source": "https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf"
  },
  {
   "id": "anybotics-anymal-d",
@@ -159,7 +166,8 @@
   "sources": [
    "https://www.anybotics.com/robotics/anymal/",
    "https://www.anybotics.com/anymal-technical-specifications.pdf",
-   "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf"
+   "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+   "https://www.anybotics.com/anybotics-gtc.pdf"
   ],
   "summary": "Autonomous IP67 legged robot for routine visual, thermal and acoustic inspection in industrial plants.",
   "verification": "official",
@@ -204,7 +212,12 @@
    }
   ],
   "product_family": "ANYmal",
-  "lineage_source": "https://www.anybotics.com/robotics/anymal/"
+  "lineage_source": "https://www.anybotics.com/robotics/anymal/",
+  "warranty_period": "12 months from delivery (purchase contract); the term of the RaaS contract under a RaaS contract",
+  "warranty_scope": "Conformity with the user documentation; excludes wear and tear, consumables, non-ANYbotics parts and unauthorised modification or repair; void if modified or transferred without consent",
+  "service_model": "Service Programs delivered by ANYbotics service personnel; repair or replace at ANYbotics' option",
+  "spare_parts_availability": "ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them",
+  "support_source": "https://www.anybotics.com/anybotics-gtc.pdf"
  },
  {
   "id": "anybotics-anymal-x",
@@ -246,7 +259,8 @@
   "official_url": "https://www.anybotics.com/robotics/anymal-x/",
   "sources": [
    "https://www.anybotics.com/robotics/anymal-x/",
-   "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf"
+   "https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf",
+   "https://www.anybotics.com/anybotics-gtc.pdf"
   ],
   "summary": "ATEX Zone 1/2 explosion-protected version of ANYmal for autonomous inspection in oil, gas and chemical plants.",
   "verification": "official",
@@ -267,7 +281,12 @@
     "label": "ANYmal X brochure with specifications (PDF)",
     "lang": "en"
    }
-  ]
+  ],
+  "warranty_period": "12 months from delivery (purchase contract); the term of the RaaS contract under a RaaS contract",
+  "warranty_scope": "Conformity with the user documentation; excludes wear and tear, consumables, non-ANYbotics parts and unauthorised modification or repair; void if modified or transferred without consent",
+  "service_model": "Service Programs delivered by ANYbotics service personnel; repair or replace at ANYbotics' option",
+  "spare_parts_availability": "ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them",
+  "support_source": "https://www.anybotics.com/anybotics-gtc.pdf"
  },
  {
   "id": "unitree-go2-air",
@@ -310,7 +329,8 @@
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://github.com/unitreerobotics/unitree_ros",
    "https://shop.unitree.com/products/unitree-go2",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Entry consumer quadruped robot dog with 4D LiDAR for hobby and companionship use.",
   "note": "Unitree Go2 page comparison table (AIR column, checked 2026-11-17): standing 70 x 31 x 40 cm, about 15 kg, payload about 7 kg (max ~10 kg), 0-2.5 m/s, 12 joint motors, battery 8000 mAh at 28-33.6 V, battery life about 1-2 h, max climb 30 deg, $1,600 tax and freight excluded. No IP rating is given for any Go2 version and no battery Wh figure is published, so both stay empty. Terrain (issue #166): maximum climb drop height about 15 cm.",
@@ -373,7 +393,11 @@
    }
   ],
   "product_family": "Go2",
-  "lineage_source": "https://www.unitree.com/go2"
+  "lineage_source": "https://www.unitree.com/go2",
+  "warranty_period": "6 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/go2"
  },
  {
   "id": "unitree-go2-pro",
@@ -417,7 +441,8 @@
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://github.com/unitreerobotics/unitree_ros",
    "https://shop.unitree.com/products/unitree-go2",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Consumer quadruped with 4G, voice and side-follow features for enthusiasts.",
   "note": "Unitree Go2 page comparison table (PRO column, checked 2026-11-17): 70 x 31 x 40 cm, about 15 kg, payload about 8 kg (max ~10 kg), 0-3.5 m/s, 12 joint motors, 8000 mAh battery, 1-2 h, 4D LiDAR L2 + HD wide-angle camera + wireless vector positioning module, 8-core CPU, $2,800. IP rating and battery Wh are not published.",
@@ -480,7 +505,11 @@
    }
   ],
   "product_family": "Go2",
-  "lineage_source": "https://www.unitree.com/go2"
+  "lineage_source": "https://www.unitree.com/go2",
+  "warranty_period": "12 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/go2"
  },
  {
   "id": "unitree-go2-edu",
@@ -529,7 +558,8 @@
    "https://github.com/unitreerobotics/unitree_ros",
    "https://www.younginmobility.com/",
    "https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd",
-   "https://github.com/unitreerobotics/unitree_rl_lab"
+   "https://github.com/unitreerobotics/unitree_rl_lab",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Research and education version of Go2 with secondary-development access, foot force sensors and a long-endurance battery.",
   "note": "Unitree Go2 page comparison table (EDU column, checked 2026-11-17): 70 x 31 x 40 cm, about 15 kg, payload about 8 kg (max ~12 kg), 0-3.7 m/s (max ~5 m/s), 12 joint motors, long-endurance 15000 mAh battery, about 2-4 h (2 h recorded is the lower bound), foot-end force sensor, depth camera, secondary development supported; optional Orin module 40-100 TOPS. Only EDU supports the full SDK and secondary development.",
@@ -637,7 +667,11 @@
    }
   ],
   "product_family": "Go2",
-  "lineage_source": "https://www.unitree.com/go2"
+  "lineage_source": "https://www.unitree.com/go2",
+  "warranty_period": "12 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/go2"
  },
  {
   "id": "unitree-b2",
@@ -848,7 +882,8 @@
    "https://github.com/unitreerobotics/unitree_ros",
    "https://github.com/unitreerobotics/unitree_ros2",
    "https://github.com/unitreerobotics/unitree_mujoco",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Mid-size industrial quadruped with hot-swappable dual batteries for inspection, logistics and rescue.",
   "note": "Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with battery (35 kg without), 12 joint motors, single battery 9000 mAh (453.6 Wh) and dual 18000 mAh (907.2 Wh) - the 907.2 Wh recorded is the dual-battery figure; walking load about 25 kg (ideally ~35 kg), standing load about 100 kg; battery life >5 h without load / >3 h with 25 kg (the 3 h recorded is the loaded figure); speed 0-3.7 m/s (up to ~5 m/s in special configuration); IP56 on A2, IP56-IP67 on A2 Pro. A2 Pro adds a second LiDAR and wireless-vector follow module. Terrain (issue #166): stair step height 30 cm; the page also states a maximum climb height of 0.5–1 m for platform climbing.",
@@ -925,7 +960,11 @@
    }
   ],
   "product_family": "A2",
-  "lineage_source": "https://www.unitree.com/A2"
+  "lineage_source": "https://www.unitree.com/A2",
+  "warranty_period": "12 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/A2"
  },
  {
   "id": "deep-robotics-x30-pro",
@@ -969,7 +1008,8 @@
    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf",
    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml",
    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd",
-   "https://github.com/DeepRoboticsLab/sdk_deploy"
+   "https://github.com/DeepRoboticsLab/sdk_deploy",
+   "https://www.deeprobotics.us/products/"
   ],
   "summary": "Flagship IP67 industrial quadruped for inspection, security and emergency response in extreme weather.",
   "verification": "official",
@@ -1026,7 +1066,11 @@
    }
   ],
   "product_family": "Jueying X",
-  "lineage_source": "https://www.deeprobotics.cn/en/index/product3.html"
+  "lineage_source": "https://www.deeprobotics.cn/en/index/product3.html",
+  "warranty_period": "1 year main unit; 6 months battery & joints",
+  "warranty_scope": "Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty",
+  "service_model": "Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect)",
+  "support_source": "https://www.deeprobotics.us/products/"
  },
  {
   "id": "deep-robotics-lite3",
@@ -1075,7 +1119,8 @@
    "https://github.com/DeepRoboticsLab/Lite3_ROS",
    "https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/",
    "https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf",
-   "https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf"
+   "https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf",
+   "https://www.deeprobotics.us/products/"
   ],
   "summary": "Compact quadruped for robotics education, reinforcement-learning research and entertainment.",
   "verification": "official",
@@ -1172,7 +1217,11 @@
     "label": "Lite3 MotionSDK (GitHub)",
     "lang": "en"
    }
-  ]
+  ],
+  "warranty_period": "1 year main unit; 6 months battery & joints",
+  "warranty_scope": "Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty",
+  "service_model": "Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect)",
+  "support_source": "https://www.deeprobotics.us/products/"
  },
  {
   "id": "ghost-robotics-vision-60",
@@ -1295,7 +1344,9 @@
    "xiaomi-cyberdog"
   ],
   "product_family": "CyberDog",
-  "lineage_source": "https://www.mi.com/cyberdog2/specs"
+  "lineage_source": "https://www.mi.com/cyberdog2/specs",
+  "warranty_period": "7-day return/exchange, 8–15-day exchange/repair, free repair thereafter within warranty; foot pads are consumables",
+  "support_source": "https://agreement.cyberdog.xiaomi.com/guide.html"
  },
  {
   "id": "rainbow-robotics-rbq-10",
@@ -2085,7 +2136,9 @@
    "https://github.com/unitreerobotics/unitree_ros",
    "https://shop.unitree.com/products/unitreeyushutechnologydog-artificial-intelligence-companion-bionic-companion-intelligent-robot-go1-quadruped-robot-dog",
    "https://www.younginmobility.com/",
-   "https://www.unitree.com/download/go1/"
+   "https://www.unitree.com/download/go1/",
+   "https://www.unitree.com/cn/go1/",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Consumer-level bionic companion quadruped (12 kg) with super-sensing stereo cameras, AI compute and up to 3.7 m/s (Edu).",
   "image_url": null,
@@ -2173,7 +2226,11 @@
     "label": "Unitree Download Center — Go1 firmware and tools",
     "lang": "en"
    }
-  ]
+  ],
+  "warranty_period": "6 months core parts / 3 months non-core (Go1 Air); 12 months core / 6 months non-core (Go1 Pro); 12 months (Go1 Max, Go1 Edu)",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/cn/go1/"
  },
  {
   "id": "hengbot-sirius",
@@ -3374,7 +3431,8 @@
    "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
    "https://www.anybotics.com/news/advancing-legged-robotics-research",
    "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
-   "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf"
+   "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+   "https://www.anybotics.com/anybotics-gtc.pdf"
   ],
   "summary": "ANYbotics' IP67 autonomous inspection quadruped with LiDAR and depth cameras, 10 kg payload and self-docking charging.",
   "image_url": null,
@@ -3408,7 +3466,12 @@
    "anybotics-anymal-b"
   ],
   "product_family": "ANYmal",
-  "lineage_source": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+  "lineage_source": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
+  "warranty_period": "12 months from delivery (purchase contract); the term of the RaaS contract under a RaaS contract",
+  "warranty_scope": "Conformity with the user documentation; excludes wear and tear, consumables, non-ANYbotics parts and unauthorised modification or repair; void if modified or transferred without consent",
+  "service_model": "Service Programs delivered by ANYbotics service personnel; repair or replace at ANYbotics' option",
+  "spare_parts_availability": "ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them",
+  "support_source": "https://www.anybotics.com/anybotics-gtc.pdf"
  },
  {
   "id": "magiclab-magicdog-t1",
@@ -3917,7 +3980,9 @@
    "https://github.com/unitreerobotics/unitree_ros",
    "https://github.com/unitreerobotics/unitree_ros2",
    "https://github.com/unitreerobotics/unitree_mujoco",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/As2/",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Compact 20 kg industrial quadruped with 15 kg walking payload, IP54, 648 Wh battery for 4+ h, and up to 5 m/s.",
   "image_url": null,
@@ -4018,7 +4083,11 @@
    }
   ],
   "product_family": "As2",
-  "lineage_source": "https://www.unitree.com/As2"
+  "lineage_source": "https://www.unitree.com/As2",
+  "warranty_period": "6 months (As2 AIR); 12 months (As2 Pro, As2 X, As2 EDU)",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/As2/"
  },
  {
   "id": "kawasaki-corleo",

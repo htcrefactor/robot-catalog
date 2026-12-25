@@ -161,6 +161,20 @@ def lineage_rows(r, archive=None, names=None):
     return rows
 
 
+def support_rows(r, archive=None):
+    """The record's support & warranty fields (issue #245) as Markdown lines. Only stored values are
+    printed, in the order the robot page shows them; nothing is inferred."""
+    rows = []
+    for key, label in (("warranty_period", "Warranty period"), ("warranty_scope", "Warranty scope"),
+                       ("service_model", "Service model"), ("software_support_policy", "Software support policy"),
+                       ("spare_parts_availability", "Spare parts availability")):
+        if r.get(key):
+            rows.append("%s: %s" % (label, plain(r[key])))
+    if rows and r.get("support_source"):
+        rows.append("Maker source: %s%s" % (link(r["support_source"]), archived(r["support_source"], archive)))
+    return rows
+
+
 def downloads_bits(r):
     """The record's `downloads` list as short `type label — url` strings for llms-full.txt."""
     out = []
@@ -433,6 +447,18 @@ def robot_md(r, meta, spec, archive=None, names=None):
           "scored or ranked.")
         a("")
 
+    sp_rows = support_rows(r, archive)
+    if sp_rows:
+        a("## Support & warranty")
+        a("")
+        for line in sp_rows:
+            a("- " + line)
+        a("")
+        a("Only what the maker states on its own page or document is recorded here: warranty period, "
+          "what the warranty covers, service model, software-support policy and spare-part "
+          "availability. A value the maker does not state is left out, and nothing is scored or ranked.")
+        a("")
+
     if spec and spec.get("specs"):
         docs = spec.get("documents") or []
         a("## Full spec sheet")
@@ -558,6 +584,8 @@ def build_llms(data, specs):
     with_downloads = sum(1 for r in robots if downloads_bits(r))
     with_lineage = sum(1 for r in robots if r.get("product_family") or r.get("predecessor_ids") or r.get("successor_ids"))
     families = len({r.get("product_family") for r in robots if r.get("product_family")})
+    with_support = sum(1 for r in robots if support_rows(r))
+    with_warranty = sum(1 for r in robots if r.get("warranty_period"))
 
     out = []
     a = out.append
@@ -606,6 +634,11 @@ def build_llms(data, specs):
       "reciprocal) with the maker page behind it. The robot page shows a Lineage strip only when a record "
       "carries one of these values, and the mega table filters on the family with ?family=<name>. A "
       "relation the maker does not state is left empty." % (with_lineage, families))
+    a("- Support & warranty: %d records state at least one maker-sourced support or warranty value "
+      "(warranty period, warranty scope, service model, software-support policy, spare-part availability); "
+      "%d state a warranty period. The mega table filters records with a stated warranty with "
+      "?warranty=1. A record whose maker states nothing keeps none of these fields."
+      % (with_support, with_warranty))
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -828,6 +861,9 @@ def build_llms_full(data, specs):
                 if r.get("lineage_source"):
                     ln_bits.append("source " + r["lineage_source"])
                 a("- Product lineage: " + "; ".join(ln_bits))
+            sp_bits = support_rows(r)
+            if sp_bits:
+                a("- Support & warranty: " + "; ".join(sp_bits))
             av = r.get("availability") or {}
             av_bits = []
             if av.get("sold_in"):
