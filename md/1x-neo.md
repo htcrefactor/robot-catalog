@@ -35,6 +35,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only battery and charging values the maker states are recorded here. Capacity is in Wh, full charge time in minutes (upper bound of a stated range), and a value the maker does not state is left out rather than estimated. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 3 years (with ownership option)
+- Maker source: [1x.tech](https://www.1x.tech/order) · [archived copy](https://web.archive.org/web/20261210022026/https://www.1x.tech/order)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 66 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -174,7 +181,6 @@ Only battery and charging values the maker states are recorded here. Capacity is
 | Ownership price | 20,000 USD | Early Access; includes 3-year warranty, premium support, priority delivery | [1x.tech](https://www.1x.tech/order) |
 | Subscription price | 499 USD/month | Standard; starter productivity package | [1x.tech](https://www.1x.tech/order) |
 | Order deposit | 200 USD | fully refundable | [1x.tech](https://www.1x.tech/order) |
-| Warranty | 3 years | with ownership option | [1x.tech](https://www.1x.tech/order) |
 | Deliveries | US deliveries start 2026; international later |  | [1x.tech](https://www.1x.tech/neo) |
 | Sales status | preorder | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/1x-neo) |
 | Who can buy | anyone | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/1x-neo) |
@@ -184,6 +190,12 @@ Only battery and charging values the maker states are recorded here. Capacity is
 | Route to EU | no | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/1x-neo) |
 | Sellers listed | 1 | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/1x-neo) |
 | Documented uses | Household help | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/1x-neo) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 3 years (with ownership option) | with ownership option | [1x.tech](https://www.1x.tech/order) |
 
 ## Documents
 
@@ -198,4 +210,4 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

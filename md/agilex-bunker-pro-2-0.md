@@ -59,9 +59,18 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 1 year from receipt (China-region terms); battery 6 months (<300 cycles), drive motors and control boards 12 months
+- Warranty scope: Performance failures under normal use; excludes tyres, tracks and belts, bumpers, sheet-metal and 3D-printed body parts, shock absorbers, wiring and fasteners, and stickers
+- Service model: Email support@agilex.ai or local sales; remote technical support, or product return and repair; in-warranty repair within 15 working days, paid repair within 25 working days
+- Maker source: [agilex.ai](https://www.agilex.ai/pages/service-and-support)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-56 values from 2 documents, checked against maker sources on 2026-11-04.
+59 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -194,6 +203,14 @@ Only documents the maker publishes on its own site, documentation site or reposi
 |---|---|---|---|
 | Product list | Robot body, AC 220 V charger, 4-pin aviation plug, USB-to-CAN module, FS remote (optional) |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826) · 0.1 |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year from receipt (China-region terms); battery 6 months (<300 cycles), drive motors and control boards 12 months | AgileX China-region after-sales terms (适用范围: 中国区) | [agilex.ai](https://www.agilex.ai/pages/service-and-support) |
+| Warranty scope | Performance failures under normal use; excludes tyres, tracks and belts, bumpers, sheet-metal and 3D-printed body parts, shock absorbers, wiring and fasteners, and stickers |  | [agilex.ai](https://www.agilex.ai/pages/service-and-support) |
+| Service model | Email support@agilex.ai or local sales; remote technical support, or product return and repair; in-warranty repair within 15 working days, paid repair within 25 working days |  | [agilex.ai](https://www.agilex.ai/pages/service-and-support) |
+
 ## Documents
 
 - [BUNKER PRO 2.0 User Manual V1.0.0 (2025-05)](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826)
@@ -206,7 +223,8 @@ Only documents the maker publishes on its own site, documentation site or reposi
 - [github.com](https://github.com/agilexrobotics/bunker_ros2) · [archived copy](https://web.archive.org/web/20261211222716/https://github.com/agilexrobotics/bunker_ros2)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
 - [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826)
+- [agilex.ai](https://www.agilex.ai/pages/service-and-support)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

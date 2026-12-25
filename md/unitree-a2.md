@@ -62,9 +62,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 12 months
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/A2)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-67 values from 1 document, checked against maker sources on 2026-11-04.
+69 values from 1 document, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -205,8 +214,15 @@ Only the maker's own product family name and the predecessor/successor models th
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
-| Warranty | 12 months | see Product Warranty Manual | [unitree.com](https://www.unitree.com/A2) |
 | Price | Contact sales |  | [unitree.com](https://www.unitree.com/A2) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months |  | [unitree.com](https://www.unitree.com/A2) |
+| Warranty scope | Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms) |  | [unitree.com](https://www.unitree.com/terms/) |
+| Service model | Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console |  | [unitree.com](https://www.unitree.com/terms/) |
 
 ## Documents
 
@@ -227,7 +243,8 @@ Unitree A2 page (checked 2026-11-17): standing 820 x 440 x 570 mm, 42 kg with ba
 - [github.com](https://github.com/unitreerobotics/unitree_ros2)
 - [github.com](https://github.com/unitreerobotics/unitree_mujoco)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [unitree.com](https://www.unitree.com/terms/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

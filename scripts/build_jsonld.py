@@ -126,6 +126,18 @@ def download_props(r):
     return out
 
 
+def support_props(r):
+    """Support & warranty values (issue #245) as additionalProperty entries: only the values the
+    record carries, in the order the robot page shows them. Nothing is inferred."""
+    out = []
+    for key, name in (("warranty_period", "warranty period"), ("warranty_scope", "warranty scope"),
+                      ("service_model", "service model"), ("software_support_policy", "software support policy"),
+                      ("spare_parts_availability", "spare parts availability")):
+        if r.get(key):
+            out.append({"@type": "PropertyValue", "name": name, "value": r[key]})
+    return out
+
+
 def software_props(r):
     out = []
     sdk = r.get("sdk") or {}
@@ -344,6 +356,8 @@ def robot_node(r):
     props.extend(battery_props(r))
     # Official downloads (issue #206): one PropertyValue per maker document the record lists.
     props.extend(download_props(r))
+    # Support & warranty (issue #245): the maker-stated warranty, service and software-support values.
+    props.extend(support_props(r))
     # Fleet interoperability (issue #187): the standards and interfaces the maker states, as two
     # properties. A value the record does not carry is left out, and nothing is inferred.
     interop = r.get("interop") or {}

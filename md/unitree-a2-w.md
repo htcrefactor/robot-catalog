@@ -52,9 +52,18 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 12 months
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/A2-W)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-63 values from 1 document, checked against maker sources on 2026-11-04.
+65 values from 1 document, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -191,8 +200,15 @@ Only the maker's own product family name and the predecessor/successor models th
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
-| Warranty | 12 months |  | [unitree.com](https://www.unitree.com/A2-W) |
 | Price | Contact sales | tax and shipping excluded | [unitree.com](https://www.unitree.com/A2-W) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months |  | [unitree.com](https://www.unitree.com/A2-W) |
+| Warranty scope | Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms) |  | [unitree.com](https://www.unitree.com/terms/) |
+| Service model | Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console |  | [unitree.com](https://www.unitree.com/terms/) |
 
 ## Documents
 
@@ -206,7 +222,8 @@ Unitree A2-W page (checked 2026-11-17): standing 900 x 440 x 625 mm, 52 kg with 
 
 - Official page: [unitree.com](https://www.unitree.com/A2-W)
 - [younginmobility.com](https://www.younginmobility.com/)
+- [unitree.com](https://www.unitree.com/terms/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -43,6 +43,13 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 1 year (extended warranty available)
+- Maker source: [docs.booster.tech](https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications) · [archived copy](https://web.archive.org/web/20261013180722/https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 38 values from 3 documents, checked against maker sources on 2026-11-14.
@@ -127,13 +134,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 | Route to EU | reseller | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/booster-t2) |
 | Sellers listed | 3 | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/booster-t2) |
 | Documented uses | Robotics R&D; Teaching / education; Learn and tinker; Demo / showpiece | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/booster-t2) |
-| Warranty | 1 year | extended warranty available | [docs.booster.tech](https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications) |
 
 ### Payload
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Rated payload | 10 kg | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/booster-t2) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year (extended warranty available) | extended warranty available | [docs.booster.tech](https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications) |
 
 ## Documents
 
@@ -157,4 +169,4 @@ Maker product page (booster.tech/booster-t2, Specifications tab): standing heigh
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

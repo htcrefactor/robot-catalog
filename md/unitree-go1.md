@@ -37,6 +37,15 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 6 months core parts / 3 months non-core (Go1 Air); 12 months core / 6 months non-core (Go1 Pro); 12 months (Go1 Max, Go1 Edu)
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/cn/go1/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -54,6 +63,8 @@ Three versions: Air ($2,700, 0–2.5 m/s), Pro ($3,500, 0–3.5 m/s), Edu (conta
 - [shop.unitree.com](https://shop.unitree.com/products/unitreeyushutechnologydog-artificial-intelligence-companion-bionic-companion-intelligent-robot-go1-quadruped-robot-dog)
 - [younginmobility.com](https://www.younginmobility.com/)
 - [unitree.com](https://www.unitree.com/download/go1/)
+- [unitree.com](https://www.unitree.com/cn/go1/)
+- [unitree.com](https://www.unitree.com/terms/)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -65,4 +76,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

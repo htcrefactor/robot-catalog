@@ -45,9 +45,17 @@ Only what the maker's own site states: the countries it names a sales or support
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year free after-sales service (pre-order period)
+- Service model: A/S support: request → service team review → remote support or on-site service → repair or replacement
+- Maker source: [rainbow-robotics.com](https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-15 values from 1 document, checked against maker sources on 2026-11-13.
+17 values from 1 document, checked against maker sources on 2026-11-13.
 
 ### Identity
 
@@ -99,6 +107,13 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Rated payload | 6 kg | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/rainbow-rby1) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year free after-sales service (pre-order period) |  | [rainbow-robotics.com](https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/) |
+| Service model | A/S support: request → service team review → remote support or on-site service → repair or replacement |  | [rainbow-robotics.com](https://rainbow-robotics.com/en/customer-support/technical-support/as-support/) |
+
 ## Documents
 
 - [HumanoidStore datasheet – Rainbow Robotics RB-Y1 (CC BY 4.0)](https://humanoidstore.co/robots/rainbow-rby1)
@@ -115,7 +130,9 @@ Maker spec table (English product page + RB-Y1 developer docs): 600 x 690 x 1,40
 - [rainbow-robotics.com](https://rainbow-robotics.com/)
 - [rainbow-robotics.com](https://rainbow-robotics.com/en/company/contact-location/)
 - [rainbow-robotics.com](https://rainbow-robotics.com/en/products/rb-y2)
+- [rainbow-robotics.com](https://rainbow-robotics.com/press-release-rainbow-robotics-begins-pre-orders-of-bimanual-mobile-manipulator-rb-y1-the-worlds-first-research-platform-for-ai-experts-for-80000-usd/)
+- [rainbow-robotics.com](https://rainbow-robotics.com/en/customer-support/technical-support/as-support/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

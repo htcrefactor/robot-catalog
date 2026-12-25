@@ -33,6 +33,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Support & warranty
+
+- Warranty period: 1-year warranty for free (warranty periods may vary by component)
+- Warranty scope: Free warranty service from the date of product sale for quality issues during the warranty period; inspection, labour, replacement parts, test fees and courier charges are covered (warranty periods differ by component)
+- Service model: After-sales service hotline; remote technical support and on-site service when necessary; 24-hour speed maintenance
+- Software support policy: Remote upgrade for free
+- Spare parts availability: Free replacement parts during the warranty period; after it, parts and repair are charged at standard prices
+- Maker source: [pudurobotics.com](https://www.pudurobotics.com/uk/support)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -45,6 +56,7 @@ Official Pudu product page (T300 Standard, model WTID01): 835 x 500 x 1350 mm, 6
 
 - Official page: [pudurobotics.com](https://www.pudurobotics.com/en/products/pudut300)
 - [cdn.pudutech.com](https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf)
+- [pudurobotics.com](https://www.pudurobotics.com/uk/support)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -54,4 +66,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

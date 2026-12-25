@@ -53,9 +53,19 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year from date of invoice (hardware and software)
+- Warranty scope: Hardware defects in material, workmanship and design; software and firmware perform to published specifications; repaired or replacement products 6 months or the remaining term; open-box products 90 days; excludes misuse, neglect, improper installation or modification
+- Service model: OTTO Care plans: live technical support, on-site maintenance and repairs and priority on-site repair beyond the 1-year standard warranty (Lite 9/5, Plus 24/5, Pro 24/7)
+- Software support policy: Software and firmware warranted for 1 year from invoice; OTTO Care includes managed software upgrades
+- Maker source: [rockwellautomation.com](https://www.rockwellautomation.com/en-us/company/about-us/legal-notices/terms-and-conditions-of-sale.html)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-52 values from 3 documents, checked against maker sources on 2026-11-22.
+56 values from 3 documents, checked against maker sources on 2026-11-22.
 
 ### Identity
 
@@ -174,6 +184,15 @@ Only the maker's own product family name and the predecessor/successor models th
 | Charging accessories (sold separately) | Autonomous Supercharger (98 A); Manual Trickle Charger (25 A) |  | [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=) |
 | Load-handling accessories (v2.5) | Staging Cart (130 kg); Magnetic Line Follower |  | [amrobotics.eu](https://www.amrobotics.eu/wp-content/uploads/2022/12/OTTO-100-v2.5-Data-Sheet-3.pdf) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year from date of invoice (hardware and software) |  | [rockwellautomation.com](https://www.rockwellautomation.com/en-us/company/about-us/legal-notices/terms-and-conditions-of-sale.html) · 4(a), 4(b) |
+| Warranty scope | Hardware defects in material, workmanship and design; software and firmware perform to published specifications; repaired or replacement products 6 months or the remaining term; open-box products 90 days; excludes misuse, neglect, improper installation or modification |  | [rockwellautomation.com](https://www.rockwellautomation.com/en-us/company/about-us/legal-notices/terms-and-conditions-of-sale.html) · 4(a)–4(e) |
+| Service model | OTTO Care plans: live technical support, on-site maintenance and repairs and priority on-site repair beyond the 1-year standard warranty (Lite 9/5, Plus 24/5, Pro 24/7) |  | [ottomotors.com](https://ottomotors.com/otto-care/) |
+| Software support policy | Software and firmware warranted for 1 year from invoice; OTTO Care includes managed software upgrades |  | [rockwellautomation.com](https://www.rockwellautomation.com/en-us/company/about-us/legal-notices/terms-and-conditions-of-sale.html) · 4(b) |
+
 ## Documents
 
 - [OTTO 100 Spec Sheet OTTO-DS001F-EN-MAR2026 (OTTO by Rockwell Automation)](https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=)
@@ -190,7 +209,9 @@ Checked 2026-11-22 against ottomotors.com/100 and its data sheet: 150 kg payload
 - [rockwellautomation.com](https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/events/automate/otto-100-datasheet.pdf)
 - [cdn.sanity.io](https://cdn.sanity.io/files/armc7p5y/production/ec1dac3528cb906c23589c86c036b565f27e36cf.pdf?dl=)
 - [ottomotors.com](https://ottomotors.com/company/newsroom/press-releases/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments/)
+- [rockwellautomation.com](https://www.rockwellautomation.com/en-us/company/about-us/legal-notices/terms-and-conditions-of-sale.html)
+- [ottomotors.com](https://ottomotors.com/otto-care/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

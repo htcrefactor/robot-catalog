@@ -59,9 +59,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 8 months (G1); 18 months (G1 EDU)
+- Warranty scope: Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)
+- Service model: Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console
+- Maker source: [unitree.com](https://www.unitree.com/g1)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-130 values from 5 documents, checked against maker sources on 2026-11-04.
+131 values from 5 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -235,8 +244,6 @@ Only the maker's own product family name and the predecessor/successor models th
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
-| Warranty | 8 months | G1 | [unitree.com](https://www.unitree.com/g1) |
-| Warranty | 18 months | G1 EDU | [unitree.com](https://www.unitree.com/g1) |
 | Price | 13,500 USD | G1, tax and shipping excluded; G1 EDU contact sales | [unitree.com](https://www.unitree.com/g1) |
 | Sales status | shipping-now | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-g1) |
 | Who can buy | anyone | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-g1) |
@@ -267,6 +274,14 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Rated payload | 2 kg | HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-g1) |
 | Rated payload | 3 kg | G1 EDU; configuration: G1 EDU U1; HumanoidStore open data (CC BY 4.0), checked 2026-10 | [humanoidstore.co](https://humanoidstore.co/robots/unitree-g1-edu) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 8 months (G1); 18 months (G1 EDU) |  | [unitree.com](https://www.unitree.com/g1) |
+| Warranty scope | Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms) |  | [unitree.com](https://www.unitree.com/terms/) |
+| Service model | Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console |  | [unitree.com](https://www.unitree.com/terms/) |
 
 ## Documents
 
@@ -300,7 +315,8 @@ Maker page unitree.com/g1 re-checked 2026-11-17: standing 1,320 x 450 x 200 mm (
 - [github.com](https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml)
 - [github.com](https://github.com/unitreerobotics/unitree_model/blob/main/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd)
 - [github.com](https://github.com/unitreerobotics/unitree_rl_lab)
+- [unitree.com](https://www.unitree.com/terms/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

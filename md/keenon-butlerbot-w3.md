@@ -32,9 +32,17 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
+## Support & warranty
+
+- Warranty period: 1 year robot (excluding consumables); 6 months omni-directional wheel and power adapter
+- Warranty scope: Main-part quality failures under normal use; original factory label intact and proof of purchase; excludes unauthorised disassembly or modification, damage not caused by the product, force majeure, non-Keenon parts and improper charging or operation
+- Maker source: [store.todsystem.com](https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-66 values from 4 documents, checked against maker sources on 2026-11-04.
+67 values from 4 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -168,9 +176,15 @@ Only what the maker's own site states: the countries it names a sales or support
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Service life | 20,000 h |  | [store.todsystem.com](https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf) |
-| Warranty | Robot 1 year (excluding consumables); omni-wheel and power adapter 6 months |  | [store.todsystem.com](https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf) · p.29 |
 | Package content | Battery recharger; charging pile; product manual; inset compartment; compartment splitter plate |  | [ineedrobot.eu](https://ineedrobot.eu/storage/downloads/1764603058-butlerbot-w3.pdf) |
 | Accessories | Charging pile; E-Box; T-Box; robot access control module; GBOX; Air Box |  | [keenon.com](https://www.keenon.com/en/product/W3) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year robot (excluding consumables); 6 months omni-directional wheel and power adapter | Robot 1 year (excluding consumables); omni-wheel and power adapter 6 months | [store.todsystem.com](https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf) · p.29 |
+| Warranty scope | Main-part quality failures under normal use; original factory label intact and proof of purchase; excludes unauthorised disassembly or modification, damage not caused by the product, force majeure, non-Keenon parts and improper charging or operation |  | [store.todsystem.com](https://store.todsystem.com/wp-content/uploads/2024/09/Butlerbot-W3-user-manual.pdf) · p.29 |
 
 ## Documents
 
@@ -187,4 +201,4 @@ Only what the maker's own site states: the countries it names a sales or support
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

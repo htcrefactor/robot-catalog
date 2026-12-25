@@ -161,7 +161,8 @@
    "https://github.com/unitreerobotics/unitree_ros2",
    "https://github.com/unitreerobotics/unitree_mujoco",
    "https://www.younginmobility.com/",
-   "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/go2w/go2w.xml"
+   "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/go2w/go2w.xml",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Consumer/education wheel-legged version of Go2 with 7-inch pneumatic in-wheel-motor tyres; runtime stated 1.5–3 h (lower bound recorded), payload ≈8 kg (max ~12 kg).",
   "note": "Unitree Go2-W page (checked 2026-11-17): 70 x 43 x 50 cm, about 18 kg, 16 joint motors, payload about 8 kg (max ~12 kg), 0-2.5 m/s, 35 deg climb, 15000 mAh battery with 1.5-3 h endurance (1.5 h recorded is the lower bound), 7-inch pneumatic tyres (178 mm). Terrain (issue #166): maximum climb drop height stated as under 70 cm.",
@@ -228,7 +229,11 @@
     "label": "unitree_sdk2 (C++/Python SDK)",
     "lang": "en"
    }
-  ]
+  ],
+  "warranty_period": "12 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/go2-w"
  },
  {
   "id": "unitree-a2-w",
@@ -268,7 +273,8 @@
   "official_url": "https://www.unitree.com/A2-W",
   "sources": [
    "https://www.unitree.com/A2-W",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Industrial wheel-legged quadruped for inspection, park logistics and rescue with hot-swappable dual batteries; 0–3 m/s normal, up to ~6 m/s; Pro variant adds a second LiDAR and IP56–IP67.",
   "note": "Unitree A2-W page (checked 2026-11-17): standing 900 x 440 x 625 mm, 52 kg with battery (45 kg without), tyre 190 mm diameter, 16 joint motors, single 9000 mAh (453.6 Wh) / dual (907.2 Wh) battery, 0-3 m/s up to ~6 m/s, battery life >3.5 h unloaded and >1.5 h with 25 kg, 25 kg walking load, IP56 (A2-W Pro IP56-IP67). Terrain (issue #166): stair step height 30 cm; the page also states a maximum climb height of 0.5–1 m for platform climbing.",
@@ -292,7 +298,11 @@
   "battery_capacity_wh": 907.2,
   "battery_swappable": true,
   "product_family": "A2",
-  "lineage_source": "https://www.unitree.com/A2-W"
+  "lineage_source": "https://www.unitree.com/A2-W",
+  "warranty_period": "12 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/A2-W"
  },
  {
   "id": "unitree-as2-w",
@@ -334,7 +344,8 @@
   "sources": [
    "https://www.unitree.com/As2-W",
    "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/as2w_description/as2w.urdf",
-   "https://www.younginmobility.com/"
+   "https://www.younginmobility.com/",
+   "https://www.unitree.com/terms/"
   ],
   "summary": "Compact wheel-legged quadruped with 7-inch wheels, side-follow mode and SDK/APIs for security, inspection and outdoor carrying; 0–3.7 m/s normal, ~6 m/s max.",
   "note": "Unitree As2-W page (checked 2026-11-17): 721 x 493 x 521 mm, about 25 kg with battery, 7-inch wheels (178 mm), 16 joint motors, 95 N.m peak joint torque, 648 Wh (15000 mAh) battery, 0-3.7 m/s (max ~6 m/s), about 3 h unloaded / >2 h with 16 kg, IP54, 64-128-line LiDAR, 36-50.4 V supply. The 150 TOPS figure in the summary is the optional expansion module, not standard compute. Terrain (issue #166): maximum climb height stated as 0.4–0.8 m, kept at the lower bound.",
@@ -373,7 +384,11 @@
    }
   ],
   "product_family": "As2",
-  "lineage_source": "https://www.unitree.com/As2-W"
+  "lineage_source": "https://www.unitree.com/As2-W",
+  "warranty_period": "12 months",
+  "warranty_scope": "Defects under normal use; excludes misuse, unauthorised modification or disassembly, non-original parts, water or dust ingress, falls and developer-mode programs (Unitree after-sales terms)",
+  "service_model": "Ship-in after-sales service: send the product to Unitree, which tests it and repairs or replaces parts; online repair requests via the Unitree service console",
+  "support_source": "https://www.unitree.com/As2-W"
  },
  {
   "id": "deep-robotics-lynx-m20",
@@ -417,7 +432,8 @@
    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml",
    "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd",
    "https://www.deeprobotics.cn/en/index/lynx.html",
-   "https://github.com/DeepRoboticsLab/sdk_deploy"
+   "https://github.com/DeepRoboticsLab/sdk_deploy",
+   "https://www.deeprobotics.us/products/"
   ],
   "summary": "Industrial wheel-legged quadruped for power inspection, emergency response and field work; 5 m/s lab-tested max (2 m/s operating), 80 cm single step, hot-swap batteries; M20 Pro manual lists 35 kg.",
   "note": "DEEP Robotics Lynx M20 product page (checked 2026-11-17): standing 820 x 430 x 570 mm, 33 kg with battery, payload 15 kg (maximum load 50 kg), 3 h / 15 km unloaded and 2.5 h / 12 km at 15 kg, 5 m/s lab-tested with 2 m/s safe operational speed, 25 cm continuous stair height, 80 cm single step, 45 deg slope, dual 96-line LiDAR and dual wide-angle cameras, dual octa-core processors, IP66, -20 to 55 C, 72 V input, 1.5 h single-battery charge. DoF (16) comes from the M20 Pro user manual, not the product page; battery capacity is not published.",
@@ -492,7 +508,11 @@
    }
   ],
   "product_family": "Lynx",
-  "lineage_source": "https://www.deeprobotics.cn/en/index/lynx.html"
+  "lineage_source": "https://www.deeprobotics.cn/en/index/lynx.html",
+  "warranty_period": "1 year main unit; 6 months battery & joints",
+  "warranty_scope": "Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty",
+  "service_model": "Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect)",
+  "support_source": "https://www.deeprobotics.us/products/"
  },
  {
   "id": "limx-dynamics-tron-1",
@@ -772,7 +792,9 @@
   "dock_type": "charging dock",
   "auto_dock": true,
   "product_family": "MobED",
-  "lineage_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082"
+  "lineage_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
+  "warranty_period": "1 year",
+  "support_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082"
  },
  {
   "id": "hyundai-mobed-basic",
@@ -830,7 +852,9 @@
   "dock_type": "cable",
   "auto_dock": false,
   "product_family": "MobED",
-  "lineage_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082"
+  "lineage_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082",
+  "warranty_period": "1 year",
+  "support_source": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082"
  },
  {
   "id": "deep-robotics-lynx-s10",

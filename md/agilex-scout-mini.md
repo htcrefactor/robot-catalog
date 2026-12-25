@@ -67,9 +67,18 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year from receipt (China-region terms); battery 6 months (<300 cycles), drive motors and control boards 12 months
+- Warranty scope: Performance failures under normal use; excludes tyres, tracks and belts, bumpers, sheet-metal and 3D-printed body parts, shock absorbers, wiring and fasteners, and stickers
+- Service model: Email support@agilex.ai or local sales; remote technical support, or product return and repair; in-warranty repair within 15 working days, paid repair within 25 working days
+- Maker source: [agilex.ai](https://www.agilex.ai/pages/service-and-support)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-57 values from 2 documents, checked against maker sources on 2026-11-04.
+60 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -198,6 +207,14 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Product list | Robot body, AC 220 V charger, 4-pin aviation male plug, USB-to-CAN, RC transmitter |  | [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_MINI_USER_MANUAL_AgileX.pdf?v=1792636734) · 1.1 |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year from receipt (China-region terms); battery 6 months (<300 cycles), drive motors and control boards 12 months | AgileX China-region after-sales terms (适用范围: 中国区) | [agilex.ai](https://www.agilex.ai/pages/service-and-support) |
+| Warranty scope | Performance failures under normal use; excludes tyres, tracks and belts, bumpers, sheet-metal and 3D-printed body parts, shock absorbers, wiring and fasteners, and stickers |  | [agilex.ai](https://www.agilex.ai/pages/service-and-support) |
+| Service model | Email support@agilex.ai or local sales; remote technical support, or product return and repair; in-warranty repair within 15 working days, paid repair within 25 working days |  | [agilex.ai](https://www.agilex.ai/pages/service-and-support) |
+
 ## Documents
 
 - [SCOUT MINI User Manual (AgileX)](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/SCOUT_MINI_USER_MANUAL_AgileX.pdf?v=1792636734)
@@ -210,7 +227,8 @@ Only the maker's own product family name and the predecessor/successor models th
 - [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/pyagxrobots)
 - [github.com](https://github.com/agilexrobotics/scout_ros) · [archived copy](https://web.archive.org/web/20250816202008/https://github.com/agilexrobotics/scout_ros)
+- [agilex.ai](https://www.agilex.ai/pages/service-and-support)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

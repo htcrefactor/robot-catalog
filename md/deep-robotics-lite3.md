@@ -54,9 +54,18 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
+## Support & warranty
+
+- Warranty period: 1 year main unit; 6 months battery & joints
+- Warranty scope: Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty
+- Service model: Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect)
+- Maker source: [deeprobotics.us](https://www.deeprobotics.us/products/)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-89 values from 8 documents, checked against maker sources on 2026-11-04.
+90 values from 8 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -223,9 +232,15 @@ Only documents the maker publishes on its own site, documentation site or reposi
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Product list | Robot (battery not included), transport case, sole kit, replaceable battery, charger, controller, charging base, certificate, warranty card, fold-out guide |  | [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf) · §1.2 |
-| Warranty (joint module) | 3 months | from date of receipt | [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf) · §7.1 |
-| Warranty (replaceable battery) | 6 months |  | [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf) · §7.1 |
 | Retail price | From 2,890 USD | Basic; other versions contact sales | [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 1 year main unit; 6 months battery & joints | Lite3 manual §7.1: joint module 3 months, replaceable battery 6 months (from date of receipt) | [deeprobotics.us](https://www.deeprobotics.us/products/) |
+| Warranty scope | Major components covered; shell, feet, wear parts, transport case and accessories are not covered; paid after-sales service beyond the warranty |  | [deeprobotics.us](https://www.deeprobotics.us/products/) |
+| Service model | Contact after-sales support for remote diagnosis first; if unresolved, send the robot in for repair (postage paid by the customer first; free when the fault is a quality defect) |  | [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf) · §7 |
 
 ## Documents
 
@@ -255,7 +270,8 @@ Maker page: Basic 610 x 370 x 406 mm, 12 kg, 5 kg payload, 1.5-2 h operation (1.
 - [developer.deeprobotics.cn](https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/)
 - [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf) · [archived copy](https://web.archive.org/web/20251130083758/https://www.deeprobotics.us/wp-content/uploads/2025/08/Jueying-Lite3-AI-User-Manual-V1.0.3-0.pdf)
 - [deeprobotics.us](https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf) · [archived copy](https://web.archive.org/web/20251130081043/https://www.deeprobotics.us/wp-content/uploads/2025/08/DEEPRobotics-Lite3-Quadruped-Robot-ENV-7.2.2025.pdf)
+- [deeprobotics.us](https://www.deeprobotics.us/products/)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

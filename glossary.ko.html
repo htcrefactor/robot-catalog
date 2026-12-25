@@ -58,9 +58,14 @@
 <div class="glrow" id="f-product_family"><h3>제품군</h3><p>이 로봇이 속한 제조사 공식 제품군(계열) 이름을 제조사 제품 페이지에 쓰인 그대로 기록합니다. 한 제품 페이지·섀시·이름을 공유하는 모델 묶음이 한 제품군이 됩니다.</p><p class="small"><b>측정 모호성:</b> 제조사마다 제품군 이름을 쓰는 범위가 다릅니다. 같은 시리즈 페이지가 형태(보행·바퀴-다리형)나 출시 연도가 다른 모델을 함께 다루기도 하고, 짧은 모델명만으로는 제품군이 드러나지 않기도 합니다. 카탈로그는 제조사 페이지가 밝힌 제품군 이름만 옮기며, 제조사가 밝히지 않은 레코드에는 product_family가 없습니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 제품군 이름이 제조사가 쓰는 시리즈 이름인지, 모델들을 함께 싣는 제조사 페이지, 그리고 그 제품군에 속하는 모델 범위.</p></div>
 <div class="glrow" id="f-predecessor_ids"><h3>이전 모델</h3><p>제조사가 밝힌 대로 이 로봇보다 앞선 모델의 카탈로그 ID입니다. 이전 세대이거나, 제품 페이지·출시 글에서 선행 모델로 지목한 모델을 가리킵니다.</p><p class="small"><b>측정 모호성:</b> 제조사가 세대 표기를 일관되게 쓰는 경우는 드뭅니다. 같은 제품군의 변형(예: 바퀴형 버전)은 선행 모델이 아니고, 숫자가 붙은 이름만으로 순서가 증명되지는 않습니다. 카탈로그는 제조사 자체 페이지가 관계를 밝힌 경우에만 연결하며, 그 연결은 상대 레코드의 successor_ids와 항상 짝을 이룹니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 관계를 밝힌 제조사 페이지(lineage_source), 선행 모델이 이전 세대인지 아직 판매되는 이전 모델인지, 그리고 두 레코드가 밝힌 제품군.</p></div>
 <div class="glrow" id="f-successor_ids"><h3>다음 모델</h3><p>제조사가 밝힌 대로 이 로봇의 뒤를 이은 모델의 카탈로그 ID입니다. 다음 세대이거나, 제품 페이지·출시 글에서 후속 모델로 지목한 모델을 가리킵니다.</p><p class="small"><b>측정 모호성:</b> 같은 제품군의 더 새로운 모델이 곧 제조사가 밝힌 후속 모델인 것은 아니고, 제조사가 여러 세대를 함께 판매하기도 합니다. 카탈로그는 제조사 자체 페이지가 관계를 밝힌 경우에만 연결하며, 그 연결은 상대 레코드의 predecessor_ids와 항상 짝을 이룹니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 관계를 밝힌 제조사 페이지(lineage_source), 후속 모델이 이 모델을 대체했는지 함께 판매되는지, 그리고 두 레코드가 밝힌 제품군.</p></div>
+<div class="glrow" id="f-warranty_period"><h3>보증 기간</h3><p>제조사가 밝힌 로봇의 보증 기간을 제조사 표현 그대로 저장한 값(예: “12개월”, “G1 8개월; G1 EDU 18개월”).</p><p class="small"><b>측정 모호성:</b> 에디션별·부품별(본체·배터리·관절) 보증 기간이 다를 수 있고, 기산일은 인도일·청구일·판매일 중 하나일 수 있습니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 적용 에디션·부품과 기산일.</p></div>
+<div class="glrow" id="f-warranty_scope"><h3>보증 범위</h3><p>제조사 약관이 밝힌 보증 범위와 제외 대상.</p><p class="small"><b>측정 모호성:</b> 보증 범위는 제조사 일반 약관에 적혀 있으며, 부품별 기간·제외 항목·보증 무효 조건을 함께 적기도 합니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 기간이 짧은 부품(소모품·배터리·마모 부품)과 무효 조건.</p></div>
+<div class="glrow" id="f-service_model"><h3>서비스 방식</h3><p>제조사가 수리·서비스를 제공하는 방식(반송 수리·현장 방문·원격)과 서비스 플랜.</p><p class="small"><b>측정 모호성:</b> 제조사가 약관이나 서비스 페이지에 서비스 방식을 적으며, 유료 플랜이 현장 수리·응답 시간·배송을 더하기도 합니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 수행 주체, 지원 요청 방법, 플랜 이름.</p></div>
+<div class="glrow" id="f-software_support_policy"><h3>소프트웨어 지원</h3><p>제조사가 소프트웨어를 지원하는 기간과 방식(업데이트·패치 대상 버전).</p><p class="small"><b>측정 모호성:</b> 제조사가 버전 정책(예: 현재·이전 마이너 릴리스), OTA 업데이트 약속, 또는 서비스 플랜의 소프트웨어 업그레이드를 밝히기도 합니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 지원 대상 버전과 지원 기간.</p></div>
+<div class="glrow" id="f-spare_parts_availability"><h3>예비 부품</h3><p>제조사가 예비 부품을 어떻게 공급하는지(서비스 플랜 포함·유상 판매·공급 기간).</p><p class="small"><b>측정 모호성:</b> 서비스 플랜에 포함하거나 유상 판매하는 제조사가 있고, 공개하지 않는 제조사도 많습니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 부품 공급 방식과 기간에 대해 제조사가 밝힌 내용.</p></div>
 </div>
 <div class="panel"><h2>그룹으로 이동</h2>
-<p class="small"><a href="#g-identity">식별 정보</a> <span class="muted">27</span> · <a href="#g-dimensions-mass">크기 및 무게</a> <span class="muted">46</span> · <a href="#g-mobility-performance">이동 및 성능</a> <span class="muted">65</span> · <a href="#g-terrain-navigation-limits">지형 및 주행 한계</a> <span class="muted">61</span> · <a href="#g-power-battery">전원 및 배터리</a> <span class="muted">49</span> · <a href="#g-charging-docking">충전 및 도킹</a> <span class="muted">53</span> · <a href="#g-environment-protection">환경 및 보호 등급</a> <span class="muted">28</span> · <a href="#g-sensors-perception">센서 및 인지</a> <span class="muted">95</span> · <a href="#g-compute-software">컴퓨팅 및 소프트웨어</a> <span class="muted">59</span> · <a href="#g-connectivity-interfaces">통신 및 인터페이스</a> <span class="muted">51</span> · <a href="#g-payload-mounting">페이로드 및 장착</a> <span class="muted">84</span> · <a href="#g-manipulation">매니퓰레이션</a> <span class="muted">33</span> · <a href="#g-actuation-joints">구동 및 관절</a> <span class="muted">55</span> · <a href="#g-safety-compliance">안전 및 인증</a> <span class="muted">95</span> · <a href="#g-controls-operation">제어 및 운용</a> <span class="muted">66</span> · <a href="#g-audio-lights-hmi">음향, 조명 및 HMI</a> <span class="muted">24</span> · <a href="#g-transport-storage">운송 및 보관</a> <span class="muted">18</span> · <a href="#g-commercial">판매 정보</a> <span class="muted">27</span> · <a href="#g-other">Other</a> <span class="muted">4</span></p>
+<p class="small"><a href="#g-identity">식별 정보</a> <span class="muted">27</span> · <a href="#g-dimensions-mass">크기 및 무게</a> <span class="muted">46</span> · <a href="#g-mobility-performance">이동 및 성능</a> <span class="muted">65</span> · <a href="#g-terrain-navigation-limits">지형 및 주행 한계</a> <span class="muted">61</span> · <a href="#g-power-battery">전원 및 배터리</a> <span class="muted">49</span> · <a href="#g-charging-docking">충전 및 도킹</a> <span class="muted">53</span> · <a href="#g-environment-protection">환경 및 보호 등급</a> <span class="muted">28</span> · <a href="#g-sensors-perception">센서 및 인지</a> <span class="muted">95</span> · <a href="#g-compute-software">컴퓨팅 및 소프트웨어</a> <span class="muted">58</span> · <a href="#g-connectivity-interfaces">통신 및 인터페이스</a> <span class="muted">51</span> · <a href="#g-payload-mounting">페이로드 및 장착</a> <span class="muted">84</span> · <a href="#g-manipulation">매니퓰레이션</a> <span class="muted">33</span> · <a href="#g-actuation-joints">구동 및 관절</a> <span class="muted">55</span> · <a href="#g-safety-compliance">안전 및 인증</a> <span class="muted">95</span> · <a href="#g-controls-operation">제어 및 운용</a> <span class="muted">66</span> · <a href="#g-audio-lights-hmi">음향, 조명 및 HMI</a> <span class="muted">24</span> · <a href="#g-transport-storage">운송 및 보관</a> <span class="muted">18</span> · <a href="#g-commercial">판매 정보</a> <span class="muted">25</span> · <a href="#g-support-warranty">지원 및 보증</a> <span class="muted">5</span> · <a href="#g-other">Other</a> <span class="muted">4</span></p>
 <p><input type="search" id="glq" data-i18n-ph="gl_search" style="min-width:280px"> <span class="small muted" id="glcount"></span></p>
 </div>
 <section class="glgroup"><h2 id="g-identity">식별 정보 <span class="muted small">27</span></h2>
@@ -567,7 +572,7 @@
 </div>
 </details>
 </section>
-<section class="glgroup"><h2 id="g-compute-software">컴퓨팅 및 소프트웨어 <span class="muted small">59</span></h2>
+<section class="glgroup"><h2 id="g-compute-software">컴퓨팅 및 소프트웨어 <span class="muted small">58</span></h2>
 <p class="small glcaveat"><b>측정 모호성:</b> 연산 성능은 모듈 자체의 공개 사양이지 로봇 소프트웨어가 실제로 쓸 수 있는 성능이 아니며, TOPS는 어느 정밀도(INT8·FP8·FP4)로 잰 값인지에 따라 크게 달라진다. 소프트웨어 기능도 라이선스·옵션·펌웨어 버전에 따라 제공 여부가 갈린다. <b>레코드 비고에 남기는 조건:</b> 연산 수치의 정밀도와 동작점, 제조사가 지목한 모듈·컴퓨터, 그리고 해당 기능이 기본 포함인지 옵션인지.</p>
 <div class="glbox">
 <div class="glrow" id="k-cpu"><h3>CPU <span class="small muted">37개 모델이 공개</span></h3><p>로봇 메인 컴퓨터의 프로세서.</p></div>
@@ -602,7 +607,7 @@
 <div class="glrow" id="k-compute_power_consumption"><h3>Thor backpack peak power <span class="glunit">W</span> <span class="small muted">2개 모델이 공개</span></h3><p>연산 모듈의 소비 전력. 최대값이나 범위로 표기된다.</p></div>
 <div class="glrow" id="k-urdf_cad"><h3>URDF &amp; CAD <span class="small muted">2개 모델이 공개</span></h3><p>제조사가 URDF·CAD 모델을 공개하는지와 그 위치.</p></div>
 </div>
-<details class="glsingle"><summary>한 모델만 공개한 항목 <span class="muted small">28</span></summary>
+<details class="glsingle"><summary>한 모델만 공개한 항목 <span class="muted small">27</span></summary>
 <p class="small muted">이 항목들은 한 제조사가 한 모델에만 인쇄한 값이라 제조사 간 공통 정의가 없습니다. 값은 그 제조사가 밝힌 그대로, 제조사 비고와 함께 기록하며, 여기서는 그 항목이 무엇을 기록하는지 설명합니다.</p>
 <div class="glbox small">
 <div class="glrow" id="k-low_level_api_licenses"><h3>Additional API licenses <span class="small muted">1개 모델</span></h3><p>저수준 제어용으로 제조사가 별도 판매하는 API 라이선스.</p></div>
@@ -628,7 +633,6 @@
 <div class="glrow" id="k-sim2real"><h3>Sim2Real <span class="small muted">1개 모델</span></h3><p>시뮬레이션에서 학습한 정책을 실제 로봇으로 옮기는 방식.</p></div>
 <div class="glrow" id="k-software_options"><h3>Software licenses <span class="small muted">1개 모델</span></h3><p>제조사가 별도로 판매하는 소프트웨어 모듈.</p></div>
 <div class="glrow" id="k-software_stack"><h3>Software stack <span class="small muted">1개 모델</span></h3><p>로봇이 구동되는 소프트웨어 스택.</p></div>
-<div class="glrow" id="k-software_support_policy"><h3>Software support policy <span class="small muted">1개 모델</span></h3><p>제조사가 소프트웨어 버전을 지원하는 기간과 주기.</p></div>
 <div class="glrow" id="k-license_management"><h3>Spot license <span class="small muted">1개 모델</span></h3><p>소프트웨어 라이선스를 설치하고 로봇에 묶는 방식.</p></div>
 <div class="glrow" id="k-controller_app_update"><h3>Tablet app software <span class="small muted">1개 모델</span></h3><p>태블릿·리모컨 앱의 설치·업데이트 방식.</p></div>
 <div class="glrow" id="k-app_platform"><h3>UniStore platform <span class="small muted">1개 모델</span></h3><p>제조사 앱이 배포되는 앱스토어·플랫폼.</p></div>
@@ -1142,7 +1146,7 @@
 </div>
 </details>
 </section>
-<section class="glgroup"><h2 id="g-commercial">판매 정보 <span class="muted small">27</span></h2>
+<section class="glgroup"><h2 id="g-commercial">판매 정보 <span class="muted small">25</span></h2>
 <p class="small glcaveat"><b>측정 모호성:</b> 가격은 제조사나 그 직영 스토어가 밝힌 통화·시장 기준의 관측값이며, 별도 언급이 없으면 세금·배송·관세·옵션이 빠진 금액이다. 판매 상태나 판매 경로는 데이터시트가 바뀌지 않아도 달라질 수 있다. <b>레코드 비고에 남기는 조건:</b> 통화·시장·관측일, 정가인지 시작가·임대가·운송비 포함가인지, 그리고 무엇이 제외된 금액인지.</p>
 <div class="glbox">
 <div class="glrow" id="k-ships_to_eu"><h3>Route to EU <span class="small muted">120개 모델이 공개</span></h3><p>로봇이 EU 시장에 공급되는 경로.</p></div>
@@ -1156,7 +1160,6 @@
 <div class="glrow" id="k-included_accessories"><h3>Product list <span class="small muted">30개 모델이 공개</span></h3><p>기본 구성에 포함되어 함께 오는 품목.</p></div>
 <div class="glrow" id="k-de_delivered_price"><h3>Delivered price to Germany <span class="glunit">EUR</span> <span class="small muted">29개 모델이 공개</span></h3><p>독일 배송 기준으로 제조사가 밝힌 가격.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 부가세·관세·설치비 포함 여부.</p></div>
 <div class="glrow" id="k-availability"><h3>Status <span class="small muted">21개 모델이 공개</span></h3><p>로봇을 어떻게 구할 수 있는지에 대한 제조사 설명.</p></div>
-<div class="glrow" id="k-warranty"><h3>Warranty <span class="glunit">months</span> <span class="small muted">21개 모델이 공개</span></h3><p>제조사가 밝힌 보증 기간.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 보증 범위와 기산일.</p></div>
 <div class="glrow" id="k-optional_accessories"><h3>Accessories <span class="glunit">CNY</span> <span class="small muted">19개 모델이 공개</span></h3><p>제조사가 별도 판매하는 부속품. 가격이 있으면 함께 기록한다.</p></div>
 <div class="glrow" id="k-price_usd_equiv"><h3>Price (USD equivalent) <span class="glunit">USD</span> <span class="small muted">14개 모델이 공개</span></h3><p>제조사가 직접 표기한 USD 금액. 이 카탈로그가 환산한 값이 아니다.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 제조사 USD 표기가 전제한 환율과 시점.</p></div>
 <div class="glrow" id="k-deployment_stage"><h3>Deployment stage <span class="small muted">11개 모델이 공개</span></h3><p>제조사가 밝힌 실제 배치 단계.</p></div>
@@ -1165,7 +1168,7 @@
 <div class="glrow" id="k-availability_note"><h3>Regional note <span class="small muted">3개 모델이 공개</span></h3><p>판매 가능성에 대해 제조사가 붙인 지역·시장 관련 단서.</p></div>
 <div class="glrow" id="k-installed_base"><h3>Robots in customer hands <span class="small muted">2개 모델이 공개</span></h3><p>고객이 보유한 로봇 수로 제조사가 밝힌 값.</p></div>
 </div>
-<details class="glsingle"><summary>한 모델만 공개한 항목 <span class="muted small">8</span></summary>
+<details class="glsingle"><summary>한 모델만 공개한 항목 <span class="muted small">7</span></summary>
 <p class="small muted">이 항목들은 한 제조사가 한 모델에만 인쇄한 값이라 제조사 간 공통 정의가 없습니다. 값은 그 제조사가 밝힌 그대로, 제조사 비고와 함께 기록하며, 여기서는 그 항목이 무엇을 기록하는지 설명합니다.</p>
 <div class="glbox small">
 <div class="glrow" id="k-awards"><h3>Award <span class="small muted">1개 모델</span></h3><p>로봇이 받았다고 제조사가 밝힌 수상.</p></div>
@@ -1174,10 +1177,19 @@
 <div class="glrow" id="k-export_control_classification"><h3>Export control classification <span class="small muted">1개 모델</span></h3><p>로봇에 대해 제조사가 밝힌 수출통제 분류.</p></div>
 <div class="glrow" id="k-hs_code"><h3>Harmonized code (HC) <span class="small muted">1개 모델</span></h3><p>로봇 운송에 대해 제조사가 밝힌 관세 품목 번호.</p></div>
 <div class="glrow" id="k-deposit"><h3>Order deposit <span class="glunit">USD</span> <span class="small muted">1개 모델</span></h3><p>주문 시 제조사가 요구하는 예치금.</p></div>
-<div class="glrow" id="k-service_policy"><h3>Service and repair <span class="small muted">1개 모델</span></h3><p>정비·수리를 누가 어떤 조건으로 맡는지.</p></div>
 <div class="glrow" id="k-service_level"><h3>Uptime guarantee <span class="glunit">%</span> <span class="small muted">1개 모델</span></h3><p>제조사가 보장하는 가동률·서비스 수준.</p></div>
 </div>
 </details>
+</section>
+<section class="glgroup"><h2 id="g-support-warranty">지원 및 보증 <span class="muted small">5</span></h2>
+<p class="small glcaveat"><b>측정 모호성:</b> 보증 조건, 서비스 방식, 소프트웨어 지원 정책은 모델·지역·계약마다 다르며, 제조사가 제품 페이지가 아닌 일반 약관 문서에만 밝히기도 합니다. 제조사가 공개하지 않은 내용은 추정하지 않고 비워 두며, 유료·연장 서비스 플랜은 제조사가 설명하는 경우에만 기록합니다. <b>레코드 비고에 남기는 조건:</b> 근거 문서, 보증 기산일(날짜 또는 사건), 그리고 보증에서 제외되는 항목.</p>
+<div class="glbox">
+<div class="glrow" id="k-warranty_period"><h3>Warranty period <span class="glunit">months</span> <span class="small muted">44개 모델이 공개</span></h3><p>제조사가 자사 페이지나 약관에 명시한 로봇의 보증 기간(개월 수 또는 문구).</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 적용 모델·에디션, 그리고 기산일(인도일·청구일·판매일).</p></div>
+<div class="glrow" id="k-warranty_scope"><h3>Warranty scope <span class="small muted">37개 모델이 공개</span></h3><p>제조사가 밝힌 보증 범위와 제외 대상(부품·결함·면책 사유).</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 더 짧은 보증 기간이 적용되는 소모품·배터리·마모 부품과 보증이 무효가 되는 조건.</p></div>
+<div class="glrow" id="k-service_model"><h3>Service model <span class="small muted">36개 모델이 공개</span></h3><p>제조사가 수리·서비스를 제공하는 방식(반송 수리·현장 방문·원격 지원)과 서비스 요금제.</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 수행 주체, 지원 요청 방법, 연장 서비스 플랜 여부.</p></div>
+<div class="glrow" id="k-software_support_policy"><h3>Software support policy <span class="small muted">14개 모델이 공개</span></h3><p>제조사가 소프트웨어 버전을 지원하는 기간과 주기(업데이트·패치 대상 버전).</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 지원 대상 버전과 지원 기간.</p></div>
+<div class="glrow" id="k-spare_parts_availability"><h3>Spare parts availability <span class="small muted">7개 모델이 공개</span></h3><p>제조사가 예비 부품을 어떻게 공급하는지(서비스 플랜 포함·유상 판매·공급 기간).</p><p class="small"><b>레코드 비고에 남기는 조건:</b> 부품 공급 방식과 기간에 대해 제조사가 밝힌 내용.</p></div>
+</div>
 </section>
 <section class="glgroup"><h2 id="g-other">Other <span class="muted small">4</span></h2>
 <p class="small glcaveat"><b>측정 모호성:</b> 모터 출력, 지도 면적, 소음 등 다른 그룹에 맞지 않는 항목이다. 제조사마다 측정 방식이 달라 값을 그대로 비교할 수 없다. <b>레코드 비고에 남기는 조건:</b> 제조사가 밝힌 측정 조건: 정격·최대, 거리, 상태, 하중.</p>
@@ -1194,8 +1206,8 @@
 </details>
 </section>
 <p class="small muted">정의는 그 항목이 무엇을 기록하는지를 설명합니다. 로봇이 달성해야 할 기준이 아니며, 제조사가 밝힌 값은 카탈로그가 검증한 수치가 아니라 제조사의 주장으로 기록됩니다.</p>
-<p class="small muted">data/spec_keys.json과 data/glossary.json으로 생성했습니다. 마지막 데이터 병합 2026-12-25.</p>
+<p class="small muted">data/spec_keys.json과 data/glossary.json으로 생성했습니다. 마지막 데이터 병합 2026-12-26.</p>
 <p class="small"><a href="specs.html">항목별 공개 모델 전체 보기: 전체 사양 →</a></p>
 </main><div id="foot"></div>
-<script>document.getElementById("foot").innerHTML=footer({updated:"2026-12-25"});</script>
+<script>document.getElementById("foot").innerHTML=footer({updated:"2026-12-26"});</script>
 <script src="assets/glossary.js"></script></body></html>

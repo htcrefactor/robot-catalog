@@ -51,6 +51,15 @@ Only a fleet interface standard or an integration interface the maker states is 
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Service model: MiR Service: support ticket via the customer portal, 24/7 call center and support portal; MiR Care plans add 24/7 technical support, spare parts and repairs, software upgrades and MiR Insights
+- Software support policy: Software upgrades are included in MiR Care plans
+- Spare parts availability: Spare parts and repairs are included in MiR Care plans
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 The full spec sheet for this robot is still being researched; the catalog core fields above are every value recorded so far.
@@ -66,6 +75,7 @@ Runtime 9 h 50 min with no payload (6 h 45 min at max payload); 'up to 10 h' hea
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services)
 
 Listed by these directories (discovery only, never used as a spec source):
 
@@ -73,4 +83,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

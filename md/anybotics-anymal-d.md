@@ -63,9 +63,19 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 12 months from delivery (purchase contract); the term of the RaaS contract under a RaaS contract
+- Warranty scope: Conformity with the user documentation; excludes wear and tear, consumables, non-ANYbotics parts and unauthorised modification or repair; void if modified or transferred without consent
+- Service model: Service Programs delivered by ANYbotics service personnel; repair or replace at ANYbotics' option
+- Spare parts availability: ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them
+- Maker source: [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-112 values from 2 documents, checked against maker sources on 2026-11-04.
+116 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -259,6 +269,15 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Included | Charger, docking station, ruggedized tablet for remote control, transportation box | "More than a robot" | [anybotics.com](https://www.anybotics.com/robotics/anymal/) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months from delivery (purchase contract); the term of the RaaS contract under a RaaS contract |  | [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf) · §6.1 |
+| Warranty scope | Conformity with the user documentation; excludes wear and tear, consumables, non-ANYbotics parts and unauthorised modification or repair; void if modified or transferred without consent |  | [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf) · §6.1–6.3 |
+| Service model | Service Programs delivered by ANYbotics service personnel; repair or replace at ANYbotics' option |  | [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf) · §5.1, §6.8 |
+| Spare parts availability | ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them |  | [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf) · §1.1, §4.3 |
+
 ## Documents
 
 - [ANYmal Technical Specifications, Generation D (V.1, May 2022, ANY-TECR-000082-00)](https://www.anybotics.com/anymal-technical-specifications.pdf) · [archived copy](https://web.archive.org/web/20261201181817/https://www.anybotics.com/anymal-technical-specifications.pdf)
@@ -273,7 +292,8 @@ ANYmal technical specifications (V.1 May 2022) and the Apr 2024 sheet: 930x530x8
 - Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal/) · [archived copy](https://web.archive.org/web/20261126051211/https://www.anybotics.com/robotics/anymal/)
 - [anybotics.com](https://www.anybotics.com/anymal-technical-specifications.pdf) · [archived copy](https://web.archive.org/web/20261201181817/https://www.anybotics.com/anymal-technical-specifications.pdf)
 - [github.com](https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf)
+- [anybotics.com](https://www.anybotics.com/anybotics-gtc.pdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

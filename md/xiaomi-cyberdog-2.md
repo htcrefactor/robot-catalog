@@ -52,6 +52,13 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 7-day return/exchange, 8–15-day exchange/repair, free repair thereafter within warranty; foot pads are consumables
+- Maker source: [agreement.cyberdog.xiaomi.com](https://agreement.cyberdog.xiaomi.com/guide.html)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 110 values from 3 documents, checked against maker sources on 2026-11-04.
@@ -247,9 +254,14 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Package contents | Robot ×1; Bluetooth remote (joystick + UWB tag) ×1; power adapter + fast-charge cable ×1; hex screwdriver ×1; stickers ×2; manual ×1; legal notice ×1 |  | [mi.com](https://www.mi.com/cyberdog2/specs) · 包装清单 |
 | Launch price | 12,999 CNY | Purchase requires qualification review | [m.cls.cn](https://m.cls.cn/detail/1432577) |
-| Warranty | 7-day return/exchange, 8–15-day exchange/repair, free repair thereafter within warranty; foot pads are consumables |  | [agreement.cyberdog.xiaomi.com](https://agreement.cyberdog.xiaomi.com/guide.html) · 八 |
 | Sales region | Mainland China only (excl. HK, Macau, Taiwan) |  | [agreement.cyberdog.xiaomi.com](https://agreement.cyberdog.xiaomi.com/guide.html) · 八(五)2 |
 | CyberGear motor sold separately | 499 CNY |  | [m.cls.cn](https://m.cls.cn/detail/1432577) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 7-day return/exchange, 8–15-day exchange/repair, free repair thereafter within warranty; foot pads are consumables |  | [agreement.cyberdog.xiaomi.com](https://agreement.cyberdog.xiaomi.com/guide.html) · 八 |
 
 ## Documents
 
@@ -268,4 +280,4 @@ Xiaomi CyberDog 2 specification page (mi.com/cyberdog2/specs, read 2026-11-17): 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -47,6 +47,13 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 1 year
+- Maker source: [hyundai.com](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
 47 values from 2 documents, checked against maker sources on 2026-11-04.
@@ -162,11 +169,11 @@ Only the maker's own product family name and the predecessor/successor models th
 | Autonomy | AI navigation: obstacle recognition/avoidance, predictive navigation, route generation, moving-object tracking, follow-me mode, self-mapping |  | [hyundai.com](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082) |
 | Controller | Wide touchscreen controller with 3D UI/UX |  | [hyundai.com](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082) |
 
-### Commercial
+### Support & warranty
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
-| Warranty | 1 year |  | [hyundai.com](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082) |
+| Warranty period | 1 year |  | [hyundai.com](https://www.hyundai.com/worldwide/en/newsroom/detail/0000001082) |
 
 ## Documents
 
@@ -186,4 +193,4 @@ Hyundai Motor Group press release at iREX 2025 (3 Dec 2025) specification table:
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

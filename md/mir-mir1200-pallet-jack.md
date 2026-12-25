@@ -59,9 +59,18 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Service model: MiR Service: support ticket via the customer portal, 24/7 call center and support portal; MiR Care plans add 24/7 technical support, spare parts and repairs, software upgrades and MiR Insights
+- Software support policy: Software upgrades are included in MiR Care plans
+- Spare parts availability: Spare parts and repairs are included in MiR Care plans
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-76 values from 3 documents, checked against maker sources on 2026-11-04.
+79 values from 3 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -204,6 +213,14 @@ Only the maker's own product family name and the predecessor/successor models th
 | Signal lights | 4, indicating driving behavior and direction |  | [einsrobotics.com](https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf) |
 | Blue light | 1 projector, blue light 420 cm in front of the robot to alert personnel |  | [einsrobotics.com](https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Service model | MiR Service: support ticket via the customer portal, 24/7 call center and support portal; MiR Care plans add 24/7 technical support, spare parts and repairs, software upgrades and MiR Insights |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services) |
+| Software support policy | Software upgrades are included in MiR Care plans |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services) |
+| Spare parts availability | Spare parts and repairs are included in MiR Care plans |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services) |
+
 ## Documents
 
 - [MiR1200 Pallet Jack Specifications v2.102 (2025-09-01, MiR, distributor-hosted PDF)](https://einsrobotics.com/wp-content/uploads/2026/03/MiR1200_20Pallet_20Jack_20Specifications_202.102.pdf)
@@ -222,7 +239,8 @@ Checked 2026-11-19 against the MiR specification page: 1934x820x2120 mm, 750 kg,
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/blog/mir1200-pallet-jack-using-ai-to-revolutionize-pallet-handling)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

@@ -241,6 +241,9 @@ en:{
  f_lineage_source:"Lineage source",
  lin_note:"Only the maker's own product family name and the predecessor/successor models the maker's page states are shown here, taken from the maker page linked as the lineage source. A relation the maker does not state is left out; a record without any lineage value shows no strip. Nothing is scored or ranked.",
  col_family:"Family",
+ sup_title:"Support & warranty",sup_warranty_period:"Warranty period",sup_warranty_scope:"Warranty scope",sup_service_model:"Service model",sup_software_support:"Software support",sup_spare_parts:"Spare parts",
+ sup_note:"Only what the maker states on its own page or document is shown here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out and shown as “—”; nothing is scored or ranked.",
+ sup_source:"Maker source",sup_filter:"Warranty stated",sup_all:"Any warranty",sup_has:"Warranty stated",sup_chip:"Warranty stated",flt_support:"Support & warranty",col_warranty:"Warranty",sup_table_see:"Show every robot whose maker states a warranty",
 },
 ko:{
  brand:"로봇 카탈로그",nav_robots:"로봇",nav_korea:"한국 시장",nav_dash:"대시보드",nav_table:"전체 표",nav_data:"오픈 데이터",nav_chips:"칩",nav_fresh:"데이터 신선도",nav_sitefit:"공간 적합성",sf_table_link:"공간에 맞을까요? 출입문·통로·엘리베이터·가반하중으로 걸러 보기 ↗",
@@ -482,7 +485,10 @@ ko:{
  f_lineage_source:"계보 출처",
  lin_note:"제조사 자체 페이지가 밝힌 제품군 이름과 이전·다음 모델만 표시합니다. 관계의 근거는 계보 출처로 연결된 제조사 페이지입니다. 제조사가 밝히지 않은 관계는 비워 두며, 계보 값이 하나도 없는 레코드에는 스트립이 나타나지 않습니다. 점수나 순위는 없습니다.",
  col_family:"제품군",
-}
+ sup_title:"지원 및 보증",sup_warranty_period:"보증 기간",sup_warranty_scope:"보증 범위",sup_service_model:"서비스 방식",sup_software_support:"소프트웨어 지원",sup_spare_parts:"예비 부품",
+ sup_note:"제조사가 자사 페이지나 문서에 밝힌 값만 표시합니다: 보증 기간, 보증 범위, 서비스 방식, 소프트웨어 지원 정책, 예비 부품 공급. 제조사가 밝히지 않은 값은 비워 두고 “—”로 표시하며, 점수나 순위는 없습니다.",
+ sup_source:"제조사 출처",sup_filter:"보증 명시",sup_all:"전체",sup_has:"보증 명시",sup_chip:"보증 명시",flt_support:"지원 및 보증",col_warranty:"보증",sup_table_see:"제조사가 보증을 명시한 로봇 전체 보기",
+},
 };
 const VALUE_KO={"AMR":"AMR","AGV":"AGV","Humanoid":"휴머노이드","Quadruped":"4족 보행","Wheel-legged":"바퀴-다리형","Indoor delivery":"실내 배송","Outdoor delivery":"실외 배송","Mobile platform":"모바일 플랫폼","Misc":"기타",
 "Wheeled":"바퀴형","Tracked":"궤도형","Legged":"보행형","Commercial":"상용","Pre-order":"사전 주문","Pilot":"시범 운영","Research":"연구용","Discontinued":"단종","Announced":"발표됨","Prototype":"프로토타입",
@@ -497,7 +503,8 @@ const FIELD_LABEL={name:"f_name",manufacturer:"col_maker",country:"col_country",
  videos:"f_videos",seen_on:"f_seenon",downloads:"dl_title",id:"f_name",
  max_slope_deg:"t_max_slope",max_step_height_mm:"t_max_step",stairs:"t_stairs",stairs_max_riser_mm:"t_stairs_riser",min_turning_radius_mm:"t_turn",ground_clearance_mm:"t_clearance",min_door_width_mm:"t_door",terrain_source:"f_terrain_source",availability:"avail_title",interop:"io_title",
  battery_capacity_wh:"batt_capacity",battery_chemistry:"batt_chemistry",battery_swappable:"batt_swappable",charge_time_full_min:"batt_charge_time",auto_dock:"batt_auto_dock",dock_type:"batt_dock_type",opportunity_charging:"batt_opp_charging",battery_certs:"batt_certs",
- product_family:"lin_family",predecessor_ids:"lin_prev",successor_ids:"lin_next",lineage_source:"f_lineage_source"};
+ product_family:"lin_family",predecessor_ids:"lin_prev",successor_ids:"lin_next",lineage_source:"f_lineage_source",
+ warranty_period:"sup_warranty_period",warranty_scope:"sup_warranty_scope",service_model:"sup_service_model",software_support_policy:"sup_software_support",spare_parts_availability:"sup_spare_parts",support_source:"sup_source"};
 // Units shown next to a changed value in the change lists.
 const FIELD_UNIT={length_mm:"mm",width_mm:"mm",height_mm:"mm",wheel_diameter_mm:"mm",weight_kg:"kg",payload_kg:"kg",max_speed_mps:"m/s",min_speed_mps:"m/s",runtime_h:"h",battery_wh:"Wh",price_usd:"USD",
  max_slope_deg:"°",max_step_height_mm:"mm",stairs_max_riser_mm:"mm",min_turning_radius_mm:"mm",ground_clearance_mm:"mm",min_door_width_mm:"mm",battery_capacity_wh:"Wh",charge_time_full_min:"min"};

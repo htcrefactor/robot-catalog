@@ -44,7 +44,7 @@ WEEKS = 12
 BOOKKEEPING = {
     "sources", "note", "notes", "summary", "official_url", "verification", "last_verified",
     "terrain_source", "api_source", "safety_source", "compute_source", "ros_source", "image_source",
-    "lineage_source",
+    "lineage_source", "support_source",
     "image_url", "data_source", "last_checked", "seen_on", "videos", "manufacturer_ko", "name_ko",
     "misc_reason", "original_category",
 }

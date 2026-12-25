@@ -48,9 +48,17 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Warranty period: 12 months from date of sale
+- Warranty scope: Products free from defects in materials and workmanship for 12 months from the date of sale by OMRON; remedy is repair, replacement or credit at OMRON's option
+- Maker source: [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-76 values from 1 document, checked against maker sources on 2026-11-04.
+77 values from 1 document, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -201,7 +209,13 @@ Only the maker's own product family name and the predecessor/successor models th
 |---|---|---|---|
 | Included items | Operator panel jumper plug; two SMA rubber-duck antennas; labels; USB drive with docs/software; printed user's manual |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf) |
 | Optional items | Mobile I/O Box; HAPS; magnetic tape; RS232 splitter; Acuity localization; supplementary laser scanner kit; docking station 12477-000; antenna extension kit; battery power cable; pendant; digital I/O terminal block; top plate LD-250 20458-002 (ESD 20458-202); rear-facing laser bundle 21446-000 |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf) |
-| Warranty | 12 months from date of sale |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf) |
+
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Warranty period | 12 months from date of sale |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf) |
+| Warranty scope | Products free from defects in materials and workmanship for 12 months from the date of sale by OMRON; remedy is repair, replacement or credit at OMRON's option |  | [assets.omron.eu](https://assets.omron.eu/downloads/latest/datasheet/en/i828_ld-series_mobile_robot_datasheet_en.pdf) |
 
 ## Documents
 
@@ -221,4 +235,4 @@ Checked 2026-11-19 against OMRON datasheet I828: 148 kg, 250 kg, 1.2 m/s, IP20 m
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

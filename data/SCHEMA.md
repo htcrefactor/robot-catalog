@@ -455,6 +455,47 @@ passes the fields through as stored and documents them in `openapi.json`; `md/<i
 `llms-full.txt` print them; `changes.html` / `changes.ko.html` list them as field changes with their
 labels; and `glossary.html` / `glossary.ko.html` define the three fields (EN and KO).
 
+## Support & warranty (`warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`, `spare_parts_availability`, issue #245)
+
+Buyers ask what a maker promises after purchase. Each record may carry up to five optional,
+maker-stated text values plus the maker page behind them; a record whose maker states nothing
+omits every one of these keys.
+
+```json
+"warranty_period": "12 months",
+"warranty_scope": "Defects in material and workmanship that materially affect operation or performance; consumable or wearable components and purchased parts 90 days; prohibited uses void the warranty",
+"service_model": "No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description)",
+"software_support_policy": "Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions",
+"spare_parts_availability": "ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them",
+"support_source": "https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf"   // also in `sources`
+```
+
+- **Official maker sources only.** Each value comes from the maker's own page, datasheet, manual,
+  terms of sale or press release, and the URL behind the values is recorded in `support_source`
+  and listed in the record's `sources`. A reseller, competitor, aggregator or news article is never
+  a source, and a value the maker does not state is left out rather than inferred.
+- **The five fields** — `warranty_period` is the period the maker states, in months or in the
+  maker's words (per edition or component where the maker states it that way); `warranty_scope` is
+  what the warranty covers and excludes; `service_model` is how the maker delivers repair and
+  service (ship-in/RMA, on-site, remote) and any service plan it names; `software_support_policy`
+  is how long and how the maker supports software versions; `spare_parts_availability` is whether
+  and how the maker supplies spare parts. Each is plain text of at most 400 characters, trimmed.
+- **Where it shows.** `robot.html` adds a **Support & warranty** panel only when the record carries
+  one of the values, with the `support_source` link; the full spec sheet carries the same five keys
+  in a **Support & warranty** group (`data/specs/<id>.json`), each row with its own `source` URL and
+  the same value as the record field. `table.html` adds a Warranty column and a shareable
+  `?warranty=1` filter; `index.html` adds a "Warranty stated" filter chip. `data/robots.csv` gains
+  `warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`,
+  `spare_parts_availability` and `support_source`; `data/export/robots.parquet` carries the same six
+  columns; the static JSON API passes the record fields through as stored (documented in
+  `openapi.json`) and its `data/api/fields/<key>.json` files carry every spec-sheet row with its
+  source; `jsonld/<id>.json`, `md/<id>.md`, `llms.txt` and `llms-full.txt` print the values; and
+  `glossary.html` / `glossary.ko.html` define the five keys and fields (EN and KO).
+- **Checks.** `scripts/validate.py` fails on a non-string or over-long value, a missing or
+  non-http(s) `support_source`, a `support_source` that is not in `sources`, a Support & warranty spec
+  row outside the group or without a source URL, or a spec row whose value differs from the record
+  field. Nothing is scored or ranked, and `verification` is unchanged.
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what

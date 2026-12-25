@@ -63,9 +63,18 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 Only the maker's own product family name and the predecessor/successor models the maker's page states are recorded here; a relation the maker does not state is left out. Nothing is scored or ranked.
 
+## Support & warranty
+
+- Service model: MiR Service: support ticket via the customer portal, 24/7 call center and support portal; MiR Care plans add 24/7 technical support, spare parts and repairs, software upgrades and MiR Insights
+- Software support policy: Software upgrades are included in MiR Care plans
+- Spare parts availability: Spare parts and repairs are included in MiR Care plans
+- Maker source: [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services)
+
+Only what the maker states on its own page or document is recorded here: warranty period, what the warranty covers, service model, software-support policy and spare-part availability. A value the maker does not state is left out, and nothing is scored or ranked.
+
 ## Full spec sheet
 
-104 values from 2 documents, checked against maker sources on 2026-11-04.
+107 values from 2 documents, checked against maker sources on 2026-11-04.
 
 ### Identity
 
@@ -236,6 +245,14 @@ Only the maker's own product family name and the predecessor/successor models th
 | Audio | Speaker |  | [ai.motion.com](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf) |
 | Indicator lights | Status light bands all around robot; signal lights for driving behavior and direction (eight signal lights, two per corner) |  | [ai.motion.com](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf) |
 
+### Support & warranty
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Service model | MiR Service: support ticket via the customer portal, 24/7 call center and support portal; MiR Care plans add 24/7 technical support, spare parts and repairs, software upgrades and MiR Insights |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services) |
+| Software support policy | Software upgrades are included in MiR Care plans |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services) |
+| Spare parts availability | Spare parts and repairs are included in MiR Care plans |  | [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services) |
+
 ## Documents
 
 - [MiR250 Specifications (2025-04-14, MiR, distributor-hosted PDF)](https://ai.motion.com/wp-content/uploads/2025/10/MiR250-Specifications-2.99.pdf)
@@ -253,7 +270,8 @@ Checked 2026-11-19 against the MiR specification page: 800x580x300 mm, 94 kg, 25
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/ko/contacts)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/contacts/approved-system-integrators)
 - [mobile-industrial-robots.com](https://mobile-industrial-robots.com/news-center/mir-supports-interoperability-with-vda5050)
+- [mobile-industrial-robots.com](https://mobile-industrial-robots.com/products/services)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
