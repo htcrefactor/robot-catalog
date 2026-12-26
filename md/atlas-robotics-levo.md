@@ -78,4 +78,4 @@ Maker page: lift capacity up to 2.5 tons (page says 2.5 tons; a separate LeVO Do
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-25). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*

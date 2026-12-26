@@ -727,3 +727,42 @@ link and the form must keep the same name.
    maker update is triaged by the same rule: being a maker does not replace the source — the
    submitted value is applied only where the maker's own official page, datasheet, manual or
    release states it.
+
+## 20. Print-ready spec sheet (`assets/print.js`, issue #240)
+
+Buyers hand a robot's specs to procurement, a supervisor or a grant reviewer as a document. Every
+robot page (`robot.html?id=<id>`) has a **Print / save as PDF** button (`#printBtn`, label
+`print_btn`) that opens the browser's print dialog on a print-only spec sheet; `robot.html?id=<id>&print=1`
+shows the same sheet on screen (`html.printview`) with the button at the top. **No pre-rendered PDF
+is shipped** — the sheet is made at print time.
+
+**What the sheet holds.** `assets/print.js` builds `#printSheet` from what the record and its full
+spec sheet (`data/specs/<id>.json`) already store:
+
+- header: robot name (Korean name beside it in KO), maker, category, locomotion, status, country,
+  summary, the record's provenance mark (`Official` / `Unconfirmed`), and the photo when the record
+  has `image_url` (alt = robot name, caption = `image_source` domain);
+- **glossary-grouped tables**: the robot page's core record fields (lineage, dimensions, speed,
+  payload, runtime, battery, terrain, safety, build-with-it, release year, price, downloads) and
+  every non-empty row of the full spec sheet, under the same groups and order as the glossary
+  (`PS_GROUPS` = `scripts/build_glossary.py` `GROUPS` = `GROUP_KO` in `assets/specs-i18n.js`), each row
+  with its source domain as a link (spec row `source`; core field `*_source`, else `official_url` or
+  the first `sources` URL) and the spec row's `note`; a core row and a spec row with the same label
+  and value are printed once;
+- footer: the check date (`last_verified`, else the spec sheet's `checked`, else "not yet dated"),
+  the absolute catalog URL (`…/robot.html?id=<id>`), and the CC BY 4.0 line from
+  `robots.json` `meta.license` / `license_url`.
+
+**Rules.** Only stored values: nothing is filled in, estimated, scored or ranked, and there are no
+score or ranking fields. An empty field is left out — never printed as zero or a dash; a stored `0`
+(e.g. a 0 mm turning radius) stays `0`. An `unconfirmed` record keeps its **Unconfirmed** mark in
+the sheet. `assets/style.css` hides the top navigation, buttons (`.noprint`), the footer and every
+other page block in `@media print`, shows only `#printSheet` (`@page A4 portrait`), clears dark
+theme tokens to a light sheet, and gives the sheet a Korean-capable font stack (Noto Sans KR /
+Apple SD Gothic Neo / Malgun Gothic). Every new UI string is in `assets/i18n.js` in EN and KO
+(`print_*`). `robot.html` keeps the `GTM-N5QZLXVX` snippet and its meta description.
+
+**To check:** `python3 scripts/validate.py` (page wiring, CSS rules, i18n parity, no PDF files) and
+`python3 scripts/test_print_sheet.py` (the shipped helpers in quickjs over real records: empty
+fields omitted, stored zero kept, glossary order, source domains, unconfirmed mark, photo, Korean
+text, dedupe).
