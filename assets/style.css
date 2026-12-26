@@ -148,6 +148,15 @@ details.glsingle{margin-top:10px}
 details.glsingle>summary{cursor:pointer;font-size:13px;font-weight:600}
 .followrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0;word-break:break-all}
 .followrow a{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+/* Use-case presets (issue #251): a row of preset chips above the filters, the applied filters as
+   removable chips, and the visible count of records whose maker states no value (unknown). */
+.presets{margin:10px 0 0}
+.presets .chiprow{margin:4px 0}
+.presets .presetn{color:var(--muted);font-variant-numeric:tabular-nums;font-size:11px}
+.presets .chip.on .presetn{color:inherit}
+.presets .presetnote{margin:4px 0 0}
+.presets .presetstats{margin:2px 0 0}
+.presets .btn.afclear{padding:4px 10px;font-size:12px}
 /* Print-ready spec sheet (issue #240): one A4/Letter sheet, shown in the ?print=1 view and in print.
    The sheet is hidden on screen; robot.html fills #printSheet and the button opens window.print().
    Values print in light colours whatever theme is on, Korean text keeps a UTF-8 font fallback, and

@@ -766,3 +766,52 @@ Apple SD Gothic Neo / Malgun Gothic). Every new UI string is in `assets/i18n.js`
 `python3 scripts/test_print_sheet.py` (the shipped helpers in quickjs over real records: empty
 fields omitted, stored zero kept, glossary order, source domains, unconfirmed mark, photo, Korean
 text, dedupe).
+
+## 21. Use-case presets (`data/presets.json`, issue #251)
+
+Buyers new to robotics do not know which fields to filter. `table.html` and `index.html` both show a
+row of **use-case presets** above their filters: one click sets the filters the page already has to
+a named bundle, shows the exact filter values as removable chips, and leaves the page's own sort
+alone. The bundles live in `data/presets.json` — never hard-code a preset in a page.
+
+```json
+{"slug": "warehouse-indoor",
+ "filters": [{"field": "category", "op": "eq", "value": "AMR"},
+             {"field": "payload_kg", "op": "gte", "value": 100}]}
+```
+
+- **Only existing fields and filters.** A filter names one field in `PRESET_FIELDS`
+  (`assets/presets.js`) with the op its kind takes: `category` and `status` (`eq`), `verification`
+  (`eq`, value `official` — the maker-verified checkbox), `payload_kg`, `runtime_h`,
+  `max_speed_mps`, `max_slope_deg`, `max_step_height_mm` and `battery_wh` (`gte`), `ip_rating`
+  (`ip_at_least`) and `price_max_usd` (`price_max_usd`, the published USD purchase price). A
+  numeric filter goes through the shared requirement-minimum bar (`assets/reqfilter.js` REQ_FIELDS,
+  `?<req>_min`); the others through the page controls that already exist (`?cat`, `?status`,
+  `?ver=1`, `?pmax`). Both pages have all of them (`index.html` carries the status select and the
+  max-price box that `table.html` already had).
+- **No score, no ranking.** A preset only narrows the list. It keeps the page's sort, fills in no
+  value, and never uses recommendation wording. Records whose maker states no value for a filtered
+  field are **unknown**: the chip shows their count (`Payload ≥ 100 kg · 25 unknown`) and the line
+  below the chips gives the total unknown count for the bundle. They are left out unless the
+  requirement bar's “Include unknown values” is ticked; nothing is silently dropped.
+- **URL.** `?preset=<slug>` reproduces a bundle (the page then writes the filter parameters too);
+  an explicit filter parameter in the same address (`?preset=warehouse-indoor&payload_min=50`)
+  wins for its own field, and the `preset` parameter disappears as soon as the filters differ from
+  the bundle. Clicking an active chip again or **Clear filters** removes the preset filters.
+- **Strings.** Every label is in `assets/i18n.js` in EN and KO: the shared `preset_*` keys and, per
+  preset, `preset_name_<slug>` and `preset_desc_<slug>` (hyphens as underscores).
+
+**To add a preset:** add an entry to `data/presets.json`, add `preset_name_<slug>` and
+`preset_desc_<slug>` in both EN and KO to `assets/i18n.js`, then
+
+```
+python3 scripts/validate.py
+python3 scripts/test_presets.py
+```
+
+`scripts/validate.py` fails when a filter names a field that is not in `PRESET_FIELDS` or that no
+record carries, an op its kind does not take, a value the data does not hold, a preset that matches
+0 robots, a preset without its EN/KO name and description, preset text with score or recommendation
+wording, an orphan `preset_name_*`/`preset_desc_*` key, a page that lost the `#presets` container,
+`assets/presets.js`, the controls a preset sets, its GTM snippet or its meta description, or a
+preset requirement minimum missing from `assets/reqfilter.js`.

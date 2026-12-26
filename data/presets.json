@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "issue": 251,
+  "note": "Use-case presets for table.html and index.html: one-click filter bundles. Each preset only sets filters both pages already have — a record field the catalog stores from a maker source (category, status, verification, payload_kg, runtime_h, max_speed_mps, max_slope_deg, max_step_height_mm, ip_rating, battery_wh, price_max_usd; see PRESET_FIELDS in assets/presets.js). A preset never fills in a value, never scores or ranks a robot and keeps the page's own sort; a record whose maker states no value for a filtered field is counted as unknown under the chip. The name and one-line description of each preset are in assets/i18n.js in EN and KO as preset_name_<slug> and preset_desc_<slug> (hyphens as underscores). To add one: add an entry here, the two strings in both languages, and run python3 scripts/validate.py.",
+  "version": 1
+ },
+ "presets": [
+  {
+   "slug": "warehouse-indoor",
+   "filters": [
+    {"field": "category", "op": "eq", "value": "AMR"},
+    {"field": "payload_kg", "op": "gte", "value": 100}
+   ]
+  },
+  {
+   "slug": "outdoor-patrol",
+   "filters": [
+    {"field": "category", "op": "eq", "value": "Outdoor delivery"},
+    {"field": "runtime_h", "op": "gte", "value": 8}
+   ]
+  },
+  {
+   "slug": "research-legged",
+   "filters": [
+    {"field": "category", "op": "eq", "value": "Quadruped"},
+    {"field": "status", "op": "eq", "value": "Research"}
+   ]
+  },
+  {
+   "slug": "education",
+   "filters": [
+    {"field": "price_max_usd", "op": "price_max_usd", "value": 3500}
+   ]
+  },
+  {
+   "slug": "indoor-delivery",
+   "filters": [
+    {"field": "category", "op": "eq", "value": "Indoor delivery"},
+    {"field": "payload_kg", "op": "gte", "value": 5}
+   ]
+  },
+  {
+   "slug": "all-weather",
+   "filters": [
+    {"field": "ip_rating", "op": "ip_at_least", "value": "IP54"},
+    {"field": "battery_wh", "op": "gte", "value": 500},
+    {"field": "verification", "op": "eq", "value": "official"}
+   ]
+  }
+ ]
+}
