@@ -720,6 +720,12 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
 # the reciprocal predecessor/successor rule need the whole catalog in view.
 for _rid, _r in records.items():
     check_lineage(_r, _rid, records)
+# Wikidata linkage (issue #250): optional `wikidata_qid` per robot (format ^Q[0-9]+$, unique per
+# robot), maker-level QIDs in data/wikidata_makers.json, the data/wikidata_links.csv export
+# (id,qid,maker_qid), the Wikidata URL in each robot's JSON-LD sameAs, the API schema and the
+# dataset card. Identifiers only: no spec value is taken from Wikidata.
+import build_wikidata  # noqa: E402
+err += build_wikidata.check(root)
 robots_json = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))
 built = robots_json["robots"]
 if len(built) != len(ids): err.append(f"data/robots.json has {len(built)} robots but parts have {len(ids)}: run scripts/merge.py")

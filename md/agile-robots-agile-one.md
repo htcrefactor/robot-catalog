@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=agile-robots-agile-one
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/agile-robots-agile-one.json
+- Wikidata: [Q140917565](https://www.wikidata.org/wiki/Q140917565)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Agile Robots (Germany)
@@ -86,4 +87,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*

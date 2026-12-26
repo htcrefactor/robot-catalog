@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=atlas-robotics-levo
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/atlas-robotics-levo.json
+- Wikidata: [Q140450729](https://www.wikidata.org/wiki/Q140450729)
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Atlas Robotics (United States)
@@ -78,4 +79,4 @@ Maker page: lift capacity up to 2.5 tons (page says 2.5 tons; a separate LeVO Do
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*

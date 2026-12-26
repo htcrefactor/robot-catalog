@@ -172,6 +172,9 @@ def main():
             for sub in ("assets", "examples", "docs"):
                 shutil.copytree(os.path.join(ROOT, sub), os.path.join(t, sub))
             os.symlink(os.path.join(ROOT, "data", "specs"), os.path.join(t, "data", "specs"))
+            # the Wikidata maker mapping feeds the maker_wikidata_qid column (issue #250)
+            shutil.copy(os.path.join(ROOT, "data", "wikidata_makers.json"),
+                        os.path.join(t, "data", "wikidata_makers.json"))
             for name in (bp.ROBOTS_FILE, bp.SPECS_FILE, bp.CARD_FILE):
                 shutil.copy(os.path.join(export_dir, name), os.path.join(t, "data", "export", name))
             changed = json.loads(json.dumps(robots_data))

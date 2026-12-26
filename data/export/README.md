@@ -50,7 +50,7 @@ key-value metadata: `robot_catalog_version` (catalog snapshot), `robot_catalog_u
 
 | file | rows | what it holds |
 | --- | --- | --- |
-| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 63 core columns. Same count as `data/robots.json`. |
+| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 65 core columns. Same count as `data/robots.json`. |
 | `robot_specs.parquet` | 7,216 (218 robots) | Long-form full-spec-sheet rows: `robot_id`, `key`, `value`, `unit`, `source_url`, `official` and companions. |
 
 ### `robots.parquet` — core columns
@@ -68,6 +68,7 @@ Parquet `list<string>`; an empty list is null.
 | Software and compute | `api_support`, `sdk_available`, `ros2_support` (bool), `sdk_name`, `compute_detail`, `compute_soc`, `api_access` (string), `compute_tops`, `compute_memory_gb` (float64), `onboard_compute`, `ros_support` (string), `ros_distros` (list<string>) |
 | Features and provenance | `sensors`, `certifications`, `safety_standards`, `sources` (list<string>), `price_usd` (float64), `price_note`, `official_url`, `summary`, `verification`, `last_verified` (string) |
 | Product lineage (issue #235) | `product_family` (string), `predecessor_ids`, `successor_ids` (list<string>), `lineage_source` (string) |
+| Wikidata linkage (issue #250) | `wikidata_qid`, `maker_wikidata_qid` (string) |
 
 Notes on particular columns:
 
@@ -88,6 +89,13 @@ Notes on particular columns:
   catalog ids the maker's page states as the previous / next model (reciprocal links); `lineage_source`
   is the maker page behind them, also in `sources`. A record the maker's page does not cover leaves
   these null — nothing is inferred, scored or ranked.
+- `wikidata_qid` is the Wikidata item of the same robot, filled only where a Wikidata item verifiably
+  matches the product (label, maker, release year); `maker_wikidata_qid` is the Wikidata item of the
+  manufacturer from the repository's `data/wikidata_makers.json`. Both are identifiers only — no spec
+  value is copied from Wikidata — and null when no match is verified. The repository also exports
+  `data/wikidata_links.csv` (`id,qid,maker_qid`, one row per robot, empty when no match) for bulk
+  Wikidata work and lists the unmatched robots in `data/reports/wikidata_unmatched.md` for a Wikidata
+  editor to review.
 
 ### `robot_specs.parquet` — long form
 

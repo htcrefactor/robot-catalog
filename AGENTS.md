@@ -766,3 +766,60 @@ Apple SD Gothic Neo / Malgun Gothic). Every new UI string is in `assets/i18n.js`
 `python3 scripts/test_print_sheet.py` (the shipped helpers in quickjs over real records: empty
 fields omitted, stored zero kept, glossary order, source domains, unconfirmed mark, photo, Korean
 text, dedupe).
+
+## 21. Wikidata linkage (`wikidata_qid`, issue #250)
+
+Researchers and Wikidata editors need a stable external identifier. A record may carry an optional
+`wikidata_qid` — the Wikidata item of the same robot — and `data/wikidata_makers.json` maps a
+manufacturer name to the Wikidata item of the maker. The full rule set is in `data/SCHEMA.md`
+("Wikidata linkage").
+
+```json
+// in a record
+"wikidata_qid": "Q57334737"
+
+// data/wikidata_makers.json
+{"checked": "2026-12-27",
+ "makers": {"Boston Dynamics": {"wikidata_qid": "Q2298325", "label": "Boston Dynamics"}}}
+```
+
+- **Verified matches only.** The item's label (or alias) matches the robot name, the item's
+  manufacturer (`P176`/`P178`), description or official website (`P856`) matches the record's maker,
+  and the release year agrees wherever both the record and Wikidata state one. A maker QID is filled
+  only for the same organisation (exact label or a name variant plus a robotics-company description,
+  an official website host matching the maker's URL, or a robot that names it manufacturer). Leave
+  the field empty when unsure — never guess.
+- **Identifiers only.** No spec value is copied from Wikidata (specs come from official maker sources
+  only), no score or ranking, `verification` is unchanged, and `sources` does not need the Wikidata
+  URL.
+- **Format and uniqueness.** `wikidata_qid` matches `^Q[0-9]+$` and one Wikidata item maps to one robot
+  record. In `data/wikidata_makers.json` every key must be a manufacturer in `data/robots.json`, a
+  QID may be shared only by spelling variants of one maker name (for example `ROBOTIS` / `Robotis`),
+  and the file carries the `checked` date (YYYY-MM-DD) of the lookup.
+
+**Where it shows.** `jsonld/<id>.json` `sameAs` lists the Wikidata URL next to `official_url`; the
+maker page `Organization` block lists the maker's Wikidata URL; `data/api/` passes `wikidata_qid`
+through on every record and carries the maker QID in the maker file and `index.json`; `openapi.json`
+describes both; `data/robots.csv` and `data/export/robots.parquet` gain `wikidata_qid` (the Parquet
+file also `maker_wikidata_qid`); `md/<id>.md`, `llms.txt` and `llms-full.txt` print it; and the
+dataset card (`data/export/README.md`) documents it. No UI string is added (the QID is exposed in
+data and JSON-LD, not as a visible label).
+
+**Exports.** `data/wikidata_links.csv` — one row per robot sorted by id, `id,qid,maker_qid` (empty
+when no match) — is written by `scripts/build_wikidata.py` (called by `scripts/merge.py`).
+`scripts/wikidata_unmatched.py` writes `data/reports/wikidata_unmatched.{json,md}`: the robots with
+no `wikidata_qid`, for a Wikidata editor to review (id, name, maker, category, release year, maker
+QID, official URL, Wikidata search link).
+
+**To change:** edit the record in `data/parts/` by id (append `wikidata_qid`) or edit
+`data/wikidata_makers.json`, then
+
+```
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_jsonld.py
+python3 scripts/build_makers.py
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/validate.py
+python3 scripts/test_wikidata.py
+```

@@ -455,6 +455,49 @@ passes the fields through as stored and documents them in `openapi.json`; `md/<i
 `llms-full.txt` print them; `changes.html` / `changes.ko.html` list them as field changes with their
 labels; and `glossary.html` / `glossary.ko.html` define the three fields (EN and KO).
 
+## Wikidata linkage (`wikidata_qid`, issue #250)
+
+Researchers and Wikipedia/Wikidata editors join the records to other open datasets by identifier. A
+record may carry an optional `wikidata_qid` — the Wikidata item of the same product — and
+`data/wikidata_makers.json` maps a manufacturer name to the Wikidata item of the maker.
+
+```json
+"wikidata_qid": "Q57334737"            // Wikidata item of this robot; omitted when no verified match
+```
+
+```json
+// data/wikidata_makers.json
+{
+  "checked": "2026-12-27",
+  "makers": {
+    "Boston Dynamics": {"wikidata_qid": "Q2298325", "label": "Boston Dynamics"}
+  }
+}
+```
+
+- **Verified matches only.** A QID is filled only where the Wikidata item verifiably names the same
+  product or maker: the item's label (or an alias) matches the robot name, the item's manufacturer
+  (`P176`/`P178`), description or official website (`P856`) matches the record's maker, and the
+  release year agrees wherever both the record's `release_year` and Wikidata state one. A maker QID
+  is filled only where the item is the same organisation (exact label or a name variant, plus a
+  robotics-company description, an official website host that matches the maker's URL, or a robot
+  that names it as manufacturer). An uncertain or ambiguous match is left empty — never guessed.
+- **Identifiers only.** No spec value is ever copied from Wikidata; specs come from official maker
+  sources only (see the fields above). Nothing is scored or ranked, `verification` is unchanged, and
+  `sources` does not need the Wikidata URL (the identifier is not a spec source).
+- **Format and uniqueness.** `wikidata_qid` must be a string matching `^Q[0-9]+$`, and one Wikidata
+  item maps to one robot record — `scripts/validate.py` fails on a malformed QID or a QID shared by two
+  robots. In `data/wikidata_makers.json` the same QID may be shared only by spelling variants of one
+  maker name (for example `ROBOTIS` and `Robotis`); every key must be a manufacturer that exists in
+  `data/robots.json`, and the file carries the `checked` date (YYYY-MM-DD) of the Wikidata lookup.
+- **Exports.** `data/wikidata_links.csv` (written by `scripts/build_wikidata.py`, called by
+  `scripts/merge.py`) is one row per robot sorted by id: `id,qid,maker_qid`, with an empty cell when
+  there is no match. `scripts/wikidata_unmatched.py` writes `data/reports/wikidata_unmatched.{json,md}`
+  — the robots with no `wikidata_qid`, for a Wikidata editor to review. `jsonld/<id>.json` lists the
+  Wikidata URL in `sameAs` (next to `official_url`), the same for the maker `Organization` block on
+  `maker/<slug>.html`; the JSON API passes `wikidata_qid` through on every record and on its maker
+  file/index, and `data/export/README.md` (dataset card) documents the columns and the CSV.
+
 ## Change history (`data/history/<id>.json`)
 
 `scripts/merge.py` diffs every record against the previous `data/robots.json` and appends what

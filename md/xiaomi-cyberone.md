@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xiaomi-cyberone
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xiaomi-cyberone.json
+- Wikidata: [Q114347343](https://www.wikidata.org/wiki/Q114347343)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Xiaomi (China)
@@ -93,4 +94,4 @@ Duplicate merged: 'Tieda' (铁大) is Xiaomi's own nickname for CyberOne, so the
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*

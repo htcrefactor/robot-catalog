@@ -573,7 +573,8 @@
    "figure-02"
   ],
   "product_family": "Figure",
-  "lineage_source": "https://www.figure.ai/figure"
+  "lineage_source": "https://www.figure.ai/figure",
+  "wikidata_qid": "Q140674084"
  },
  {
   "id": "tesla-optimus",
@@ -795,7 +796,8 @@
   "battery_swappable": true,
   "battery_chemistry": "Li-ion",
   "product_family": "Walker",
-  "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s2"
+  "lineage_source": "https://www.ubtrobot.com/en/humanoid/products/walker-s2",
+  "wikidata_qid": "Q140880152"
  },
  {
   "id": "fourier-gr-3",
@@ -1042,7 +1044,8 @@
   "compute_source": "https://www.1x.tech/neo",
   "compute_tops": null,
   "compute_soc": "NVIDIA Jetson Thor",
-  "battery_capacity_wh": 842
+  "battery_capacity_wh": 842,
+  "wikidata_qid": "Q140674077"
  },
  {
   "id": "booster-t1",
@@ -1297,7 +1300,8 @@
   "note": "Media (2026-11-17): 1X's EVE page shows the robot only inside its hero film; the still above is a frame of that film (Mux, time=14s). The film is a Mux HLS stream with no downloadable file, so no video entry is recorded.",
   "image_source": "https://www.1x.tech/eve",
   "verification": "official",
-  "notes": "Issue #17 (2026-11-17): from 1X's official EVE page (1x.tech/eve now returns an error; this is 1X's hosted copy) - 6'2\" (1880 mm), 192 lb (87 kg), 9 mph (4.02 m/s) top speed, 33 lb (15 kg) carry, 6 h on a 1-hour charge. DoF 25 had no 1X source and was removed. [replaced height_mm: 1830 -> 1880; weight_kg: 83 -> 87; runtime_h: 4.0 -> 6.0; max_speed_mps: 4 -> 4.02 | emptied (no maker value) dof=25]"
+  "notes": "Issue #17 (2026-11-17): from 1X's official EVE page (1x.tech/eve now returns an error; this is 1X's hosted copy) - 6'2\" (1880 mm), 192 lb (87 kg), 9 mph (4.02 m/s) top speed, 33 lb (15 kg) carry, 6 h on a 1-hour charge. DoF 25 had no 1X source and was removed. [replaced height_mm: 1830 -> 1880; weight_kg: 83 -> 87; runtime_h: 4.0 -> 6.0; max_speed_mps: 4 -> 4.02 | emptied (no maker value) dof=25]",
+  "wikidata_qid": "Q63790055"
  },
  {
   "id": "aeirobot-alice-4",
@@ -1656,7 +1660,8 @@
   ],
   "summary": "Full-size humanoid from Agile Robots; b2b only, sold to businesses.",
   "verification": "official",
-  "notes": "Issue #17 (2026-11-17): 174 cm, 69 kg, 20 kg payload, 2.0 m/s on Agile Robots' product page; 71 DoF (21 per hand) and up to 8 h from Agile Robots' own LinkedIn post. HumanoidStore rows dropped."
+  "notes": "Issue #17 (2026-11-17): 174 cm, 69 kg, 20 kg payload, 2.0 m/s on Agile Robots' product page; 71 DoF (21 per hand) and up to 8 h from Agile Robots' own LinkedIn post. HumanoidStore rows dropped.",
+  "wikidata_qid": "Q140917565"
  },
  {
   "id": "agile-robots-agile-one-sn",
@@ -1893,7 +1898,8 @@
   ],
   "summary": "Wheeled (bimanual torso on a wheeled base) humanoid from Aldebaran; discontinued, anyone can order.",
   "verification": "official",
-  "notes": "Issue #17 (2026-11-17): SoftBank Robotics' Pepper spec - 1210x480x425 mm, 29 kg, 20 DoF (20 motors), 795 Wh (30 Ah), max 2 km/h = 0.556 m/s, 12 h intensive use. Pepper datasheet states 28 kg; SoftBank's own spec page (29 kg) kept. HumanoidStore's 0.83 m/s and US$32,000 removed. [replaced height_mm: 1200 -> 1210; weight_kg: 28 -> 29; max_speed_mps: 0.83 -> 0.556; battery_wh: None -> 795 | emptied (no maker value) price_usd=32000; price_note=list 32000 USD (maker), per HumanoidStore, checked 2026-09]"
+  "notes": "Issue #17 (2026-11-17): SoftBank Robotics' Pepper spec - 1210x480x425 mm, 29 kg, 20 DoF (20 motors), 795 Wh (30 Ah), max 2 km/h = 0.556 m/s, 12 h intensive use. Pepper datasheet states 28 kg; SoftBank's own spec page (29 kg) kept. HumanoidStore's 0.83 m/s and US$32,000 removed. [replaced height_mm: 1200 -> 1210; weight_kg: 28 -> 29; max_speed_mps: 0.83 -> 0.556; battery_wh: None -> 795 | emptied (no maker value) price_usd=32000; price_note=list 32000 USD (maker), per HumanoidStore, checked 2026-09]",
+  "wikidata_qid": "Q17190252"
  },
  {
   "id": "astribot-s1",
@@ -4412,7 +4418,8 @@
   "verification": "official",
   "notes": "Issue #17 (2026-11-17): 4NE1 - 180 cm, 80 kg, 55 DoF, 20 kg payload, 5 km/h (1.39 m/s) from NEURA's datasheet and product page. NEURA quotes 24/7 operation with battery exchange rather than a per-charge runtime, so that field was emptied. [emptied (no maker value) runtime_h=6.0] HumanoidStore price (US$105000) removed: no maker list price confirmed.",
   "note": "NEURA datasheet V7 (2026-06-05, checked 2026-11-17): 180 cm, 80 kg, 55 DoF including 12-DoF hands, arm payload 20 kg, speed 5 km/h, 360-degree perception, 24/7 operating claim. The maker footnote puts the 100 kg figure at leg-supported configurations only. Charge life per battery is not published, so runtime is empty.",
-  "data_source": "Maker sources (verified 2026-11-17)"
+  "data_source": "Maker sources (verified 2026-11-17)",
+  "wikidata_qid": "Q140880156"
  },
  {
   "id": "neura-4ne1-mini",
@@ -6528,7 +6535,8 @@
     "url": "https://robotics.xiaomi.com/xiaomi-robotics-1.html"
    }
   ],
-  "note": "Duplicate merged: 'Tieda' (铁大) is Xiaomi's own nickname for CyberOne, so the separate xiaomi-tieda record is kept here as a variant. Xiaomi product page: 177 cm, 52 kg, 21 DoF, 1.5 kg single-hand load, 3.6 km/h (1.0 m/s) max. The 2026-generation Tieda shown at WRC Aug 2026 (1.70 m, 66 kg, 66 DoF per press) has no maker spec page, so no second record is kept for it. Prototype, not for sale. | Maker product page: 177 cm, 52 kg, 21 DoF, 300 Nm peak joint torque, 96 Nm/kg torque density, 3.6 km/h (1.0 m/s), 1.5 kg held in one hand, Mi-Sense depth module with 99 % depth accuracy within 8 m, 85 environmental sounds and 45 emotions recognised, dual-microphone voice system, curved OLED face display. Xiaomi's Japanese release adds a 168 cm arm span and a 30 Nm, 500 g upper-limb motor. Battery capacity, runtime and price are not published."
+  "note": "Duplicate merged: 'Tieda' (铁大) is Xiaomi's own nickname for CyberOne, so the separate xiaomi-tieda record is kept here as a variant. Xiaomi product page: 177 cm, 52 kg, 21 DoF, 1.5 kg single-hand load, 3.6 km/h (1.0 m/s) max. The 2026-generation Tieda shown at WRC Aug 2026 (1.70 m, 66 kg, 66 DoF per press) has no maker spec page, so no second record is kept for it. Prototype, not for sale. | Maker product page: 177 cm, 52 kg, 21 DoF, 300 Nm peak joint torque, 96 Nm/kg torque density, 3.6 km/h (1.0 m/s), 1.5 kg held in one hand, Mi-Sense depth module with 99 % depth accuracy within 8 m, 85 environmental sounds and 45 emotions recognised, dual-microphone voice system, curved OLED face display. Xiaomi's Japanese release adds a 168 cm arm span and a 30 Nm, 500 g upper-limb motor. Battery capacity, runtime and price are not published.",
+  "wikidata_qid": "Q114347343"
  },
  {
   "id": "xpeng-iron",
@@ -6572,7 +6580,8 @@
   "summary": "XPENG's humanoid, which reuses the company's Turing AI chips, Eagle Eye vision and AI models; the November 2025 generation adds a bionic spine, flexible skin and an all-solid-state battery, with volume production targeted for the end of 2026.",
   "verification": "official",
   "notes": "Issue #17 (2026-11-17): XPeng IRON (production version) - about 173 cm, 65 kg, 76 DoF with 21 per hand, up to 2 m/s, per XPeng's production-line release. [replaced height_mm: 1780 -> 1730; weight_kg: 70 -> 65; max_speed_mps: None -> 2.0]",
-  "note": "XPENG's own releases: the first IRON (AI Day, 2024-11-06) was described with more than 60 joints and more than 200 degrees of freedom by the company's own count, and was trialled on the P7+ line in Guangzhou. The 2025-11-05 generation is quoted at 82 body DoF with 22-DoF hands, three Turing chips at 2250 TOPS effective (an earlier English release's 3000 TOPS does not match three chips), an all-solid-state battery, a bionic spine and flexible skin, and volume production targeted for the end of 2026. XPENG has not published height or weight for the current robot; the widely quoted 178 cm and 70 kg belong to the earlier IRON, so those fields are empty."
+  "note": "XPENG's own releases: the first IRON (AI Day, 2024-11-06) was described with more than 60 joints and more than 200 degrees of freedom by the company's own count, and was trialled on the P7+ line in Guangzhou. The 2025-11-05 generation is quoted at 82 body DoF with 22-DoF hands, three Turing chips at 2250 TOPS effective (an earlier English release's 3000 TOPS does not match three chips), an all-solid-state battery, a bionic spine and flexible skin, and volume production targeted for the end of 2026. XPENG has not published height or weight for the current robot; the widely quoted 178 cm and 70 kg belong to the earlier IRON, so those fields are empty.",
+  "wikidata_qid": "Q140917559"
  },
  {
   "id": "zerith-zerith-h1",
@@ -11211,7 +11220,8 @@
    "https://data.robo2u.com/robots/iit-walk-man"
   ],
   "verification": "official",
-  "note": "IIT robots page + IIT press release (EurekAlert, Feb 2018). Height/weight are the 2018 version (102 kg; original 2015 version 133 kg / ~118-132 kg with power pack). Runtime ~2 h on 1 kWh only in IEEE interview, left null."
+  "note": "IIT robots page + IIT press release (EurekAlert, Feb 2018). Height/weight are the 2018 version (102 kg; original 2015 version 133 kg / ~118-132 kg with power pack). Runtime ~2 h on 1 kWh only in IEEE interview, left null.",
+  "wikidata_qid": "Q20165102"
  },
  {
   "id": "honda-asimo",
@@ -11260,7 +11270,8 @@
    "https://humanoidversus.com/robots/honda-asimo"
   ],
   "verification": "official",
-  "note": "Specs are the 2011 'all-new ASIMO' per Honda (130x45x34 cm, 48 kg, 57 DoF, 9 km/h, 40 min). Earlier versions differ (2000: 120 cm/43 kg). Honda ended ASIMO development in 2018 (Nikkei report of 28 Jun 2018; Honda said humanoid research continues) -> Discontinued."
+  "note": "Specs are the 2011 'all-new ASIMO' per Honda (130x45x34 cm, 48 kg, 57 DoF, 9 km/h, 40 min). Earlier versions differ (2000: 120 cm/43 kg). Honda ended ASIMO development in 2018 (Nikkei report of 28 Jun 2018; Honda said humanoid research continues) -> Discontinued.",
+  "wikidata_qid": "Q297769"
  },
  {
   "id": "prosper-robotics-alfie",
@@ -12914,7 +12925,8 @@
   "verification": "official",
   "note": "Official name HRP-3 Promet Mk-II; developed by Kawada Industries, Kawasaki Heavy Industries and AIST under NEDO. spec: IP52 from AIST researcher's Humanoids 2010 talk slides; 120 min walking time per AIST press release",
   "product_family": "HRP",
-  "lineage_source": "https://www.aist.go.jp/aist_j/press_release/pr2007/pr20070621/pr20070621.html"
+  "lineage_source": "https://www.aist.go.jp/aist_j/press_release/pr2007/pr20070621/pr20070621.html",
+  "wikidata_qid": "Q11222873"
  },
  {
   "id": "aist-hrp-4",
@@ -13011,7 +13023,8 @@
   "verification": "official",
   "note": "'Cybernetic human' nicknamed Miim; female-appearance humanoid by AIST Humanoid Research Group (hardware made by Kawada). dof: 42 DoF reported by press (Robot Watch) but AIST release gives only waist 3/neck 3/face 8 — total left null",
   "product_family": "HRP",
-  "lineage_source": "https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html"
+  "lineage_source": "https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html",
+  "wikidata_qid": "Q2311954"
  },
  {
   "id": "akinrobotics-ada-7",
@@ -14403,7 +14416,8 @@
    "https://humanoidversus.com/robots/honda-p2"
   ],
   "verification": "official",
-  "note": "Historical research robot (pre-ASIMO), retired."
+  "note": "Historical research robot (pre-ASIMO), retired.",
+  "wikidata_qid": "Q9293563"
  },
  {
   "id": "honda-p3",
@@ -14448,7 +14462,8 @@
    "https://humanoidversus.com/robots/honda-p3"
   ],
   "verification": "official",
-  "note": "Historical research robot (pre-ASIMO), retired."
+  "note": "Historical research robot (pre-ASIMO), retired.",
+  "wikidata_qid": "Q11710044"
  },
  {
   "id": "honda-p4",
@@ -15120,7 +15135,8 @@
    "https://humanoidversus.com/robots/kondo-khr-1"
   ],
   "verification": "official",
-  "note": "Kondo lists it as discontinued (succeeded by KHR-2HV, KHR-3HV). Not to be confused with KAIST's KHR-1 (HUBO precursor). Height/weight per Kondo staff at launch."
+  "note": "Kondo lists it as discontinued (succeeded by KHR-2HV, KHR-3HV). Not to be confused with KAIST's KHR-1 (HUBO precursor). Height/weight per Kondo staff at launch.",
+  "wikidata_qid": "Q1050572"
  },
  {
   "id": "leju-aelos",
@@ -15525,7 +15541,8 @@
   ],
   "verification": "official",
   "note": "MHI's technical review and news releases (checked 2026-11-17): 100 cm tall, 45 cm diameter, about 30 kg, 1 km/h on two driven wheels plus casters, 2 h driving and 2 h charging, 10 mm step clearance, face recognition for 2 owners and 8 others, about 10,000-word speech recognition. Joints are 3 in the neck, 4 per arm and 2 drive wheels, so 13 DoF in total (summed from the maker's breakdown). MHI rented rather than sold it and ended the line.",
-  "data_source": "Maker sources (verified 2026-11-17)"
+  "data_source": "Maker sources (verified 2026-11-17)",
+  "wikidata_qid": "Q2621822"
  },
  {
   "id": "nasa-robonaut-2",
@@ -15576,7 +15593,8 @@
   ],
   "verification": "official",
   "note": "NASA fact sheet (checked 2026-11-17): 330 lb (149.7 kg), 42 DoF (3 neck, 7 per arm, 12 per hand, 1 waist), up to 7 ft/s (2.13 m/s), shoulder width 2 ft 7 in, 350+ sensors, 38 PowerPC processors. The height of 3 ft 4 in is waist to head: R2 is a torso-only humanoid and the mobility legs added in 2014 are not covered by that figure. Each arm holds 20 lb (9.07 kg) in any pose in Earth gravity; the figure is a lift rating, not a payload spec.",
-  "data_source": "Maker sources (verified 2026-11-17)"
+  "data_source": "Maker sources (verified 2026-11-17)",
+  "wikidata_qid": "Q3437236"
  },
  {
   "id": "zj-humanoid-naviai-wa2",
@@ -15999,7 +16017,8 @@
   "lineage_source": "https://en.robotis.com/model/page.php?co_id=prd_op",
   "successor_ids": [
    "robotis-darwin-op2"
-  ]
+  ],
+  "wikidata_qid": "Q1151719"
  },
  {
   "id": "robotis-darwin-op2",
@@ -16303,7 +16322,8 @@
    "https://humanoidversus.com/robots/sony-qrio"
   ],
   "verification": "official",
-  "note": "Sony's own corporate history and press releases confirm the identity and status: SDR-4X (2002, 58 cm, 38 joints) and QRIO SDR-4XII (2003), which Sony's history page states explicitly was a prototype and never launched commercially, plus Sony's 2003-12-18 release announcing QRIO as the world's first running humanoid robot. Height 58 cm, width 27 cm, length 19 cm, mass 7 kg and 38 DOF (neck 4, waist 2, 5 per arm, 6 per leg, 5 independent fingers per hand) are the SDR-4XII figures published in the maker-side technical literature (Nagasaka, Sony, in Humanoid Robotics: A Reference). No maker page carries a full spec table today, and walking/running speed, payload, battery capacity and price are not published, so those fields stay empty. Project ended in 2006."
+  "note": "Sony's own corporate history and press releases confirm the identity and status: SDR-4X (2002, 58 cm, 38 joints) and QRIO SDR-4XII (2003), which Sony's history page states explicitly was a prototype and never launched commercially, plus Sony's 2003-12-18 release announcing QRIO as the world's first running humanoid robot. Height 58 cm, width 27 cm, length 19 cm, mass 7 kg and 38 DOF (neck 4, waist 2, 5 per arm, 6 per leg, 5 independent fingers per hand) are the SDR-4XII figures published in the maker-side technical literature (Nagasaka, Sony, in Humanoid Robotics: A Reference). No maker page carries a full spec table today, and walking/running speed, payload, battery capacity and price are not published, so those fields stay empty. Project ended in 2006.",
+  "wikidata_qid": "Q1134062"
  },
  {
   "id": "surena-iv",
@@ -17221,7 +17241,8 @@
    "https://humanoidversus.com/robots/xianxingzhe-nudt"
   ],
   "verification": "official",
-  "note": "NUDT official page confirms China's first humanoid robot (2000). Widely reported 1.4 m / 20 kg not on maker page (left null). Wikipedia's '40 cm' is wrong."
+  "note": "NUDT official page confirms China's first humanoid robot (2000). Widely reported 1.4 m / 20 kg not on maker page (left null). Wikipedia's '40 cm' is wrong.",
+  "wikidata_qid": "Q831164"
  },
  {
   "id": "xpeng-px5",
@@ -29032,7 +29053,8 @@
   "seen_on": [
    "https://botupyourlife.com/en/robots/iit-r1/"
   ],
-  "verification": null
+  "verification": null,
+  "wikidata_qid": "Q115858991"
  },
  {
   "id": "toyota-cue7",

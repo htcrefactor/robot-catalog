@@ -328,8 +328,17 @@ def robot_node(r):
         node["description"] = r["summary"]
     if r.get("image_url"):
         node["image"] = r["image_url"]
+    # sameAs: the maker's own page plus, when the record carries one, the Wikidata item (issue #250).
+    # The QID is an identifier only — no value is copied from Wikidata.
+    same_as = []
     if r.get("official_url"):
-        node["sameAs"] = r["official_url"]
+        same_as.append(r["official_url"])
+    if r.get("wikidata_qid"):
+        same_as.append("https://www.wikidata.org/wiki/" + r["wikidata_qid"])
+    if len(same_as) == 1:
+        node["sameAs"] = same_as[0]
+    elif same_as:
+        node["sameAs"] = same_as
     props = []
     for name, field, unit in PRODUCT_FIELDS:
         value = r.get(field)

@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xpeng-iron
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xpeng-iron.json
+- Wikidata: [Q140917559](https://www.wikidata.org/wiki/Q140917559)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Xpeng (China)
@@ -80,4 +81,4 @@ XPENG's own releases: the first IRON (AI Day, 2024-11-06) was described with mor
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*

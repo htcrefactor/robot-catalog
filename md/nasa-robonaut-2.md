@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nasa-robonaut-2
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nasa-robonaut-2.json
+- Wikidata: [Q3437236](https://www.wikidata.org/wiki/Q3437236)
 - Category: Humanoid
 - Manufacturer: NASA
 - Verification: official — checked against a maker source
@@ -43,4 +44,4 @@ Listed by these directories (discovery only, never used as a spec source):
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*
