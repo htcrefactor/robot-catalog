@@ -1,9 +1,10 @@
-// Requirement minimums (issue #72): payload, runtime, top speed and IP rating, shared by
-// index.html and table.html so both pages narrow and share a view the same way.
+// Requirement minimums (issue #72): payload, runtime, battery, top speed and IP rating, shared by
+// index.html and table.html so both pages narrow and share a view the same way. Battery (issue #251)
+// is the maker-stated energy in Wh the record already carries as battery_wh.
 // A minimum is a floor on a value the maker publishes. It is never a score or a ranking, it
 // never fills in a missing value, and the sort stays the user's own choice. A robot whose value
 // is not stated is left out only while a minimum is set; the "unknown" toggle brings it back.
-const REQ_FIELDS=[["payload","payload_kg","payload","kg"],["runtime","runtime_h","runtime","h"],["speed","max_speed_mps","max_speed","m/s"],["ip","ip_rating","ip",""],
+const REQ_FIELDS=[["payload","payload_kg","payload","kg"],["runtime","runtime_h","runtime","h"],["battery","battery_wh","battery","Wh"],["speed","max_speed_mps","max_speed","m/s"],["ip","ip_rating","ip",""],
  ["slope","max_slope_deg","t_max_slope","°"],["step","max_step_height_mm","t_max_step","mm"]];
 // "IP67" -> {s:6,w:7}; "IPX4" -> {s:null,w:4} (solid protection not stated); anything else -> null.
 function ipParts(v){const m=/^ip\s*([0-9x])\s*([0-9x])$/i.exec(String(v==null?"":v).trim());if(!m)return null;
@@ -16,7 +17,7 @@ function makeReqFilters({el,robots,onChange}){
  const P=new URLSearchParams(location.search);
  const num=k=>{const v=P.get(k+"_min");return v===null||v.trim()===""||isNaN(+v)?"":+v;};
  const ip=P.get("ip_min")||"";
- const S={payload:num("payload"),runtime:num("runtime"),speed:num("speed"),slope:num("slope"),step:num("step"),ip:ipParts(ip)?ip:"",unknown:P.get("unknown")==="1"};
+ const S={payload:num("payload"),runtime:num("runtime"),battery:num("battery"),speed:num("speed"),slope:num("slope"),step:num("step"),ip:ipParts(ip)?ip:"",unknown:P.get("unknown")==="1"};
  const active=()=>REQ_FIELDS.some(([k])=>S[k]!=="");
  const ipVals=[...new Set(robots.map(r=>r.ip_rating).filter(v=>ipParts(v)))].sort((x,y)=>{const a=ipParts(x),b=ipParts(y);return (a.s===null?-1:a.s)-(b.s===null?-1:b.s)||(a.w===null?-1:a.w)-(b.w===null?-1:b.w);});
  if(S.ip&&!ipVals.includes(S.ip))ipVals.push(S.ip);
@@ -53,6 +54,12 @@ function makeReqFilters({el,robots,onChange}){
    if(!(+v>=+S[k]))return false;}
   return true;}
  function note(n,m){const e=$("[data-n]");if(e)e.textContent=active()?t("req_n",{n,m}):"";}
+ // Write the minimums from outside (the use-case presets, issue #251): update the state and the
+ // inputs, then the URL and the page, exactly as typing into a field would.
+ function set(values){Object.keys(values).forEach(k=>{if(!(k in S))return;const v=values[k];
+  if(k==="unknown")S.unknown=!!v;else if(k==="ip")S.ip=v==null?"":String(v);else S[k]=v===""||v==null?"":+v;});
+  el.querySelectorAll("[data-rk]").forEach(i=>{const k=i.dataset.rk;if(k==="unknown")i.checked=!!S.unknown;else i.value=S[k]===""?"":S[k];});
+  sync();writeURL();onChange();}
  sync();
- return {state:S,match,active,note};
+ return {state:S,match,active,note,set};
 }

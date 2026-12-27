@@ -1406,6 +1406,197 @@ else:
     for part, lang in ((en_part, "EN"), (ko_part, "KO")):
         if not re.search(r'(?<![A-Za-z0-9_])report_issue\s*:', part):
             err.append(f"assets/i18n.js: no {lang} string for 'report_issue', which robot.html uses (issue #241)")
+# Use-case presets (issue #251): data/presets.json is a list of named filter bundles that table.html
+# and index.html both apply (the same ?preset=<slug>, the same controls). Every filter must name a
+# field the catalog stores from a maker source and both pages already filter on — the whitelist is
+# PRESET_FIELDS in assets/presets.js, whose requirement minima must exist in assets/reqfilter.js
+# REQ_FIELDS — an op its kind allows and a value the data holds; each filter and each preset must
+# match at least one robot. Every preset needs a name and a one-line description in assets/i18n.js
+# in EN and KO with no score, ranking or recommendation wording, and both pages keep the preset
+# container, the script, the controls a preset sets, the GTM snippet and the meta description.
+PRESETS_JSON = os.path.join(root, "data", "presets.json")
+PRESETS_JS = os.path.join(root, "assets", "presets.js")
+PRESET_KINDS = {"text": ["eq"], "verify": ["eq"], "num": ["gte"], "ip": ["ip_at_least"], "price": ["price_max_usd"]}
+PRESET_I18N = ["preset_title", "preset_title_t", "preset_active", "preset_clear", "preset_clear_t",
+               "preset_remove", "preset_cond_eq", "preset_cond_gte", "preset_cond_price",
+               "preset_cond_unknown", "preset_match_n", "preset_unknown_n", "preset_unknown_t",
+               "preset_note_unknown", "preset_note_included"]
+PRESET_BANNED = re.compile(r"\b(best|top|rank|ranked|ranking|score|scored|recommend|recommended|recommendation)\b", re.I)
+
+def _preset_fields(src):
+    m = re.search(r"const PRESET_FIELDS\s*=\s*\{(.*?)\n\};", src, re.S)
+    if not m:
+        return None
+    out = {}
+    for fm in re.finditer(r"(?:^|[\s,{])([a-z][a-z0-9_]*)\s*:\s*\{([^}]*)\}", m.group(1)):
+        name, body = fm.group(1), fm.group(2)
+        om = re.search(r"ops\s*:\s*\[([^\]]*)\]", body)
+        spec = {"ops": re.findall(r'"([^"]+)"', om.group(1)) if om else []}
+        for key in ("kind", "label", "unit", "req", "value", "param"):
+            km = re.search(r"\b" + key + r'\s*:\s*"([^"]*)"', body)
+            if km:
+                spec[key] = km.group(1)
+        out[name] = spec
+    return out
+
+preset_pages = {}
+for pname in ("table.html", "index.html"):
+    pp = os.path.join(root, pname)
+    ptxt = open(pp, encoding="utf-8").read() if os.path.exists(pp) else ""
+    preset_pages[pname] = ptxt
+    if not ptxt:
+        err.append(f"{pname} is missing (issue #251: use-case presets)")
+        continue
+    for needle, why in (('id="presets"', "the preset container (#presets)"),
+                        ("assets/presets.js", "the presets script (assets/presets.js)"),
+                        ("initPresets(", "the initPresets() call"),
+                        ("assets/reqfilter.js", "the shared requirement-minimum bar (assets/reqfilter.js)"),
+                        ("GTM-N5QZLXVX", "the GTM snippet"), ('<meta name="description"', "a meta description")):
+        if needle not in ptxt:
+            err.append(f"{pname}: no {why} (issue #251)")
+for fid, pname in (("cat", "table.html"), ("chips", "index.html"), ("status", "table.html"), ("status", "index.html"),
+                   ("ver", "table.html"), ("ver", "index.html"), ("pmax", "table.html"), ("pmax", "index.html")):
+    if f'id="{fid}"' not in preset_pages.get(pname, ""):
+        err.append(f"{pname}: no control id={fid!r}, which a use-case preset sets (issue #251)")
+if "assets/price.js" not in preset_pages.get("index.html", ""):
+    err.append("index.html: does not load assets/price.js, so the price preset filter (usdPrice) cannot run (issue #251)")
+rf_path = os.path.join(root, "assets", "reqfilter.js")
+rf_src = open(rf_path, encoding="utf-8").read() if os.path.exists(rf_path) else ""
+rm = re.search(r"const REQ_FIELDS=\[(.*?)\];", rf_src, re.S)
+req_map = {k: f for k, f in re.findall(r'\["([a-z_]+)","([a-z_]+)"', rm.group(1))} if rm else {}
+if "function set(values)" not in rf_src or "return {state:S,match,active,note,set}" not in rf_src:
+    err.append("assets/reqfilter.js: no set(values) writer for the use-case presets (issue #251)")
+preset_strings = None
+try:
+    preset_strings, _preset_vko = build_usecases.load_strings()
+except Exception as e:
+    err.append(f"assets/i18n.js: could not read the preset strings ({e})")
+pf = {}
+if not os.path.exists(PRESETS_JS):
+    err.append("assets/presets.js is missing (issue #251: use-case presets)")
+else:
+    pjs = open(PRESETS_JS, encoding="utf-8").read()
+    pf = _preset_fields(pjs) or {}
+    if not pf:
+        err.append("assets/presets.js: no PRESET_FIELDS map, so the fields a preset may set are not declared (issue #251)")
+    for field, spec in pf.items():
+        kind = spec.get("kind")
+        if kind not in PRESET_KINDS:
+            err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: unknown kind {kind!r}")
+            continue
+        if sorted(spec.get("ops") or []) != sorted(PRESET_KINDS[kind]):
+            err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: ops must be {PRESET_KINDS[kind]}")
+        if kind != "price" and not any(field in r for r in records.values()):
+            err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: no record carries this field — "
+                       f"a preset may only reference existing fields (issue #251)")
+        if spec.get("req"):
+            if spec["req"] not in req_map:
+                err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: req {spec['req']!r} is not in assets/reqfilter.js REQ_FIELDS")
+            elif req_map[spec["req"]] != field:
+                err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: req {spec['req']!r} filters {req_map[spec['req']]!r} in assets/reqfilter.js, not {field!r}")
+    if preset_strings:
+        for key in sorted(set(re.findall(r'(?<![A-Za-z0-9_])t\("([A-Za-z0-9_]+)"(?!\s*\+)', pjs))):
+            for lang in ("en", "ko"):
+                if key not in preset_strings[lang]:
+                    err.append(f"assets/i18n.js: no {lang.upper()} string for {key!r}, which assets/presets.js uses")
+        for field, spec in pf.items():
+            if spec.get("label"):
+                for lang in ("en", "ko"):
+                    if spec["label"] not in preset_strings[lang]:
+                        err.append(f"assets/i18n.js: no {lang.upper()} string for {spec['label']!r}, the label of preset field {field!r}")
+try:
+    pcfg = json.load(open(PRESETS_JSON, encoding="utf-8"))
+except Exception as e:
+    err.append(f"data/presets.json: missing or invalid ({e})")
+    pcfg = None
+preset_slugs = []
+if pcfg is not None:
+    if not isinstance(pcfg, dict) or not isinstance(pcfg.get("presets"), list) or not pcfg["presets"]:
+        err.append("data/presets.json: no presets list (issue #251)")
+    else:
+        if not isinstance(pcfg.get("meta"), dict):
+            err.append("data/presets.json: no meta block")
+        seen_slugs, plist = set(), list(records.values())
+        for i, pr in enumerate(pcfg["presets"]):
+            where = f"data/presets.json[{i}]"
+            if not isinstance(pr, dict):
+                err.append(f"{where}: must be an object")
+                continue
+            unknown = set(pr) - {"slug", "filters"}
+            if unknown:
+                err.append(f"{where}: unknown key(s) {', '.join(sorted(unknown))}")
+            slug = pr.get("slug")
+            where = f"data/presets.json {slug!r}"
+            if not isinstance(slug, str) or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug or ""):
+                err.append(f"{where}: slug must be lowercase words separated by hyphens")
+                continue
+            if slug in seen_slugs:
+                err.append(f"{where}: duplicate slug")
+            seen_slugs.add(slug)
+            preset_slugs.append(slug)
+            filters = pr.get("filters")
+            if not isinstance(filters, list) or not filters:
+                err.append(f"{where}: filters must be a non-empty list")
+                continue
+            for f in filters:
+                if not isinstance(f, dict) or set(f) != {"field", "op", "value"}:
+                    err.append(f"{where}: every filter needs exactly field, op and value")
+                    continue
+                field, op, val = f["field"], f["op"], f["value"]
+                spec = pf.get(field)
+                if spec is None:
+                    err.append(f"{where}: {field!r} is not one of the preset fields in assets/presets.js PRESET_FIELDS — "
+                               f"a preset may only reference existing filters and fields (issue #251)")
+                    continue
+                kind = spec.get("kind")
+                if kind in PRESET_KINDS and op not in PRESET_KINDS[kind]:
+                    err.append(f"{where}: op {op!r} is not allowed on {field!r} (allowed: {', '.join(PRESET_KINDS[kind])})")
+                    continue
+                if kind == "text":
+                    if not (isinstance(val, str) and val.strip()):
+                        err.append(f"{where}: {field} needs a non-empty text value")
+                    elif not any(r.get(field) == val for r in plist):
+                        err.append(f"{where}: no record has {field} = {val!r}")
+                elif kind == "verify":
+                    if val != "official":
+                        err.append(f"{where}: {field} only takes 'official' (the Maker-verified only filter)")
+                elif kind == "ip":
+                    if not (isinstance(val, str) and re.fullmatch(r"IP[0-9X]{2}", val)):
+                        err.append(f"{where}: {field} needs an IP rating such as IP54")
+                    elif not any(r.get(field) == val for r in plist):
+                        err.append(f"{where}: no record states {field} = {val!r}, so the IP filter control has no such choice")
+                elif kind in ("num", "price"):
+                    if isinstance(val, bool) or not isinstance(val, (int, float)) or val <= 0:
+                        err.append(f"{where}: {field} needs a positive number")
+                try:
+                    if not any(build_usecases.match_one(r, f) for r in plist):
+                        err.append(f"{where}: no robot matches {field} {op} {val!r}, so the filter is probably wrong")
+                except Exception as e:
+                    err.append(f"{where}: could not evaluate {field} {op} {val!r} ({e})")
+            if not any(all(build_usecases.match_one(r, f) for f in filters) for r in plist):
+                err.append(f"{where}: the preset matches 0 robots")
+    if preset_strings:
+        en_s, ko_s = preset_strings["en"], preset_strings["ko"]
+        for k in PRESET_I18N:
+            for lang, table in (("EN", en_s), ("KO", ko_s)):
+                if not str(table.get(k, "")).strip():
+                    err.append(f"assets/i18n.js: no {lang} string for {k!r}, which the use-case presets use (issue #251)")
+        for slug in preset_slugs:
+            k = slug.replace("-", "_")
+            for name_kind in ("name", "desc"):
+                key = f"preset_{name_kind}_{k}"
+                for lang, table in (("EN", en_s), ("KO", ko_s)):
+                    s = table.get(key)
+                    if not isinstance(s, str) or not s.strip():
+                        err.append(f"assets/i18n.js: no {lang} string for {key!r} (preset {slug!r}, issue #251)")
+                    elif PRESET_BANNED.search(s):
+                        err.append(f"assets/i18n.js {key!r} ({lang}): no score, ranking or recommendation wording in a preset (issue #251): "
+                                   f"{PRESET_BANNED.search(s).group(0)!r}")
+        want_keys = {f"preset_{n}_{s.replace('-', '_')}" for s in preset_slugs for n in ("name", "desc")}
+        for lang, table in (("EN", en_s), ("KO", ko_s)):
+            for key in table:
+                if key.startswith(("preset_name_", "preset_desc_")) and key not in want_keys:
+                    err.append(f"assets/i18n.js: {key!r} ({lang}) names no preset in data/presets.json")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
