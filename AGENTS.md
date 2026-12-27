@@ -823,3 +823,54 @@ python3 scripts/build_llms.py
 python3 scripts/validate.py
 python3 scripts/test_wikidata.py
 ```
+
+## 22. Korean search: 초성 matching and search aliases (`assets/search-ko.js`, `data/search_aliases.json`, issue #255)
+
+Korean visitors type initial consonants (초성, e.g. `ㅇㄴㅌㄹ`) or Korean transliterations of makers and
+models (유니트리, 보스턴다이내믹스); search must find them without changing the catalog's data or its
+result order.
+
+**Shared code.** `assets/search-ko.js` is loaded by both `index.html` and `table.html` and is the only
+place query normalisation and matching live:
+
+- `searchNorm(s)` — NFC-normalises and lower-cases (so an NFD query from macOS matches composed Hangul).
+- `searchIsChoseong(tok)` / `searchChoseong(s)` — a token made only of Hangul consonants (U+3131–U+314E)
+  is a 초성 query; `searchChoseong` maps each Hangul syllable to its initial consonant.
+- `loadSearchAliases()` — fetches `data/search_aliases.json` (a failed fetch leaves search working
+  without aliases); `searchAliasIndex()` indexes it by maker (`manufacturer`) and robot (`id`).
+- `searchBuild(rows, aliasIndex, texts, choTexts)` — builds one entry per record (`text` = normalised
+  fields + aliases; `cho` = 초성 of `name_ko` / `manufacturer_ko` + aliases). `index.html` passes
+  `name`, `manufacturer`, `name_ko`, `manufacturer_ko` and the Korean distributor names;
+  `table.html` passes the record's JSON text (its old search).
+- `searchEntryMatch(entry, query)` — every whitespace-separated token must match: a 초성-only token
+  must START a 초성 word (or the 초성 text with spaces removed, `ㅂㅅㅌㄷㅇ` → 보스턴 다이내믹스); any
+  other token is an ordinary substring. No score, no ranking, and the pages keep their own `.sort()`
+  (index: maker then name; table: the column sort).
+
+**`data/search_aliases.json` — search only.** Makers are keyed by the exact `manufacturer` value in
+`data/robots.json`, robots by the record `id`:
+
+```json
+{"meta": {"updated": "2026-12-28", "note": "…", "rule": "…"},
+ "makers": [{"manufacturer": "Unitree Robotics", "aliases": ["유니트리", "유니트리 로보틱스"],
+             "sources": ["https://…"]}],
+ "robots": [{"id": "tesla-optimus", "aliases": ["옵티머스"], "sources": ["https://…"]}]}
+```
+
+- An alias is a Korean spelling of the maker or robot that the maker's Korean page or Korean press
+  uses; every entry lists the URL(s) where it was checked in `sources`. Korean (Hangul, NFC), no
+  duplicates inside an entry.
+- At least **50 makers** carry Korean aliases (acceptance of issue #255; 66 manufacturer entries,
+  130 maker aliases and 21 robot entries as of 2026-12-28).
+- **Never a spec or a name**: an alias is not written into any record, is not exported to the API/CSV/
+  Parquet/md/llms files and is never shown as a robot name, manufacturer or spec value. Do not add an
+  `aliases` field to a record; edit only `data/search_aliases.json` for this feature.
+- Add an alias only with a source; no scoring or ranking wording.
+
+**To check:** `python3 scripts/validate.py` runs the whole check through `scripts/test_search_ko.py`
+(`check(root)`) — alias file structure and the 50-maker minimum, aliases kept out of records, both
+pages loading the shared script and keeping the search box, GTM snippet, meta description and their
+own sort, and 32 query/expected-id pairs (alias, 초성-only, NFD; positive and negative) over the real
+records. The shipped JS is executed through quickjs when installed, else through Node.js (present on
+the CI runner), so CI (`validate.yml` → `validate.py`) covers the query pairs too. Run it directly
+with `python3 scripts/test_search_ko.py`.

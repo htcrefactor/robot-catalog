@@ -1597,6 +1597,20 @@ if pcfg is not None:
             for key in table:
                 if key.startswith(("preset_name_", "preset_desc_")) and key not in want_keys:
                     err.append(f"assets/i18n.js: {key!r} ({lang}) names no preset in data/presets.json")
+# Korean search (issue #255): shared query normalisation (NFC/NFD), 초성 matching and search-only
+# aliases. scripts/test_search_ko.py holds the whole check — data/search_aliases.json structure and
+# the 50-maker minimum, the aliases staying out of the records, index.html/table.html wiring and
+# their unchanged result sort, and the query/expected-id pairs over the real records (the shipped
+# assets/search-ko.js is executed through quickjs when installed, else through Node.js). Running
+# it here is what puts it in CI: .github/workflows/validate.yml runs this script on every PR.
+try:
+    import test_search_ko  # noqa: E402
+    _ko_err, _ko_info = test_search_ko.check(root)
+    for _e in _ko_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_search_ko.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
