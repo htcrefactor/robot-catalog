@@ -823,3 +823,68 @@ python3 scripts/build_llms.py
 python3 scripts/validate.py
 python3 scripts/test_wikidata.py
 ```
+
+## 22. Embeddable spec card and oEmbed (`embed.html`, `assets/embed.js`, `data/oembed/`, issue #254)
+
+Bloggers, researchers and journalists can put one robot's card on their own page: `embed.html` is a
+compact, self-contained card built for an iframe, and a per-robot oEmbed response sits beside the
+data. Issue #159 added the card and the Embed / cite dialog; issue #254 adds the photo, status,
+theme, Copy embed button, oEmbed files and the checks below.
+
+**Address.** `embed.html?id=<robot-id>&lang=en|ko&theme=light|dark`. `lang` switches the card's
+strings, values and Korean names; `theme=dark` (or `light`) overrides the page theme tokens from
+`assets/style.css` for the card only (it does not write `localStorage`). The page is `noindex`,
+has no EN/KO twin, carries the `GTM-N5QZLXVX` snippet and a meta description, has no frame-busting
+script, and is **excluded from `sitemap.xml`** — it exists to be embedded and `robot.html` stays
+the indexed document. An unknown or missing `id` shows a clear message.
+
+**What the card holds.** Built by `embedCardHTML()` in `assets/embed.js` from the record only:
+
+- photo (`image_url`) with the robot name as alt text, drawn only when the record has one;
+- maker (+ `manufacturer_ko` in KO), country, name (+ `name_ko` in KO);
+- tags: category, locomotion, `status` (when recorded) and the record's verification label
+  (`Official` / `Unconfirmed`);
+- up to **six headline specs** from `embedHeadlineSpecs()`, in this order: dimensions
+  (`length_mm`, `width_mm`, `height_mm`; a missing part is shown by name, e.g. `Height 1500 mm`),
+  weight (kg), payload (kg), max speed (m/s), runtime (h), battery (Wh), degrees of freedom, IP
+  rating, release year. Only values the record stores are shown — **an empty spec is omitted, never
+  printed as 0 or a dash** (a stored `0` stays `0`), and the list stops at six;
+- the official source link (only when the record has `official_url`), the
+  **Open in Robot Catalog** backlink to `robot.html?id=<id>`, and the checked date from
+  `data/specs/<id>.json` `checked` when the file carries one.
+
+Nothing is filled in, derived, scored or ranked; every string is in `assets/i18n.js` in EN and KO
+(`embed_*`).
+
+**Copy embed on robot.html.** Every robot page has a **Copy embed** button (`#copyEmbedBtn`,
+`embed_copy_btn`) that copies the `<iframe>` snippet built by `embedIframe()` (360 × 420, `id`,
+the current `lang`, the current `theme`, `&amp;` escaped in the snippet's HTML). If the clipboard
+is blocked, it opens the Embed / cite dialog and selects the snippet. The dialog also links the
+record's `data/oembed/<id>.json`.
+
+**Static oEmbed (`data/oembed/<id>.json`).** `scripts/build_oembed.py` (called by
+`scripts/merge.py`) writes one oEmbed 1.0 `rich` response per record: `version`, `type`,
+`provider_name`, `provider_url`, `title`, `author_name`, `author_url` (only when `official_url`),
+`thumbnail_url` (only when `image_url`), `width` 360, `height` 420 and `html` = the same iframe
+snippet defaulting to `lang=en&theme=light`. The output is deterministic; validate compares every
+file against a fresh build and fails on missing, stale or extra files.
+
+**Checks.** `scripts/validate.py` fails when `embed.html` or `assets/embed.js` is missing, when the
+page lacks the GTM snippet, meta description, noindex, `?id`/`?lang`/`?theme` handling or the
+card builder call, when it contains frame-busting, when `robot.html` lacks the Copy embed button,
+when `sitemap.xml` lists `embed.html`, when `data/oembed/` is out of date, or when an embed string
+is missing in EN or KO. `scripts/test_embed.py` runs the shipped helpers through quickjs over
+every record (six-spec cap, empty omitted, units, photo, status, links, KO text, snippet parity
+with `build_oembed.py`) and checks the oEmbed files.
+
+**To change:** `assets/embed.js` (card, snippet), `embed.html` (page), `assets/style.css`
+(`.embedcard` rules), `assets/i18n.js` (`embed_*` in both languages), then
+
+```
+python3 scripts/build_oembed.py
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/validate.py
+python3 scripts/test_embed.py
+```

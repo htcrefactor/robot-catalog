@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/price.js"></script><script src="assets/safety.js"></script><script src="assets/compute.js"></script><script src="assets/print.js"></script><script src="assets/structured-data.js"></script><meta name="description" content="Full published specs for a mobile robot, with sources."><title>Robot Catalog</title></head>
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/price.js"></script><script src="assets/safety.js"></script><script src="assets/compute.js"></script><script src="assets/print.js"></script><script src="assets/embed.js"></script><script src="assets/structured-data.js"></script><meta name="description" content="Full published specs for a mobile robot, with sources."><title>Robot Catalog</title></head>
 <body><script>nav("")</script><main id="m"><p class="muted">…</p></main><div id="foot"></div>
 <script>
 (async()=>{const d=await loadData();const fx=await loadFx();const ar=await fetch("data/archive.json",{cache:"no-cache"}).then(x=>x.ok?x.json():{}).catch(()=>({}));const QS=new URLSearchParams(location.search);const id=QS.get("id");const PRINTMODE=QS.get("print")==="1";if(PRINTMODE)document.documentElement.classList.add("printview");
@@ -153,7 +153,7 @@ m.innerHTML=`<p class="small"><a href="index.html">${t("back")}</a></p>
 <p><span class="tag" style="background:${CAT_COLORS[r.category]}22;color:${CAT_COLORS[r.category]}">${esc(tv(r.category))}</span><span class="tag plain">${esc(tv(r.locomotion))}</span><span class="tag plain">${esc(tv(r.status))}</span></p>
 <p>${esc(LANG==="ko"&&r.summary_ko?r.summary_ko:r.summary)}${LANG==="ko"&&!r.summary_ko&&r.summary?` <span class="muted small">(${t("summary_lang_note")})</span>`:""}</p>
 ${r.last_verified?`<p class="small muted">${t("checked_on",{d:esc(r.last_verified)})} · <a href="freshness.html">${t("nav_fresh")}</a></p>`:""}
-<p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("report_issue")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button> · <button class="btn inline" id="printBtn" type="button">${t("print_btn")}</button></p>
+<p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("report_issue")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button> · <button class="btn inline" id="copyEmbedBtn" type="button">${t("embed_copy_btn")}</button> · <button class="btn inline" id="printBtn" type="button">${t("print_btn")}</button></p>
 ${lnHtml}
 <div class="panel"><div class="cmphead"><h2>${t("completeness")}</h2><span class="cmpnum">${cm.pct}%</span><span class="small muted">${t("cmp_note",{n:cm.n,d:cm.d})}</span></div>
 <div class="cmpbar"><i style="width:${cm.pct}%"></i></div>
@@ -185,23 +185,29 @@ histBox.innerHTML=changeListHTML(h&&h.events);})();
 // APA-style citation of this record. id and URL come from the record and the site; the access date is
 // today on the reader's machine. Nothing here changes the record or the data.
 const CITE_SITE=new URL(".",location.href).href,CITE_URL=CITE_SITE+"robot.html?id="+encodeURIComponent(r.id);
-const CITE_EMBED=CITE_SITE+"embed.html?id="+encodeURIComponent(r.id)+(LANG==="ko"?"&amp;lang=ko":"");
+const CITE_THEME=document.documentElement.dataset.theme==="dark"?"dark":"light";
 const pad2=v=>String(v).padStart(2,"0");const nowD=new Date();const CITE_TODAY=`${nowD.getFullYear()}-${pad2(nowD.getMonth()+1)}-${pad2(nowD.getDate())}`;
 const CITE_MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const citeDate=s=>{const p=String(s||"").split("-");return p.length===3?(LANG==="ko"?`${p[0]}년 ${+p[1]}월 ${+p[2]}일`:`${CITE_MON[+p[1]-1]||p[1]} ${+p[2]}, ${p[0]}`):String(s||"");};
 const CITE_UPDATED=(d.meta&&d.meta.updated)||CITE_TODAY;
 const citeName=`${r.manufacturer} ${r.name}`;
 const citeVer=r.verification==="official"?t("pv_official"):t("pv_unconfirmed");
-const citeIframe=`<iframe src="${CITE_EMBED}" width="360" height="360" title="Robot Catalog — ${esc(citeName)}" loading="lazy" style="border:1px solid #e4e4e0;border-radius:12px;max-width:100%"></iframe>`;
+const citeIframe=embedIframe(r,{site:CITE_SITE,lang:LANG,theme:CITE_THEME});
 const citeBib=`@misc{robotcatalog:${r.id},\n  author       = {{Robot Catalog}},\n  title        = {${citeName}},\n  year         = {${String(CITE_UPDATED).slice(0,4)}},\n  howpublished = {\\url{${CITE_URL}}},\n  note         = {${t("cite_bib_note",{id:r.id,m:r.manufacturer,v:citeVer,a:CITE_TODAY})}}\n}`;
 const citeApa=t("cite_apa_form",{d:citeDate(CITE_UPDATED),n:citeName,a:citeDate(CITE_TODAY),u:CITE_URL});
 const citeDlg=document.createElement("dialog");citeDlg.className="citedlg";
-citeDlg.innerHTML=`<h2>${t("cite_title")}</h2><p class="small muted">${t("cite_intro")}</p>`+
+citeDlg.innerHTML=`<h2>${t("cite_title")}</h2><p class="small muted">${t("cite_intro")}</p><p class="small"><a href="data/oembed/${encodeURIComponent(r.id)}.json" target="_blank" rel="noopener">${t("embed_oembed_link")}</a></p>`+
  [["citeIframe","cite_iframe",citeIframe],["citeBib","cite_bibtex",citeBib],["citeApa","cite_apa",citeApa]].map(([pid,k,v])=>`<h3>${t(k)}</h3><pre class="citebox" id="${pid}">${esc(v)}</pre><button class="btn" data-copy="${pid}">${t("cite_copy")}</button>`).join("")+
  `<form method="dialog" style="margin-top:16px"><button class="btn">${t("cite_close")}</button></form>`;
 document.body.appendChild(citeDlg);
 const citeBtn=document.getElementById("citeBtn");
 if(citeBtn)citeBtn.onclick=()=>{citeDlg.showModal?citeDlg.showModal():citeDlg.setAttribute("open","")};
+const copyEmbedBtn=document.getElementById("copyEmbedBtn");
+if(copyEmbedBtn)copyEmbedBtn.onclick=async()=>{
+ try{await navigator.clipboard.writeText(citeIframe);copyEmbedBtn.textContent=t("embed_copied");}
+ catch(_){copyEmbedBtn.textContent=t("embed_copy_fail");citeDlg.showModal?citeDlg.showModal():citeDlg.setAttribute("open","");const pre=document.getElementById("citeIframe");if(pre){const rg=document.createRange();rg.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(rg);}}
+ setTimeout(()=>{copyEmbedBtn.textContent=t("embed_copy_btn")},2200);
+};
 citeDlg.addEventListener("click",async e=>{const b=e.target.closest&&e.target.closest("[data-copy]");if(!b)return;const pre=document.getElementById(b.dataset.copy);if(!pre)return;
  try{await navigator.clipboard.writeText(pre.textContent);}catch(_){const rg=document.createRange();rg.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(rg);b.textContent=t("cite_copy_fail");return;}
  b.textContent=t("cite_copied");setTimeout(()=>{b.textContent=t("cite_copy")},1800);});
