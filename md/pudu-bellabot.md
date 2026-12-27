@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=pudu-bellabot
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/pudu-bellabot.json
+- Wikidata: [Q126038574](https://www.wikidata.org/wiki/Q126038574)
 - Category: Indoor delivery
 - Locomotion: Wheeled
 - Manufacturer: Pudu Robotics (China)

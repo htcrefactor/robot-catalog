@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=boston-dynamics-bigdog
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/boston-dynamics-bigdog.json
+- Wikidata: [Q858422](https://www.wikidata.org/wiki/Q858422)
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Boston Dynamics (United States)

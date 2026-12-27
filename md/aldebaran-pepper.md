@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aldebaran-pepper
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aldebaran-pepper.json
+- Wikidata: [Q17190252](https://www.wikidata.org/wiki/Q17190252)
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Aldebaran (France)

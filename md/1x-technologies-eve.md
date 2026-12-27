@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=1x-technologies-eve
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/1x-technologies-eve.json
+- Wikidata: [Q63790055](https://www.wikidata.org/wiki/Q63790055)
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: 1X Technologies (Norway/USA)

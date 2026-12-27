@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=mitsubishi-wakamaru
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/mitsubishi-wakamaru.json
+- Wikidata: [Q2621822](https://www.wikidata.org/wiki/Q2621822)
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Mitsubishi Heavy Industries

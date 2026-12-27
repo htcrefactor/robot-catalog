@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=1x-neo
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/1x-neo.json
+- Wikidata: [Q140674077](https://www.wikidata.org/wiki/Q140674077)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: 1X Technologies (Norway)

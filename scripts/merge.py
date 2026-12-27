@@ -150,6 +150,7 @@ def main(argv):
     import build_stale_queue
     import build_api
     import build_parquet
+    import build_wikidata
     feed = build_feed.write()
     # the weekly digest pages (issue #213) read the history and robots.json just written
     chg = build_changes.write()
@@ -157,7 +158,10 @@ def main(argv):
     build_stale_queue.write()
     # the static JSON API (issue #197) is rebuilt from the robots.json just written
     api = build_api.write_all()
+    # the Wikidata linkage CSV (issue #250) joins the records with data/wikidata_makers.json
+    wd = build_wikidata.write()
     print(f"{len(robots)} robots -> data/robots.json, data/robots.csv ({len(CSV_COLUMNS)} columns); {len(changed)} changed, history and feeds updated")
+    print(f"data/wikidata_links.csv: {wd['robots']} rows, {wd['qids']} robot QIDs, {wd['maker_qids']} rows with a maker QID ({wd['makers_linked']} makers mapped)")
     print(f"data/api/: {api['files']} files, largest {api['largest']} ({api['largest_bytes']} bytes)")
     # the Parquet export (issue #202) is rebuilt from the same robots.json and data/specs/*.json.
     # PyArrow is a build-only dependency (scripts/requirements.txt); without it the merge still

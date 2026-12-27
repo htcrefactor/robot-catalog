@@ -14,6 +14,7 @@ Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots b
 - Battery and charging: 84 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
 - Official downloads: 80 records link maker-published documents — datasheets, manuals, CAD and simulation models (URDF, MJCF, USD, Isaac Lab), and SDKs. Every link is the maker's own site, documentation site or repository, and is also listed in the record's sources; the mega table filters on them with ?dl=has|<type>. A record whose maker publishes none has no list.
 - Product lineage: 180 records name the maker's own product family (64 families) and, where the maker's page states it, link the previous or next model (predecessor_ids / successor_ids, always reciprocal) with the maker page behind it. The robot page shows a Lineage strip only when a record carries one of these values, and the mega table filters on the family with ?family=<name>. A relation the maker does not state is left empty.
+- Wikidata linkage: 27 robots carry a Wikidata item (the record field `wikidata_qid`) and 87 maker names map to a Wikidata item in data/wikidata_makers.json; the JSON-LD Product sameAs lists the Wikidata URL. Identifiers only — no spec value comes from Wikidata — and a robot or maker whose match is not verified is left empty. data/wikidata_links.csv exports id,qid,maker_qid.
 - To cite a spec, link the robot's page and the maker document printed next to the value in its Markdown file.
 - Attribution: some humanoid prices and sales status come from HumanoidStore open data (CC BY 4.0, humanoidstore.co); the records that use it say so in their Markdown file.
 
@@ -1363,6 +1364,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 
 - [Data schema](https://htcrefactor.github.io/robot-catalog/data/SCHEMA.md): what each record field means, and how unknown values are recorded.
 - [Raw records](https://htcrefactor.github.io/robot-catalog/data/robots.json): every robot as JSON — the file the site reads.
+- [Wikidata links CSV](https://htcrefactor.github.io/robot-catalog/data/wikidata_links.csv): id,qid,maker_qid — the robots and makers that match a Wikidata item (issue #250). Identifiers only; blank when no match is verified.
 - [Re-verification queue](https://htcrefactor.github.io/robot-catalog/data/stale_queue.json): every record in the order a verify agent should work it — never-dated records first, then the oldest check date (last_verified).
 - [Contributor and agent rules](https://htcrefactor.github.io/robot-catalog/AGENTS.md): scope, source rules and the per-issue workflow.
 - [Changelog](https://htcrefactor.github.io/robot-catalog/changelog.html): what changed in the data and when.

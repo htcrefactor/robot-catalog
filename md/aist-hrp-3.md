@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aist-hrp-3
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aist-hrp-3.json
+- Wikidata: [Q11222873](https://www.wikidata.org/wiki/Q11222873)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: AIST (Japan)

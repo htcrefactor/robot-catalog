@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=atlas-robotics-levo
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/atlas-robotics-levo.json
+- Wikidata: [Q140450729](https://www.wikidata.org/wiki/Q140450729)
 - Category: AMR
 - Locomotion: Wheeled
 - Manufacturer: Atlas Robotics (United States)

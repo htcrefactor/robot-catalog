@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=robotis-darwin-op
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/robotis-darwin-op.json
+- Wikidata: [Q1151719](https://www.wikidata.org/wiki/Q1151719)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: ROBOTIS (South Korea)

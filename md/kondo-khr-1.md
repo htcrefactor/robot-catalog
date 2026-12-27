@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=kondo-khr-1
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/kondo-khr-1.json
+- Wikidata: [Q1050572](https://www.wikidata.org/wiki/Q1050572)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Kondo Kagaku (Japan)

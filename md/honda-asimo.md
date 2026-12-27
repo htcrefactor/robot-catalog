@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honda-asimo
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honda-asimo.json
+- Wikidata: [Q297769](https://www.wikidata.org/wiki/Q297769)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Honda (Japan)

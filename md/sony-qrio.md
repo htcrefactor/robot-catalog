@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=sony-qrio
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/sony-qrio.json
+- Wikidata: [Q1134062](https://www.wikidata.org/wiki/Q1134062)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Sony (Japan)

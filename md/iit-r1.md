@@ -2,6 +2,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=iit-r1
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/iit-r1.json
+- Wikidata: [Q115858991](https://www.wikidata.org/wiki/Q115858991)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Istituto Italiano di Tecnologia (IIT) (Italy)

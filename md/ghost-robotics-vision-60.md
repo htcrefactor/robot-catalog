@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ghost-robotics-vision-60
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ghost-robotics-vision-60.json
+- Wikidata: [Q133575991](https://www.wikidata.org/wiki/Q133575991)
 - Category: Quadruped
 - Locomotion: Legged
 - Manufacturer: Ghost Robotics (United States)

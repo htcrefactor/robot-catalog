@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=nudt-xianxingzhe
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/nudt-xianxingzhe.json
+- Wikidata: [Q831164](https://www.wikidata.org/wiki/Q831164)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: National University of Defense Technology (NUDT) (China)

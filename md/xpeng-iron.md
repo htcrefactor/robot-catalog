@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xpeng-iron
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xpeng-iron.json
+- Wikidata: [Q140917559](https://www.wikidata.org/wiki/Q140917559)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Xpeng (China)

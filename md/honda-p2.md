@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=honda-p2
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/honda-p2.json
+- Wikidata: [Q9293563](https://www.wikidata.org/wiki/Q9293563)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Honda (Japan)

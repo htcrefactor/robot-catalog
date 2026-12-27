@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=neura-4ne1
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/neura-4ne1.json
+- Wikidata: [Q140880156](https://www.wikidata.org/wiki/Q140880156)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: NEURA Robotics (Germany)

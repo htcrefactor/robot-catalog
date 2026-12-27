@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=xiaomi-cyberone
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/xiaomi-cyberone.json
+- Wikidata: [Q114347343](https://www.wikidata.org/wiki/Q114347343)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Xiaomi (China)

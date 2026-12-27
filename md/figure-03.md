@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=figure-03
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/figure-03.json
+- Wikidata: [Q140674084](https://www.wikidata.org/wiki/Q140674084)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: Figure AI (United States)
