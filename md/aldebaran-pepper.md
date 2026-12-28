@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=aldebaran-pepper
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/aldebaran-pepper.json
+- Wikidata: [Q17190252](https://www.wikidata.org/wiki/Q17190252)
 - Category: Humanoid
 - Locomotion: Wheeled
 - Manufacturer: Aldebaran (France)
@@ -80,4 +81,4 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-29). Source repository: https://github.com/htcrefactor/robot-catalog*

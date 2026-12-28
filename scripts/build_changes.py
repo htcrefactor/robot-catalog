@@ -46,6 +46,7 @@ BOOKKEEPING = {
     "terrain_source", "api_source", "safety_source", "compute_source", "ros_source", "image_source",
     "lineage_source",
     "env_source", "env_note",
+    "wikidata_qid",
     "image_url", "data_source", "last_checked", "seen_on", "videos", "manufacturer_ko", "name_ko",
     "misc_reason", "original_category",
 }

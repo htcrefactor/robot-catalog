@@ -386,6 +386,8 @@ def robot_md(r, meta, spec, archive=None, names=None):
         a("")
     a("- Catalog page: %srobot.html?id=%s" % (BASE, r["id"]))
     a("- Structured data (schema.org Product, JSON-LD): %sjsonld/%s.json" % (BASE, r["id"]))
+    if r.get("wikidata_qid"):
+        a("- Wikidata: %s" % link("https://www.wikidata.org/wiki/" + r["wikidata_qid"], r["wikidata_qid"]))
     a("- Category: %s" % r["category"])
     if r.get("locomotion"):
         a("- Locomotion: %s" % r["locomotion"])
@@ -614,6 +616,13 @@ def build_llms(data, specs):
     with_lineage = sum(1 for r in robots if r.get("product_family") or r.get("predecessor_ids") or r.get("successor_ids"))
     families = len({r.get("product_family") for r in robots if r.get("product_family")})
     with_environment = sum(1 for r in robots if environment_bits(r))
+    with_wikidata = sum(1 for r in robots if r.get("wikidata_qid"))
+    wd_makers = 0
+    try:
+        wd_doc = json.load(open(os.path.join(ROOT, "data", "wikidata_makers.json"), encoding="utf-8"))
+        wd_makers = len(wd_doc.get("makers") or {})
+    except Exception:
+        pass
 
     out = []
     a = out.append
@@ -668,6 +677,11 @@ def build_llms(data, specs):
       "document in env_source; the mega table filters on them with ?cleanroom=, ?esd=1|0, "
       "?washdown=1|0, ?noise=has|60|70 and ?expctl=has. A record whose maker states nothing keeps "
       "none of these fields." % with_environment)
+    a("- Wikidata linkage: %d robots carry a Wikidata item (the record field `wikidata_qid`) and "
+      "%d maker names map to a Wikidata item in data/wikidata_makers.json; the JSON-LD Product "
+      "sameAs lists the Wikidata URL. Identifiers only — no spec value comes from Wikidata — and a "
+      "robot or maker whose match is not verified is left empty. data/wikidata_links.csv exports "
+      "id,qid,maker_qid." % (with_wikidata, wd_makers))
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -819,6 +833,9 @@ def build_llms(data, specs):
       "recorded." % BASE)
     a("- [Raw records](%sdata/robots.json): every robot as JSON — the file the site reads."
       % BASE)
+    a("- [Wikidata links CSV](%sdata/wikidata_links.csv): id,qid,maker_qid — the robots and makers "
+      "that match a Wikidata item (issue #250). Identifiers only; blank when no match is verified."
+      % BASE)
     a("- [Re-verification queue](%sdata/stale_queue.json): every record in the order a verify agent "
       "should work it — never-dated records first, then the oldest check date (last_verified)."
       % BASE)
@@ -870,6 +887,8 @@ def build_llms_full(data, specs):
             a("- " + " · ".join(facts))
             if r.get("summary"):
                 a("- Summary: " + plain(r["summary"]))
+            if r.get("wikidata_qid"):
+                a("- Wikidata: %s — https://www.wikidata.org/wiki/%s" % (r["wikidata_qid"], r["wikidata_qid"]))
             rows = core_rows(r)
             if rows:
                 a("- Specs: " + "; ".join("%s %s" % (label, value) for label, value in rows))

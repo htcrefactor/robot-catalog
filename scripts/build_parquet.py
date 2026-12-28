@@ -65,6 +65,7 @@ CORE_COLUMNS = [
     ("has_downloads", "bool"), ("download_types", "list"), ("downloads", "list"),
     ("product_family", "string"), ("predecessor_ids", "list"), ("successor_ids", "list"),
     ("lineage_source", "string"),
+    ("wikidata_qid", "string"), ("maker_wikidata_qid", "string"),
     ("cleanroom_class", "string"), ("esd_safe", "bool"), ("washdown_food_grade", "bool"),
     ("operating_noise_db", "float"), ("export_control_note", "string"),
     ("env_source", "string"), ("env_note", "string"),
@@ -200,13 +201,33 @@ def download_values(r):
     return {"has_downloads": bool(dls), "download_types": types or None, "downloads": entries or None}
 
 
-def core_rows(robots):
-    """robots.parquet rows: one per robot, sorted by id (a join key, not a ranking)."""
+def load_wikidata_makers(root=ROOT):
+    """manufacturer name -> Wikidata QID from data/wikidata_makers.json (issue #250)."""
+    path = os.path.join(root, "data", "wikidata_makers.json")
+    if not os.path.exists(path):
+        return {}
+    try:
+        doc = load_json(path)
+    except Exception:
+        return {}
+    return {name: e.get("wikidata_qid") for name, e in (doc.get("makers") or {}).items()
+            if isinstance(e, dict) and isinstance(e.get("wikidata_qid"), str)}
+
+
+def core_rows(robots, maker_qids=None):
+    """robots.parquet rows: one per robot, sorted by id (a join key, not a ranking).
+
+    `maker_wikidata_qid` is the Wikidata item of the robot's manufacturer from
+    data/wikidata_makers.json (issue #250); it is an identifier only and empty when unmapped.
+    """
+    if maker_qids is None:
+        maker_qids = load_wikidata_makers()
     rows = []
     for r in sorted(robots, key=lambda x: x.get("id") or ""):
         rid = r.get("id")
         row = {}
         derived = download_values(r)
+        derived["maker_wikidata_qid"] = maker_qids.get(r.get("manufacturer"))
         for column, kind in CORE_COLUMNS:
             value = derived[column] if column in derived else r.get(column)
             row[column] = _convert(rid, column, kind, value)
@@ -309,11 +330,11 @@ def table_bytes(pa, pq, table):
     return sink.getvalue().to_pybytes()
 
 
-def build_all(robots_data, specs):
+def build_all(robots_data, specs, maker_qids=None):
     """(robots.parquet bytes, robot_specs.parquet bytes, stats) as a fresh build."""
     pa, pq = _import_pyarrow()
     robots = robots_data["robots"]
-    core = core_rows(robots)
+    core = core_rows(robots, maker_qids)
     long_rows = spec_rows(robots, specs)
     digest = export_hash(core, long_rows)
     meta = _metadata(robots_data, len(long_rows), digest)
@@ -333,7 +354,7 @@ def build_all(robots_data, specs):
 def write_all(root=ROOT):
     """Write both Parquet files under data/export/ (atomically). Returns stats."""
     robots_data, specs = load_inputs(root)
-    rb, sb, stats = build_all(robots_data, specs)
+    rb, sb, stats = build_all(robots_data, specs, load_wikidata_makers(root))
     out_dir = os.path.join(root, EXPORT_DIR)
     os.makedirs(out_dir, exist_ok=True)
     for name, data in ((ROBOTS_FILE, rb), (SPECS_FILE, sb)):
@@ -529,7 +550,7 @@ def check(root=ROOT):
     ids = {r.get("id") for r in robots}
     specs = {rid: d for rid, d in specs.items() if rid in ids}
     try:
-        core = core_rows(robots)
+        core = core_rows(robots, load_wikidata_makers(root))
         long_rows = spec_rows(robots, specs)
     except Exception as e:
         return ["data/export: could not build the expected rows (%s)" % e]

@@ -94,7 +94,7 @@ def main():
     ok(not bad, "data: every env record cites an https env_source in sources and the values are valid",
        "; ".join(bad[:5]))
     ok(len(filled) >= 30, "data: at least 30 records carry a maker-stated environment value (%d)" % len(filled))
-    ok(len(robots) == 1045, "data: robot count is unchanged (1045)", str(len(robots)))
+    ok(len(robots) == 1046, "data: robot count is unchanged (1046)", str(len(robots)))
     for k in VALUE_FIELDS:
         ok(per_field[k] > 0, "data: %s is filled (%d records)" % (k, per_field[k]))
     print("     filled: %d records from %d makers — %s"

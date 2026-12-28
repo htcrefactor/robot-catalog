@@ -26,6 +26,7 @@ CSV_COLUMNS = [
     "product_family", "predecessor_ids", "successor_ids", "lineage_source",
     "cleanroom_class", "esd_safe", "washdown_food_grade", "operating_noise_db",
     "export_control_note", "env_source", "env_note",
+    "wikidata_qid",
     "price_usd", "price_note", "official_url", "summary",
     "sources", "verification", "last_verified", "data_source",
     "archive_url_count",
