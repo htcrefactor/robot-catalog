@@ -778,6 +778,12 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
 # the reciprocal predecessor/successor rule need the whole catalog in view.
 for _rid, _r in records.items():
     check_lineage(_r, _rid, records)
+# Wikidata linkage (issue #250): optional `wikidata_qid` per robot (format ^Q[0-9]+$, unique per
+# robot), maker-level QIDs in data/wikidata_makers.json, the data/wikidata_links.csv export
+# (id,qid,maker_qid), the Wikidata URL in each robot's JSON-LD sameAs, the API schema and the
+# dataset card. Identifiers only: no spec value is taken from Wikidata.
+import build_wikidata  # noqa: E402
+err += build_wikidata.check(root)
 check_support_specs(records)
 robots_json = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))
 built = robots_json["robots"]
@@ -1316,6 +1322,72 @@ err += build_parquet.check(root)
 # left on an older data version fails the freshness check).
 import build_changes  # noqa: E402
 err += build_changes.check(root)
+# Print-ready spec sheet (issue #240): robot.html adds a "Print / save as PDF" button and a print-only
+# spec sheet (#printSheet) built by assets/print.js, shown by the @media print rules (and the ?print=1
+# view) in assets/style.css. Every string the sheet uses must exist in EN and KO, the group order
+# must match the glossary (scripts/build_glossary.py GROUPS), the head keeps the GTM snippet, meta
+# description and UTF-8 charset, and no pre-rendered PDF is shipped.
+PRINT_JS = os.path.join(root, "assets", "print.js")
+PRINT_I18N = ["print_btn", "print_doc_label", "print_field", "print_value", "print_source",
+              "print_photo_credit", "print_catalog_url", "print_last_verified",
+              "print_last_verified_none", "print_spec_checked", "print_license", "print_note",
+              "print_no_values"]
+print_js = open(PRINT_JS, encoding="utf-8").read() if os.path.exists(PRINT_JS) else ""
+print_page = open(os.path.join(root, "robot.html"), encoding="utf-8").read()
+print_css = open(os.path.join(root, "assets", "style.css"), encoding="utf-8").read()
+print_i18n = open(os.path.join(root, "assets", "i18n.js"), encoding="utf-8").read()
+pi_ko = print_i18n.find("\nko:{")
+pi_en, pi_ko_txt = (print_i18n[:pi_ko], print_i18n[pi_ko:]) if pi_ko > 0 else (print_i18n, "")
+if not print_js:
+    err.append("assets/print.js is missing (issue #240: print-ready spec sheet)")
+else:
+    pm = re.search(r"const PS_GROUPS=\[([^\]]*)\]", print_js)
+    pg = re.findall(r'"([^"]+)"', pm.group(1)) if pm else []
+    if not pm:
+        err.append("assets/print.js: no PS_GROUPS list, so the print sheet does not follow the glossary group order")
+    elif pg != build_glossary.GROUPS:
+        err.append("assets/print.js: PS_GROUPS and scripts/build_glossary.py GROUPS differ — "
+                   "the print sheet groups must match the glossary")
+    if "function printSheetHTML(" not in print_js:
+        err.append("assets/print.js: no printSheetHTML(), so the robot page cannot build the sheet")
+    pused = set(re.findall(r't\("([A-Za-z0-9_]+)"(?!\s*\+)', print_js)) | set(PRINT_I18N)
+    for k in sorted(pused):
+        pat = r'(?<![A-Za-z0-9_])' + re.escape(k) + r'\s*:'
+        if not re.search(pat, pi_en):
+            err.append(f"assets/i18n.js: no EN string for {k!r}, which the print sheet uses")
+        if not re.search(pat, pi_ko_txt):
+            err.append(f"assets/i18n.js: no KO string for {k!r}, which the print sheet uses")
+for needle, why in (("assets/print.js", "the print sheet script"),
+                    ('id="printBtn"', "the Print / save as PDF button"),
+                    ('t("print_btn")', "the button label"),
+                    ('id="printSheet"', "the print sheet container"),
+                    ("printSheetHTML(", "the print sheet builder call"),
+                    ('QS.get("print")', "the ?print=1 view switch"),
+                    ("classList.add(\"printview\")", "the ?print=1 view class"),
+                    ("window.print()", "the print dialog call"),
+                    ("GTM-N5QZLXVX", "the GTM snippet"),
+                    ('<meta name="description"', "a meta description"),
+                    ('<meta charset="utf-8">', "the UTF-8 charset")):
+    if needle not in print_page:
+        err.append(f"robot.html has no {why} (issue #240 print sheet)")
+for needle, why in (("@media print", "a print stylesheet"),
+                    ("@page", "an @page size rule"),
+                    ("header.top", "a rule that hides the top navigation in print"),
+                    (".noprint", "a rule that hides buttons and controls in print"),
+                    ("html.printview", "the ?print=1 view rules"),
+                    ("data-theme=dark", "a rule that clears dark mode in print"),
+                    ("Noto Sans KR", "a Korean font fallback for print")):
+    if needle not in print_css:
+        err.append(f"assets/style.css has no {why} (issue #240 print sheet)")
+print_pdfs = []
+for dp, dns, fns in os.walk(root):
+    dns[:] = [d for d in dns if not d.startswith(".")]
+    for fn in fns:
+        if fn.lower().endswith(".pdf"):
+            print_pdfs.append(os.path.relpath(os.path.join(dp, fn), root).replace(os.sep, "/"))
+if print_pdfs:
+    err.append("pre-rendered PDF files are not part of the print sheet (issue #240): "
+               + ", ".join(print_pdfs[:5]))
 # Optional unit lint (issue #236): `python3 scripts/validate.py --lint-units` prints the warning count.
 # Off by default and advisory only — it never adds to `err` and changes nothing when the flag is absent.
 if "--lint-units" in sys.argv:
@@ -1393,6 +1465,280 @@ else:
     for part, lang in ((en_part, "EN"), (ko_part, "KO")):
         if not re.search(r'(?<![A-Za-z0-9_])report_issue\s*:', part):
             err.append(f"assets/i18n.js: no {lang} string for 'report_issue', which robot.html uses (issue #241)")
+# Use-case presets (issue #251): data/presets.json is a list of named filter bundles that table.html
+# and index.html both apply (the same ?preset=<slug>, the same controls). Every filter must name a
+# field the catalog stores from a maker source and both pages already filter on — the whitelist is
+# PRESET_FIELDS in assets/presets.js, whose requirement minima must exist in assets/reqfilter.js
+# REQ_FIELDS — an op its kind allows and a value the data holds; each filter and each preset must
+# match at least one robot. Every preset needs a name and a one-line description in assets/i18n.js
+# in EN and KO with no score, ranking or recommendation wording, and both pages keep the preset
+# container, the script, the controls a preset sets, the GTM snippet and the meta description.
+PRESETS_JSON = os.path.join(root, "data", "presets.json")
+PRESETS_JS = os.path.join(root, "assets", "presets.js")
+PRESET_KINDS = {"text": ["eq"], "verify": ["eq"], "num": ["gte"], "ip": ["ip_at_least"], "price": ["price_max_usd"]}
+PRESET_I18N = ["preset_title", "preset_title_t", "preset_active", "preset_clear", "preset_clear_t",
+               "preset_remove", "preset_cond_eq", "preset_cond_gte", "preset_cond_price",
+               "preset_cond_unknown", "preset_match_n", "preset_unknown_n", "preset_unknown_t",
+               "preset_note_unknown", "preset_note_included"]
+PRESET_BANNED = re.compile(r"\b(best|top|rank|ranked|ranking|score|scored|recommend|recommended|recommendation)\b", re.I)
+
+def _preset_fields(src):
+    m = re.search(r"const PRESET_FIELDS\s*=\s*\{(.*?)\n\};", src, re.S)
+    if not m:
+        return None
+    out = {}
+    for fm in re.finditer(r"(?:^|[\s,{])([a-z][a-z0-9_]*)\s*:\s*\{([^}]*)\}", m.group(1)):
+        name, body = fm.group(1), fm.group(2)
+        om = re.search(r"ops\s*:\s*\[([^\]]*)\]", body)
+        spec = {"ops": re.findall(r'"([^"]+)"', om.group(1)) if om else []}
+        for key in ("kind", "label", "unit", "req", "value", "param"):
+            km = re.search(r"\b" + key + r'\s*:\s*"([^"]*)"', body)
+            if km:
+                spec[key] = km.group(1)
+        out[name] = spec
+    return out
+
+preset_pages = {}
+for pname in ("table.html", "index.html"):
+    pp = os.path.join(root, pname)
+    ptxt = open(pp, encoding="utf-8").read() if os.path.exists(pp) else ""
+    preset_pages[pname] = ptxt
+    if not ptxt:
+        err.append(f"{pname} is missing (issue #251: use-case presets)")
+        continue
+    for needle, why in (('id="presets"', "the preset container (#presets)"),
+                        ("assets/presets.js", "the presets script (assets/presets.js)"),
+                        ("initPresets(", "the initPresets() call"),
+                        ("assets/reqfilter.js", "the shared requirement-minimum bar (assets/reqfilter.js)"),
+                        ("GTM-N5QZLXVX", "the GTM snippet"), ('<meta name="description"', "a meta description")):
+        if needle not in ptxt:
+            err.append(f"{pname}: no {why} (issue #251)")
+for fid, pname in (("cat", "table.html"), ("chips", "index.html"), ("status", "table.html"), ("status", "index.html"),
+                   ("ver", "table.html"), ("ver", "index.html"), ("pmax", "table.html"), ("pmax", "index.html")):
+    if f'id="{fid}"' not in preset_pages.get(pname, ""):
+        err.append(f"{pname}: no control id={fid!r}, which a use-case preset sets (issue #251)")
+if "assets/price.js" not in preset_pages.get("index.html", ""):
+    err.append("index.html: does not load assets/price.js, so the price preset filter (usdPrice) cannot run (issue #251)")
+rf_path = os.path.join(root, "assets", "reqfilter.js")
+rf_src = open(rf_path, encoding="utf-8").read() if os.path.exists(rf_path) else ""
+rm = re.search(r"const REQ_FIELDS=\[(.*?)\];", rf_src, re.S)
+req_map = {k: f for k, f in re.findall(r'\["([a-z_]+)","([a-z_]+)"', rm.group(1))} if rm else {}
+if "function set(values)" not in rf_src or "return {state:S,match,active,note,set}" not in rf_src:
+    err.append("assets/reqfilter.js: no set(values) writer for the use-case presets (issue #251)")
+preset_strings = None
+try:
+    preset_strings, _preset_vko = build_usecases.load_strings()
+except Exception as e:
+    err.append(f"assets/i18n.js: could not read the preset strings ({e})")
+pf = {}
+if not os.path.exists(PRESETS_JS):
+    err.append("assets/presets.js is missing (issue #251: use-case presets)")
+else:
+    pjs = open(PRESETS_JS, encoding="utf-8").read()
+    pf = _preset_fields(pjs) or {}
+    if not pf:
+        err.append("assets/presets.js: no PRESET_FIELDS map, so the fields a preset may set are not declared (issue #251)")
+    for field, spec in pf.items():
+        kind = spec.get("kind")
+        if kind not in PRESET_KINDS:
+            err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: unknown kind {kind!r}")
+            continue
+        if sorted(spec.get("ops") or []) != sorted(PRESET_KINDS[kind]):
+            err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: ops must be {PRESET_KINDS[kind]}")
+        if kind != "price" and not any(field in r for r in records.values()):
+            err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: no record carries this field — "
+                       f"a preset may only reference existing fields (issue #251)")
+        if spec.get("req"):
+            if spec["req"] not in req_map:
+                err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: req {spec['req']!r} is not in assets/reqfilter.js REQ_FIELDS")
+            elif req_map[spec["req"]] != field:
+                err.append(f"assets/presets.js PRESET_FIELDS[{field!r}]: req {spec['req']!r} filters {req_map[spec['req']]!r} in assets/reqfilter.js, not {field!r}")
+    if preset_strings:
+        for key in sorted(set(re.findall(r'(?<![A-Za-z0-9_])t\("([A-Za-z0-9_]+)"(?!\s*\+)', pjs))):
+            for lang in ("en", "ko"):
+                if key not in preset_strings[lang]:
+                    err.append(f"assets/i18n.js: no {lang.upper()} string for {key!r}, which assets/presets.js uses")
+        for field, spec in pf.items():
+            if spec.get("label"):
+                for lang in ("en", "ko"):
+                    if spec["label"] not in preset_strings[lang]:
+                        err.append(f"assets/i18n.js: no {lang.upper()} string for {spec['label']!r}, the label of preset field {field!r}")
+try:
+    pcfg = json.load(open(PRESETS_JSON, encoding="utf-8"))
+except Exception as e:
+    err.append(f"data/presets.json: missing or invalid ({e})")
+    pcfg = None
+preset_slugs = []
+if pcfg is not None:
+    if not isinstance(pcfg, dict) or not isinstance(pcfg.get("presets"), list) or not pcfg["presets"]:
+        err.append("data/presets.json: no presets list (issue #251)")
+    else:
+        if not isinstance(pcfg.get("meta"), dict):
+            err.append("data/presets.json: no meta block")
+        seen_slugs, plist = set(), list(records.values())
+        for i, pr in enumerate(pcfg["presets"]):
+            where = f"data/presets.json[{i}]"
+            if not isinstance(pr, dict):
+                err.append(f"{where}: must be an object")
+                continue
+            unknown = set(pr) - {"slug", "filters"}
+            if unknown:
+                err.append(f"{where}: unknown key(s) {', '.join(sorted(unknown))}")
+            slug = pr.get("slug")
+            where = f"data/presets.json {slug!r}"
+            if not isinstance(slug, str) or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug or ""):
+                err.append(f"{where}: slug must be lowercase words separated by hyphens")
+                continue
+            if slug in seen_slugs:
+                err.append(f"{where}: duplicate slug")
+            seen_slugs.add(slug)
+            preset_slugs.append(slug)
+            filters = pr.get("filters")
+            if not isinstance(filters, list) or not filters:
+                err.append(f"{where}: filters must be a non-empty list")
+                continue
+            for f in filters:
+                if not isinstance(f, dict) or set(f) != {"field", "op", "value"}:
+                    err.append(f"{where}: every filter needs exactly field, op and value")
+                    continue
+                field, op, val = f["field"], f["op"], f["value"]
+                spec = pf.get(field)
+                if spec is None:
+                    err.append(f"{where}: {field!r} is not one of the preset fields in assets/presets.js PRESET_FIELDS — "
+                               f"a preset may only reference existing filters and fields (issue #251)")
+                    continue
+                kind = spec.get("kind")
+                if kind in PRESET_KINDS and op not in PRESET_KINDS[kind]:
+                    err.append(f"{where}: op {op!r} is not allowed on {field!r} (allowed: {', '.join(PRESET_KINDS[kind])})")
+                    continue
+                if kind == "text":
+                    if not (isinstance(val, str) and val.strip()):
+                        err.append(f"{where}: {field} needs a non-empty text value")
+                    elif not any(r.get(field) == val for r in plist):
+                        err.append(f"{where}: no record has {field} = {val!r}")
+                elif kind == "verify":
+                    if val != "official":
+                        err.append(f"{where}: {field} only takes 'official' (the Maker-verified only filter)")
+                elif kind == "ip":
+                    if not (isinstance(val, str) and re.fullmatch(r"IP[0-9X]{2}", val)):
+                        err.append(f"{where}: {field} needs an IP rating such as IP54")
+                    elif not any(r.get(field) == val for r in plist):
+                        err.append(f"{where}: no record states {field} = {val!r}, so the IP filter control has no such choice")
+                elif kind in ("num", "price"):
+                    if isinstance(val, bool) or not isinstance(val, (int, float)) or val <= 0:
+                        err.append(f"{where}: {field} needs a positive number")
+                try:
+                    if not any(build_usecases.match_one(r, f) for r in plist):
+                        err.append(f"{where}: no robot matches {field} {op} {val!r}, so the filter is probably wrong")
+                except Exception as e:
+                    err.append(f"{where}: could not evaluate {field} {op} {val!r} ({e})")
+            if not any(all(build_usecases.match_one(r, f) for f in filters) for r in plist):
+                err.append(f"{where}: the preset matches 0 robots")
+    if preset_strings:
+        en_s, ko_s = preset_strings["en"], preset_strings["ko"]
+        for k in PRESET_I18N:
+            for lang, table in (("EN", en_s), ("KO", ko_s)):
+                if not str(table.get(k, "")).strip():
+                    err.append(f"assets/i18n.js: no {lang} string for {k!r}, which the use-case presets use (issue #251)")
+        for slug in preset_slugs:
+            k = slug.replace("-", "_")
+            for name_kind in ("name", "desc"):
+                key = f"preset_{name_kind}_{k}"
+                for lang, table in (("EN", en_s), ("KO", ko_s)):
+                    s = table.get(key)
+                    if not isinstance(s, str) or not s.strip():
+                        err.append(f"assets/i18n.js: no {lang} string for {key!r} (preset {slug!r}, issue #251)")
+                    elif PRESET_BANNED.search(s):
+                        err.append(f"assets/i18n.js {key!r} ({lang}): no score, ranking or recommendation wording in a preset (issue #251): "
+                                   f"{PRESET_BANNED.search(s).group(0)!r}")
+        want_keys = {f"preset_{n}_{s.replace('-', '_')}" for s in preset_slugs for n in ("name", "desc")}
+        for lang, table in (("EN", en_s), ("KO", ko_s)):
+            for key in table:
+                if key.startswith(("preset_name_", "preset_desc_")) and key not in want_keys:
+                    err.append(f"assets/i18n.js: {key!r} ({lang}) names no preset in data/presets.json")
+# Korean search (issue #255): shared query normalisation (NFC/NFD), 초성 matching and search-only
+# aliases. scripts/test_search_ko.py holds the whole check — data/search_aliases.json structure and
+# the 50-maker minimum, the aliases staying out of the records, index.html/table.html wiring and
+# their unchanged result sort, and the query/expected-id pairs over the real records (the shipped
+# assets/search-ko.js is executed through quickjs when installed, else through Node.js). Running
+# it here is what puts it in CI: .github/workflows/validate.yml runs this script on every PR.
+try:
+    import test_search_ko  # noqa: E402
+    _ko_err, _ko_info = test_search_ko.check(root)
+    for _e in _ko_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_search_ko.py: check could not run ({_e})")
+# Embeddable spec card and static oEmbed files (issue #254, extending #159): embed.html exists,
+# draws the card through assets/embed.js with ?id/lang/theme support and no frame-busting, keeps
+# the GTM snippet, meta description and a noindex meta, robot.html has the Copy embed button that
+# copies the iframe snippet, embed.html is not listed in sitemap.xml, and data/oembed/<id>.json
+# equals a fresh build for every record (scripts/build_oembed.py, run by scripts/merge.py).
+import build_oembed  # noqa: E402
+err += build_oembed.check(root)
+EMBED_HTML = os.path.join(root, "embed.html")
+EMBED_JS = os.path.join(root, "assets", "embed.js")
+EMBED_I18N = ["embed_title", "embed_not_found", "embed_no_id", "embed_official", "embed_open",
+              "embed_oembed_link", "embed_checked", "embed_copy_btn", "embed_copied", "embed_copy_fail",
+              "dims", "height", "weight", "payload", "max_speed", "runtime", "battery", "dof", "ip", "released",
+              "f_length", "f_width", "f_height", "pv_official", "pv_official_t", "pv_unconfirmed",
+              "pv_unconfirmed_t", "pv_unchecked_t"]
+if not os.path.exists(EMBED_HTML):
+    err.append("embed.html is missing (issue #254: embeddable spec card)")
+else:
+    et = open(EMBED_HTML, encoding="utf-8").read()
+    for needle, why in (("GTM-N5QZLXVX", "the GTM snippet"), ('<meta name="description"', "a meta description"),
+                        ('content="noindex', "a noindex robots meta"), ("assets/embed.js", "the card script (assets/embed.js)"),
+                        ('P.get("id")', "the ?id parameter"), ('P.get("lang")', "the ?lang parameter"),
+                        ('P.get("theme")', "the ?theme parameter"), ("embedCardHTML(", "the card builder call")):
+        if needle not in et:
+            err.append(f"embed.html has no {why} (issue #254)")
+    for needle in ("top.location", "window.top", "top != self", "top !== self", "self !== top", "frameElement"):
+        if needle in et:
+            err.append(f"embed.html must work inside an iframe, but contains {needle!r} (issue #254)")
+if not os.path.exists(EMBED_JS):
+    err.append("assets/embed.js is missing (issue #254: embeddable spec card)")
+else:
+    ej = open(EMBED_JS, encoding="utf-8").read()
+    for needle, why in (("EMBED_MAX_SPECS=6", "the six-headline-spec cap"),
+                        ("function embedHeadlineSpecs(", "the headline spec builder"),
+                        ("function embedCardHTML(", "the card builder"),
+                        ("function embedIframe(", "the iframe snippet builder"),
+                        ("r.image_url", "the photo"), ("r.official_url", "the official source link"),
+                        ("r.status", "the status"), ('t("embed_open")', "the Open in Robot Catalog backlink")):
+        if needle not in ej:
+            err.append(f"assets/embed.js has no {why} (issue #254)")
+    # Empty specs are omitted: only values passing hasVal() are pushed, never a dash or a 0 fallback.
+    if "hasVal(" not in ej or 'fmt(v,u)' not in ej:
+        err.append("assets/embed.js: headline specs must be filtered through hasVal() (issue #254: empty specs are omitted)")
+embed_rb = open(os.path.join(root, "robot.html"), encoding="utf-8").read()
+for needle, why in (("assets/embed.js", "loads assets/embed.js"),
+                    ('id="copyEmbedBtn"', "the Copy embed button (#copyEmbedBtn)"),
+                    ('t("embed_copy_btn")', "the Copy embed button label"),
+                    ("embedIframe(", "the iframe snippet builder call"),
+                    ('t("embed_oembed_link")', "the per-robot oEmbed JSON link")):
+    if needle not in embed_rb:
+        err.append(f"robot.html has no {why} (issue #254)")
+embed_sitemap = open(os.path.join(root, "sitemap.xml"), encoding="utf-8").read() if os.path.exists(os.path.join(root, "sitemap.xml")) else ""
+if "embed.html" in embed_sitemap:
+    err.append("sitemap.xml must not list embed.html: the card is noindex and exists to be embedded (issue #254)")
+embed_i18n = open(os.path.join(root, "assets", "i18n.js"), encoding="utf-8").read()
+ei_ko = embed_i18n.find("\nko:{")
+ei_en, ei_ko = (embed_i18n[:ei_ko], embed_i18n[ei_ko:]) if ei_ko > 0 else (embed_i18n, "")
+embed_used = set(EMBED_I18N)
+if os.path.exists(EMBED_JS):
+    embed_used |= set(re.findall(r't\("([A-Za-z0-9_]+)"(?!\s*\+)', open(EMBED_JS, encoding="utf-8").read()))
+for k in sorted(embed_used):
+    for lang_label, part in (("EN", ei_en), ("KO", ei_ko)):
+        if not re.search(r'(?<![A-Za-z0-9_])' + re.escape(k) + r'\s*:', part):
+            err.append(f"assets/i18n.js: no {lang_label} string for {k!r}, which the embed card uses (issue #254)")
+embed_css = open(os.path.join(root, "assets", "style.css"), encoding="utf-8").read()
+for needle, why in ((".card.embedcard .embedphoto", "a rule for the embed photo"),
+                    (".card.embedcard .embedtop", "a rule for the embed header layout"),
+                    ("body.embedbody", "the embed body rule")):
+    if needle not in embed_css:
+        err.append(f"assets/style.css has no {why} (issue #254)")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

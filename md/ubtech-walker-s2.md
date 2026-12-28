@@ -4,6 +4,7 @@
 
 - Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-walker-s2
 - Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/ubtech-walker-s2.json
+- Wikidata: [Q140880152](https://www.wikidata.org/wiki/Q140880152)
 - Category: Humanoid
 - Locomotion: Legged
 - Manufacturer: UBTECH Robotics (China)
@@ -300,4 +301,4 @@ Maker figures (product page and Walker S2 Product Manual V1.0, 2025-09-23): 176 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-26). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-29). Source repository: https://github.com/htcrefactor/robot-catalog*

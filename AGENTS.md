@@ -728,7 +728,218 @@ link and the form must keep the same name.
    submitted value is applied only where the maker's own official page, datasheet, manual or
    release states it.
 
-## 20. Support & warranty (`warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`, `spare_parts_availability`, issue #245)
+## 20. Print-ready spec sheet (`assets/print.js`, issue #240)
+
+Buyers hand a robot's specs to procurement, a supervisor or a grant reviewer as a document. Every
+robot page (`robot.html?id=<id>`) has a **Print / save as PDF** button (`#printBtn`, label
+`print_btn`) that opens the browser's print dialog on a print-only spec sheet; `robot.html?id=<id>&print=1`
+shows the same sheet on screen (`html.printview`) with the button at the top. **No pre-rendered PDF
+is shipped** — the sheet is made at print time.
+
+**What the sheet holds.** `assets/print.js` builds `#printSheet` from what the record and its full
+spec sheet (`data/specs/<id>.json`) already store:
+
+- header: robot name (Korean name beside it in KO), maker, category, locomotion, status, country,
+  summary, the record's provenance mark (`Official` / `Unconfirmed`), and the photo when the record
+  has `image_url` (alt = robot name, caption = `image_source` domain);
+- **glossary-grouped tables**: the robot page's core record fields (lineage, dimensions, speed,
+  payload, runtime, battery, terrain, safety, build-with-it, release year, price, downloads) and
+  every non-empty row of the full spec sheet, under the same groups and order as the glossary
+  (`PS_GROUPS` = `scripts/build_glossary.py` `GROUPS` = `GROUP_KO` in `assets/specs-i18n.js`), each row
+  with its source domain as a link (spec row `source`; core field `*_source`, else `official_url` or
+  the first `sources` URL) and the spec row's `note`; a core row and a spec row with the same label
+  and value are printed once;
+- footer: the check date (`last_verified`, else the spec sheet's `checked`, else "not yet dated"),
+  the absolute catalog URL (`…/robot.html?id=<id>`), and the CC BY 4.0 line from
+  `robots.json` `meta.license` / `license_url`.
+
+**Rules.** Only stored values: nothing is filled in, estimated, scored or ranked, and there are no
+score or ranking fields. An empty field is left out — never printed as zero or a dash; a stored `0`
+(e.g. a 0 mm turning radius) stays `0`. An `unconfirmed` record keeps its **Unconfirmed** mark in
+the sheet. `assets/style.css` hides the top navigation, buttons (`.noprint`), the footer and every
+other page block in `@media print`, shows only `#printSheet` (`@page A4 portrait`), clears dark
+theme tokens to a light sheet, and gives the sheet a Korean-capable font stack (Noto Sans KR /
+Apple SD Gothic Neo / Malgun Gothic). Every new UI string is in `assets/i18n.js` in EN and KO
+(`print_*`). `robot.html` keeps the `GTM-N5QZLXVX` snippet and its meta description.
+
+**To check:** `python3 scripts/validate.py` (page wiring, CSS rules, i18n parity, no PDF files) and
+`python3 scripts/test_print_sheet.py` (the shipped helpers in quickjs over real records: empty
+fields omitted, stored zero kept, glossary order, source domains, unconfirmed mark, photo, Korean
+text, dedupe).
+
+## 21. Wikidata linkage (`wikidata_qid`, issue #250)
+
+Researchers and Wikidata editors need a stable external identifier. A record may carry an optional
+`wikidata_qid` — the Wikidata item of the same robot — and `data/wikidata_makers.json` maps a
+manufacturer name to the Wikidata item of the maker. The full rule set is in `data/SCHEMA.md`
+("Wikidata linkage").
+
+```json
+// in a record
+"wikidata_qid": "Q57334737"
+
+// data/wikidata_makers.json
+{"checked": "2026-12-27",
+ "makers": {"Boston Dynamics": {"wikidata_qid": "Q2298325", "label": "Boston Dynamics"}}}
+```
+
+- **Verified matches only.** The item's label (or alias) matches the robot name, the item's
+  manufacturer (`P176`/`P178`), description or official website (`P856`) matches the record's maker,
+  and the release year agrees wherever both the record and Wikidata state one. A maker QID is filled
+  only for the same organisation (exact label or a name variant plus a robotics-company description,
+  an official website host matching the maker's URL, or a robot that names it manufacturer). Leave
+  the field empty when unsure — never guess.
+- **Identifiers only.** No spec value is copied from Wikidata (specs come from official maker sources
+  only), no score or ranking, `verification` is unchanged, and `sources` does not need the Wikidata
+  URL.
+- **Format and uniqueness.** `wikidata_qid` matches `^Q[0-9]+$` and one Wikidata item maps to one robot
+  record. In `data/wikidata_makers.json` every key must be a manufacturer in `data/robots.json`, a
+  QID may be shared only by spelling variants of one maker name (for example `ROBOTIS` / `Robotis`),
+  and the file carries the `checked` date (YYYY-MM-DD) of the lookup.
+
+**Where it shows.** `jsonld/<id>.json` `sameAs` lists the Wikidata URL next to `official_url`; the
+maker page `Organization` block lists the maker's Wikidata URL; `data/api/` passes `wikidata_qid`
+through on every record and carries the maker QID in the maker file and `index.json`; `openapi.json`
+describes both; `data/robots.csv` and `data/export/robots.parquet` gain `wikidata_qid` (the Parquet
+file also `maker_wikidata_qid`); `md/<id>.md`, `llms.txt` and `llms-full.txt` print it; and the
+dataset card (`data/export/README.md`) documents it. No UI string is added (the QID is exposed in
+data and JSON-LD, not as a visible label).
+
+**Exports.** `data/wikidata_links.csv` — one row per robot sorted by id, `id,qid,maker_qid` (empty
+when no match) — is written by `scripts/build_wikidata.py` (called by `scripts/merge.py`).
+`scripts/wikidata_unmatched.py` writes `data/reports/wikidata_unmatched.{json,md}`: the robots with
+no `wikidata_qid`, for a Wikidata editor to review (id, name, maker, category, release year, maker
+QID, official URL, Wikidata search link).
+
+**To change:** edit the record in `data/parts/` by id (append `wikidata_qid`) or edit
+`data/wikidata_makers.json`, then
+
+```
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_jsonld.py
+python3 scripts/build_makers.py
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/validate.py
+python3 scripts/test_wikidata.py
+```
+
+## 22. Korean search: 초성 matching and search aliases (`assets/search-ko.js`, `data/search_aliases.json`, issue #255)
+
+Korean visitors type initial consonants (초성, e.g. `ㅇㄴㅌㄹ`) or Korean transliterations of makers and
+models (유니트리, 보스턴다이내믹스); search must find them without changing the catalog's data or its
+result order.
+
+**Shared code.** `assets/search-ko.js` is loaded by both `index.html` and `table.html` and is the only
+place query normalisation and matching live:
+
+- `searchNorm(s)` — NFC-normalises and lower-cases (so an NFD query from macOS matches composed Hangul).
+- `searchIsChoseong(tok)` / `searchChoseong(s)` — a token made only of Hangul consonants (U+3131–U+314E)
+  is a 초성 query; `searchChoseong` maps each Hangul syllable to its initial consonant.
+- `loadSearchAliases()` — fetches `data/search_aliases.json` (a failed fetch leaves search working
+  without aliases); `searchAliasIndex()` indexes it by maker (`manufacturer`) and robot (`id`).
+- `searchBuild(rows, aliasIndex, texts, choTexts)` — builds one entry per record (`text` = normalised
+  fields + aliases; `cho` = 초성 of `name_ko` / `manufacturer_ko` + aliases). `index.html` passes
+  `name`, `manufacturer`, `name_ko`, `manufacturer_ko` and the Korean distributor names;
+  `table.html` passes the record's JSON text (its old search).
+- `searchEntryMatch(entry, query)` — every whitespace-separated token must match: a 초성-only token
+  must START a 초성 word (or the 초성 text with spaces removed, `ㅂㅅㅌㄷㅇ` → 보스턴 다이내믹스); any
+  other token is an ordinary substring. No score, no ranking, and the pages keep their own `.sort()`
+  (index: maker then name; table: the column sort).
+
+**`data/search_aliases.json` — search only.** Makers are keyed by the exact `manufacturer` value in
+`data/robots.json`, robots by the record `id`:
+
+```json
+{"meta": {"updated": "2026-12-28", "note": "…", "rule": "…"},
+ "makers": [{"manufacturer": "Unitree Robotics", "aliases": ["유니트리", "유니트리 로보틱스"],
+             "sources": ["https://…"]}],
+ "robots": [{"id": "tesla-optimus", "aliases": ["옵티머스"], "sources": ["https://…"]}]}
+```
+
+- An alias is a Korean spelling of the maker or robot that the maker's Korean page or Korean press
+  uses; every entry lists the URL(s) where it was checked in `sources`. Korean (Hangul, NFC), no
+  duplicates inside an entry.
+- At least **50 makers** carry Korean aliases (acceptance of issue #255; 66 manufacturer entries,
+  130 maker aliases and 21 robot entries as of 2026-12-28).
+- **Never a spec or a name**: an alias is not written into any record, is not exported to the API/CSV/
+  Parquet/md/llms files and is never shown as a robot name, manufacturer or spec value. Do not add an
+  `aliases` field to a record; edit only `data/search_aliases.json` for this feature.
+- Add an alias only with a source; no scoring or ranking wording.
+
+**To check:** `python3 scripts/validate.py` runs the whole check through `scripts/test_search_ko.py`
+(`check(root)`) — alias file structure and the 50-maker minimum, aliases kept out of records, both
+pages loading the shared script and keeping the search box, GTM snippet, meta description and their
+own sort, and 32 query/expected-id pairs (alias, 초성-only, NFD; positive and negative) over the real
+records. The shipped JS is executed through quickjs when installed, else through Node.js (present on
+the CI runner), so CI (`validate.yml` → `validate.py`) covers the query pairs too. Run it directly
+with `python3 scripts/test_search_ko.py`.
+## 22. Embeddable spec card and oEmbed (`embed.html`, `assets/embed.js`, `data/oembed/`, issue #254)
+
+Bloggers, researchers and journalists can put one robot's card on their own page: `embed.html` is a
+compact, self-contained card built for an iframe, and a per-robot oEmbed response sits beside the
+data. Issue #159 added the card and the Embed / cite dialog; issue #254 adds the photo, status,
+theme, Copy embed button, oEmbed files and the checks below.
+
+**Address.** `embed.html?id=<robot-id>&lang=en|ko&theme=light|dark`. `lang` switches the card's
+strings, values and Korean names; `theme=dark` (or `light`) overrides the page theme tokens from
+`assets/style.css` for the card only (it does not write `localStorage`). The page is `noindex`,
+has no EN/KO twin, carries the `GTM-N5QZLXVX` snippet and a meta description, has no frame-busting
+script, and is **excluded from `sitemap.xml`** — it exists to be embedded and `robot.html` stays
+the indexed document. An unknown or missing `id` shows a clear message.
+
+**What the card holds.** Built by `embedCardHTML()` in `assets/embed.js` from the record only:
+
+- photo (`image_url`) with the robot name as alt text, drawn only when the record has one;
+- maker (+ `manufacturer_ko` in KO), country, name (+ `name_ko` in KO);
+- tags: category, locomotion, `status` (when recorded) and the record's verification label
+  (`Official` / `Unconfirmed`);
+- up to **six headline specs** from `embedHeadlineSpecs()`, in this order: dimensions
+  (`length_mm`, `width_mm`, `height_mm`; a missing part is shown by name, e.g. `Height 1500 mm`),
+  weight (kg), payload (kg), max speed (m/s), runtime (h), battery (Wh), degrees of freedom, IP
+  rating, release year. Only values the record stores are shown — **an empty spec is omitted, never
+  printed as 0 or a dash** (a stored `0` stays `0`), and the list stops at six;
+- the official source link (only when the record has `official_url`), the
+  **Open in Robot Catalog** backlink to `robot.html?id=<id>`, and the checked date from
+  `data/specs/<id>.json` `checked` when the file carries one.
+
+Nothing is filled in, derived, scored or ranked; every string is in `assets/i18n.js` in EN and KO
+(`embed_*`).
+
+**Copy embed on robot.html.** Every robot page has a **Copy embed** button (`#copyEmbedBtn`,
+`embed_copy_btn`) that copies the `<iframe>` snippet built by `embedIframe()` (360 × 420, `id`,
+the current `lang`, the current `theme`, `&amp;` escaped in the snippet's HTML). If the clipboard
+is blocked, it opens the Embed / cite dialog and selects the snippet. The dialog also links the
+record's `data/oembed/<id>.json`.
+
+**Static oEmbed (`data/oembed/<id>.json`).** `scripts/build_oembed.py` (called by
+`scripts/merge.py`) writes one oEmbed 1.0 `rich` response per record: `version`, `type`,
+`provider_name`, `provider_url`, `title`, `author_name`, `author_url` (only when `official_url`),
+`thumbnail_url` (only when `image_url`), `width` 360, `height` 420 and `html` = the same iframe
+snippet defaulting to `lang=en&theme=light`. The output is deterministic; validate compares every
+file against a fresh build and fails on missing, stale or extra files.
+
+**Checks.** `scripts/validate.py` fails when `embed.html` or `assets/embed.js` is missing, when the
+page lacks the GTM snippet, meta description, noindex, `?id`/`?lang`/`?theme` handling or the
+card builder call, when it contains frame-busting, when `robot.html` lacks the Copy embed button,
+when `sitemap.xml` lists `embed.html`, when `data/oembed/` is out of date, or when an embed string
+is missing in EN or KO. `scripts/test_embed.py` runs the shipped helpers through quickjs over
+every record (six-spec cap, empty omitted, units, photo, status, links, KO text, snippet parity
+with `build_oembed.py`) and checks the oEmbed files.
+
+**To change:** `assets/embed.js` (card, snippet), `embed.html` (page), `assets/style.css`
+(`.embedcard` rules), `assets/i18n.js` (`embed_*` in both languages), then
+
+```
+python3 scripts/build_oembed.py
+python3 scripts/merge.py --notes "…"
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/validate.py
+python3 scripts/test_embed.py
+
+
+## 23. Support & warranty (`warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`, `spare_parts_availability`, issue #245)
 
 Buyers comparing robots cannot see what the maker promises after purchase: warranty length, what it
 covers, the service model, the software-support horizon and spare-part availability. Each record

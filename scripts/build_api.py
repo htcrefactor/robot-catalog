@@ -86,6 +86,12 @@ def _slug(text):
     return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", str(text or "").lower()))
 
 
+def wikidata_maker_qids(root=ROOT):
+    """manufacturer name -> Wikidata QID from data/wikidata_makers.json (issue #250)."""
+    import build_wikidata  # noqa: E402
+    return build_wikidata.maker_qid_map(build_wikidata.load_makers(root))
+
+
 def category_slug(text):
     """The category slug: the category lowercased with hyphens (`indoor-delivery`). The same rule
     names data/api/categories/<slug>.json and the per-category Atom feed feeds/category/<slug>.xml
@@ -243,6 +249,7 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             "predecessor_ids": {"type": "array", "items": {"type": "string"}, "description": "Catalog ids the maker states as the previous model(s); reciprocal with that record's successor_ids."},
             "successor_ids": {"type": "array", "items": {"type": "string"}, "description": "Catalog ids the maker states as the next model(s); reciprocal with that record's predecessor_ids."},
             "lineage_source": {"type": "string", "format": "uri", "description": "Maker page behind the lineage values; also listed in the record's sources."},
+            "wikidata_qid": {"type": "string", "pattern": "^Q[0-9]+$", "description": "Wikidata item of this robot (issue #250), present only when a Wikidata item verifiably matches the same product (label, maker, release year); absent when unverified. An identifier only — no spec value comes from Wikidata."},
             "warranty_period": {"type": "string", "description": "Maker-stated warranty period (issue #245), as the maker words it; absent when the maker states none."},
             "warranty_scope": {"type": "string", "description": "What the maker's warranty covers and excludes, as stated."},
             "service_model": {"type": "string", "description": "How the maker delivers repair and service (ship-in/RMA, on-site, remote), as stated."},
@@ -282,6 +289,7 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
                 "slug": {"type": "string", "description": "File name without .json; one of the maker slugs in index.json."},
                 "manufacturer": {"type": "string"},
                 "manufacturer_ko": {"type": "string", "description": "Korean maker name, only when a record stores one."},
+                "wikidata_qid": {"type": "string", "pattern": "^Q[0-9]+$", "description": "Wikidata item of the maker (issue #250), only when data/wikidata_makers.json maps this manufacturer; absent otherwise."},
                 "count": {"type": "integer", "description": "Number of records in `robots`."},
                 "endpoint": {"type": "string", "format": "uri"},
                 "robots": {"type": "array", "items": {"$ref": "#/components/schemas/RobotRecord"}, "description": "Records sorted by id."},
@@ -443,14 +451,20 @@ def build_all(robots_data, specs, spec_keys, aliases):
     out = {}
 
     maker_items = []
+    maker_wd = wikidata_maker_qids(ROOT)
     for e in makers:
         url = API_BASE + "makers/" + e["slug"] + ".json"
         content = {"slug": e["slug"], "manufacturer": e["manufacturer"]}
         if e.get("manufacturer_ko"):
             content["manufacturer_ko"] = e["manufacturer_ko"]
+        if maker_wd.get(e["manufacturer"]):
+            content["wikidata_qid"] = maker_wd[e["manufacturer"]]
         content.update({"count": e["count"], "endpoint": url, "robots": e["robots"]})
         out["makers/" + e["slug"] + ".json"] = _file(meta, content)
-        maker_items.append({"slug": e["slug"], "manufacturer": e["manufacturer"], "count": e["count"], "url": url})
+        item = {"slug": e["slug"], "manufacturer": e["manufacturer"], "count": e["count"], "url": url}
+        if maker_wd.get(e["manufacturer"]):
+            item["wikidata_qid"] = maker_wd[e["manufacturer"]]
+        maker_items.append(item)
 
     cat_items = []
     for e in cats:

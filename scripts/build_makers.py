@@ -35,10 +35,14 @@ from urllib.parse import quote
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_usecases as uc  # shared helpers: i18n table, number/price formatting, escaping
+import build_wikidata  # maker-level Wikidata QIDs (issue #250)
 
 ROOT = uc.ROOT
 BASE = uc.BASE
 OUT_DIR = os.path.join(ROOT, "maker")
+
+# Cache of manufacturer name -> Wikidata QID from data/wikidata_makers.json (issue #250).
+_MAKER_QIDS = None
 
 # A maker needs at least this many models in the catalog for a profile page of its own (issue #174).
 MIN_MODELS = 2
@@ -250,6 +254,14 @@ def meta_description(e, lang, T_, value_ko, cats):
     return text
 
 
+def maker_qid(name):
+    """The maker's Wikidata QID from data/wikidata_makers.json (issue #250), or None."""
+    global _MAKER_QIDS
+    if _MAKER_QIDS is None:
+        _MAKER_QIDS = build_wikidata.maker_qid_map(build_wikidata.load_makers(ROOT))
+    return _MAKER_QIDS.get(name)
+
+
 def render_page(e, entries, meta, strings, value_ko, lang):
     T_ = uc.T(strings, lang)
     name = maker_name(e, lang)
@@ -270,6 +282,9 @@ def render_page(e, entries, meta, strings, value_ko, lang):
         jsonld["alternateName"] = sub
     if len(cols) == 1:
         jsonld["address"] = {"@type": "PostalAddress", "addressCountry": cols[0]}
+    wdq = maker_qid(e["name"])
+    if wdq:
+        jsonld["sameAs"] = build_wikidata.qid_url(wdq)
     if sub == e["name"]:
         jsonld.pop("alternateName", None)
 

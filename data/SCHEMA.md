@@ -455,46 +455,48 @@ passes the fields through as stored and documents them in `openapi.json`; `md/<i
 `llms-full.txt` print them; `changes.html` / `changes.ko.html` list them as field changes with their
 labels; and `glossary.html` / `glossary.ko.html` define the three fields (EN and KO).
 
-## Support & warranty (`warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`, `spare_parts_availability`, issue #245)
+## Wikidata linkage (`wikidata_qid`, issue #250)
 
-Buyers ask what a maker promises after purchase. Each record may carry up to five optional,
-maker-stated text values plus the maker page behind them; a record whose maker states nothing
-omits every one of these keys.
+Researchers and Wikipedia/Wikidata editors join the records to other open datasets by identifier. A
+record may carry an optional `wikidata_qid` — the Wikidata item of the same product — and
+`data/wikidata_makers.json` maps a manufacturer name to the Wikidata item of the maker.
 
 ```json
-"warranty_period": "12 months",
-"warranty_scope": "Defects in material and workmanship that materially affect operation or performance; consumable or wearable components and purchased parts 90 days; prohibited uses void the warranty",
-"service_model": "No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description)",
-"software_support_policy": "Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions",
-"spare_parts_availability": "ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them",
-"support_source": "https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf"   // also in `sources`
+"wikidata_qid": "Q57334737"            // Wikidata item of this robot; omitted when no verified match
 ```
 
-- **Official maker sources only.** Each value comes from the maker's own page, datasheet, manual,
-  terms of sale or press release, and the URL behind the values is recorded in `support_source`
-  and listed in the record's `sources`. A reseller, competitor, aggregator or news article is never
-  a source, and a value the maker does not state is left out rather than inferred.
-- **The five fields** — `warranty_period` is the period the maker states, in months or in the
-  maker's words (per edition or component where the maker states it that way); `warranty_scope` is
-  what the warranty covers and excludes; `service_model` is how the maker delivers repair and
-  service (ship-in/RMA, on-site, remote) and any service plan it names; `software_support_policy`
-  is how long and how the maker supports software versions; `spare_parts_availability` is whether
-  and how the maker supplies spare parts. Each is plain text of at most 400 characters, trimmed.
-- **Where it shows.** `robot.html` adds a **Support & warranty** panel only when the record carries
-  one of the values, with the `support_source` link; the full spec sheet carries the same five keys
-  in a **Support & warranty** group (`data/specs/<id>.json`), each row with its own `source` URL and
-  the same value as the record field. `table.html` adds a Warranty column and a shareable
-  `?warranty=1` filter; `index.html` adds a "Warranty stated" filter chip. `data/robots.csv` gains
-  `warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`,
-  `spare_parts_availability` and `support_source`; `data/export/robots.parquet` carries the same six
-  columns; the static JSON API passes the record fields through as stored (documented in
-  `openapi.json`) and its `data/api/fields/<key>.json` files carry every spec-sheet row with its
-  source; `jsonld/<id>.json`, `md/<id>.md`, `llms.txt` and `llms-full.txt` print the values; and
-  `glossary.html` / `glossary.ko.html` define the five keys and fields (EN and KO).
-- **Checks.** `scripts/validate.py` fails on a non-string or over-long value, a missing or
-  non-http(s) `support_source`, a `support_source` that is not in `sources`, a Support & warranty spec
-  row outside the group or without a source URL, or a spec row whose value differs from the record
-  field. Nothing is scored or ranked, and `verification` is unchanged.
+```json
+// data/wikidata_makers.json
+{
+  "checked": "2026-12-27",
+  "makers": {
+    "Boston Dynamics": {"wikidata_qid": "Q2298325", "label": "Boston Dynamics"}
+  }
+}
+```
+
+- **Verified matches only.** A QID is filled only where the Wikidata item verifiably names the same
+  product or maker: the item's label (or an alias) matches the robot name, the item's manufacturer
+  (`P176`/`P178`), description or official website (`P856`) matches the record's maker, and the
+  release year agrees wherever both the record's `release_year` and Wikidata state one. A maker QID
+  is filled only where the item is the same organisation (exact label or a name variant, plus a
+  robotics-company description, an official website host that matches the maker's URL, or a robot
+  that names it as manufacturer). An uncertain or ambiguous match is left empty — never guessed.
+- **Identifiers only.** No spec value is ever copied from Wikidata; specs come from official maker
+  sources only (see the fields above). Nothing is scored or ranked, `verification` is unchanged, and
+  `sources` does not need the Wikidata URL (the identifier is not a spec source).
+- **Format and uniqueness.** `wikidata_qid` must be a string matching `^Q[0-9]+$`, and one Wikidata
+  item maps to one robot record — `scripts/validate.py` fails on a malformed QID or a QID shared by two
+  robots. In `data/wikidata_makers.json` the same QID may be shared only by spelling variants of one
+  maker name (for example `ROBOTIS` and `Robotis`); every key must be a manufacturer that exists in
+  `data/robots.json`, and the file carries the `checked` date (YYYY-MM-DD) of the Wikidata lookup.
+- **Exports.** `data/wikidata_links.csv` (written by `scripts/build_wikidata.py`, called by
+  `scripts/merge.py`) is one row per robot sorted by id: `id,qid,maker_qid`, with an empty cell when
+  there is no match. `scripts/wikidata_unmatched.py` writes `data/reports/wikidata_unmatched.{json,md}`
+  — the robots with no `wikidata_qid`, for a Wikidata editor to review. `jsonld/<id>.json` lists the
+  Wikidata URL in `sameAs` (next to `official_url`), the same for the maker `Organization` block on
+  `maker/<slug>.html`; the JSON API passes `wikidata_qid` through on every record and on its maker
+  file/index, and `data/export/README.md` (dataset card) documents the columns and the CSV.
 
 ## Change history (`data/history/<id>.json`)
 
@@ -603,3 +605,44 @@ URL and every document of a record's full spec sheet in this sidecar file, keyed
 - `scripts/validate.py` fails when a key is not a robot id, an `archive_url` is not an https Wayback
   URL, or a date is not `YYYY-MM-DD`, and warns when a source `url` is not https. `data/robots.csv`
   carries the count in its `archive_url_count` column.
+
+## Support & warranty (`warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`, `spare_parts_availability`, issue #245)
+
+Buyers ask what a maker promises after purchase. Each record may carry up to five optional,
+maker-stated text values plus the maker page behind them; a record whose maker states nothing
+omits every one of these keys.
+
+```json
+"warranty_period": "12 months",
+"warranty_scope": "Defects in material and workmanship that materially affect operation or performance; consumable or wearable components and purchased parts 90 days; prohibited uses void the warranty",
+"service_model": "No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description)",
+"software_support_policy": "Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions",
+"spare_parts_availability": "ANYbotics supplies maintenance parts, spare parts and service parts; trained customer technicians may replace them",
+"support_source": "https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf"   // also in `sources`
+```
+
+- **Official maker sources only.** Each value comes from the maker's own page, datasheet, manual,
+  terms of sale or press release, and the URL behind the values is recorded in `support_source`
+  and listed in the record's `sources`. A reseller, competitor, aggregator or news article is never
+  a source, and a value the maker does not state is left out rather than inferred.
+- **The five fields** — `warranty_period` is the period the maker states, in months or in the
+  maker's words (per edition or component where the maker states it that way); `warranty_scope` is
+  what the warranty covers and excludes; `service_model` is how the maker delivers repair and
+  service (ship-in/RMA, on-site, remote) and any service plan it names; `software_support_policy`
+  is how long and how the maker supports software versions; `spare_parts_availability` is whether
+  and how the maker supplies spare parts. Each is plain text of at most 400 characters, trimmed.
+- **Where it shows.** `robot.html` adds a **Support & warranty** panel only when the record carries
+  one of the values, with the `support_source` link; the full spec sheet carries the same five keys
+  in a **Support & warranty** group (`data/specs/<id>.json`), each row with its own `source` URL and
+  the same value as the record field. `table.html` adds a Warranty column and a shareable
+  `?warranty=1` filter; `index.html` adds a "Warranty stated" filter chip. `data/robots.csv` gains
+  `warranty_period`, `warranty_scope`, `service_model`, `software_support_policy`,
+  `spare_parts_availability` and `support_source`; `data/export/robots.parquet` carries the same six
+  columns; the static JSON API passes the record fields through as stored (documented in
+  `openapi.json`) and its `data/api/fields/<key>.json` files carry every spec-sheet row with its
+  source; `jsonld/<id>.json`, `md/<id>.md`, `llms.txt` and `llms-full.txt` print the values; and
+  `glossary.html` / `glossary.ko.html` define the five keys and fields (EN and KO).
+- **Checks.** `scripts/validate.py` fails on a non-string or over-long value, a missing or
+  non-http(s) `support_source`, a `support_source` that is not in `sources`, a Support & warranty spec
+  row outside the group or without a source URL, or a spec row whose value differs from the record
+  field. Nothing is scored or ranked, and `verification` is unchanged.
