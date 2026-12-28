@@ -1332,16 +1332,6 @@
   },
   {
    "group": "Compute & Software",
-   "key": "software_support_policy",
-   "label": "Software support policy",
-   "value": "Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions",
-   "unit": "",
-   "note": "Do not skip intermediate major/minor releases",
-   "source": "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
-   "ref": "§4.8 p.69"
-  },
-  {
-   "group": "Compute & Software",
    "key": "ota_updates",
    "label": "Software update method",
    "value": "Upload .bde file via Admin Console (Spot on Dock or Power Supply); tablet Spot App updates bundled with robot software",
@@ -3162,16 +3152,6 @@
   },
   {
    "group": "Commercial",
-   "key": "service_policy",
-   "label": "Service and repair",
-   "value": "No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description)",
-   "unit": "",
-   "note": "https://support.bostondynamics.com/s/contactsupport",
-   "source": "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
-   "ref": "§6.1 p.133"
-  },
-  {
-   "group": "Commercial",
    "key": "included_accessories",
    "label": "Included accessories (per IFU)",
    "value": "Spot tablet controller (ships in robot case); camera calibration panel",
@@ -3201,14 +3181,44 @@
    "ref": "'Reliable' section"
   },
   {
-   "group": "Commercial",
-   "key": "warranty",
-   "label": "Warranty",
-   "value": "One-year limited warranty; premium service via Spot Care subscription",
+   "group": "Support & warranty",
+   "key": "warranty_period",
+   "label": "Warranty period",
+   "value": "12 months (consumables and purchased parts 90 days)",
+   "unit": "",
+   "note": "One-year limited warranty; premium service via Spot Care subscription",
+   "source": "https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf",
+   "ref": "§5.1.1"
+  },
+  {
+   "group": "Support & warranty",
+   "key": "warranty_scope",
+   "label": "Warranty scope",
+   "value": "Defects in material and workmanship that materially affect operation or performance; consumable or wearable components and purchased parts 90 days; prohibited uses void the warranty",
    "unit": "",
    "note": "",
-   "source": "https://bostondynamics.com/wp-content/uploads/2020/10/spot-specifications.pdf",
-   "ref": "p.1 Learn with Training and Support"
+   "source": "https://www.bostondynamics.com/wp-content/uploads/2023/07/spot-terms-and-conditions-of-sale.pdf",
+   "ref": "§5.1.1, §5.2"
+  },
+  {
+   "group": "Support & warranty",
+   "key": "service_model",
+   "label": "Service model",
+   "value": "No user servicing/repair; via Boston Dynamics Support (provide serial number and issue description)",
+   "unit": "",
+   "note": "https://support.bostondynamics.com/s/contactsupport",
+   "source": "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
+   "ref": "§6.1 p.133"
+  },
+  {
+   "group": "Support & warranty",
+   "key": "software_support_policy",
+   "label": "Software support policy",
+   "value": "Current and previous minor releases (e.g. x.1 and x.0) plus all patch versions",
+   "unit": "",
+   "note": "Do not skip intermediate major/minor releases",
+   "source": "https://d3cjkvgbik1jtv.cloudfront.net/translations/spot-5_1/spot-user-manual-en.pdf",
+   "ref": "§4.8 p.69"
   }
  ]
 }

@@ -250,6 +250,12 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             "successor_ids": {"type": "array", "items": {"type": "string"}, "description": "Catalog ids the maker states as the next model(s); reciprocal with that record's predecessor_ids."},
             "lineage_source": {"type": "string", "format": "uri", "description": "Maker page behind the lineage values; also listed in the record's sources."},
             "wikidata_qid": {"type": "string", "pattern": "^Q[0-9]+$", "description": "Wikidata item of this robot (issue #250), present only when a Wikidata item verifiably matches the same product (label, maker, release year); absent when unverified. An identifier only — no spec value comes from Wikidata."},
+            "warranty_period": {"type": "string", "description": "Maker-stated warranty period (issue #245), as the maker words it; absent when the maker states none."},
+            "warranty_scope": {"type": "string", "description": "What the maker's warranty covers and excludes, as stated."},
+            "service_model": {"type": "string", "description": "How the maker delivers repair and service (ship-in/RMA, on-site, remote), as stated."},
+            "software_support_policy": {"type": "string", "description": "How long and how the maker supports software versions, as stated."},
+            "spare_parts_availability": {"type": "string", "description": "Whether and how the maker supplies spare parts, as stated."},
+            "support_source": {"type": "string", "format": "uri", "description": "Maker page or document behind the support & warranty values; also listed in the record's sources."},
         },
         "additionalProperties": True,
     }

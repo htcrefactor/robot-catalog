@@ -29,19 +29,19 @@
   "wheel_diameter_mm",
   "width_mm"
  ],
- "records_scanned": 1021,
+ "records_scanned": 1045,
  "parts_files": 7,
  "spec_sheets_scanned": 223,
- "spec_rows_scanned": 7296,
+ "spec_rows_scanned": 7407,
  "summary": {
-  "warnings": 46,
+  "warnings": 47,
   "by_layer": {
-   "record": 15,
+   "record": 16,
    "spec_sheet": 31
   },
   "by_rule": {
    "category_implausible": 9,
-   "implausible_magnitude": 6,
+   "implausible_magnitude": 7,
    "spec_unit_in_value": 31
   },
   "by_field": {
@@ -52,6 +52,7 @@
    "max_speed_mps": 7,
    "payload_kg": 3,
    "payload_port_power": 4,
+   "release_year": 1,
    "runtime": 3,
    "runtime_h": 1,
    "runtime_with_payload": 2,
@@ -69,6 +70,7 @@
    "DaxAI Robotics": 2,
    "Nuro": 2,
    "1X Technologies": 1,
+   "AXIBO": 1,
    "Boston Dynamics": 1,
    "Dexmate": 1,
    "HYPRLABS": 1,
@@ -356,6 +358,36 @@
        "verification": "official",
        "source": "https://neodradynamics.com/neo1_product_en.html",
        "note": "Maker page (NeodraDynamics / Qingzhuo Power, Beijing) and the maker's PR of 14 Oct 2026: 4 m, ~1.2 t, 41 full-body active DOF, 7DOF arms x2, 15DOF hands x2, 300"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "record",
+   "field": "release_year",
+   "unit": "year",
+   "count": 1,
+   "makers": [
+    {
+     "maker": "AXIBO",
+     "count": 1,
+     "findings": [
+      {
+       "layer": "record",
+       "field": "release_year",
+       "maker": "AXIBO",
+       "id": "axibo-north",
+       "name": "North",
+       "category": "Humanoid",
+       "value": 2028,
+       "unit": "year",
+       "rule": "implausible_magnitude",
+       "detail": "release_year=2028 is outside the plausible 1980..2027 year range",
+       "limit": "1980..2027 year",
+       "verification": "official",
+       "source": "https://axibo.com",
+       "note": "Maker site axibo.com (checked 2026-12-25) lists North as planned for 2028, shown in the 22 Dec 2026 launch film. The maker page states no dimensions, weight, Do"
       }
      ]
     }
@@ -1309,6 +1341,22 @@
    "verification": "official",
    "source": "https://neodradynamics.com/neo1_product_en.html",
    "note": "Maker page (NeodraDynamics / Qingzhuo Power, Beijing) and the maker's PR of 14 Oct 2026: 4 m, ~1.2 t, 41 full-body active DOF, 7DOF arms x2, 15DOF hands x2, 300"
+  },
+  {
+   "layer": "record",
+   "field": "release_year",
+   "maker": "AXIBO",
+   "id": "axibo-north",
+   "name": "North",
+   "category": "Humanoid",
+   "value": 2028,
+   "unit": "year",
+   "rule": "implausible_magnitude",
+   "detail": "release_year=2028 is outside the plausible 1980..2027 year range",
+   "limit": "1980..2027 year",
+   "verification": "official",
+   "source": "https://axibo.com",
+   "note": "Maker site axibo.com (checked 2026-12-25) lists North as planned for 2028, shown in the 22 Dec 2026 launch film. The maker page states no dimensions, weight, Do"
   },
   {
    "layer": "record",

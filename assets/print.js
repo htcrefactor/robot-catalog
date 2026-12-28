@@ -6,7 +6,7 @@
 // keep the group data/specs/<id>.json gives them. robot.html renders the sheet into #printSheet;
 // assets/style.css shows it only in print (@media print) and in the ?print=1 view (html.printview).
 
-const PS_GROUPS=["Identity","Dimensions & Mass","Mobility & Performance","Terrain & Navigation Limits","Power & Battery","Charging & Docking","Environment & Protection","Sensors & Perception","Compute & Software","Connectivity & Interfaces","Payload & Mounting","Manipulation","Actuation & Joints","Safety & Compliance","Controls & Operation","Audio, Lights & HMI","Transport & Storage","Commercial"];
+const PS_GROUPS=["Identity","Dimensions & Mass","Mobility & Performance","Terrain & Navigation Limits","Power & Battery","Charging & Docking","Environment & Protection","Sensors & Perception","Compute & Software","Connectivity & Interfaces","Payload & Mounting","Manipulation","Actuation & Joints","Safety & Compliance","Controls & Operation","Audio, Lights & HMI","Transport & Storage","Commercial","Support & warranty"];
 
 // The source domain of a URL (www. stripped); the URL itself stays the link target.
 const psHost=u=>{const m=String(u||"").match(/^[a-z][a-z0-9+.-]*:\/\/([^\/?#:\s]+)/i);return m?m[1].replace(/^www\./i,""):String(u||"");};
