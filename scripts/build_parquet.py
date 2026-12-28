@@ -66,6 +66,8 @@ CORE_COLUMNS = [
     ("product_family", "string"), ("predecessor_ids", "list"), ("successor_ids", "list"),
     ("lineage_source", "string"),
     ("wikidata_qid", "string"), ("maker_wikidata_qid", "string"),
+    ("announced_date", "string"), ("preorder_open_date", "string"), ("first_delivery_date", "string"),
+    ("ship_window", "string"),
     ("sensors", "list"), ("certifications", "list"), ("safety_standards", "list"), ("ros_distros", "list"),
     ("price_usd", "float"), ("price_note", "string"), ("official_url", "string"), ("summary", "string"),
     ("verification", "string"), ("last_verified", "string"), ("sources", "list"),

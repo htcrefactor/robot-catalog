@@ -938,3 +938,67 @@ python3 scripts/build_llms.py
 python3 scripts/validate.py
 python3 scripts/test_embed.py
 ```
+
+## 23. Launch calendar (`launches.html`, `data/launches.ics`, `launches.xml`, issue #259)
+
+Buyers and researchers cannot see which robots are about to ship. A record may now carry four
+optional launch milestones, each with its own maker source URL, and the site publishes them as a
+month-grouped page, an ICS calendar feed and an Atom feed.
+
+**Record fields** (data/SCHEMA.md "Launch calendar"; only what the maker states, nothing inferred):
+
+```json
+"announced_date": "2026-11-18",       "announced_date_source": "https://…",
+"preorder_open_date": "2026-11-18",   "preorder_open_date_source": "https://…",
+"first_delivery_date": "2027-01-15",  "first_delivery_date_source": "https://…",
+"ship_window": "January 2027",        "ship_window_source": "https://…"
+```
+
+- The three dates are `YYYY-MM-DD`; `ship_window` is the maker's own wording (one line, ≤ 80
+  characters) when only a period is given and is never turned into a date.
+- `<field>_source` is an `https` maker URL (product page, newsroom, launch post or press
+  release) that is also listed in the record's `sources`. A value without its source, a source
+  without its value, a non-ISO date or a source outside `sources` fails `scripts/validate.py`.
+- Fill a field only where the record's own note cites that maker statement (no new dates are
+  invented for existing records); mobile robots only, no scoring or ranking.
+
+**Outputs** — `scripts/build_launches.py` builds all of them deterministically from
+`data/robots.json` and `assets/i18n.js` (the reference date is `meta.updated`; no clock):
+
+- `launches.html` / `launches.ko.html`: records with a future or recent milestone (dated on or
+  after 180 days before the data date, or any future date), grouped by month of the milestone date
+  and ordered by date then name, plus a "Shipping windows" table for records whose maker states
+  only `ship_window` text. Each dated row links its own source and an **Add to calendar** link to
+  `data/launches/<id>.ics`.
+- `data/launches.ics`: one all-day `VEVENT` per dated milestone in the window (RFC 5545: CRLF,
+  folded at 75 octets, `UID:<id>-<field>@robot-catalog.htcrefactor.github.io`, `DTSTAMP` from the
+  data date, `DTSTART`/`DTEND` as DATE, summary/description with the maker source). A `ship_window`
+  in words has no event — no invented date.
+- `data/launches/<id>.ics`: the same events for one robot (only while it has a dated milestone in
+  the window); stale files are removed on rebuild.
+- `launches.xml`: Atom 1.0, one entry per listed robot (dated entries by earliest milestone, then
+  windows-only alphabetically), each with the robot link and its milestones with source links.
+
+**Where it shows on robot.html.** A "Launch calendar" panel appears only when the record carries a
+launch value: each value with its own maker source link, plus the **Add to calendar** `.ics` button
+under the same window rule as the per-robot file, and a link to `launches.html` /
+`launches.ko.html`. `assets/app.js` nav links `launches.html` with `nav_launches`. `data/robots.csv`
+and `data/export/robots.parquet` carry the four values as stored; the JSON API passes them through
+and `data/api/openapi.json` documents them; `changes.html` shows them as field changes
+(`*_source` keys are in `BOOKKEEPING`). All strings are in `assets/i18n.js` in EN and KO
+(`launches_*`, `f_announced_date`, `f_preorder_open_date`, `f_first_delivery_date`,
+`f_ship_window`).
+
+**Checks.** `scripts/validate.py` runs `check_launch()` per record and `build_launches.check()`:
+field formats and per-field sources, both pages equal a fresh build, the house head (GTM snippet,
+meta description, canonical, EN/KO/x-default hreflang, shared nav), data-version freshness meta,
+sitemap.xml and llms.txt entries, the nav link, every ICS file equal to a fresh build and parsed as
+RFC 5545 (CRLF, folding ≤ 75 octets, VCALENDAR/VEVENT with unique UID, DTSTAMP, DTSTART, DTEND,
+SUMMARY), and `launches.xml` parsed as Atom with one entry per listed robot. `scripts/test_launches.py`
+holds the data invariants and the synthetic-record cases (bad date, missing source, window text
+kept out of the ICS).
+
+**To rebuild:** `python3 scripts/merge.py` (calls `build_launches.write_all()`), then
+`python3 scripts/build_sitemap.py`, `python3 scripts/build_llms.py`, `python3 scripts/validate.py`
+and `python3 scripts/test_launches.py`. `python3 scripts/build_launches.py` alone rebuilds and
+checks the launch artifacts (pages, forms of the feeds).

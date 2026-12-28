@@ -561,6 +561,7 @@ def build_llms(data, specs):
     with_lineage = sum(1 for r in robots if r.get("product_family") or r.get("predecessor_ids") or r.get("successor_ids"))
     families = len({r.get("product_family") for r in robots if r.get("product_family")})
     with_wikidata = sum(1 for r in robots if r.get("wikidata_qid"))
+    with_launch = sum(1 for r in robots if any(r.get(f) for f in ("announced_date", "preorder_open_date", "first_delivery_date", "ship_window")))
     wd_makers = 0
     try:
         wd_doc = json.load(open(os.path.join(ROOT, "data", "wikidata_makers.json"), encoding="utf-8"))
@@ -620,6 +621,13 @@ def build_llms(data, specs):
       "sameAs lists the Wikidata URL. Identifiers only — no spec value comes from Wikidata — and a "
       "robot or maker whose match is not verified is left empty. data/wikidata_links.csv exports "
       "id,qid,maker_qid." % (with_wikidata, wd_makers))
+    a("- Launch calendar: %d robots record a maker-stated launch milestone — announced date, "
+      "pre-order open date, first delivery date or a shipping window — and each field carries its own "
+      "maker source URL (announced_date_source, preorder_open_date_source, first_delivery_date_source, "
+      "ship_window_source) that is also listed in the record's sources. launches.html and "
+      "launches.ko.html group the future and recent milestones by month; a date the maker does not "
+      "state stays empty and a shipping window stays text, never turned into a date."
+      % with_launch)
     a("- To cite a spec, link the robot's page and the maker document printed next to the value in "
       "its Markdown file.")
     a("- Attribution: some humanoid prices and sales status come from HumanoidStore open data "
@@ -644,6 +652,11 @@ def build_llms(data, specs):
       "pre-order, grouped by the release year the record states, with maker, category, the price "
       "only where the maker states one, and the source. A record that states no year is grouped as "
       "unspecified, never guessed." % BASE)
+    a("- [Launch calendar](%slaunches.html): the robots whose maker states a launch milestone — "
+      "announced date, pre-order open date, first delivery date or a shipping window — grouped by "
+      "month, each with its maker source. A shipping window in the maker's own words is kept as text, "
+      "never turned into a date; nothing is estimated or ranked. Calendar feed: %sdata/launches.ics · "
+      "Atom feed: %slaunches.xml — Korean: %slaunches.ko.html" % (BASE, BASE, BASE, BASE))
     a("- [Dashboard](%sdashboard.html): speed, payload, wheel diameter, IP rating and feature coverage "
       "across the catalog." % BASE)
     a("- [All specs](%sspecs.html): every spec field in the catalog, with the robots that publish it."

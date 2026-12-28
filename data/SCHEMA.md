@@ -605,3 +605,52 @@ URL and every document of a record's full spec sheet in this sidecar file, keyed
 - `scripts/validate.py` fails when a key is not a robot id, an `archive_url` is not an https Wayback
   URL, or a date is not `YYYY-MM-DD`, and warns when a source `url` is not https. `data/robots.csv`
   carries the count in its `archive_url_count` column.
+
+## Launch calendar (`announced_date`, `preorder_open_date`, `first_delivery_date`, `ship_window`, issue #259)
+
+Buyers and researchers could not see which robots are about to ship: pre-order and in-development
+records carried no dated milestones. A record may now carry up to four optional launch milestones.
+Each value has its own maker source URL in a companion `<field>_source` key, which is also listed
+in the record's `sources`.
+
+```json
+"announced_date": "2026-11-18",
+"announced_date_source": "https://robotics.omron.com/news/new-ld-series-amr-launch/",
+"preorder_open_date": "2026-11-18",
+"preorder_open_date_source": "https://robotics.omron.com/news/new-ld-series-amr-launch/",
+"ship_window": "January 2027",
+"ship_window_source": "https://robotics.omron.com/new-ld-series/"
+```
+
+- **Only what the maker states.** A value is filled only when the maker's own product page,
+  newsroom, launch post or press release states the date or window; the URL is recorded in
+  `<field>_source` and listed in `sources`, and the record's `note`/`summary` cites the same
+  statement. A distributor, competitor, news article or aggregator is never a source, and nothing
+  is inferred from `release_year`, `status` or a note without a maker source. Leave the field out
+  when the maker says nothing — an empty value is never filled in by the site.
+- **`announced_date`** — the day the maker announced or unveiled the robot, `YYYY-MM-DD`.
+- **`preorder_open_date`** — the day the maker opened orders or reservations, `YYYY-MM-DD`.
+- **`first_delivery_date`** — the day the maker states first customer deliveries, `YYYY-MM-DD`.
+  Only a stated day belongs here; a month, quarter or year goes in `ship_window`.
+- **`ship_window`** — the maker's own wording when only a period is given ("Q1 2027",
+  "January 2027", "late 2026", "2027"): one line, at most 80 characters, copied as the maker
+  states it, and never turned into a date.
+- **One source per value.** `<field>_source` is an `https` URL that must be in the record's
+  `sources`; a value without its source or a source without its value fails validation.
+  `scripts/validate.py` also checks that the three date fields are real ISO dates and that
+  `ship_window` is a single line of text.
+- **No date, no event.** `scripts/build_launches.py` writes `launches.html` / `launches.ko.html`
+  (records with a dated milestone or a ship window, grouped by month), `data/launches.ics` and one
+  `data/launches/<id>.ics` per robot with a dated milestone in the window (the "Add to calendar"
+  link), and `launches.xml` (Atom, one entry per robot). The window is the 180 days before the
+  data date (`meta.updated`) plus every future date. Only dated milestones become calendar events
+  (all-day, RFC 5545, one UID per robot and field); `ship_window` text is shown on the page and
+  in the feed but never given an invented date.
+- **No ranking.** Ordering is by date and then by name; nothing here scores, ranks or recommends
+  a robot, and `verification` is unchanged (an unconfirmed record stays unconfirmed and is marked).
+- **Where it shows.** `robot.html` adds a Launch calendar panel only when the record carries a
+  launch value, each value with its own maker source link and the per-robot .ics download;
+  `launches.html` carries the method note; `data/robots.csv`, `data/export/robots.parquet` and the
+  JSON API carry the four values as stored; `openapi.json` documents them; `changes.html` /
+  `changes.ko.html` list them as field changes (`*_source` keys are bookkeeping, like other source
+  URLs, and not listed). Every UI string is in `assets/i18n.js` in EN and KO.

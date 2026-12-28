@@ -25,6 +25,7 @@ CSV_COLUMNS = [
     "has_downloads", "download_types", "downloads", "sensors",
     "product_family", "predecessor_ids", "successor_ids", "lineage_source",
     "wikidata_qid",
+    "announced_date", "preorder_open_date", "first_delivery_date", "ship_window",
     "price_usd", "price_note", "official_url", "summary",
     "sources", "verification", "last_verified", "data_source",
     "archive_url_count",
