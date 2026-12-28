@@ -1611,6 +1611,75 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_search_ko.py: check could not run ({_e})")
+# Embeddable spec card and static oEmbed files (issue #254, extending #159): embed.html exists,
+# draws the card through assets/embed.js with ?id/lang/theme support and no frame-busting, keeps
+# the GTM snippet, meta description and a noindex meta, robot.html has the Copy embed button that
+# copies the iframe snippet, embed.html is not listed in sitemap.xml, and data/oembed/<id>.json
+# equals a fresh build for every record (scripts/build_oembed.py, run by scripts/merge.py).
+import build_oembed  # noqa: E402
+err += build_oembed.check(root)
+EMBED_HTML = os.path.join(root, "embed.html")
+EMBED_JS = os.path.join(root, "assets", "embed.js")
+EMBED_I18N = ["embed_title", "embed_not_found", "embed_no_id", "embed_official", "embed_open",
+              "embed_oembed_link", "embed_checked", "embed_copy_btn", "embed_copied", "embed_copy_fail",
+              "dims", "height", "weight", "payload", "max_speed", "runtime", "battery", "dof", "ip", "released",
+              "f_length", "f_width", "f_height", "pv_official", "pv_official_t", "pv_unconfirmed",
+              "pv_unconfirmed_t", "pv_unchecked_t"]
+if not os.path.exists(EMBED_HTML):
+    err.append("embed.html is missing (issue #254: embeddable spec card)")
+else:
+    et = open(EMBED_HTML, encoding="utf-8").read()
+    for needle, why in (("GTM-N5QZLXVX", "the GTM snippet"), ('<meta name="description"', "a meta description"),
+                        ('content="noindex', "a noindex robots meta"), ("assets/embed.js", "the card script (assets/embed.js)"),
+                        ('P.get("id")', "the ?id parameter"), ('P.get("lang")', "the ?lang parameter"),
+                        ('P.get("theme")', "the ?theme parameter"), ("embedCardHTML(", "the card builder call")):
+        if needle not in et:
+            err.append(f"embed.html has no {why} (issue #254)")
+    for needle in ("top.location", "window.top", "top != self", "top !== self", "self !== top", "frameElement"):
+        if needle in et:
+            err.append(f"embed.html must work inside an iframe, but contains {needle!r} (issue #254)")
+if not os.path.exists(EMBED_JS):
+    err.append("assets/embed.js is missing (issue #254: embeddable spec card)")
+else:
+    ej = open(EMBED_JS, encoding="utf-8").read()
+    for needle, why in (("EMBED_MAX_SPECS=6", "the six-headline-spec cap"),
+                        ("function embedHeadlineSpecs(", "the headline spec builder"),
+                        ("function embedCardHTML(", "the card builder"),
+                        ("function embedIframe(", "the iframe snippet builder"),
+                        ("r.image_url", "the photo"), ("r.official_url", "the official source link"),
+                        ("r.status", "the status"), ('t("embed_open")', "the Open in Robot Catalog backlink")):
+        if needle not in ej:
+            err.append(f"assets/embed.js has no {why} (issue #254)")
+    # Empty specs are omitted: only values passing hasVal() are pushed, never a dash or a 0 fallback.
+    if "hasVal(" not in ej or 'fmt(v,u)' not in ej:
+        err.append("assets/embed.js: headline specs must be filtered through hasVal() (issue #254: empty specs are omitted)")
+embed_rb = open(os.path.join(root, "robot.html"), encoding="utf-8").read()
+for needle, why in (("assets/embed.js", "loads assets/embed.js"),
+                    ('id="copyEmbedBtn"', "the Copy embed button (#copyEmbedBtn)"),
+                    ('t("embed_copy_btn")', "the Copy embed button label"),
+                    ("embedIframe(", "the iframe snippet builder call"),
+                    ('t("embed_oembed_link")', "the per-robot oEmbed JSON link")):
+    if needle not in embed_rb:
+        err.append(f"robot.html has no {why} (issue #254)")
+embed_sitemap = open(os.path.join(root, "sitemap.xml"), encoding="utf-8").read() if os.path.exists(os.path.join(root, "sitemap.xml")) else ""
+if "embed.html" in embed_sitemap:
+    err.append("sitemap.xml must not list embed.html: the card is noindex and exists to be embedded (issue #254)")
+embed_i18n = open(os.path.join(root, "assets", "i18n.js"), encoding="utf-8").read()
+ei_ko = embed_i18n.find("\nko:{")
+ei_en, ei_ko = (embed_i18n[:ei_ko], embed_i18n[ei_ko:]) if ei_ko > 0 else (embed_i18n, "")
+embed_used = set(EMBED_I18N)
+if os.path.exists(EMBED_JS):
+    embed_used |= set(re.findall(r't\("([A-Za-z0-9_]+)"(?!\s*\+)', open(EMBED_JS, encoding="utf-8").read()))
+for k in sorted(embed_used):
+    for lang_label, part in (("EN", ei_en), ("KO", ei_ko)):
+        if not re.search(r'(?<![A-Za-z0-9_])' + re.escape(k) + r'\s*:', part):
+            err.append(f"assets/i18n.js: no {lang_label} string for {k!r}, which the embed card uses (issue #254)")
+embed_css = open(os.path.join(root, "assets", "style.css"), encoding="utf-8").read()
+for needle, why in ((".card.embedcard .embedphoto", "a rule for the embed photo"),
+                    (".card.embedcard .embedtop", "a rule for the embed header layout"),
+                    ("body.embedbody", "the embed body rule")):
+    if needle not in embed_css:
+        err.append(f"assets/style.css has no {why} (issue #254)")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
