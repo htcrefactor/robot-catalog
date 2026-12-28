@@ -45,8 +45,13 @@ def main():
 
     # 1. File set and metadata -----------------------------------------------------------------
     disk = build_api._disk_files(api_dir)
-    ok(disk == set(expected), "data/api holds exactly the files a fresh build produces",
-       "missing %s, extra %s" % (sorted(set(expected) - disk)[:3], sorted(disk - set(expected))[:3]))
+    # data/api/maker-gaps/ is the maker spec-gap report (issue #260, scripts/build_maker_gaps.py),
+    # checked by build_maker_gaps.check(); this API's own file set is everything else.
+    ok(disk == set(expected) | {r for r in disk if r.startswith("maker-gaps/")},
+       "data/api holds exactly the files a fresh build produces",
+       "missing %s, extra %s" % (sorted(set(expected) - disk)[:3],
+                                  sorted((disk - set(expected)) - {r for r in disk if r.startswith("maker-gaps/")})[:3]))
+    disk = build_api.owned_files(api_dir)
     stale = [rel for rel in sorted(disk & set(expected))
              if open(os.path.join(api_dir, *rel.split("/")), encoding="utf-8").read() != expected[rel]]
     ok(not stale, "every data/api file equals a fresh build", ", ".join(stale[:3]))

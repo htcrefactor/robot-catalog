@@ -57,7 +57,7 @@ REQUIRED_I18N = ["nav_makers", "mk_n", "mk_models_word", "mk_models_h", "mk_mode
                  "kr_channel_distributor", "kr_channel_reseller", "uc_unconf", "updated",
                  "footer", "brand", "col_country",
                  "mk_feed_title", "mk_follow_h", "mk_follow_sub", "mk_follow_copy",
-                 "mk_follow_copied", "mk_follow_note"]
+                 "mk_follow_copied", "mk_follow_note", "mg_maker_link"]
 
 esc = uc.esc
 num_text = uc.num_text
@@ -67,6 +67,24 @@ def maker_slug(name):
     """The maker name as a file name: lowercased, every run of other characters turned into one
     hyphen. assets/app.js uses the same rule (makerSlug) to link a robot page to this page."""
     return re.sub(r"^-+|-+$", "", re.sub(r"[^a-z0-9]+", "-", str(name or "").lower()))
+
+
+def api_slugs(entries):
+    """The maker slug scripts/build_api.py assigns (its maker_entries): the maker_slug rule applied
+    to every maker name in alphabetical order, with a -2 suffix on a collision. The maker spec-gap
+    report (issue #260) anchors each maker with this slug, so a maker page links to it."""
+    used = set()
+    out = {}
+    for name in sorted(e["name"] for e in entries):
+        slug = maker_slug(name)
+        if slug in used:
+            n = 2
+            while "%s-%d" % (slug, n) in used:
+                n += 1
+            slug = "%s-%d" % (slug, n)
+        used.add(slug)
+        out[name] = slug
+    return out
 
 
 def maker_entries(robots):
@@ -317,6 +335,9 @@ def render_page(e, entries, meta, strings, value_ko, lang):
     if cols:
         shown = [value_ko.get(c, c) if lang == "ko" else c for c in cols]
         out.append('<p class="muted">%s</p>\n' % esc(" · ".join(shown)))
+    out.append('<p class="small"><a href="makers-gaps%s.html#%s">%s</a></p>\n'
+               % (".ko" if lang == "ko" else "", esc(api_slugs(entries)[e["name"]]),
+                  esc(T_("mg_maker_link"))))
     out.append('<div class="stats"><div><b>%d</b><span>%s</span></div><div><b>%d</b><span>%s</span></div>%s</div>\n'
                % (e["count"], esc(T_("mk_models_word")), len(cats), esc(T_("categories")),
                   ('<div><b>%d</b><span>%s</span></div>' % (len(dists), esc(T_("mk_kr_h")))) if dists else ""))

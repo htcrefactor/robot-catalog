@@ -59,6 +59,13 @@ function makerPage(robots,name){const counts={};
   if(used.has(s)){let i=2;while(used.has(s+"-"+i))i++;s=s+"-"+i;}
   used.add(s);if(n===name)slug=s;});
  return slug?"maker/"+slug+(LANG==="ko"?".ko":"")+".html":"";}
+// ---- maker spec-gap report (issue #260) ----
+// scripts/build_api.py gives every maker name a slug (all makers, alphabetical, ".-2" on a
+// collision); scripts/build_maker_gaps.py anchors each maker in makers-gaps.html with that slug.
+function apiMakerSlug(robots,name){const names=[...new Set(robots.map(r=>r.manufacturer).filter(Boolean))].sort();
+ const used=new Set();let out="";
+ for(const n of names){let s=makerSlug(n);if(used.has(s)){let i=2;while(used.has(s+"-"+i))i++;s=s+"-"+i;}used.add(s);if(n===name){out=s;break;}}
+ return out;}
 // ---- data completeness and per-value provenance (issue #26) ----
 // Core fields: the values this catalog keeps for every robot. A core field is a group of record
 // keys that count as one: 'dims' needs all three of L/W/H (every); 'price' is any one of a USD

@@ -32,6 +32,9 @@ const makerName=LANG==="ko"&&r.manufacturer_ko?r.manufacturer_ko:r.manufacturer;
 const makerSub=LANG==="ko"?(r.manufacturer_ko?r.manufacturer:""):(r.manufacturer_ko||"");
 // Maker profile page (issue #174): the maker name links to it when the maker has one (two models or more).
 const makerHref=makerPage(d.robots,r.manufacturer);
+// Maker spec-gap report (issue #260): the report-error row links makers-gaps.html#<maker slug>
+// (the same slug scripts/build_api.py assigns and scripts/build_maker_gaps.py anchors).
+const gapsHref=(LANG==="ko"?"makers-gaps.ko.html":"makers-gaps.html")+"#"+encodeURIComponent(apiMakerSlug(d.robots,r.manufacturer));
 // Scoped Atom feed (issue #203): the page points at its maker's feed when the maker has a profile
 // page (feeds/maker/<slug>.xml); a single-model maker keeps the global feed.xml.
 {const mh=makerPage(d.robots,r.manufacturer);if(mh){const slug=mh.replace(/^maker\//,"").replace(/\.(ko\.)?html$/,".xml");let l=document.querySelector('link[rel="alternate"][type="application/atom+xml"]');if(!l){l=document.createElement("link");l.rel="alternate";l.type="application/atom+xml";document.head.appendChild(l);}l.href="feeds/maker/"+slug;l.title=(r.manufacturer_ko&&LANG==="ko"?r.manufacturer_ko:r.manufacturer)+" — Robot Catalog changes";}}
@@ -153,7 +156,7 @@ m.innerHTML=`<p class="small"><a href="index.html">${t("back")}</a></p>
 <p><span class="tag" style="background:${CAT_COLORS[r.category]}22;color:${CAT_COLORS[r.category]}">${esc(tv(r.category))}</span><span class="tag plain">${esc(tv(r.locomotion))}</span><span class="tag plain">${esc(tv(r.status))}</span></p>
 <p>${esc(LANG==="ko"&&r.summary_ko?r.summary_ko:r.summary)}${LANG==="ko"&&!r.summary_ko&&r.summary?` <span class="muted small">(${t("summary_lang_note")})</span>`:""}</p>
 ${r.last_verified?`<p class="small muted">${t("checked_on",{d:esc(r.last_verified)})} · <a href="freshness.html">${t("nav_fresh")}</a></p>`:""}
-<p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("report_issue")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button> · <button class="btn inline" id="copyEmbedBtn" type="button">${t("embed_copy_btn")}</button> · <button class="btn inline" id="printBtn" type="button">${t("print_btn")}</button></p>
+<p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("report_issue")}</a> · <a href="${esc(gapsHref)}" data-lt="gaps">${t("mg_robot_link")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button> · <button class="btn inline" id="copyEmbedBtn" type="button">${t("embed_copy_btn")}</button> · <button class="btn inline" id="printBtn" type="button">${t("print_btn")}</button></p>
 ${lnHtml}
 <div class="panel"><div class="cmphead"><h2>${t("completeness")}</h2><span class="cmpnum">${cm.pct}%</span><span class="small muted">${t("cmp_note",{n:cm.n,d:cm.d})}</span></div>
 <div class="cmpbar"><i style="width:${cm.pct}%"></i></div>

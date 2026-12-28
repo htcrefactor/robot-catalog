@@ -537,6 +537,14 @@ def _disk_files(api_dir):
     return found
 
 
+# data/api/maker-gaps/ is written by scripts/build_maker_gaps.py (issue #260) and checked by
+# build_maker_gaps.check(): this module neither builds nor prunes it, and its own file-set checks
+# (here and in scripts/test_api.py) skip that folder.
+def owned_files(api_dir):
+    """The files under data/api/ this module produces (everything outside maker-gaps/)."""
+    return {rel for rel in _disk_files(api_dir) if not rel.startswith("maker-gaps/")}
+
+
 def write_all(root=ROOT):
     """Write every API file and remove files the data no longer produces. Returns stats."""
     robots_data, specs, spec_keys, aliases = load_inputs(root)
@@ -544,7 +552,7 @@ def write_all(root=ROOT):
     api_dir = os.path.join(root, "data", "api")
     os.makedirs(api_dir, exist_ok=True)
     removed = 0
-    for rel in sorted(_disk_files(api_dir) - set(files)):
+    for rel in sorted(owned_files(api_dir) - set(files)):
         os.remove(os.path.join(api_dir, rel))
         removed += 1
     for rel, text in files.items():
@@ -579,7 +587,7 @@ def check(root=ROOT):
     meta = robots_data["meta"]
     ids = {r["id"] for r in robots}
     expected = build_all(robots_data, specs, spec_keys, aliases)
-    disk = _disk_files(api_dir)
+    disk = owned_files(api_dir)
     for rel in sorted(set(expected) - disk):
         err.append("data/api/%s is missing: run python3 scripts/build_api.py" % rel)
     for rel in sorted(disk - set(expected)):
