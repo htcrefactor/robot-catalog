@@ -233,4 +233,4 @@ Ghost Robotics' own technical specifications on the Vision 60 page: 51 kg tare, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-28). Source repository: https://github.com/htcrefactor/robot-catalog*

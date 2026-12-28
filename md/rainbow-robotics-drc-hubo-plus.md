@@ -94,4 +94,4 @@ Rainbow Robotics' current site no longer hosts a DRC-HUBO+ product page (only co
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-28). Source repository: https://github.com/htcrefactor/robot-catalog*

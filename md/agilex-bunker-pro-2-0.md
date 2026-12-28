@@ -209,4 +209,4 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-28). Source repository: https://github.com/htcrefactor/robot-catalog*

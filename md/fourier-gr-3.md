@@ -241,4 +241,4 @@ Media (2026-11-17): product render gr3-mb.png and the demo clips (walk, terrain-
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-28). Source repository: https://github.com/htcrefactor/robot-catalog*

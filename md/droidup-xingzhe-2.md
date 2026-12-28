@@ -87,4 +87,4 @@ The maker's current site (droidup.com, checked 2026-11-17) carries only Moya und
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-27). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-28). Source repository: https://github.com/htcrefactor/robot-catalog*
