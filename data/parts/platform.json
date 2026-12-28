@@ -114,7 +114,10 @@
     "label": "Clearpath robot packages (clearpath_robot)",
     "lang": "en"
    }
-  ]
+  ],
+  "operating_noise_db": 80,
+  "env_note": "Maker user manual: may emit noise up to 80 dBA at a distance of 10 cm from the robot.",
+  "env_source": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky"
  },
  {
   "id": "clearpath-jackal",
@@ -1196,7 +1199,10 @@
   "summary": "Compact three-wheel autonomous street sweeper for sidewalks, kerbs and narrow service roads.",
   "verification": "official",
   "notes": "Maker (COOWA, formerly Cowarobot) gives kerb weight 640 kg and gross 766 kg, 1804 x 850 x 1375 mm excluding a 1100 mm top section, a 10 kWh battery, 158 L hopper and 46 L clean-water tank, 1260 mm sweeping width, 1-5 km/h working speed and 10 km/h maximum (2.78 m/s, converted), 2320 mm turning diameter, 26% climb and 70 dB working noise. Three-wheel steer-by-wire chassis with independent suspension.",
-  "battery_capacity_wh": 10000
+  "battery_capacity_wh": 10000,
+  "operating_noise_db": 70,
+  "env_note": "Maker page: working noise <=70 dBA.",
+  "env_source": "https://cowarobot.com/business/sweeper"
  },
  {
   "id": "kompai-uha",
@@ -1731,7 +1737,11 @@
     "label": "KUKA AMR product brochure (PDF)",
     "lang": "en"
    }
-  ]
+  ],
+  "cleanroom_class": "ISO 14644-1 Class 3",
+  "esd_safe": true,
+  "env_note": "Maker product page: clean room class 3 and ESD protection to ISO 61340-5-1 and ANSI ESD S20.20.",
+  "env_source": "https://www.kuka.com/en-de/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iisy-autonomous-mobile-cobot"
  },
  {
   "id": "robotnik-rb-vogui-plus",
@@ -2100,7 +2110,10 @@
     "label": "KMR iiWA brochure (PDF)",
     "lang": "en"
    }
-  ]
+  ],
+  "cleanroom_class": "ISO 14644-1 Class 5",
+  "env_note": "Maker datasheet: cleanroom class ISO 5 for the KMR iiwa CR (cleanroom) version.",
+  "env_source": "https://www.kuka.com/-/media/kuka-downloads/files/87f2706ce77c4318877932fb36f6002d/kuka_kmriiwa_en.pdf"
  },
  {
   "id": "zebra-fetch-mobile-manipulator",

@@ -158,6 +158,18 @@ function lineageFamily(r){return (r&&typeof r.product_family==="string")?r.produ
 function lineagePrev(r){return (r&&Array.isArray(r.predecessor_ids))?r.predecessor_ids:[];}
 function lineageNext(r){return (r&&Array.isArray(r.successor_ids))?r.successor_ids:[];}
 function hasLineage(r){return !!(lineageFamily(r)||lineagePrev(r).length||lineageNext(r).length);}
+// ---- environment and compliance (issue #246) ----
+// A record's optional environment values: the cleanroom class, ESD-safety, food-grade / washdown
+// rating, operating noise level and export-control note the maker states. Empty is not "no": a
+// boolean is read only where the maker states true or false, and nothing is inferred or scored.
+function cleanroomClass(r){return (r&&typeof r.cleanroom_class==="string")?r.cleanroom_class:"";}
+function esdSafe(r){return r&&typeof r.esd_safe==="boolean"?r.esd_safe:null;}
+function washdownFoodGrade(r){return r&&typeof r.washdown_food_grade==="boolean"?r.washdown_food_grade:null;}
+function operatingNoiseDb(r){return r&&typeof r.operating_noise_db==="number"&&isFinite(r.operating_noise_db)?r.operating_noise_db:null;}
+function exportControlNote(r){return (r&&typeof r.export_control_note==="string")?r.export_control_note:"";}
+function hasEnvironment(r){return !!(cleanroomClass(r)||esdSafe(r)!==null||washdownFoodGrade(r)!==null||operatingNoiseDb(r)!==null||exportControlNote(r));}
+// Home-page filter chips ("Environment & compliance" row): each reads a stored maker value only.
+const ENV_FILTERS=[["cleanroom",r=>!!cleanroomClass(r)],["esd",r=>esdSafe(r)===true],["washdown",r=>washdownFoodGrade(r)===true],["quiet",r=>operatingNoiseDb(r)!==null&&operatingNoiseDb(r)<=60],["expctl",r=>!!exportControlNote(r)]];
 // Per-robot change history (data/history/<id>.json, written by scripts/merge.py): one entry per merge
 // that added the record or changed a field, newest first, with old → new values and the source.
 function changeListHTML(events){

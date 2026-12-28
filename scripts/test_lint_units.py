@@ -79,6 +79,26 @@ def make_fixture(root):
             "category": "AMR", "max_speed_mps": 4.3,
             "sources": ["https://epsilon.example/unconverted"],
         },
+        {
+            "id": "env-ok", "name": "Env OK", "manufacturer": "Zeta",
+            "category": "AMR", "cleanroom_class": "ISO 14644-1 Class 5", "operating_noise_db": 62,
+            "sources": ["https://zeta.example/env-ok"], "env_source": "https://zeta.example/env-ok",
+        },
+        {
+            "id": "env-alt", "name": "Env Alt", "manufacturer": "Zeta",
+            "category": "AMR", "cleanroom_class": "ISO Class 5", "operating_noise_db": 42.5,
+            "sources": ["https://zeta.example/env-alt"], "env_source": "https://zeta.example/env-alt",
+        },
+        {
+            "id": "env-iso5", "name": "Env ISO 5", "manufacturer": "Zeta",
+            "category": "AMR", "cleanroom_class": "ISO 5 / Class 100",
+            "sources": ["https://zeta.example/env-iso5"], "env_source": "https://zeta.example/env-iso5",
+        },
+        {
+            "id": "env-bad", "name": "Env Bad", "manufacturer": "Zeta",
+            "category": "AMR", "cleanroom_class": "Class 100", "operating_noise_db": 420,
+            "sources": ["https://zeta.example/env-bad"], "env_source": "https://zeta.example/env-bad",
+        },
     ]
     _write(os.path.join(root, "data", "parts", "fixture.json"), parts)
     specs = {
@@ -155,6 +175,19 @@ def test_fixture():
                 if f["id"] == "unconverted" and f["layer"] == "spec_sheet"]
         ok("10 minutes charge for 1.5 hours of work" not in vals,
            "descriptive spec text mentioning a unit is not flagged")
+        ok(not any(f["id"] == "env-ok" for f in report["findings"]),
+           "dB noise (62) and ISO 14644-1 Class 5 are accepted without a warning")
+        ok(not any(f["id"] == "env-alt" for f in report["findings"]),
+           "ISO Class 5 (accepted maker wording) and 42.5 dB draw no warning")
+        ok(not any(f["id"] == "env-iso5" for f in report["findings"]),
+           "ISO 5 / Class 100 is accepted")
+        ok(has("env-bad", "record", "cleanroom_class", "cleanroom_format"),
+           "cleanroom_format fires when cleanroom_class is a bare Class 100")
+        ok(has("env-bad", "record", "operating_noise_db", "implausible_magnitude"),
+           "implausible_magnitude fires on 420 dB")
+        ok(any(f["id"] == "env-bad" and f["field"] == "operating_noise_db"
+               and f["source"] == "https://zeta.example/env-bad" for f in report["findings"]),
+           "a noise finding cites the record's env_source")
 
         # every finding has id, maker, field, rule and a source URL; groups mirror the findings
         ok(all(f.get("id") and f.get("maker") and f.get("field") and f.get("rule")
@@ -207,7 +240,8 @@ def test_real_data():
        json.dumps(report2, sort_keys=True, ensure_ascii=False), "real-data report is deterministic")
     ok(report["records_scanned"] > 1000, "scans the catalog records", str(report["records_scanned"]))
     ok(report["spec_sheets_scanned"] > 100, "scans the spec sheets", str(report["spec_sheets_scanned"]))
-    for field in ("payload_kg", "max_speed_mps", "runtime_h", "height_mm", "battery_wh", "weight_kg"):
+    for field in ("payload_kg", "max_speed_mps", "runtime_h", "height_mm", "battery_wh", "weight_kg",
+                  "operating_noise_db"):
         ok(field in report["fields_checked"], f"field {field} is covered")
     ok(report["summary"]["warnings"] == len(report["findings"]),
        "summary warning count equals the findings list")

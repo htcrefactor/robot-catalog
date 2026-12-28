@@ -71,6 +71,9 @@ FIELDS = [
     ("downloads", "dl_title", ""),
     ("product_family", "lin_family", ""), ("predecessor_ids", "lin_prev", ""),
     ("successor_ids", "lin_next", ""),
+    ("cleanroom_class", "env_cleanroom", ""), ("esd_safe", "env_esd", ""),
+    ("washdown_food_grade", "env_washdown", ""), ("operating_noise_db", "env_noise", "dB"),
+    ("export_control_note", "env_export", ""),
 ]
 FIELD_UNIT = {f: u for f, _, u in FIELDS}
 

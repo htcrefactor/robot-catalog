@@ -22,6 +22,9 @@ What it flags:
   * unconverted_spec_value— a record's number equals the raw spec-sheet number although the spec
                             sheet states it in a different unit (km/h, lb, min, cm, ...), which
                             suggests the conversion was skipped
+  * cleanroom_format      — cleanroom_class is not an ISO 14644 class format (ISO 14644-1 Class N,
+                            ISO Class N, ISO N or Class N, N 1-9; a trailing / Class 100 or
+                            FED-STD-209E equivalent is accepted)
 
 The lint is advisory: findings are warnings and never fail CI. It is deterministic (sorted inputs
 and outputs, no clock) and runs in well under 30 seconds.
@@ -70,6 +73,7 @@ FIELD_BOUNDS = {
     "min_turning_radius_mm": (0, 10000, "mm"),
     "ground_clearance_mm": (0, 600, "mm"),
     "min_door_width_mm": (300, 5000, "mm"),
+    "operating_noise_db": (0, 140, "dB"),
 }
 
 # Category-specific upper limits (only checked when the absolute bound above is not violated).
@@ -94,6 +98,19 @@ CATEGORY_MAX = {
 MM_DIM_FIELDS = {"length_mm", "width_mm", "height_mm", "wheel_diameter_mm"}
 TERRAIN_FIELDS = {"max_slope_deg", "max_step_height_mm", "stairs_max_riser_mm",
                   "min_turning_radius_mm", "ground_clearance_mm", "min_door_width_mm"}
+# Environment and compliance (issue #246): fields whose source is the record's env_source.
+ENV_FIELDS = {"cleanroom_class", "operating_noise_db"}
+# ISO 14644-1 class formats the lint accepts: the catalog's canonical "ISO 14644-1 Class N" and the
+# common maker wordings "ISO Class N", "ISO N" and "Class N" (N 1-9), optionally followed by the
+# older FED-STD-209E equivalent (Class 100, 1,000, 10,000). A bare "Class 100" is not an ISO class.
+ISO_CLASS_RE = re.compile(
+    r"^\s*(?:ISO\s*14644(?:-1)?\s*Class\s*|ISO\s*Class\s*|ISO\s*|Class\s*)([1-9])"
+    r"(?:\s*(?:/|,)?\s*(?:FED-STD-209E\s*)?Class\s*(?:10|100|1,?000|10,?000))?\s*$", re.I)
+
+
+def iso_class_ok(v):
+    """True when v is an accepted ISO 14644 class text (issue #246)."""
+    return isinstance(v, str) and bool(ISO_CLASS_RE.match(v))
 
 # Spec-sheet key -> record field(s) it feeds, and the factor that turns each spec-sheet unit into
 # the record field's unit. Only these keys are cross-checked for an unconverted value.
@@ -161,6 +178,8 @@ def _short_id(rid):
 def _source_for_record(r, field):
     if field in TERRAIN_FIELDS and r.get("terrain_source"):
         return r["terrain_source"]
+    if field in ENV_FIELDS and r.get("env_source"):
+        return r["env_source"]
     if r.get("official_url"):
         return r["official_url"]
     srcs = r.get("sources") or []
@@ -281,6 +300,15 @@ def _lint_record(r, findings):
                 "record", field, r, raw, "category_implausible",
                 f"{_fmt(v)} {unit} exceeds the {lim} {unit} upper limit for {category}",
                 unit=unit, limit=f"<= {lim} {unit} ({category})"))
+    # Environment and compliance (issue #246): the cleanroom class must be an ISO 14644 format. A
+    # noise level is a number in dB and goes through FIELD_BOUNDS above.
+    cc = r.get("cleanroom_class")
+    if cc is not None and not iso_class_ok(cc):
+        findings.append(_make_finding(
+            "record", "cleanroom_class", r, cc, "cleanroom_format",
+            f"cleanroom_class {cc!r} is not an ISO 14644 class format (ISO 14644-1 Class N, ISO Class N, "
+            f"ISO N or Class N with N 1-9)", unit="ISO 14644 class",
+            limit="ISO 14644-1 Class N (N 1-9)"))
     # cross-field contradictions
     mn, mx = _num(r.get("min_speed_mps")), _num(r.get("max_speed_mps"))
     if mn is not None and mx is not None and mn > mx:
