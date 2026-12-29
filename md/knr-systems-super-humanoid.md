@@ -23,7 +23,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Full spec sheet
 
-7 values from 3 documents, checked against maker sources on 2026-12-23.
+8 values from 4 documents, checked against maker sources on 2026-12-29.
 
 ### Dimensions & Mass
 
@@ -51,12 +51,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Drive | Hydraulic-electric hybrid |  | [newspim.com](https://www.newspim.com/news/view/20261223000145) |
+| DoF per leg | 6 | Prototype; whole leg system has 12 DoF (heise, citing Edaily/KNR) | [heise.de](https://www.heise.de/en/news/Humanoid-giant-robot-2-9-meters-tall-weighs-2-tons-lifts-up-to-600-kg-11570360.html) |
 
 ## Documents
 
 - [Newspim: KNR Systems unveils Super Humanoid (2026-12-23)](https://www.newspim.com/news/view/20261223000145)
 - [Edaily (EN): Super Humanoid unveiled](https://en.edaily.co.kr/news/eda202612235211/)
 - [THE Biz: 290 cm bipedal Super Humanoid](http://www.the-biz.co.kr/news/articleView.html?idxno=733947)
+- [heise online report on the KNR unveil (2026-12-23)](https://www.heise.de/en/news/Humanoid-giant-robot-2-9-meters-tall-weighs-2-tons-lifts-up-to-600-kg-11570360.html)
 
 ## Notes
 
@@ -70,4 +72,4 @@ Full-body prototype first shown 2026-12-23 (design began late 2025; bipedal walk
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-28). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-29). Source repository: https://github.com/htcrefactor/robot-catalog*

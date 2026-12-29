@@ -1,0 +1,124 @@
+{
+ "id": "droid-r2d3",
+ "checked": "2026-12-29",
+ "documents": [
+  {
+   "title": "Droid R2D3 platform page",
+   "url": "https://droid.org/droids/r2d3"
+  },
+  {
+   "title": "R2D3_ros2 README (Open Droids / Droid)",
+   "url": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  }
+ ],
+ "specs": [
+  {
+   "group": "Mobility & Performance",
+   "key": "drive_type",
+   "label": "Drive type",
+   "value": "Differential drive",
+   "unit": "",
+   "note": "",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "lidar_type",
+   "label": "Lidar",
+   "value": "2D lidar",
+   "unit": "",
+   "note": "On the mobile base",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "imu",
+   "label": "IMU",
+   "value": "Yes",
+   "unit": "",
+   "note": "On the mobile base",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Manipulation",
+   "key": "arm_type",
+   "label": "Arm model",
+   "value": "RealMan RM65-B",
+   "unit": "",
+   "note": "Variant option; 2 arms",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Manipulation",
+   "key": "arm_type",
+   "label": "Arm model",
+   "value": "RealMan RM75-B",
+   "unit": "",
+   "note": "Variant option; 2 arms",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 6,
+   "unit": "",
+   "note": "RM65-B variant",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 7,
+   "unit": "",
+   "note": "RM75-B variant",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Manipulation",
+   "key": "lift_type",
+   "label": "Lifting torso",
+   "value": "Lifting column that raises and lowers both arms",
+   "unit": "",
+   "note": "",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "camera_type",
+   "label": "Head camera",
+   "value": "ZED 2 stereo camera on a pan/tilt neck",
+   "unit": "",
+   "note": "",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "camera_type",
+   "label": "Wrist camera",
+   "value": "Intel RealSense D435, one per arm",
+   "unit": "",
+   "note": "",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "ros_version",
+   "label": "ROS version",
+   "value": "ROS 2 Jazzy",
+   "unit": "",
+   "note": "",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "simulation_support",
+   "label": "Simulation",
+   "value": "Gazebo Harmonic or MuJoCo",
+   "unit": "",
+   "note": "Same URDF, topics, frames and controllers as the real robot (README)",
+   "source": "https://github.com/Open-Droids-robot/R2D3_ros2"
+  }
+ ]
+}

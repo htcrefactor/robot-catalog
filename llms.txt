@@ -1,14 +1,14 @@
 # Robot Catalog
 
-> Open catalog of 1046 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1050 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
-Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 465 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
+Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 467 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1046. 912 records are verified against a maker source, 223 carry a full spec sheet.
+- Robots: 1050. 916 records are verified against a maker source, 226 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-28.
+- Data last merged: 2026-12-29.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - Fleet interoperability: 39 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
 - Battery and charging: 84 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
@@ -48,7 +48,7 @@ Small read-only JSON files generated from the same records on every build (issue
 
 Two Apache Parquet files for pandas, Polars and notebooks, built from the same records by scripts/build_parquet.py on every merge — no key and no authentication (issue #202). Empty values are omitted rather than filled with placeholders; each spec row keeps its source URL, and `official` is true only where the record is verified against a maker source. No values are added, scored or ranked.
 
-- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1046 rows) with the core columns.
+- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1050 rows) with the core columns.
 - [robot_specs.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robot_specs.parquet): long-form full-spec-sheet rows — robot_id, key, value, unit, source_url, official.
 - [Hugging Face dataset card](https://htcrefactor.github.io/robot-catalog/data/export/README.md): schema, licence (CC BY 4.0), update cadence, data rules and the GitHub Action that pushes the files to Hugging Face.
 - pandas quickstart: [examples/load.py](https://github.com/htcrefactor/robot-catalogexamples/load.py) and [docs/notebook.ipynb](https://github.com/htcrefactor/robot-catalogdocs/notebook.ipynb).
@@ -233,6 +233,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Robot.com (formerly Kiwibot)](https://htcrefactor.github.io/robot-catalog/maker/robot-com-formerly-kiwibot.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robot-com-formerly-kiwibot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robot-com-formerly-kiwibot.ko.html
 - [RobotEra](https://htcrefactor.github.io/robot-catalog/maker/robotera.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robotera.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robotera.ko.html
 - [Robotnik](https://htcrefactor.github.io/robot-catalog/maker/robotnik.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/robotnik.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/robotnik.ko.html
+- [SEER Robotics](https://htcrefactor.github.io/robot-catalog/maker/seer-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/seer-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/seer-robotics.ko.html
 - [SIASUN Robot & Automation](https://htcrefactor.github.io/robot-catalog/maker/siasun-robot-automation.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/siasun-robot-automation.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/siasun-robot-automation.ko.html
 - [STEP](https://htcrefactor.github.io/robot-catalog/maker/step.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/step.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/step.ko.html
 - [STILL](https://htcrefactor.github.io/robot-catalog/maker/still.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/still.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/still.ko.html
@@ -244,6 +245,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Spirit AI](https://htcrefactor.github.io/robot-catalog/maker/spirit-ai.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/spirit-ai.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/spirit-ai.ko.html
 - [Star Robotics](https://htcrefactor.github.io/robot-catalog/maker/star-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/star-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/star-robotics.ko.html
 - [StarBot Robotics](https://htcrefactor.github.io/robot-catalog/maker/starbot-robotics.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/starbot-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/starbot-robotics.ko.html
+- [Strider Robotics](https://htcrefactor.github.io/robot-catalog/maker/strider-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/strider-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/strider-robotics.ko.html
 - [Telexistence](https://htcrefactor.github.io/robot-catalog/maker/telexistence.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/telexistence.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/telexistence.ko.html
 - [Tencent Robotics X](https://htcrefactor.github.io/robot-catalog/maker/tencent-robotics-x.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/tencent-robotics-x.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/tencent-robotics-x.ko.html
 - [Ti5 Robot](https://htcrefactor.github.io/robot-catalog/maker/ti5-robot.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/ti5-robot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/ti5-robot.ko.html
@@ -421,7 +423,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [VisionNav Robotics VNR 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnr-20.md): Autonomous reach-truck forklift rated for 2,000 kg with a 7 m standard lift (up to 11.4 m optional).
 - [VisionNav Robotics VNST 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnst-20.md): Slim autonomous pallet mover carrying 2,000 kg at up to 1.8 m/s for ground-to-ground pallet moves.
 
-### Humanoid (582)
+### Humanoid (584)
 
 - [1X Technologies EVE](https://htcrefactor.github.io/robot-catalog/md/1x-technologies-eve.md): Wheeled (bimanual torso on a wheeled base) humanoid from 1X Technologies; b2b only, sold to businesses.
 - [1X Technologies NEO](https://htcrefactor.github.io/robot-catalog/md/1x-neo.md): Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands…
@@ -846,6 +848,8 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Rokae Helios H2](https://htcrefactor.github.io/robot-catalog/md/rokae-helios-h2.md): Rokae's Helios H2 wheeled dual-arm humanoid: a lifting column, two 7-DOF force-controlled arms and a 4-wheel…
 - [Sanctuary AI Phoenix](https://htcrefactor.github.io/robot-catalog/md/sanctuary-phoenix.md): Sanctuary AI's sixth-generation general-purpose humanoid, run by its Carbon AI control system, later moved to…
 - [Sber Green](https://htcrefactor.github.io/robot-catalog/md/sber-green.md): Sber's Green humanoid from the Sber Robotics Center: a 180 cm, 41-DOF bipedal robot driven by GigaChat…
+- [SEER Robotics BUDDY 01](https://htcrefactor.github.io/robot-catalog/md/seer-buddy-01.md): Wheeled humanoid for malls and supermarkets that switches between shelf inspection, restocking and kitchen…
+- [SEER Robotics BUDDY 02](https://htcrefactor.github.io/robot-catalog/md/seer-buddy-02.md): Customer-facing humanoid for malls and supermarkets covering reception, product inquiries, retrieval and…
 - [Senad iLoabot-X](https://htcrefactor.github.io/robot-catalog/md/senad-iloabot-x.md): Senad's heavy-duty wheeled dual-arm humanoid for the last 20 m of industrial logistics: 46 kg dual-arm load…
 - [Shanghai Electric Suyuan 2.0](https://htcrefactor.github.io/robot-catalog/md/shanghai-electric-suyuan-2.md): Shanghai Electric's second-generation bipedal factory humanoid, shown at the Shanghai technology fair and…
 - [Shanghai Kepler Robotics Forerunner K2](https://htcrefactor.github.io/robot-catalog/md/kepler-forerunner-k2.md): Shanghai Kepler's full-size industrial humanoid with planetary roller-screw actuators, 8 h on a 2.33 kWh pack…
@@ -1170,7 +1174,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Yufan Intelligent Lingmao Cyvet](https://htcrefactor.github.io/robot-catalog/md/yufan-lingmao-cyvet.md): Uniubi AI's (宇泛智能) 15 kg quadruped developer platform with optional NVIDIA Jetson Orin compute, sold for…
 - [Zen Technologies Prahasta](https://htcrefactor.github.io/robot-catalog/md/zen-technologies-prahasta.md): Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and…
 
-### Wheel-legged (36)
+### Wheel-legged (37)
 
 - [AIROB (Seres) Brio](https://htcrefactor.github.io/robot-catalog/md/airob-brio.md): Consumer 'physical AI assistant' quadruped with wheels at the end of its legs, unveiled by Seres' AIROB brand…
 - [Ascento Ascento Guard](https://htcrefactor.github.io/robot-catalog/md/ascento-guard.md): Two-wheeled, legged self-balancing autonomous outdoor security patrol robot sold as RaaS, with autonomous…
@@ -1201,6 +1205,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [RIVR Technologies RIVR ONE](https://htcrefactor.github.io/robot-catalog/md/rivr-one.md): Wheeled-legged doorstep-delivery robot (formerly Swiss-Mile) that rides sidewalks at up to 14 km/h and climbs…
 - [RIVR Technologies RIVR TWO](https://htcrefactor.github.io/robot-catalog/md/rivr-two.md): Second-generation wheeled-legged robot that delivers parcels and food autonomously to the doorstep, climbing…
 - [Shandong Youbaote Intelligent Robot (Yobotics) Y20-W](https://htcrefactor.github.io/robot-catalog/md/yobotics-y20-w.md): Wheel-legged version of the Yobotics Y20 announced on 18 September 2025 for all-terrain inspection work.
+- [Strider Robotics INDUS](https://htcrefactor.github.io/robot-catalog/md/strider-robotics-indus.md): Strider Robotics' first wheeled-legged platform: a wheel on the end of each of four legs, shown climbing…
 - [SVT Robot Four-Wheeled Robot](https://htcrefactor.github.io/robot-catalog/md/svt-four-wheeled-robot.md): Sheet-metal industrial quadruped from SVT Robot (时空变量) for teleoperation, imitation learning and data…
 - [Tencent Robotics X Max](https://htcrefactor.github.io/robot-catalog/md/tencent-robotics-x-max.md): Tencent Robotics X research quadruped with wheels on its knees, switching between walking and rolling at up…
 - [Unitree Robotics A2-W](https://htcrefactor.github.io/robot-catalog/md/unitree-a2-w.md): Industrial wheel-legged quadruped for inspection, park logistics and rescue with hot-swappable dual…
@@ -1295,7 +1300,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Starship Technologies Starship delivery robot](https://htcrefactor.github.io/robot-catalog/md/starship-delivery-robot.md): Six-wheeled insulated sidewalk robot delivering groceries and food within about 2 miles, the most deployed…
 - [Woowa Brothers Dilly X3](https://htcrefactor.github.io/robot-catalog/md/woowa-dilly-x3.md): Baemin's in-house indoor-outdoor autonomous delivery robot, certified for sidewalk operation in Korea.
 
-### Mobile platform (53)
+### Mobile platform (54)
 
 - [AgileX Robotics BUNKER PRO 2.0](https://htcrefactor.github.io/robot-catalog/md/agilex-bunker-pro-2-0.md): Heavy-duty IP67 tracked chassis for industrial inspection, emergency response and material transport over…
 - [AgileX Robotics Cobot Magic](https://htcrefactor.github.io/robot-catalog/md/agilex-cobot-magic.md): Open-source mobile dual-arm teleoperation platform based on Mobile ALOHA for bimanual manipulation data…
@@ -1314,6 +1319,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Collaborative Robotics Proxie Gen 2](https://htcrefactor.github.io/robot-catalog/md/collaborative-robotics-proxie-gen-2.md): Wheeled mobile manipulator with a vertical spine and optional dual arms for hospital, warehouse and line-side…
 - [Dexterity Mech](https://htcrefactor.github.io/robot-catalog/md/dexterity-mech.md): Dexterity's wheeled two-armed industrial robot for truck loading, unloading and palletizing in logistics…
 - [Diden Robotics Diden Walker](https://htcrefactor.github.io/robot-catalog/md/diden-robotics-walker.md): Biped work platform with electro-permanent-magnet feet for moving through ship hull blocks and access holes…
+- [Droid (formerly Open Droids) R2D3](https://htcrefactor.github.io/robot-catalog/md/droid-r2d3.md): Open dual-arm mobile manipulation platform: differential-drive base, lifting torso, two RealMan arms, ROS 2…
 - [Elite Robots M-Bot MC500-12](https://htcrefactor.github.io/robot-catalog/md/elite-robots-m-bot-mc500-12.md): Omnidirectional Mecanum mobile manipulator pairing a 300 kg-payload platform with a 12 kg cobot arm and 2.5D…
 - [ExRobotics ExR-2.5](https://htcrefactor.github.io/robot-catalog/md/exrobotics-exr-2-5.md): Explosion-proof (ATEX/IECEx Zone 1, UL) autonomous inspection robot for oil, gas, hydrogen and chemical sites.
 - [Foxtech FOLO-300](https://htcrefactor.github.io/robot-catalog/md/foxtech-folo-300.md): 4WD person-following heavy-duty chassis carrying up to 300 kg, LiFePO4 battery for about 5 h, for farms…

@@ -24,7 +24,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Full spec sheet
 
-7 values from 1 document, checked against maker sources on 2026-12-22.
+12 values from 2 documents, checked against maker sources on 2026-12-29.
 
 ### Mobility & Performance
 
@@ -44,11 +44,20 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | Battery life | 720 min | "12 hrs" | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
 
+### Charging & Docking
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Full charge time | 2 h | Approximate; from the company product sheet as reported by Robotics & Automation News | [roboticsandautomationnews.com](https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239) |
+
 ### Sensors & Perception
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | LiDAR | Continuous LiDAR and depth sensing, 360° awareness |  | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+| LiDAR | 3D LiDAR (mast-mounted) | Maker FAQ lists 3D lidar, wide- and narrow-angle cameras, time-of-flight sensors and a microphone array | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+| Time-of-flight sensors | Yes | Listed in maker FAQ | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+| Microphone array | Yes | Listed in maker FAQ | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
 
 ### Payload & Mounting
 
@@ -56,6 +65,12 @@ Fields the maker does not publish are left out here — the catalog never fills 
 |---|---|---|---|
 | Lift capacity | 2,500 kg | "Up to 2.5 tons" | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
 | Pallet types | Plastic/UPP, CHEP/Block, GMA (48 x 40 in / 1,219 x 1,016 mm); Euro pallets |  | [atlas-robotics.com](https://www.atlas-robotics.com/levo) |
+
+### Safety & Compliance
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Engineering standards | ANSI/ITSDF B56.5-2024; ISO 3691-4:2023 | Company states these as engineering objectives (product sheet via Robotics & Automation News); no certificate claimed | [roboticsandautomationnews.com](https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239) |
 
 ### Controls & Operation
 
@@ -66,6 +81,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Documents
 
 - [Atlas LeVO product page](https://www.atlas-robotics.com/levo)
+- [Robotics & Automation News on the LeVO product sheet (2026-12-21)](https://roboticsandautomationnews.com/2026/12/21/atlas-robotics-to-showcase-autonomous-pallet-jack-at-ces-2027/109239)
 
 ## Notes
 
@@ -79,4 +95,4 @@ Maker page: lift capacity up to 2.5 tons (page says 2.5 tons; a separate LeVO Do
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-28). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-29). Source repository: https://github.com/htcrefactor/robot-catalog*

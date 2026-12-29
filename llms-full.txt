@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1046) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1050) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-28. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-29. No scoring, no ranking.
 
 ## AMR (112)
 
@@ -1326,7 +1326,7 @@
 - Specs: Length 1,620 mm; Width 800 mm; Height 1,830 mm; Weight 520 kg; Payload 2,000 kg; Max speed 1.8 m/s (6.5 km/h); Released 2023; Status Commercial
 - Sources: https://www.visionnav.com/product/detail/VNST20-Pallet-Stacker-AGV, https://www.visionnav.com/news/detail/detail298.html
 
-## Humanoid (582)
+## Humanoid (584)
 
 ### 1X Technologies EVE
 
@@ -5633,6 +5633,26 @@
 - Specs: Height 1,800 mm; Weight 75 kg; Max speed 0.9 m/s (3.2 km/h); Degrees of freedom 41; Released 2025; Status Pilot; On-board compute 1 CPU + 2 GPU (maker-disclosed); Sensors 8x RGB cameras, 2x LiDAR, Force/torque fingers, Inertial modules
 - Sources: https://sber.ru/robocenter/green, https://habr.com/ru/articles/968920/
 
+### SEER Robotics BUDDY 01
+
+- id: `seer-buddy-01`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=seer-buddy-01
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/seer-buddy-01.md
+- Humanoid · Wheeled · In development · China · released 2026
+- Summary: Wheeled humanoid for malls and supermarkets that switches between shelf inspection, restocking and kitchen assistance.
+- Specs: Released 2026; Status In development
+- Sources: https://www.chinaagv.com/news/detail/202612/38200.html, https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpwzi5332950.shtml, https://robottoday.com/industry-briefing/seer-robotics-launches-buddy-01-and-buddy-02-humanoid-robots-for-commercial-spaces/23272
+
+### SEER Robotics BUDDY 02
+
+- id: `seer-buddy-02`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=seer-buddy-02
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/seer-buddy-02.md
+- Humanoid · In development · China · released 2026
+- Summary: Customer-facing humanoid for malls and supermarkets covering reception, product inquiries, retrieval and handover.
+- Specs: Released 2026; Status In development
+- Sources: https://www.chinaagv.com/news/detail/202612/38200.html, https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpwzi5332950.shtml, https://robottoday.com/industry-briefing/seer-robotics-launches-buddy-01-and-buddy-02-humanoid-robots-for-commercial-spaces/23272
+
 ### Senad iLoabot-X
 
 - id: `senad-iloabot-x`
@@ -8925,7 +8945,7 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (36)
+## Wheel-legged (37)
 
 ### AIROB (Seres) Brio
 
@@ -9240,6 +9260,16 @@
 - Summary: Wheel-legged version of the Yobotics Y20 announced on 18 September 2025 for all-terrain inspection work.
 - Specs: Status Commercial
 - Sources: https://www.yobotics.cn/cpzx/szjqrxl/, https://www.yobotics.cn/xinwenzixun/41.html
+
+### Strider Robotics INDUS
+
+- id: `strider-robotics-indus`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=strider-robotics-indus
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/strider-robotics-indus.md
+- Wheel-legged · Wheel-legged · In development · India · released 2026
+- Summary: Strider Robotics' first wheeled-legged platform: a wheel on the end of each of four legs, shown climbing stairs and adjusting body height.
+- Specs: Released 2026; Status In development
+- Sources: https://strider-robotics.in/, https://x.com/strider_robots/status/2136325483826720827, https://www.linkedin.com/posts/strider-robotics_usually-our-robots-are-busy-testing-today-activity-7542087566196658176-vQ78, https://startuppedia.in/trending/startup-news/bengalurus-strider-robotics-unveils-indus-its-first-wheeled-legged-robot-that-climbs-stairs-uneven-terrain-12948790
 
 ### SVT Robot Four-Wheeled Robot
 
@@ -10122,7 +10152,7 @@
 - Specs: Width 625 mm; Payload 20 kg; Max speed 2.5 m/s (9.0 km/h); Status Commercial; Price KIRIA outdoor certification: max mass 106.5 kg incl. 20 kg payload, 9 km/h, 15 deg grade (width 625.3 mm)
 - Sources: https://robot.baemin.com, https://www.kiria.org/portal/cert/portalCertEstiStats.do, https://www.mk.co.kr/news/business/10547977
 
-## Mobile platform (53)
+## Mobile platform (54)
 
 ### AgileX Robotics BUNKER PRO 2.0
 
@@ -10314,6 +10344,16 @@
 - Summary: Biped work platform with electro-permanent-magnet feet for moving through ship hull blocks and access holes while carrying a manipulator.
 - Specs: Status Prototype
 - Sources: https://www.didenrobotics.com/en/products, https://www.didenrobotics.com/en/resources-all/nvidia-gtc-2026-spider-30, https://www.didenrobotics.com/en/resources-all/amazon-mars-conference-2026, https://www.didenrobotics.com/
+
+### Droid (formerly Open Droids) R2D3
+
+- id: `droid-r2d3`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=droid-r2d3
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/droid-r2d3.md
+- Mobile platform · Wheeled · Research · United States
+- Summary: Open dual-arm mobile manipulation platform: differential-drive base, lifting torso, two RealMan arms, ROS 2 Jazzy workspace with Gazebo/MuJoCo simulation.
+- Specs: Status Research; ROS yes; Sensors 2D lidar, IMU, ZED 2 stereo camera (pan/tilt head), Intel RealSense D435 wrist camera per arm
+- Sources: https://droid.org/droids/r2d3, https://github.com/Open-Droids-robot/R2D3_ros2
 
 ### Elite Robots M-Bot MC500-12
 

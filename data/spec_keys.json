@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28",
- "robots_with_specs": 223,
+ "updated": "2026-12-29",
+ "robots_with_specs": 226,
  "keys": [
   {
    "key": "dof_per_arm",
@@ -10,8 +10,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 25,
-   "numeric": 24
+   "robots": 27,
+   "numeric": 27
   },
   {
    "key": "max_joint_torque",
@@ -32,8 +32,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 22,
-   "numeric": 21
+   "robots": 23,
+   "numeric": 22
   },
   {
    "key": "actuator_type",
@@ -879,8 +879,8 @@
    "dim": "time",
    "base": "h",
    "f2b": 1,
-   "robots": 54,
-   "numeric": 57
+   "robots": 55,
+   "numeric": 58
   },
   {
    "key": "charging_method",
@@ -1913,6 +1913,17 @@
    "dim": "",
    "base": "",
    "f2b": 1,
+   "robots": 10,
+   "numeric": 0
+  },
+  {
+   "key": "ros_version",
+   "group": "Compute & Software",
+   "label": "ROS version",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
    "robots": 9,
    "numeric": 0
   },
@@ -1920,17 +1931,6 @@
    "key": "programming_languages",
    "group": "Compute & Software",
    "label": "Programming",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 8,
-   "numeric": 0
-  },
-  {
-   "key": "ros_version",
-   "group": "Compute & Software",
-   "label": "ROS version",
    "unit": "",
    "dim": "",
    "base": "",
@@ -3809,6 +3809,17 @@
    "numeric": 8
   },
   {
+   "key": "footprint",
+   "group": "Dimensions & Mass",
+   "label": "Footprint (L x W)",
+   "unit": "m²",
+   "dim": "",
+   "base": "m²",
+   "f2b": 1,
+   "robots": 7,
+   "numeric": 1
+  },
+  {
    "key": "wheelbase",
    "group": "Dimensions & Mass",
    "label": "Wheelbase",
@@ -3829,17 +3840,6 @@
    "f2b": 1,
    "robots": 6,
    "numeric": 6
-  },
-  {
-   "key": "footprint",
-   "group": "Dimensions & Mass",
-   "label": "Footprint (L x W)",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 6,
-   "numeric": 0
   },
   {
    "key": "arm_length",
@@ -4854,6 +4854,17 @@
    "numeric": 5
   },
   {
+   "key": "arm_type",
+   "group": "Manipulation",
+   "label": "Arm model",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 4,
+   "numeric": 0
+  },
+  {
    "key": "arm_payload_peak",
    "group": "Manipulation",
    "label": "Arm payload (peak)",
@@ -4863,17 +4874,6 @@
    "f2b": 1,
    "robots": 3,
    "numeric": 3
-  },
-  {
-   "key": "arm_type",
-   "group": "Manipulation",
-   "label": "Manipulator type",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 3,
-   "numeric": 0
   },
   {
    "key": "hand_force_sensing_range",
@@ -4929,6 +4929,17 @@
    "f2b": 1,
    "robots": 2,
    "numeric": 1
+  },
+  {
+   "key": "lift_type",
+   "group": "Manipulation",
+   "label": "Lifting torso",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
   },
   {
    "key": "pick_height_max",
@@ -5180,8 +5191,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 136,
-   "numeric": 150
+   "robots": 138,
+   "numeric": 152
   },
   {
    "key": "rated_payload",
@@ -5257,7 +5268,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 12,
+   "robots": 13,
    "numeric": 0
   },
   {
@@ -6471,17 +6482,6 @@
    "numeric": 1
   },
   {
-   "key": "lift_type",
-   "group": "Payload & Mounting",
-   "label": "Lifting type",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
    "key": "load_surface",
    "group": "Payload & Mounting",
    "label": "Load surface",
@@ -7435,7 +7435,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 20,
+   "robots": 21,
    "numeric": 0
   },
   {
@@ -8436,7 +8436,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 40,
+   "robots": 41,
    "numeric": 1
   },
   {
@@ -8447,7 +8447,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 35,
+   "robots": 36,
    "numeric": 1
   },
   {
@@ -8458,7 +8458,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 25,
+   "robots": 26,
    "numeric": 0
   },
   {
@@ -8469,7 +8469,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 22,
+   "robots": 23,
    "numeric": 0
   },
   {
@@ -8627,6 +8627,17 @@
    "numeric": 0
   },
   {
+   "key": "tof_sensor",
+   "group": "Sensors & Perception",
+   "label": "ToF sensor",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 7,
+   "numeric": 0
+  },
+  {
    "key": "camera_resolution",
    "group": "Sensors & Perception",
    "label": "Camera resolution",
@@ -8641,17 +8652,6 @@
    "key": "thermal_camera",
    "group": "Sensors & Perception",
    "label": "Thermal camera",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 6,
-   "numeric": 0
-  },
-  {
-   "key": "tof_sensor",
-   "group": "Sensors & Perception",
-   "label": "ToF sensor",
    "unit": "",
    "dim": "",
    "base": "",

@@ -1,0 +1,47 @@
+# SEER Robotics BUDDY 02
+
+> Customer-facing humanoid for malls and supermarkets covering reception, product inquiries, retrieval and handover.
+
+- Catalog page: https://htcrefactor.github.io/robot-catalog/robot.html?id=seer-buddy-02
+- Structured data (schema.org Product, JSON-LD): https://htcrefactor.github.io/robot-catalog/jsonld/seer-buddy-02.json
+- Category: Humanoid
+- Manufacturer: SEER Robotics (China)
+- Verification: official — checked against a maker source
+
+## Core specs
+
+| Field | Value |
+|---|---|
+| Released | 2026 |
+| Status | In development |
+
+Fields the maker does not publish are left out here — the catalog never fills a value by guess. Prices are list or starting prices where the maker states one.
+
+## Full spec sheet
+
+1 values from 2 documents, checked against maker sources on 2026-12-29.
+
+### Actuation & Joints
+
+| Spec | Value | Note | Source |
+|---|---|---|---|
+| Degrees of freedom | 32 | As reported by RobotToday from the 2026-12-25 release; not yet on a maker spec page | [robottoday.com](https://robottoday.com/industry-briefing/seer-robotics-launches-buddy-01-and-buddy-02-humanoid-robots-for-commercial-spaces/23272) |
+
+## Documents
+
+- [SEER Build release post (via AGV网)](https://www.chinaagv.com/news/detail/202612/38200.html)
+- [RobotToday report on BUDDY 01 and BUDDY 02](https://robottoday.com/industry-briefing/seer-robotics-launches-buddy-01-and-buddy-02-humanoid-robots-for-commercial-spaces/23272)
+
+## Notes
+
+Released by SEER Robotics (仙工智能) on 2026-12-25 for malls and supermarkets; the maker's release post (SEER Build, reposted by AGV网) gives roles only, no spec sheet or product page yet. DOF figures come from RobotToday's report of the release and are kept in data/specs, not in the summary fields. Locomotion is not stated for BUDDY 02, so it is left empty.
+
+## Sources
+
+- [chinaagv.com](https://www.chinaagv.com/news/detail/202612/38200.html)
+- [finance.sina.com.cn](https://finance.sina.com.cn/roll/2026-12-27/doc-inkfpwzi5332950.shtml)
+- [robottoday.com](https://robottoday.com/industry-briefing/seer-robotics-launches-buddy-01-and-buddy-02-humanoid-robots-for-commercial-spaces/23272)
+
+---
+
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-29). Source repository: https://github.com/htcrefactor/robot-catalog*
