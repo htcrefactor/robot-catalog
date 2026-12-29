@@ -535,6 +535,47 @@ def check_lineage(r, rid, records):
         err.append(f"{rid}: lineage fields set but lineage_source is missing — cite the maker page")
 
 
+# Launch calendar (issue #259): optional launch milestones per record. Three ISO dates
+# (announced_date, preorder_open_date, first_delivery_date) and one maker-wording text
+# (ship_window). Every value carries its own <field>_source URL, which must be an https maker
+# URL also listed in the record's `sources`; an empty field never carries a source, and nothing
+# is inferred from release_year, status or a note.
+LAUNCH_DATE_FIELDS = ("announced_date", "preorder_open_date", "first_delivery_date")
+LAUNCH_TEXT_FIELDS = ("ship_window",)
+
+
+def check_launch(r, rid):
+    srcs = r.get("sources") or []
+    for f in LAUNCH_DATE_FIELDS:
+        v = r.get(f)
+        src = r.get(f + "_source")
+        if v is not None:
+            if not (isinstance(v, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", v)):
+                err.append(f"{rid}: {f} must be YYYY-MM-DD, got {v!r}")
+            else:
+                try:
+                    datetime.date.fromisoformat(v)
+                except ValueError:
+                    err.append(f"{rid}: {f} {v!r} is not a real date")
+            if not (isinstance(src, str) and src.startswith("https://")):
+                err.append(f"{rid}: {f} is set but {f}_source is missing (needs an https maker URL)")
+            elif src not in srcs:
+                err.append(f"{rid}: {f}_source {src} is not listed in the record's sources")
+        elif src is not None:
+            err.append(f"{rid}: {f}_source is set but {f} is empty — remove the source or record the date")
+    sw = r.get("ship_window")
+    sws = r.get("ship_window_source")
+    if sw is not None:
+        if not isinstance(sw, str) or not sw.strip() or len(sw) > 80 or "\n" in sw:
+            err.append(f"{rid}: ship_window must be one line of maker-stated text (1-80 characters), got {sw!r}")
+        if not (isinstance(sws, str) and sws.startswith("https://")):
+            err.append(f"{rid}: ship_window is set but ship_window_source is missing (needs an https maker URL)")
+        elif sws not in srcs:
+            err.append(f"{rid}: ship_window_source {sws} is not listed in the record's sources")
+    elif sws is not None:
+        err.append(f"{rid}: ship_window_source is set but ship_window is empty — remove the source or record the window")
+
+
 def load_fx():
     p = os.path.join(root, "data/fx.json")
     try:
@@ -602,6 +643,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         check_interop(r, i)
         check_battery(r, i)
         check_downloads(r, i)
+        check_launch(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
             v = r.get(k)
@@ -1263,6 +1305,15 @@ err += build_parquet.check(root)
 # left on an older data version fails the freshness check).
 import build_changes  # noqa: E402
 err += build_changes.check(root)
+# Launch calendar (issue #259): launches.html / launches.ko.html, data/launches.ics, the per-robot
+# data/launches/<id>.ics files and launches.xml are built by scripts/build_launches.py from
+# data/robots.json and assets/i18n.js. Every artifact must equal a fresh build, the ICS must parse
+# as RFC 5545 (CRLF, folded lines, VCALENDAR/VEVENT with UID, DTSTAMP, DTSTART, DTEND, SUMMARY),
+# the Atom feed must parse with one entry per listed robot, both pages must carry the house head
+# and the EN/KO alternates, be listed in sitemap.xml and llms.txt and be linked from the nav, and
+# every launch string must exist in EN and KO.
+import build_launches  # noqa: E402
+err += build_launches.check(root)
 # Print-ready spec sheet (issue #240): robot.html adds a "Print / save as PDF" button and a print-only
 # spec sheet (#printSheet) built by assets/print.js, shown by the @media print rules (and the ?print=1
 # view) in assets/style.css. Every string the sheet uses must exist in EN and KO, the group order

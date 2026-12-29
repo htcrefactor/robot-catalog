@@ -50,7 +50,7 @@ key-value metadata: `robot_catalog_version` (catalog snapshot), `robot_catalog_u
 
 | file | rows | what it holds |
 | --- | --- | --- |
-| `robots.parquet` | 1,016 | One row per robot, sorted by `id`, with 65 core columns. Same count as `data/robots.json`. |
+| `robots.parquet` | 1,046 | One row per robot, sorted by `id`, with 72 core columns. Same count as `data/robots.json`. |
 | `robot_specs.parquet` | 7,216 (218 robots) | Long-form full-spec-sheet rows: `robot_id`, `key`, `value`, `unit`, `source_url`, `official` and companions. |
 
 ### `robots.parquet` — core columns
@@ -69,6 +69,7 @@ Parquet `list<string>`; an empty list is null.
 | Features and provenance | `sensors`, `certifications`, `safety_standards`, `sources` (list<string>), `price_usd` (float64), `price_note`, `official_url`, `summary`, `verification`, `last_verified` (string) |
 | Product lineage (issue #235) | `product_family` (string), `predecessor_ids`, `successor_ids` (list<string>), `lineage_source` (string) |
 | Wikidata linkage (issue #250) | `wikidata_qid`, `maker_wikidata_qid` (string) |
+| Launch calendar (issue #259) | `announced_date`, `preorder_open_date`, `first_delivery_date`, `ship_window` (string) |
 
 Notes on particular columns:
 
@@ -96,6 +97,11 @@ Notes on particular columns:
   `data/wikidata_links.csv` (`id,qid,maker_qid`, one row per robot, empty when no match) for bulk
   Wikidata work and lists the unmatched robots in `data/reports/wikidata_unmatched.md` for a Wikidata
   editor to review.
+
+- `announced_date`, `preorder_open_date`, `first_delivery_date` and `ship_window` are the launch
+  milestones the maker states (issue #259): ISO dates and the maker's own shipping-window wording,
+  each with its own maker source URL on the record (`<field>_source`). A field the maker does not
+  state is null; a shipping window is never turned into a date.
 
 ### `robot_specs.parquet` — long form
 
