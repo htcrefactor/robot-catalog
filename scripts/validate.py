@@ -1753,6 +1753,26 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_maker_gaps.py: check could not run ({_e})")
+# Scale panel (issue #264): robot.html renders a "Scale" panel (scalePanelHTML(r) from
+# assets/scale.js) — an inline SVG schematic bounding box drawn client-side from the record's own
+# length_mm / width_mm / height_mm, next to a 1.7 m human reference bar on a 1 m grid. Only when
+# height_mm or both length_mm and width_mm exist; side + top views when all three exist; no image,
+# no new data, no second robot, no scoring. scripts/test_scale_panel.py holds the whole check:
+# robot.html/scale.js/style.css wiring, EN/KO i18n parity and the shipped scale.js over every
+# record (quickjs when installed, else Node.js on CI) — panel visibility, views and geometry.
+try:
+    import test_scale_panel  # noqa: E402
+    _sc_quiet = test_scale_panel.QUIET
+    test_scale_panel.QUIET = True
+    try:
+        _sc_err, _sc_info = test_scale_panel.check(root)
+    finally:
+        test_scale_panel.QUIET = _sc_quiet
+    for _e in _sc_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_scale_panel.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
