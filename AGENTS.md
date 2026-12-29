@@ -14,7 +14,7 @@ Several AI agents (Hark, Codex, Claude Code and others) work on this repo at onc
 - After changing parts, run `python3 scripts/merge.py --notes "<what changed>"`, `python3 scripts/build_sitemap.py`, `python3 scripts/build_llms.py` and `python3 scripts/validate.py`. CI (.github/workflows/validate.yml) runs the same check on every PR and blocks an unexplained drop in robot count (add the label `count-drop-ok` only for an explained merge or move).
 - `scripts/build_usecases.py` reads `data/usecases.json` and writes the `use/` pages; run it after `build_llms.py` whenever the data or the config changes (see section 6).
 - `merge.py` also appends field-level diffs to `data/history/<id>.json` and rebuilds `feed.xml` (Atom: new robots and spec changes). Both are generated: never edit them by hand, and commit them with the data change. `feed.xml` lists robots added by older imports too, from `data/CHANGELOG.json`.
-- `data/archive.json` (issue #167) is written only by `scripts/archive_sources.py`: a Wayback Machine snapshot per source URL and spec-sheet document, keyed by robot id. It never changes a record or a spec value, and a failed lookup never removes an entry. After it runs, `python3 scripts/merge.py` so `data/robots.csv`'s `archive_url_count` follows it.
+- `data/archive.json` (issues #167, #263) is written only by `scripts/archive_sources.py` and `scripts/build_archive_links.py`: a Wayback Machine snapshot per source URL and spec-sheet document, keyed by robot id. It never changes a record or a spec value, and a failed lookup never removes an entry. After it runs, `python3 scripts/merge.py` so `data/robots.csv`'s `archive_url_count` follows it (and `python3 scripts/build_llms.py` for the `md/<id>.md` archived-copy links).
 - **Edit records by `id` only.** Never replace a whole parts file with an older or remote copy. Merge by id. On 2026-11-15, 734 records were lost when a sync overwrote local files.
 - **Count check:** record the robot count before and after your change and put both numbers in the PR. Any drop must be explained (a merge or a move), never accidental.
 - Keep PRs small and focused on one issue. Rebase on `main` before opening the PR.
@@ -1079,4 +1079,47 @@ python3 scripts/build_sitemap.py
 python3 scripts/build_llms.py
 python3 scripts/validate.py
 python3 scripts/test_maker_gaps.py
+```
+
+## 25. Wayback archive links for source URLs (`data/archive.json`, issues #167, #263)
+
+Every record's official source URL is archived in the Wayback Machine so a spec's evidence survives
+link rot. `scripts/build_archive_links.py` (issue #263) is the source-URL pass run by agents, never
+by CI: it asks the Wayback Availability API (`https://archive.org/wayback/available?url=...`) for
+each URL in a record's `sources` and writes the confirmed snapshot into the existing sidecar
+`data/archive.json` (keyed by robot id: `sources[].url` → `sources[].archive_url`; there is no
+separate `data/source_archives.json`). `scripts/archive_sources.py` (issue #167) writes the same
+file and also captures spec-sheet documents and can call Save Page Now.
+
+- **Availability API only** for `build_archive_links.py`, at most one request per second (`--rate`
+  is clamped to ≥ 1.0), resumable (the file is rewritten after every record) and idempotent (a URL
+  with an `archive_url` is skipped unless `--force`; a URL archived for another record is reused as
+  `method: cached`). A URL with no snapshot is left unlisted; a failed lookup never removes an
+  entry. It writes only `data/archive.json` — never a record, a source URL or a spec value — and
+  archives only the record's own source URLs (`sources` and `official_url`). No scoring or ranking.
+- `--oldest N` (default 100) selects the records with the oldest `last_verified` date (never-dated
+  first, then the oldest date, ties by id — the stale-queue order). The batch acceptance is at
+  least the 100 oldest-verified records covered; `--coverage` prints the exact counts, and
+  `scripts/test_archive_links.py` asserts that every one of the 100 oldest records that publishes a
+  source URL has at least one confirmed snapshot.
+- `scripts/validate.py` fails on an archived source URL that is not in the record's `sources` (or
+  `official_url`), an `archive_url` that is not `https://web.archive.org/web/…`, or a bad date;
+  `robot.html` shows a small "archived copy" link beside a source only when a snapshot exists
+  (EN/KO strings `archived_copy`, `archived_copy_tip`, `archived_note`; GTM snippet and meta
+  description untouched).
+- **Stale queue priority.** `scripts/build_stale_queue.py` reads `data/link_health.json` and
+  `data/archive.json`: a record whose live source answered 404/410 (dead on two checks in a row)
+  and already has a snapshot in `data/archive.json` carries `archived_snapshot` (plus `archive_url`
+  in its `dead_links` entry) and is placed at the front of `data/stale_queue.json`; freshness.html
+  shows a badge linking the snapshot. The link is still shown, never replaced automatically.
+
+**To rebuild:**
+
+```
+python3 scripts/build_archive_links.py              # the 100 oldest-verified records (network, ≤1 req/s)
+python3 scripts/build_archive_links.py --coverage   # exact coverage numbers
+python3 scripts/merge.py --date <current data date>  # archive_url_count in data/robots.csv + stale queue
+python3 scripts/build_llms.py                       # md/<id>.md archived-copy links
+python3 scripts/validate.py
+python3 scripts/test_archive_links.py
 ```

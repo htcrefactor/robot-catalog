@@ -67,7 +67,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [AeiROBOT ALICE M2 product page (maker)](http://www.arobot4all.com/50)
+- [AeiROBOT ALICE M2 product page (maker)](http://www.arobot4all.com/50) · [archived copy](https://web.archive.org/web/20261215002420/http://www.arobot4all.com/50)
 
 ## Notes
 
@@ -75,8 +75,8 @@ Added 2026-12-18 from the maker page (arobot4all.com/50). Height is adjustable 1
 
 ## Sources
 
-- Official page: [arobot4all.com](http://www.arobot4all.com/50)
-- [arobot4all.com](http://www.arobot4all.com/)
+- Official page: [arobot4all.com](http://www.arobot4all.com/50) · [archived copy](https://web.archive.org/web/20261215002420/http://www.arobot4all.com/50)
+- [arobot4all.com](http://www.arobot4all.com/) · [archived copy](https://web.archive.org/web/20261120113911/http://www.arobot4all.com/)
 
 ---
 

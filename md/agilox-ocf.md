@@ -28,7 +28,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Fleet interoperability
 
 - Fleet protocols: VDA 5050 v2
-- Maker source: [agilox.net](https://www.agilox.net/en/products/)
+- Maker source: [agilox.net](https://www.agilox.net/en/products/) · [archived copy](https://web.archive.org/web/20261116115638/https://www.agilox.net/en/products/)
 - Maker wording: AGILOX FAQ: 'AGILOX offers a solution in the form of a software connector that enables the integration of AGILOX vehicles into the visualization and traffic management of central control systems via VDA 5050. This VDA 5050 connector is based on version 2.1 of the VDA 5050 standard.'
 
 Only a fleet interface standard or an integration interface the maker states is recorded here. Marketing wording such as 'open' is not read as VDA 5050 support, and a robot whose maker states nothing keeps no block.
@@ -45,7 +45,7 @@ OCF = Omnidirectional Counterbalance Forklift (autonomous forklift AMR with thre
 
 - Official page: [agilox.net](https://www.agilox.net/en/product/agilox-ocf) · [archived copy](https://web.archive.org/web/20260917212413/https://www.agilox.net/en/product/agilox-ocf)
 - [agilox.net](https://www.agilox.net/media/agilox-ocf-datasheet-en.pdf)
-- [agilox.net](https://www.agilox.net/en/products/)
+- [agilox.net](https://www.agilox.net/en/products/) · [archived copy](https://web.archive.org/web/20261116115638/https://www.agilox.net/en/products/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

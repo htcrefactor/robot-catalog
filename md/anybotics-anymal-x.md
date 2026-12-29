@@ -37,7 +37,7 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 ## Official downloads
 
-- datasheet · en — [ANYmal X brochure with specifications (PDF)](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
+- datasheet · en — [ANYmal X brochure with specifications (PDF)](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf) · [archived copy](https://web.archive.org/web/20261211052316/https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
@@ -193,7 +193,7 @@ Only documents the maker publishes on its own site, documentation site or reposi
 
 ## Documents
 
-- [ANYmal X brochure & technical specifications (V1, 10/2026, preliminary)](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
+- [ANYmal X brochure & technical specifications (V1, 10/2026, preliminary)](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf) · [archived copy](https://web.archive.org/web/20261211052316/https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
 - [ANYbotics ANYmal X product page (incl. FAQ)](https://www.anybotics.com/robotics/anymal-x/) · [archived copy](https://web.archive.org/web/20261112043743/https://www.anybotics.com/robotics/anymal-x/)
 
 ## Notes
@@ -203,7 +203,7 @@ Maker page: ATEX-certified for Zones 1 and 2 (IIB, T4, category 2G) with IECEx t
 ## Sources
 
 - Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal-x/) · [archived copy](https://web.archive.org/web/20261112043743/https://www.anybotics.com/robotics/anymal-x/)
-- [info.anybotics.com](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
+- [info.anybotics.com](https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf) · [archived copy](https://web.archive.org/web/20261211052316/https://info.anybotics.com/hubfs/Technical%20Documents/ANYmalX_Brochure_web.pdf)
 
 ---
 

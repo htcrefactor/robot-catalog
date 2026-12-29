@@ -27,7 +27,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Availability and where to buy
 
 - Sold in (ISO 3166-1 alpha-2): AE, AU, IN, NL, SG, US
-- Maker source: [addverb.com](https://addverb.com/contact-us/)
+- Maker source: [addverb.com](https://addverb.com/contact-us/) · [archived copy](https://web.archive.org/web/20261002084809/https://addverb.com/contact-us/)
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
@@ -51,7 +51,7 @@ Agile Trakr variant. Battery 24 V 10 Ah (240 Wh). Standing height 280 mm (crouch
 - Official page: [addverb.ai](https://addverb.ai/quadruped-robot-trakr) · [archived copy](https://web.archive.org/web/20261211223228/https://addverb.ai/quadruped-robot-trakr)
 - [addverb.ai](https://addverb.ai/trakr) · [archived copy](https://web.archive.org/web/20260811150006/https://addverb.ai/trakr)
 - [addverb.ai](https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped) · [archived copy](https://web.archive.org/web/20260811144022/https://addverb.ai/blog/trakr-indias-homegrown-robotic-dog-quadruped)
-- [addverb.com](https://addverb.com/contact-us/)
+- [addverb.com](https://addverb.com/contact-us/) · [archived copy](https://web.archive.org/web/20261002084809/https://addverb.com/contact-us/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

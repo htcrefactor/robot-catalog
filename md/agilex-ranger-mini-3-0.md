@@ -207,7 +207,7 @@ Only documents the maker publishes on its own site, documentation site or reposi
 - [agilex.ai](https://www.agilex.ai/products/ranger-mini) · [archived copy](https://web.archive.org/web/20260810051844/https://www.agilex.ai/products/ranger-mini)
 - [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/ranger_ros2)
-- [github.com](https://github.com/agilexrobotics/pyagxrobots)
+- [github.com](https://github.com/agilexrobotics/pyagxrobots) · [archived copy](https://web.archive.org/web/20261211231139/https://github.com/agilexrobotics/pyagxrobots)
 - [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/RANGER_MINI_3.0_USER_MANUAL_56669f58-ac26-4984-8aed-4ab40f7b6c74.pdf?v=1792566920)
 
 ---

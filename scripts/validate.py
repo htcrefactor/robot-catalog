@@ -771,10 +771,13 @@ err += build_wikidata.check(root)
 robots_json = json.load(open(os.path.join(root, "data/robots.json"), encoding="utf-8"))
 built = robots_json["robots"]
 if len(built) != len(ids): err.append(f"data/robots.json has {len(built)} robots but parts have {len(ids)}: run scripts/merge.py")
-# Source archive (issue #167): data/archive.json holds a Wayback Machine snapshot per source URL and
+# Source archive (issues #167, #263): data/archive.json holds a Wayback Machine snapshot per source URL and
 # spec-sheet document, keyed by robot id. It is evidence beside the maker's link and never changes a
-# record, so validation checks only that it points at real records with https archive URLs.
-archive_path = os.path.join(root, "data", "archive.json")
+# record, so validation checks that it points at real records with https Wayback URLs, and (issue #263)
+# that every archived source URL is one the record itself publishes in `sources` or `official_url`.
+# The robot page shows an "archived copy" link only for a URL in this sidecar.
+import build_archive_links  # noqa: E402
+archive_path = os.path.join(root, "data/archive.json")
 archive_counts = {}
 if not os.path.exists(archive_path):
     err.append("data/archive.json is missing: run python3 scripts/archive_sources.py (it is committed)")
@@ -793,6 +796,8 @@ else:
         for k in set(entry) - {"sources", "documents"}:
             err.append(f"data/archive.json: {rid} has unknown key {k}")
         archive_counts[rid] = archive_url_count(entry)
+        if rid in records:
+            err += build_archive_links.entry_problems(rid, entry, records[rid])
         for kind in ("sources", "documents"):
             items = entry.get(kind)
             if items is None: continue
@@ -821,6 +826,21 @@ else:
                     err.append(f"{at}: checked must be YYYY-MM-DD")
                 if e.get("method") is not None and e.get("method") not in ("available", "saved", "cached"):
                     err.append(f"{at}: method must be available, saved or cached")
+# Issue #263: robot.html shows the "archived copy" link beside a source only when data/archive.json
+# holds a snapshot for that URL, and its EN/KO labels stay in assets/i18n.js.
+robot_arc = open(os.path.join(root, "robot.html"), encoding="utf-8").read()
+for needle, why in (('data/archive.json', "reads data/archive.json"),
+                    ('t("archived_copy")', "the archived-copy label"),
+                    ('ARE[u]?', "shows the archived-copy link only for a URL with a snapshot")):
+    if needle not in robot_arc:
+        err.append(f"robot.html has no {why} (issue #263: archived copy link)")
+arc_i18n = open(os.path.join(root, "assets", "i18n.js"), encoding="utf-8").read()
+arc_ko_at = arc_i18n.find("\nko:{")
+arc_en, arc_ko = (arc_i18n[:arc_ko_at], arc_i18n[arc_ko_at:]) if arc_ko_at > 0 else (arc_i18n, "")
+for k in ("archived_copy", "archived_copy_tip", "archived_note"):
+    for lang_label, part in (("EN", arc_en), ("KO", arc_ko)):
+        if not re.search(r'(?<![A-Za-z0-9_])' + re.escape(k) + r'\s*:', part):
+            err.append(f"assets/i18n.js: no {lang_label} string for {k!r} (issue #263: archived copy link)")
 # data/robots.csv is generated from the same parts: it must be present and match them cell for cell.
 csv_path = os.path.join(root, "data/robots.csv")
 if not os.path.exists(csv_path):

@@ -26,7 +26,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Availability and where to buy
 
 - Sold in (ISO 3166-1 alpha-2): AE, AU, IN, NL, SG, US
-- Maker source: [addverb.com](https://addverb.com/contact-us/)
+- Maker source: [addverb.com](https://addverb.com/contact-us/) · [archived copy](https://web.archive.org/web/20261002084809/https://addverb.com/contact-us/)
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
@@ -50,7 +50,7 @@ Biped variant; wheeled sibling is Elixis-W (10 kg, 1.5 m/s). Payload 5 kg per ha
 - Official page: [addverb.ai](https://addverb.ai/humanoid-robot-elixis) · [archived copy](https://web.archive.org/web/20261211223115/https://addverb.ai/humanoid-robot-elixis)
 - [addverb.ai](https://addverb.ai/elixis) · [archived copy](https://web.archive.org/web/20260811151127/https://addverb.ai/elixis)
 - [addverb.ai](https://addverb.ai/blog/how-physical-ai-works-robot-stack) · [archived copy](https://web.archive.org/web/20261009183546/https://addverb.ai/blog/how-physical-ai-works-robot-stack)
-- [addverb.com](https://addverb.com/contact-us/)
+- [addverb.com](https://addverb.com/contact-us/) · [archived copy](https://web.archive.org/web/20261002084809/https://addverb.com/contact-us/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

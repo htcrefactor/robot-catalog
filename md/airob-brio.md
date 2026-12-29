@@ -28,8 +28,8 @@ Unveiled 17 Dec 2026 at the Volcano Engine FORCE conference (Shanghai). Maker pa
 
 ## Sources
 
-- Official page: [seres.cn](https://www.seres.cn/company-news/1529.html)
-- [cnevpost.com](https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/)
+- Official page: [seres.cn](https://www.seres.cn/company-news/1529.html) · [archived copy](https://web.archive.org/web/20261220195616/https://www.seres.cn/company-news/1529.html)
+- [cnevpost.com](https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/) · [archived copy](https://web.archive.org/web/20261220134810/https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/)
 
 ---
 
