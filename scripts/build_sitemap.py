@@ -31,6 +31,7 @@ urls = [(BASE, "1.0"), (BASE + "chips.html", "0.8"), (BASE + "korea.html", "0.8"
         (BASE + "sitefit.html", "0.8"), (BASE + "pipeline.html", "0.8"),
         (BASE + "launches.html", "0.8"), (BASE + "launches.ko.html", "0.6"),
         (BASE + "data.html", "0.8"), (BASE + "freshness.html", "0.6"),
+        (BASE + "makers-gaps.html", "0.8"), (BASE + "makers-gaps.ko.html", "0.6"),
         (BASE + "dashboard.html", "0.6"), (BASE + "changelog.html", "0.6")]
 # Use-case landing pages (issue #171): built from data/usecases.json by scripts/build_usecases.py.
 use_cases = load_usecases()

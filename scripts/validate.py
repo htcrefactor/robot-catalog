@@ -1731,6 +1731,28 @@ for needle, why in ((".card.embedcard .embedphoto", "a rule for the embed photo"
                     ("body.embedbody", "the embed body rule")):
     if needle not in embed_css:
         err.append(f"assets/style.css has no {why} (issue #254)")
+# Maker spec-gap report (issue #260): makers-gaps.html / makers-gaps.ko.html and
+# data/api/maker-gaps/<slug>.json (+ index.json) are built by scripts/build_maker_gaps.py from
+# data/robots.json (scripts/merge.py calls it on every build). Every file must equal a fresh build,
+# no field listed may actually have a value, the pages keep the house head and are listed in
+# sitemap.xml and llms.txt, the mg_* strings exist in EN and KO, and each maker page and robot.html
+# link the report. scripts/test_maker_gaps.py adds the independent disk read, the prefilled EN/KO
+# request checks and the apiMakerSlug() parity against the scripts/build_api.py slugs.
+import build_maker_gaps  # noqa: E402
+err += build_maker_gaps.check(root)
+try:
+    import test_maker_gaps  # noqa: E402
+    _mg_quiet = test_maker_gaps.QUIET
+    test_maker_gaps.QUIET = True
+    try:
+        _mg_err, _mg_info = test_maker_gaps.check(root)
+    finally:
+        test_maker_gaps.QUIET = _mg_quiet
+    for _e in _mg_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_maker_gaps.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

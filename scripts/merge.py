@@ -153,6 +153,7 @@ def main(argv):
     import build_wikidata
     import build_oembed
     import build_launches
+    import build_maker_gaps
     feed = build_feed.write()
     # the weekly digest pages (issue #213) read the history and robots.json just written
     chg = build_changes.write()
@@ -166,11 +167,15 @@ def main(argv):
     ob = build_oembed.write_all(ROOT)
     # the launch calendar pages, ICS feeds and Atom feed (issue #259) read the robots.json just written
     ln = build_launches.write_all(ROOT)
+    # the maker spec-gap report (issue #260) reads the robots.json just written
+    mg = build_maker_gaps.write_all(ROOT)
     print(f"{len(robots)} robots -> data/robots.json, data/robots.csv ({len(CSV_COLUMNS)} columns); {len(changed)} changed, history and feeds updated")
     print(f"data/wikidata_links.csv: {wd['robots']} rows, {wd['qids']} robot QIDs, {wd['maker_qids']} rows with a maker QID ({wd['makers_linked']} makers mapped)")
     print(f"data/api/: {api['files']} files, largest {api['largest']} ({api['largest_bytes']} bytes)")
     print(f"data/oembed/: {ob['files']} files")
     print(f"launches.html + launches.ko.html: {ln['model']['stats']['records']} robots, {ln['model']['stats']['dated']} dated milestone(s) in {ln['model']['stats']['months']} month(s), {ln['model']['stats']['windows']} ship window(s); data/launches.ics + {ln['per_record']} per-robot .ics; launches.xml")
+    print(f"data/api/maker-gaps/: {mg['files']} files ({mg['makers']} makers, {mg['gap_fields']} gap field entries), "
+          f"makers-gaps.html + makers-gaps.ko.html ({mg['page_bytes']} bytes)")
     # the Parquet export (issue #202) is rebuilt from the same robots.json and data/specs/*.json.
     # PyArrow is a build-only dependency (scripts/requirements.txt); without it the merge still
     # finishes and scripts/validate.py reports the stale export until scripts/build_parquet.py runs.

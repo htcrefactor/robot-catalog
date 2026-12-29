@@ -1002,3 +1002,81 @@ kept out of the ICS).
 `python3 scripts/build_sitemap.py`, `python3 scripts/build_llms.py`, `python3 scripts/validate.py`
 and `python3 scripts/test_launches.py`. `python3 scripts/build_launches.py` alone rebuilds and
 checks the launch artifacts (pages, forms of the feeds).
+
+## 24. Maker spec-gap report (`makers-gaps.html`, `data/api/maker-gaps/`, issue #260)
+
+For each manufacturer, a public list of the core buyer fields that are still empty across its
+records, the models missing each value, and an EN and a KO prefilled confirmation request a
+community member can send to the maker. It shows what nobody has asked for yet: it fills nothing
+in and never guesses.
+
+**Tracked fields (10 record keys from `data/SCHEMA.md`), in report order.** `length_mm`, `width_mm`,
+`height_mm`, `weight_kg`, `payload_kg`, `max_speed_mps`, `runtime_h`, `battery_wh`, `ip_rating`,
+`price`. `price` is a group of the catalog's own price fields and counts as published when any one
+of `price_usd`, `price_note` or `price_observations` has a value (the same rule `assets/app.js`
+uses); every other field is one record key. A value counts as present under the site's `hasVal()`
+rule — null, an empty list and a blank string are empty; a stored `0` is a value. A field is listed
+for a maker only when at least one of that maker's records has no value for it.
+
+**No scoring or ranking.** Makers are listed alphabetically by name (the `scripts/build_api.py`
+maker order); inside a maker the fields are in the tracked order and the model ids are sorted by
+id. No completeness percentage, score or rank is computed or stored, and no maker is ordered by how
+many values it publishes. Empty means the maker does not publish the value, or the catalog has not
+recorded it yet. Nothing is estimated or filled in from another field, a photo, a competitor or an
+aggregator. A record's field is filled only when the maker states it publicly in an official source
+(the maker's own page, datasheet, manual or press release) and that link is added to the record.
+Unconfirmed values stay empty, and no private correspondence (an e-mail address, a private reply)
+is stored: only the public official source URL fills a field.
+
+**Generated files** — `scripts/build_maker_gaps.py` (called by `scripts/merge.py`):
+
+- `makers-gaps.html` and `makers-gaps.ko.html` — one page per language: the method panel, the 10
+  tracked fields, a generic EN and KO confirmation request template (subject + body with `{maker}`,
+  `{fields}` and `{link}`), a maker search box (`#mgq`), and one panel per maker (anchor
+  `#<slug>`, the same slug as `data/api/makers/<slug>.json`) listing each empty field with
+  `n of m models` and the model names, a `JSON` link, **Copy request · EN / KO** buttons that fetch
+  that maker's JSON and copy its prefilled request (`Subject: …` + body), and a prefilled **Maker
+  update form** link (`issues/new?template=maker_update.yml&maker=<name>`). The head keeps the GTM
+  snippet, meta description, canonical and EN/KO alternates; both pages are in `sitemap.xml` and
+  `llms.txt`; strings are `mg_*` in `assets/i18n.js`, EN and KO with key parity.
+- `data/api/maker-gaps/<slug>.json` — one file per manufacturer (every maker: 465 at the time of
+  writing), with the API metadata keys (`schema_version`, `version`, `generated_date`,
+  `data_version`), `slug`, `manufacturer` (+ `manufacturer_ko` when recorded), `count`, `endpoint`,
+  `page`, `page_ko`, `fields` (the empty fields only: `{key, keys, rule, unit, empty_count,
+  missing: [robot ids]}`), `robots` (`{id, name, missing: [field keys]}` for every record, sorted
+  by id), `request` (`{en: {subject, body}, ko: {subject, body}}`, the prefilled request; `null`
+  when the maker has no gap) and `note`.
+- `data/api/maker-gaps/index.json` — the endpoint list: `counts` (makers, robots, fields), the 10
+  field definitions with `label_en` / `label_ko`, and `makers` alphabetically, each with `slug`,
+  `manufacturer`, `count`, `gap_fields` and `endpoint`.
+
+`data/api/maker-gaps/` belongs to `build_maker_gaps.py`: `build_api.py`'s prune and file-set check
+skip that folder (`build_api.owned_files`).
+
+**Links.** Each maker profile page (`maker/<slug>.html` / `.ko.html`, from `build_makers.py`) links
+its panel (`makers-gaps.html#<api slug>`), and the `robot.html` Report-error row links the maker's
+panel too (`mg_robot_link`, through `apiMakerSlug(robots, name)` in `assets/app.js` — the same slug
+rule as `build_api.maker_entries`). Brand pages (issue #215, PR #232) are not on `main` yet; when
+they land they get the same link.
+
+**Checks.** `scripts/validate.py` runs `build_maker_gaps.check()` and `scripts/test_maker_gaps.py`:
+the API files and both pages must equal a fresh build; **no field listed may actually have a
+value** (every listed `(field, robot)` is read back from `data/robots.json` and must be empty);
+every tracked field that is empty on a record must be listed; `robots[].missing` agrees with
+`fields[]`; the pages keep the house head and are in `sitemap.xml` and `llms.txt`; the `mg_*`
+strings exist in EN and KO; each maker page and `robot.html` link the report; the prefilled EN/KO
+requests name the maker and link the panel and carry no e-mail address; and `apiMakerSlug()`
+matches the `build_api.py` maker slug for every maker (quickjs when installed, else Node.js).
+
+**To change:** `scripts/build_maker_gaps.py` (fields, JSON shape, page), `assets/i18n.js` (`mg_*` in
+both languages), `assets/app.js` (`apiMakerSlug`), `robot.html` (report-error link),
+`scripts/build_makers.py` (maker-page link), then
+
+```
+python3 scripts/merge.py --notes "…"      # calls build_maker_gaps.write_all()
+python3 scripts/build_makers.py
+python3 scripts/build_sitemap.py
+python3 scripts/build_llms.py
+python3 scripts/validate.py
+python3 scripts/test_maker_gaps.py
+```

@@ -665,6 +665,11 @@ def build_llms(data, specs):
       "shown in, the usual measurement ambiguity and the maker-stated conditions kept in the record's "
       "note — plus how the catalog records a value and the standards it cites. Every spec label on a "
       "robot page links to its entry — Korean: %sglossary.ko.html" % (BASE, BASE))
+    a("- [Maker spec gaps](%smakers-gaps.html): every maker, alphabetically, with the 10 tracked core "
+      "buyer fields (length, width, height, weight, payload, max speed, runtime, battery, IP rating, "
+      "price) that are still empty on its records, the models missing each value, and an EN/KO "
+      "confirmation request template a community member can send to the maker. A gap list only — "
+      "no scoring or ranking — Korean: %smakers-gaps.ko.html" % (BASE, BASE))
     a("- [Data freshness](%sfreshness.html): when each record was last checked against a maker source, "
       "by age bucket per category, with the oldest records to re-check first — a work queue, not a ranking."
       % BASE)
@@ -698,6 +703,10 @@ def build_llms(data, specs):
       % BASE)
     a("- Per spec field: %sdata/api/fields/<spec_key>.json — robot id, value, unit and source URL "
       "for every robot whose spec sheet stores that key." % BASE)
+    a("- Per maker spec-gap report: %sdata/api/maker-gaps/<slug>.json — the 10 tracked buyer fields "
+      "still empty across that maker's records, the models missing each, and a prefilled EN/KO "
+      "confirmation request; %sdata/api/maker-gaps/index.json lists every maker alphabetically. "
+      "Empty means the maker publishes no value." % (BASE, BASE))
     a("")
     a("## Parquet export")
     a("")
