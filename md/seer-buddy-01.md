@@ -52,4 +52,4 @@ Released by SEER Robotics (仙工智能) on 2026-12-25 for malls and supermarket
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-29). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-30). Source repository: https://github.com/htcrefactor/robot-catalog*

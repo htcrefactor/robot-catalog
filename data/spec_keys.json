@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29",
- "robots_with_specs": 226,
+ "updated": "2026-12-30",
+ "robots_with_specs": 227,
  "keys": [
   {
    "key": "dof_per_arm",
@@ -21,8 +21,8 @@
    "dim": "",
    "base": "N·m",
    "f2b": 1,
-   "robots": 25,
-   "numeric": 47
+   "robots": 26,
+   "numeric": 48
   },
   {
    "key": "dof_per_leg",
@@ -32,8 +32,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 23,
-   "numeric": 22
+   "robots": 24,
+   "numeric": 23
   },
   {
    "key": "actuator_type",
@@ -43,8 +43,30 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 17,
+   "robots": 18,
    "numeric": 0
+  },
+  {
+   "key": "dof_waist",
+   "group": "Actuation & Joints",
+   "label": "Waist DoF",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 16,
+   "numeric": 16
+  },
+  {
+   "key": "dof_head",
+   "group": "Actuation & Joints",
+   "label": "Head DoF",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 15,
+   "numeric": 15
   },
   {
    "key": "joint_range_of_motion",
@@ -56,28 +78,6 @@
    "f2b": 1,
    "robots": 15,
    "numeric": 67
-  },
-  {
-   "key": "dof_waist",
-   "group": "Actuation & Joints",
-   "label": "Waist DoF",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 15,
-   "numeric": 15
-  },
-  {
-   "key": "dof_head",
-   "group": "Actuation & Joints",
-   "label": "Head DoF",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 14,
-   "numeric": 14
   },
   {
    "key": "joint_count",
@@ -454,6 +454,17 @@
    "numeric": 1
   },
   {
+   "key": "linear_actuator_speed",
+   "group": "Actuation & Joints",
+   "label": "Linear actuator speed",
+   "unit": "mm/s",
+   "dim": "speed",
+   "base": "m/s",
+   "f2b": 0.001,
+   "robots": 1,
+   "numeric": 1
+  },
+  {
    "key": "max_joint_tension",
    "group": "Actuation & Joints",
    "label": "M107 max tension",
@@ -570,6 +581,17 @@
    "unit": "N·m/kg",
    "dim": "",
    "base": "N·m/kg",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 1
+  },
+  {
+   "key": "peak_actuator_thrust",
+   "group": "Actuation & Joints",
+   "label": "Peak linear actuator thrust",
+   "unit": "N",
+   "dim": "",
+   "base": "N",
    "f2b": 1,
    "robots": 1,
    "numeric": 1
@@ -762,6 +784,17 @@
    "numeric": 1
   },
   {
+   "key": "facial_expression_count",
+   "group": "Audio, Lights & HMI",
+   "label": "Facial micro-expressions",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 1
+  },
+  {
    "key": "front_light_power",
    "group": "Audio, Lights & HMI",
    "label": "Front searchlight power",
@@ -890,7 +923,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 49,
+   "robots": 50,
    "numeric": 0
   },
   {
@@ -1455,6 +1488,17 @@
    "numeric": 0
   },
   {
+   "key": "sales_status",
+   "group": "Commercial",
+   "label": "Sales status",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 121,
+   "numeric": 0
+  },
+  {
    "key": "ships_to_eu",
    "group": "Commercial",
    "label": "Route to EU",
@@ -1469,17 +1513,6 @@
    "key": "ships_to_us",
    "group": "Commercial",
    "label": "Route to US",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 120,
-   "numeric": 0
-  },
-  {
-   "key": "sales_status",
-   "group": "Commercial",
-   "label": "Sales status",
    "unit": "",
    "dim": "",
    "base": "",
@@ -1939,9 +1972,9 @@
    "numeric": 0
   },
   {
-   "key": "mcu",
+   "key": "ai_model",
    "group": "Compute & Software",
-   "label": "Microcontroller",
+   "label": "AI",
    "unit": "",
    "dim": "",
    "base": "",
@@ -1950,14 +1983,14 @@
    "numeric": 0
   },
   {
-   "key": "ai_model",
+   "key": "mcu",
    "group": "Compute & Software",
-   "label": "AI",
+   "label": "Microcontroller",
    "unit": "",
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 4,
+   "robots": 5,
    "numeric": 0
   },
   {
@@ -3695,8 +3728,8 @@
    "dim": "mass",
    "base": "kg",
    "f2b": 1,
-   "robots": 174,
-   "numeric": 193
+   "robots": 175,
+   "numeric": 194
   },
   {
    "key": "height_standing",
@@ -3706,8 +3739,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 10,
-   "robots": 134,
-   "numeric": 146
+   "robots": 135,
+   "numeric": 147
   },
   {
    "key": "width",
@@ -3776,6 +3809,17 @@
    "numeric": 15
   },
   {
+   "key": "body_material",
+   "group": "Dimensions & Mass",
+   "label": "Material",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 13,
+   "numeric": 0
+  },
+  {
    "key": "wheel_diameter",
    "group": "Dimensions & Mass",
    "label": "Wheel diameter",
@@ -3785,17 +3829,6 @@
    "f2b": 1,
    "robots": 13,
    "numeric": 13
-  },
-  {
-   "key": "body_material",
-   "group": "Dimensions & Mass",
-   "label": "Material",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 12,
-   "numeric": 0
   },
   {
    "key": "leg_length",
@@ -4564,7 +4597,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 22,
+   "robots": 23,
    "numeric": 1
   },
   {
@@ -4828,8 +4861,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 11,
-   "numeric": 10
+   "robots": 12,
+   "numeric": 11
   },
   {
    "key": "gripper_type",
@@ -5191,8 +5224,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 138,
-   "numeric": 152
+   "robots": 139,
+   "numeric": 153
   },
   {
    "key": "rated_payload",
@@ -8447,7 +8480,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 36,
+   "robots": 37,
    "numeric": 1
   },
   {
@@ -8458,7 +8491,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 26,
+   "robots": 27,
    "numeric": 0
   },
   {
@@ -8491,7 +8524,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 16,
+   "robots": 17,
    "numeric": 16
   },
   {
@@ -8726,6 +8759,17 @@
    "numeric": 0
   },
   {
+   "key": "obstacle_sensing_range",
+   "group": "Sensors & Perception",
+   "label": "Camera (obstacle) sensing range",
+   "unit": "m",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1000,
+   "robots": 3,
+   "numeric": 3
+  },
+  {
    "key": "cliff_sensors",
    "group": "Sensors & Perception",
    "label": "Cliff sensors",
@@ -8834,17 +8878,6 @@
    "f2b": 1,
    "robots": 2,
    "numeric": 0
-  },
-  {
-   "key": "obstacle_sensing_range",
-   "group": "Sensors & Perception",
-   "label": "Camera (obstacle) sensing range",
-   "unit": "m",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 1000,
-   "robots": 2,
-   "numeric": 2
   },
   {
    "key": "camera_interface",
@@ -9230,6 +9263,17 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 0
+  },
+  {
+   "key": "min_detectable_obstacle_height",
+   "group": "Sensors & Perception",
+   "label": "Minimum detectable obstacle height",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 1
   },
   {
    "key": "min_detectable_obstacle_width",

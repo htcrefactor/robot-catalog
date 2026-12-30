@@ -35,4 +35,4 @@ Introduced 2026-12-25 by Strider Robotics (Bengaluru, IISc spin-off) in a video 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-29). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-30). Source repository: https://github.com/htcrefactor/robot-catalog*

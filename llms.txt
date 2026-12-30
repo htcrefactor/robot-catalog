@@ -1,14 +1,14 @@
 # Robot Catalog
 
-> Open catalog of 1050 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1051 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
-Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 467 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
+Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 468 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1050. 916 records are verified against a maker source, 226 carry a full spec sheet.
+- Robots: 1051. 917 records are verified against a maker source, 227 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-29.
+- Data last merged: 2026-12-30.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - Fleet interoperability: 39 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
 - Battery and charging: 84 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
@@ -52,7 +52,7 @@ Small read-only JSON files generated from the same records on every build (issue
 
 Two Apache Parquet files for pandas, Polars and notebooks, built from the same records by scripts/build_parquet.py on every merge — no key and no authentication (issue #202). Empty values are omitted rather than filled with placeholders; each spec row keeps its source URL, and `official` is true only where the record is verified against a maker source. No values are added, scored or ranked.
 
-- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1050 rows) with the core columns.
+- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1051 rows) with the core columns.
 - [robot_specs.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robot_specs.parquet): long-form full-spec-sheet rows — robot_id, key, value, unit, source_url, official.
 - [Hugging Face dataset card](https://htcrefactor.github.io/robot-catalog/data/export/README.md): schema, licence (CC BY 4.0), update cadence, data rules and the GitHub Action that pushes the files to Hugging Face.
 - pandas quickstart: [examples/load.py](https://github.com/htcrefactor/robot-catalogexamples/load.py) and [docs/notebook.ipynb](https://github.com/htcrefactor/robot-catalogdocs/notebook.ipynb).
@@ -427,7 +427,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [VisionNav Robotics VNR 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnr-20.md): Autonomous reach-truck forklift rated for 2,000 kg with a 7 m standard lift (up to 11.4 m optional).
 - [VisionNav Robotics VNST 20](https://htcrefactor.github.io/robot-catalog/md/visionnav-vnst-20.md): Slim autonomous pallet mover carrying 2,000 kg at up to 1.8 m/s for ground-to-ground pallet moves.
 
-### Humanoid (584)
+### Humanoid (585)
 
 - [1X Technologies EVE](https://htcrefactor.github.io/robot-catalog/md/1x-technologies-eve.md): Wheeled (bimanual torso on a wheeled base) humanoid from 1X Technologies; b2b only, sold to businesses.
 - [1X Technologies NEO](https://htcrefactor.github.io/robot-catalog/md/1x-neo.md): Soft-bodied, tendon-driven home humanoid for chores with a voice interface and remote 'Expert Mode'; hands…
@@ -453,6 +453,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [AgiBot QUESTER1 (Q1)](https://htcrefactor.github.io/robot-catalog/md/agibot-quester1-q1.md): Backpack-sized personal/educational humanoid with 22 compliant joints, open SDK/HDK and ROS/ROS2…
 - [AgiBot RAISE A1](https://htcrefactor.github.io/robot-catalog/md/agibot-raise-a1.md): AgiBot's first-generation general embodied humanoid with 49+ DoF, SkillHand dexterous hands and…
 - [AgiBot X2 Neo](https://htcrefactor.github.io/robot-catalog/md/agibot-x2.md): Mid-size humanoid from AgiBot; shipping now, anyone can order.
+- [AgiBot (Zhiyuan Robotics) NORA](https://htcrefactor.github.io/robot-catalog/md/agibot-nora.md): Concept-stage hyper-humanoid 'embodied idol' for entertainment and retail: 174 cm, 49 kg, up to 103 DoF with…
 - [Agile Robots Agile ONE](https://htcrefactor.github.io/robot-catalog/md/agile-robots-agile-one.md): Full-size humanoid from Agile Robots; b2b only, sold to businesses.
 - [Agile Robots Agile ONE S](https://htcrefactor.github.io/robot-catalog/md/agile-robots-agile-one-s.md): Open reference humanoid platform with onboard Jetson Thor compute and a choice of four-finger or two-finger…
 - [Agile Robots Agile ONE SN](https://htcrefactor.github.io/robot-catalog/md/agile-robots-agile-one-sn.md): Mid-size humanoid from Agile Robots; announced, sold to research buyers.
