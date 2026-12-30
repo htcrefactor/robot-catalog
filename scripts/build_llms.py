@@ -665,6 +665,11 @@ def build_llms(data, specs):
       "shown in, the usual measurement ambiguity and the maker-stated conditions kept in the record's "
       "note — plus how the catalog records a value and the standards it cites. Every spec label on a "
       "robot page links to its entry — Korean: %sglossary.ko.html" % (BASE, BASE))
+    a("- [Robotics data flywheel](%sflywheel.html): seven approaches to building a robotics data "
+      "flywheel (teleoperation, simulation, foundation models, shadow mode and fleet telemetry, human "
+      "demonstration capture, web pretraining, active learning), each with its definition, flywheel "
+      "construction, pros and cons, a comparison table, and an industry player map in which every "
+      "claim links to a dated primary source — Korean: %sflywheel.ko.html" % (BASE, BASE))
     a("- [Maker spec gaps](%smakers-gaps.html): every maker, alphabetically, with the 10 tracked core "
       "buyer fields (length, width, height, weight, payload, max speed, runtime, battery, IP rating, "
       "price) that are still empty on its records, the models missing each value, and an EN/KO "
