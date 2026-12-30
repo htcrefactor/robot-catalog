@@ -1,0 +1,29 @@
+<!doctype html><html lang="ko"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><link rel="alternate" hreflang="en" href="https://htcrefactor.github.io/robot-catalog/explore.html"><link rel="alternate" hreflang="ko" href="https://htcrefactor.github.io/robot-catalog/explore.ko.html"><link rel="alternate" hreflang="x-default" href="https://htcrefactor.github.io/robot-catalog/explore.html"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/explore.js"></script><meta name="description" content="산점도 탐색기: 질량 대 가반하중, 구동 시간 대 배터리, 속도 대 높이처럼 공개된 수치 사양 두 개를 골라 로봇 카탈로그 전체를 카테고리 색상의 인라인 SVG 산점도로 그립니다. 두 값 중 하나라도 없는 로봇은 채우지 않고 누락으로 셉니다. 점수나 순위는 없습니다."><title>산점도 탐색기 — 로봇 카탈로그</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/explore.ko.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="산점도 탐색기 — 로봇 카탈로그"><meta property="og:description" content="산점도 탐색기: 질량 대 가반하중, 구동 시간 대 배터리, 속도 대 높이처럼 공개된 수치 사양 두 개를 골라 로봇 카탈로그 전체를 카테고리 색상의 인라인 SVG 산점도로 그립니다. 두 값 중 하나라도 없는 로봇은 채우지 않고 누락으로 셉니다. 점수나 순위는 없습니다."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/explore.ko.html"><meta name="twitter:card" content="summary"></head>
+<body><script>LANG="ko";document.documentElement.lang="ko";function setLang(l){location.href=l==="en"?"explore.html":"explore.ko.html";}nav("explore.html");</script>
+<main id="exapp">
+<h1 data-i18n="ex_title"></h1>
+<p class="muted" data-i18n="ex_sub"></p>
+<div class="controls">
+<label class="small"><span data-i18n="ex_x_axis"></span> <select id="exx" data-i18n-aria="ex_x_axis"></select></label>
+<label class="small"><span data-i18n="ex_y_axis"></span> <select id="exy" data-i18n-aria="ex_y_axis"></select></label>
+<label class="small"><span data-i18n="ex_category"></span> <select id="excat" data-i18n-aria="ex_category"></select></label>
+<label class="small"><input type="checkbox" id="exlog"> <span data-i18n="ex_log"></span></label>
+</div>
+<p class="small" id="excount" aria-live="polite"></p>
+<div class="panel">
+<h2 data-i18n="ex_legend"></h2>
+<div class="exlegend" id="exlegend"></div>
+<div class="exchartwrap" id="exchartwrap"><div id="exchart"></div><div id="extip" class="extip" aria-hidden="true" hidden></div></div>
+<p class="small muted" data-i18n="ex_note"></p>
+</div>
+<div class="panel">
+<h2 data-i18n="ex_points_h"></h2>
+<p class="small muted" data-i18n="ex_points_sub"></p>
+<div class="tablewrap"><table class="mega" id="extable"></table></div>
+</div>
+</main><div id="foot"></div>
+<script>
+document.title=t("ex_title")+" — "+t("brand");
+exInit();
+</script>
+</body></html>

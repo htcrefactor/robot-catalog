@@ -231,3 +231,21 @@ details.glsingle>summary{cursor:pointer;font-size:13px;font-weight:600}
 .scalesvg .shuman{fill:var(--muted);fill-opacity:.25;stroke:var(--muted);stroke-width:1.5}
 .scalesvg .slbl{fill:var(--ink);font-size:11px}
 .scalesvg .ssub{fill:var(--muted);font-size:10px}
+/* Scatter explorer (issue #268): client-side inline SVG scatter, one point per robot coloured by
+   category (CAT_COLORS in assets/app.js). Layout, grid, text and tooltip colours come from the
+   theme tokens so light and dark mode both follow. */
+.exchartwrap{position:relative}
+.exscatter{display:block;width:100%;height:auto;max-width:900px}
+.exscatter text{font-family:inherit}
+.exscatter .exgrid{stroke:var(--line);stroke-width:1}
+.exscatter .exaxis{stroke:var(--muted);stroke-width:1}
+.exscatter .exlbl{fill:var(--ink);font-size:12px}
+.exscatter .exsub{fill:var(--muted);font-size:10px}
+.exscatter .expt{stroke:var(--card);stroke-width:1;fill-opacity:.85}
+.exscatter .expt:hover{fill-opacity:1;stroke:var(--ink);stroke-width:1.5}
+.exscatter .exptlink{cursor:pointer}
+.exlegend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin:0 0 8px}
+.exleg{display:inline-flex;align-items:center;gap:6px}
+.exswatch{display:inline-block;width:11px;height:11px;border-radius:3px;border:1px solid var(--line)}
+.extip{position:absolute;pointer-events:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.18);z-index:20;max-width:230px}
+.extip[hidden]{display:none}

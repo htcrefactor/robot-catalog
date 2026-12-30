@@ -34,7 +34,7 @@ Several AI agents (Hark, Codex, Claude Code and others) work on this repo at onc
 - No scoring or ranking fields. Comparison features are deferred.
 
 ## 4. Site code
-- Static site: `index.html`, `robot.html`, `table.html`, `specs.html`, `dashboard.html`, `changelog.html` and `assets/*.js`. No build step besides the scripts above. A robot page shows its own `data/history/<id>.json` under "Changes" (`changeListHTML()` in `assets/app.js`).
+- Static site: `index.html`, `robot.html`, `table.html`, `specs.html`, `dashboard.html`, `explore.html`, `changelog.html` and `assets/*.js`. No build step besides the scripts above. A robot page shows its own `data/history/<id>.json` under "Changes" (`changeListHTML()` in `assets/app.js`).
 - Every UI string goes in `assets/i18n.js` in both EN and KO.
 - Categories are defined in `assets/app.js` (`CATS`, `CAT_COLORS`) and their KO labels in `VALUE_KO`.
 
@@ -1171,3 +1171,45 @@ python3 scripts/test_scale_panel.py
 python3 scripts/check_a11y.py
 python3 scripts/validate.py
 ```
+
+## 27. Scatter explorer (`explore.html`, `assets/explore.js`, issue #268)
+
+`explore.html` (English) and `explore.ko.html` (Korean) plot any two numeric record fields as an
+inline SVG scatter built client-side from `data/robots.json` — no library, no new data, no build
+step. A field is offered only when at least **30** robots carry a finite numeric value for it (the
+`EX_CANDIDATES` metadata list in `assets/explore.js`, filtered by `exFields(robots)`; the markup
+ships empty selects and the script fills them, so the offered list follows the data). Today that is
+16 fields — length, width, height, weight, payload, max speed, degrees of freedom, runtime,
+battery, full charge time, release year, wheel count, max slope, max step height, AI compute and
+compute memory.
+
+- **Address.** `?x=<field>&y=<field>&cat=<category>&log=1` (`log=1` turns on a log10 scale on both
+  axes, `cat` filters to one category; an unknown or non-offered value falls back to the default
+  weight × payload view). The two axes can never be the same field.
+- **Only both values.** A robot is plotted only when it stores a finite number for both fields; a
+  robot missing either value is left out and counted, and the page prints **N plotted · N missing**
+  with the breakdown. On a log axis a zero or negative value is left off the axis and counted too.
+  An empty value is never imputed, estimated or read from another field.
+- **Neutral points.** One point per robot, coloured by `CAT_COLORS[category]`; hover (native
+  `<title>` plus a tooltip) shows robot name, maker and the two values; click (an `<a>` around each
+  circle) opens `robot.html?id=<id>`. No scoring, no ranking, no trend line and no “best” label; the
+  SVG contains only grid, axes and points (no path or polyline).
+- **Accessible fallback.** The same plotted points are listed in a table under the chart —
+  alphabetical by robot name (an order, not a ranking), each row linking the robot page and carrying
+  the shared provenance badge (`pvBadge(r, field)`, the same `unconfirmed` badge as elsewhere). The
+  SVG is `role="img"` with an `aria-label`; the selects and the log checkbox are named in EN and KO.
+- **Strings, head and links.** Every string is in `assets/i18n.js` in EN and KO (`ex_*`,
+  `nav_explore`); both pages keep the GTM-N5QZLXVX snippet, meta description, canonical and the
+  EN/KO/x-default alternates; `assets/app.js` nav links `explore.html`; `table.html` and
+  `dashboard.html` link the explorer (`ex_table_link`, `ex_dash_link`); `scripts/build_sitemap.py`
+  lists both pages and `scripts/build_llms.py` lists `explore.html` under “Pages”.
+
+**Checks.** `scripts/validate.py` imports `scripts/test_explore.py`: pages and house head, links,
+sitemap/llms listing, the stylesheet block (theme tokens only), EN/KO key parity, and the shipped
+`assets/explore.js` run through quickjs (else Node.js on CI) over all records plus synthetic edge
+cases — the offered fields equal the candidate fields with >= 30 numeric values, each is wired into
+the select options and plots the data's pair count, URL state round-trips, only robots with both
+values plot, log geometry follows log10, circles/anchors/colours, the alphabetical table with the
+shared badge, and the Korean render.
+
+**To check:** `python3 scripts/test_explore.py` · `python3 scripts/check_a11y.py` · `python3 scripts/validate.py`

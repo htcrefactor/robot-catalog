@@ -670,6 +670,11 @@ def build_llms(data, specs):
       "demonstration capture, web pretraining, active learning), each with its definition, flywheel "
       "construction, pros and cons, a comparison table, and an industry player map in which every "
       "claim links to a dated primary source — Korean: %sflywheel.ko.html" % (BASE, BASE))
+    a("- [Scatter explorer](%sexplore.html): pick any two numeric record fields with at least 30 "
+      "published values and plot every robot that publishes both as an inline SVG scatter coloured "
+      "by category, with an accessible point table. A robot missing either value is counted as "
+      "missing, never estimated; points are neutral — no scoring, no ranking and no trend line — "
+      "Korean: %sexplore.ko.html" % (BASE, BASE))
     a("- [Maker spec gaps](%smakers-gaps.html): every maker, alphabetically, with the 10 tracked core "
       "buyer fields (length, width, height, weight, payload, max speed, runtime, battery, IP rating, "
       "price) that are still empty on its records, the models missing each value, and an EN/KO "

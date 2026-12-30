@@ -1816,6 +1816,26 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_scale_panel.py: check could not run ({_e})")
+# Scatter explorer (issue #268): explore.html / explore.ko.html plot any two numeric record fields
+# with >= 30 populated values as an inline SVG scatter (assets/explore.js), coloured by category,
+# with an accessible point table and URL state ?x=&y=&cat=&log=1. scripts/test_explore.py holds
+# the whole check: pages and house head, links from table.html and dashboard.html, sitemap/llms
+# listing, the offered field list (fields with >= 30 values wired into the selects), N plotted /
+# N missing, log scale, category colours, the shared provenance badge, EN/KO i18n parity, and the
+# shipped script run through quickjs (else Node.js on CI) over all records and synthetic cases.
+try:
+    import test_explore  # noqa: E402
+    _ex_quiet = test_explore.QUIET
+    test_explore.QUIET = True
+    try:
+        _ex_err, _ex_info = test_explore.check(root)
+    finally:
+        test_explore.QUIET = _ex_quiet
+    for _e in _ex_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_explore.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
