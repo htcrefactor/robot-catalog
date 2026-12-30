@@ -197,8 +197,54 @@ def run_js(root, robots, cols, samples, weird):
             pass
 
 
+def _brace_block(src, start):
+    """The object literal that starts at src[start] == '{' and ends at its matching '}' (string-aware)."""
+    depth, i, quote, n = 0, start, None, len(src)
+    while i < n:
+        c = src[i]
+        if quote:
+            if c == "\\":
+                i += 2
+                continue
+            if c == quote:
+                quote = None
+        elif c in "\"'`":
+            quote = c
+        elif c == "{":
+            depth += 1
+        elif c == "}":
+            depth -= 1
+            if depth == 0:
+                return src[start:i + 1]
+        i += 1
+    return ""
+
+
+def i18n_blocks_py(src):
+    """Python reader for the I18N.en and I18N.ko blocks (fallback when no JS engine is present)."""
+    root = src.find("const I18N={")
+    if root < 0:
+        return {}, {}
+    obj = src.find("{", root)
+    en_at = src.find("en:{", obj)
+    en_txt = _brace_block(src, src.find("{", en_at)) if en_at >= 0 else ""
+    ko_at = src.find("ko:{", en_at + len(en_txt))
+    ko_txt = _brace_block(src, src.find("{", ko_at)) if ko_at >= 0 else ""
+    pat = re.compile(r'(?<![A-Za-z0-9_$])([A-Za-z][A-Za-z0-9_]*)\s*:\s*"((?:[^"\\]|\\.)*)"')
+    out = []
+    for block in (en_txt, ko_txt):
+        d = {}
+        for k, v in pat.findall(block):
+            try:
+                d[k] = json.loads('"' + v + '"')
+            except Exception:  # noqa: BLE001
+                d[k] = v
+        out.append(d)
+    return out[0], out[1]
+
+
 def i18n_table(root):
-    """EN and KO string tables, read by a JS engine (quickjs, else Node.js) from assets/i18n.js."""
+    """EN and KO string tables from assets/i18n.js: quickjs, else Node.js, else the Python reader."""
     path = os.path.join(root, "assets", "i18n.js")
     src = open(path, encoding="utf-8").read()
     js = src + ";JSON.stringify({en:I18N.en,ko:I18N.ko});"
@@ -210,22 +256,23 @@ def i18n_table(root):
         d = json.loads(quickjs.Context().eval(js))
         return d["en"], d["ko"]
     node = shutil.which("node")
-    if not node:
-        return {}, {}
-    fd, tmp = tempfile.mkstemp(suffix=".js", prefix="shortlist_i18n_")
-    try:
-        with os.fdopen(fd, "w", encoding="utf-8") as f:
-            f.write(src + "\nconsole.log(JSON.stringify({en:I18N.en,ko:I18N.ko}));\n")
-        p = subprocess.run([node, tmp], capture_output=True, text=True, timeout=120)
-        if p.returncode != 0:
-            return {}, {}
-        d = json.loads(p.stdout.strip().splitlines()[-1])
-        return d["en"], d["ko"]
-    finally:
+    if node:
+        fd, tmp = tempfile.mkstemp(suffix=".js", prefix="shortlist_i18n_")
         try:
-            os.unlink(tmp)
-        except OSError:
+            with os.fdopen(fd, "w", encoding="utf-8") as f:
+                f.write(src + "\nconsole.log(JSON.stringify({en:I18N.en,ko:I18N.ko}));\n")
+            p = subprocess.run([node, tmp], capture_output=True, text=True, timeout=120)
+            if p.returncode == 0:
+                d = json.loads(p.stdout.strip().splitlines()[-1])
+                return d["en"], d["ko"]
+        except Exception:  # noqa: BLE001
             pass
+        finally:
+            try:
+                os.unlink(tmp)
+            except OSError:
+                pass
+    return i18n_blocks_py(src)
 
 
 def check(root):
