@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/price.js"></script><script src="assets/safety.js"></script><script src="assets/compute.js"></script><script src="assets/print.js"></script><script src="assets/embed.js"></script><script src="assets/structured-data.js"></script><meta name="description" content="Full published specs for a mobile robot, with sources."><title>Robot Catalog</title></head>
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/price.js"></script><script src="assets/safety.js"></script><script src="assets/compute.js"></script><script src="assets/print.js"></script><script src="assets/scale.js"></script><script src="assets/embed.js"></script><script src="assets/structured-data.js"></script><meta name="description" content="Full published specs for a mobile robot, with sources."><title>Robot Catalog</title></head>
 <body><script>nav("")</script><main id="m"><p class="muted">…</p></main><div id="foot"></div>
 <script>
 (async()=>{const d=await loadData();const fx=await loadFx();const ar=await fetch("data/archive.json",{cache:"no-cache"}).then(x=>x.ok?x.json():{}).catch(()=>({}));const QS=new URLSearchParams(location.search);const id=QS.get("id");const PRINTMODE=QS.get("print")==="1";if(PRINTMODE)document.documentElement.classList.add("printview");
@@ -91,6 +91,10 @@ const launchPanel=(()=>{const rows=LAUNCH_FIELDS.filter(([k])=>hasVal(r[k]));if(
  return `<div class="panel" id="launch"><h2>${t("launches_title")}</h2><table>${rows.map(([k,lk])=>`<tr><td>${t(lk)}</td><td>${esc(r[k])}</td><td class="small">${srcLink(r[k+"_source"])}</td></tr>`).join("")}</table>`+
   (hasIcs?`<p style="margin:10px 0 0"><a class="btn inline" href="data/launches/${encodeURIComponent(r.id)}.ics" download title="${esc(t("launches_add_cal_t"))}">${t("launches_add_cal")}</a></p>`:"")+
   `<p class="small muted" style="margin:10px 0 0">${t("launches_note")} <a href="${LANG==="ko"?"launches.ko.html":"launches.html"}">${t("launches_open")}</a></p></div>`;})();
+// Scale panel (issue #264): schematic size silhouette vs a 1.7 m human reference on a 1 m grid,
+// built client-side by assets/scale.js from published length_mm/width_mm/height_mm only. Empty
+// when the record carries neither height_mm nor both length_mm and width_mm.
+const scalePanel=scalePanelHTML(r);
 const dims=[r.length_mm,r.width_mm,r.height_mm].some(v=>v!=null)?[r.length_mm,r.width_mm,r.height_mm].map(v=>v??"?").join(" × ")+" mm":"—";
 const peers=d.robots.filter(x=>x.category===r.category&&x.id!==r.id);
 // "Report an error / suggest a fix" (issue #241) opens correction.yml with this record's id and
@@ -172,6 +176,7 @@ ${r.last_verified?`<p class="small muted">${t("checked_on",{d:esc(r.last_verifie
 <p class="small"><a href="${esc(correctionUrl())}" target="_blank" rel="noopener">${t("report_issue")}</a> · <a href="${esc(gapsHref)}" data-lt="gaps">${t("mg_robot_link")}</a> · <a href="md/${encodeURIComponent(r.id)}.md" data-lt="markdown">${t("record_markdown")}</a> · <button class="btn inline" id="citeBtn">${t("cite_open")}</button> · <button class="btn inline" id="copyEmbedBtn" type="button">${t("embed_copy_btn")}</button> · <button class="btn inline" id="printBtn" type="button">${t("print_btn")}</button></p>
 ${lnHtml}
 ${launchPanel}
+${scalePanel}
 <div class="panel"><div class="cmphead"><h2>${t("completeness")}</h2><span class="cmpnum">${cm.pct}%</span><span class="small muted">${t("cmp_note",{n:cm.n,d:cm.d})}</span></div>
 <div class="cmpbar"><i style="width:${cm.pct}%"></i></div>
 <p class="small muted" style="margin:0 0 4px">${t("pv_legend")}</p>${pvLegend()}

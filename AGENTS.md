@@ -1122,4 +1122,52 @@ python3 scripts/merge.py --date <current data date>  # archive_url_count in data
 python3 scripts/build_llms.py                       # md/<id>.md archived-copy links
 python3 scripts/validate.py
 python3 scripts/test_archive_links.py
+
+## 26. Scale panel (`assets/scale.js`, issue #264)
+
+Dimensions are numbers; a buyer cannot feel the size of a robot from them. On `robot.html` a
+"Scale" panel draws the robot's published dimensions as a simple schematic bounding box (inline
+SVG) next to a 1.7 m human reference bar and a 1 m grid. It is rendered client-side from the
+record's existing fields — no image, no new data, no build step, and no second robot overlay
+(Compare #34 is owner-deferred).
+
+- **When it appears.** Only when `height_mm` exists, or both `length_mm` and `width_mm` exist. A
+  value counts only when it is a positive finite number; `null`, zero, a negative value or a
+  string is not a dimension and leaves the panel out. A record with only length or only width has
+  no panel.
+- **Views.** All three dimensions: side view (length × height) and top view (length × width).
+  Height + length only: side view only. Height + width only: front view (width × height) only —
+  no length is invented. Height only: a dashed height bar (its width is schematic, not a
+  measurement) next to the human bar. Length + width without height: top view only.
+- **What it shows.** One scale per view, so the box, the 1 m grid (at least one full 1 m cell is
+  always drawn) and the 1.7 m human bar compare directly. Dimensions are labelled in mm (`1,523
+  mm × 1,014 mm`), grid ticks and the human bar in metres (`1 m`, `1.7 m`). Every SVG carries
+  `role="img"` and an `aria-label` describing the view and its dimensions. The note states the
+  figure is a schematic bounding box, not a photo. Colours come from the CSS theme tokens
+  (`--line`, `--accent`, `--muted`, `--ink`, `--bg`) in `assets/style.css`, so dark mode follows.
+- **Data rules.** Only the recorded `length_mm`, `width_mm` and `height_mm` are used; an absent
+  dimension is omitted, never estimated or filled in from another field, a photo or a variant.
+  No scoring, no ranking.
+- **Strings.** Every UI string is in `assets/i18n.js` in EN and KO: the `scale_*` keys (17,
+  exact key parity), including `scale_aria_side`, `scale_aria_front`, `scale_aria_top`,
+  `scale_aria_height`, `scale_note` and `scale_meter`.
+- **Wiring.** `robot.html` loads `assets/scale.js` (after `assets/print.js`), calls
+  `const scalePanel=scalePanelHTML(r)` and renders `${scalePanel}` after the launch panel. The
+  head keeps the GTM snippet, meta description and UTF-8 charset. No data file changes.
+
+**Checks.** `scripts/validate.py` imports `scripts/test_scale_panel.py`: `robot.html` wiring and
+house head, the inline-SVG-only rule and the three-field reading, the `.scalegrid`/`.scalesvg`
+stylesheet rules using theme tokens only, EN/KO key parity and every `scale_*` string, and the
+shipped `assets/scale.js` executed over all records plus synthetic edge cases (quickjs when
+installed, else Node.js): visibility matches the rule for every record, view selection for each
+dimension combination, box/grid/human geometry, mm formatting, KO rendering and no unresolved
+placeholders.
+
+**To change:** edit `assets/scale.js`, `assets/style.css` (Scale panel block), the `scale_*`
+strings in `assets/i18n.js` (both languages), and `robot.html`; then run
+
+```
+python3 scripts/test_scale_panel.py
+python3 scripts/check_a11y.py
+python3 scripts/validate.py
 ```

@@ -217,3 +217,17 @@ details.glsingle>summary{cursor:pointer;font-size:13px;font-weight:600}
  .printsheet h2{break-after:avoid}
  .printsheet tr{break-inside:avoid}
 }
+/* Scale panel (issue #264): schematic size silhouette vs a 1.7 m human reference on a 1 m grid.
+   Colours come from the theme tokens so the figure follows light and dark mode. */
+.scalegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.scalefig{margin:0;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg)}
+.scalefig figcaption{margin:0 0 6px;font-size:13px}
+.scalesvg{display:block;width:100%;height:auto;max-width:520px}
+.scalesvg text{font-family:inherit}
+.scalesvg .sgrid{stroke:var(--line);stroke-width:1}
+.scalesvg .saxis{stroke:var(--muted);stroke-width:1}
+.scalesvg .srobot{fill:var(--accent);fill-opacity:.22;stroke:var(--accent);stroke-width:1.5}
+.scalesvg .sbar{stroke-dasharray:4 3}
+.scalesvg .shuman{fill:var(--muted);fill-opacity:.25;stroke:var(--muted);stroke-width:1.5}
+.scalesvg .slbl{fill:var(--ink);font-size:11px}
+.scalesvg .ssub{fill:var(--muted);font-size:10px}
