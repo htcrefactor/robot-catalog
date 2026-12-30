@@ -28,6 +28,7 @@ urls = [(BASE, "1.0"), (BASE + "chips.html", "0.8"), (BASE + "korea.html", "0.8"
         (BASE + "changes.html", "0.7"), (BASE + "changes.ko.html", "0.5"),
         (BASE + "interop.html", "0.8"),
         (BASE + "specs.html", "0.8"), (BASE + "glossary.html", "0.8"), (BASE + "glossary.ko.html", "0.6"),
+        (BASE + "flywheel.html", "0.8"), (BASE + "flywheel.ko.html", "0.6"),
         (BASE + "sitefit.html", "0.8"), (BASE + "pipeline.html", "0.8"),
         (BASE + "launches.html", "0.8"), (BASE + "launches.ko.html", "0.6"),
         (BASE + "data.html", "0.8"), (BASE + "freshness.html", "0.6"),

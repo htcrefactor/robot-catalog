@@ -1753,6 +1753,28 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_maker_gaps.py: check could not run ({_e})")
+# Robotics data flywheel page (issue #234): data/flywheel.json must fill every template field in both
+# languages with a source on every fact and player, and the two pages must match a fresh build.
+import build_flywheel  # noqa: E402
+try:
+    fw_data = build_flywheel.load()
+    fw_strings, _ = build_flywheel.uc.load_strings()
+    err += build_flywheel.check(fw_data, fw_strings)
+    for _lang in ("en", "ko"):
+        _name = build_flywheel.page_file(_lang)
+        _path = os.path.join(root, _name)
+        if not os.path.exists(_path):
+            err.append(f"{_name} is missing: run python3 scripts/build_flywheel.py")
+            continue
+        _have = open(_path, encoding="utf-8").read()
+        if "GTM-N5QZLXVX" not in _have or 'name="description"' not in _have:
+            err.append(f"{_name}: missing the GTM snippet or the meta description")
+        if _have != build_flywheel.render_page(_lang, fw_data, fw_strings):
+            err.append(f"{_name} does not match data/flywheel.json: run python3 scripts/build_flywheel.py")
+        if _name not in open(os.path.join(root, "sitemap.xml"), encoding="utf-8").read():
+            err.append(f"{_name} is missing from sitemap.xml: run python3 scripts/build_sitemap.py")
+except Exception as e:  # noqa: BLE001
+    err.append(f"data/flywheel.json: missing or invalid ({e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
