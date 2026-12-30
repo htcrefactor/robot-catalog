@@ -198,21 +198,34 @@ def run_js(root, robots, cols, samples, weird):
 
 
 def i18n_table(root):
-    """EN and KO string tables, from assets/i18n.js (the blocks, not the appended data maps)."""
+    """EN and KO string tables, read by a JS engine (quickjs, else Node.js) from assets/i18n.js."""
     path = os.path.join(root, "assets", "i18n.js")
     src = open(path, encoding="utf-8").read()
+    js = src + ";JSON.stringify({en:I18N.en,ko:I18N.ko});"
     try:
         import quickjs  # type: ignore
-        out = quickjs.Context().eval(src + ";JSON.stringify({en:I18N.en,ko:I18N.ko})")
-        d = json.loads(out)
+    except ImportError:
+        quickjs = None
+    if quickjs is not None:
+        d = json.loads(quickjs.Context().eval(js))
         return d["en"], d["ko"]
-    except Exception:
-        pass
-    ko_at = src.find("\nko:{")
-    en_txt = src[:ko_at] if ko_at > 0 else src
-    ko_txt = src[ko_at:] if ko_at > 0 else ""
-    pat = re.compile(r'(?<![A-Za-z0-9_$])([A-Za-z][A-Za-z0-9_]*)\s*:\s*"((?:[^"\\]|\\.)*)"')
-    return dict(pat.findall(en_txt)), dict(pat.findall(ko_txt))
+    node = shutil.which("node")
+    if not node:
+        return {}, {}
+    fd, tmp = tempfile.mkstemp(suffix=".js", prefix="shortlist_i18n_")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            f.write(src + "\nconsole.log(JSON.stringify({en:I18N.en,ko:I18N.ko}));\n")
+        p = subprocess.run([node, tmp], capture_output=True, text=True, timeout=120)
+        if p.returncode != 0:
+            return {}, {}
+        d = json.loads(p.stdout.strip().splitlines()[-1])
+        return d["en"], d["ko"]
+    finally:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
 
 
 def check(root):
@@ -309,7 +322,8 @@ def check(root):
     # ---- 2. i18n parity and keys
     en_i18n, ko_i18n = i18n_table(root)
     en, ko = set(en_i18n), set(ko_i18n)
-    ok(en == ko, "assets/i18n.js: EN and KO carry the same keys (100%% parity)", "extra EN %s / extra KO %s" % (sorted(en - ko)[:5], sorted(ko - en)[:5]))
+    ok(bool(en) and bool(ko), "assets/i18n.js: EN and KO tables could be read", "%d / %d" % (len(en), len(ko)))
+    ok(en == ko, "assets/i18n.js: EN and KO carry the same keys (100% parity)", "extra EN %s / extra KO %s" % (sorted(en - ko)[:5], sorted(ko - en)[:5]))
     ok(len(en) >= 900, "assets/i18n.js: both blocks loaded", str(len(en)))
     for k in REQUIRED_KEYS:
         ok(k in en and k in ko, "assets/i18n.js: %s in EN and KO" % k)
