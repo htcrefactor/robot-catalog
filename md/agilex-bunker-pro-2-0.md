@@ -204,7 +204,7 @@ Only documents the maker publishes on its own site, documentation site or reposi
 - Official page: [global.agilex.ai](https://global.agilex.ai/products/bunker-pro) · [archived copy](https://web.archive.org/web/20261103115634/https://global.agilex.ai/products/bunker-pro)
 - [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/bunker_ros2) · [archived copy](https://web.archive.org/web/20261211222716/https://github.com/agilexrobotics/bunker_ros2)
-- [github.com](https://github.com/agilexrobotics/pyagxrobots)
+- [github.com](https://github.com/agilexrobotics/pyagxrobots) · [archived copy](https://web.archive.org/web/20261211231139/https://github.com/agilexrobotics/pyagxrobots)
 - [cdn.shopify.com](https://cdn.shopify.com/s/files/1/0551/0630/6141/files/BUNKER_PRO2_USER_MANUAL_77a0e492-f6ac-40d2-8267-685e6cc76887.pdf?v=1792571826)
 
 ---

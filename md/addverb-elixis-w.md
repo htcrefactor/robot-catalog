@@ -25,7 +25,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 ## Availability and where to buy
 
 - Sold in (ISO 3166-1 alpha-2): AE, AU, IN, NL, SG, US
-- Maker source: [addverb.com](https://addverb.com/contact-us/)
+- Maker source: [addverb.com](https://addverb.com/contact-us/) · [archived copy](https://web.archive.org/web/20261002084809/https://addverb.com/contact-us/)
 
 Only what the maker's own site states: the countries it names a sales or support channel in, how it takes orders, and the distributors it lists. A country the maker does not name is never filled in.
 
@@ -48,7 +48,7 @@ Addverb page's W tab is JS-rendered; only the shared text 'Elixis-W: 10 kg paylo
 
 - Official page: [addverb.ai](https://addverb.ai/humanoid-robot-elixis) · [archived copy](https://web.archive.org/web/20261211223115/https://addverb.ai/humanoid-robot-elixis)
 - [addverb.ai](https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb) · [archived copy](https://web.archive.org/web/20260811145643/https://addverb.ai/blog/new-phase-of-industrial-humanoids-with-addverb)
-- [addverb.com](https://addverb.com/contact-us/)
+- [addverb.com](https://addverb.com/contact-us/) · [archived copy](https://web.archive.org/web/20261002084809/https://addverb.com/contact-us/)
 
 Listed by these directories (discovery only, never used as a spec source):
 

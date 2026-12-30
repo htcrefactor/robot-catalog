@@ -543,10 +543,14 @@ datasheet, manual or press release listed in that record's `sources`. It answers
   still a check.
 
 `scripts/build_stale_queue.py` (run by `scripts/merge.py`, checked by `scripts/validate.py`) writes
-`data/stale_queue.json`, the queue a verify agent works from: never-dated records first, then the
-oldest check date, ties by id. It also counts records by age bucket (`<30`, `30–90`, `>90` days,
-`never`) overall and per category. It is a work queue, not a scoring or ranking of robots, and ages
-are measured from the merge date in `robots.json` so the file is reproducible.
+`data/stale_queue.json`, the queue a verify agent works from: records whose live source answered
+404/410 and already have a Wayback snapshot in `data/archive.json` come first (issue #263 — the
+evidence is kept, the dead link needs fixing), then never-dated records, then the oldest check
+date, ties by id. Such a record carries `archived_snapshot` (the snapshot URL) and its dead link
+entry carries `archive_url`; `meta.dead_source_archived` counts them. It also counts records by age
+bucket (`<30`, `30–90`, `>90` days, `never`) overall and per category. It is a work queue, not a
+scoring or ranking of robots, and ages are measured from the merge date in `robots.json` so the
+file is reproducible.
 
 ## Link health (`data/link_health.json`)
 
@@ -563,9 +567,11 @@ are measured from the merge date in `robots.json` so the file is reproducible.
   flaky network or a bot-blocking CDN never marks a record. A host that blocks or does not answer
   is recorded as such and is not counted as dead.
 - `build_stale_queue.py` tags a record with a dead link `reason: dead_source` and lists the links
-  in `dead_links`; freshness.html shows that as a badge.
+  in `dead_links`; freshness.html shows that as a badge. A dead link (404/410) that has a Wayback
+  snapshot in `data/archive.json` also carries its `archive_url`, and the record is placed at the
+  front of the queue (issue #263).
 
-## Source archive (`data/archive.json`, issue #167)
+## Source archive (`data/archive.json`, issues #167, #263)
 
 Source links rot: a maker moves or removes a datasheet page, and the spec value that page supported
 loses its evidence. `scripts/archive_sources.py` stores a Wayback Machine snapshot of every source
@@ -602,9 +608,24 @@ URL and every document of a record's full spec sheet in this sidecar file, keyed
 - An archived copy is **evidence beside the maker's link, never a replacement**: no record, source
   URL or spec value changes because of it. The maker's page stays the source and the archived copy is
   labelled as such on the robot page, in `md/<id>.md` and in the CSV.
+- **`scripts/build_archive_links.py` (issue #263)** is the source-URL pass: for every URL a record
+  publishes in `sources` (and its `official_url`) it asks the Wayback Availability API
+  (`https://archive.org/wayback/available?url=...`) only — no Save Page Now — at most one request
+  per second (`--rate` is clamped to ≥ 1.0), resumable (the file is rewritten after every record),
+  idempotent (a URL with an `archive_url` is skipped unless `--force`), and it reuses a URL already
+  archived for another record without a network call (`method: cached`). A URL with no snapshot is
+  left unlisted and a failed lookup never removes an entry. `--oldest N` (default 100) selects the
+  records with the oldest `last_verified` (never-dated first, then the oldest date, ties by id —
+  the stale-queue order); `--coverage` reports how many of the 100 oldest-verified records, and
+  their source URLs, have a snapshot. It writes the same sidecar `data/archive.json` keyed by
+  robot id — the issue's `source_archives: {url: snapshot_url}` mapping is each record's
+  `sources[].url` → `sources[].archive_url` — so no second sidecar file exists.
 - `scripts/validate.py` fails when a key is not a robot id, an `archive_url` is not an https Wayback
-  URL, or a date is not `YYYY-MM-DD`, and warns when a source `url` is not https. `data/robots.csv`
-  carries the count in its `archive_url_count` column.
+  URL, a date is not `YYYY-MM-DD`, or (issue #263) an archived source `url` is not one the record
+  publishes in `sources` or `official_url`; it warns when a source `url` is not https. `robot.html`
+  shows the "archived copy" link beside a source only when the sidecar holds a snapshot for it
+  (EN/KO strings `archived_copy`, `archived_copy_tip`, `archived_note`). `data/robots.csv` carries the
+  count in its `archive_url_count` column.
 
 ## Launch calendar (`announced_date`, `preorder_open_date`, `first_delivery_date`, `ship_window`, issue #259)
 

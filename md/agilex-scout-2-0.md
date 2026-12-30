@@ -60,7 +60,7 @@ Only battery and charging values the maker states are recorded here. Capacity is
 
 - urdf · en — [SCOUT 2.0 URDF (scout_ros2)](https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf)
 - sdk · en — [ugv_sdk (AgileX SDK)](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
-- other · en — [ugv_gazebo_sim (AgileX simulation)](https://github.com/agilexrobotics/ugv_gazebo_sim)
+- other · en — [ugv_gazebo_sim (AgileX simulation)](https://github.com/agilexrobotics/ugv_gazebo_sim) · [archived copy](https://web.archive.org/web/20250430113624/https://github.com/agilexrobotics/ugv_gazebo_sim)
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
@@ -224,8 +224,8 @@ Only the maker's own product family name and the predecessor/successor models th
 - [github.com](https://github.com/agilexrobotics/ugv_sdk) · [archived copy](https://web.archive.org/web/20240611141744/https://github.com/agilexrobotics/ugv_sdk)
 - [github.com](https://github.com/agilexrobotics/scout_ros2)
 - [github.com](https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf)
-- [github.com](https://github.com/agilexrobotics/pyagxrobots)
-- [github.com](https://github.com/agilexrobotics/ugv_gazebo_sim)
+- [github.com](https://github.com/agilexrobotics/pyagxrobots) · [archived copy](https://web.archive.org/web/20261211231139/https://github.com/agilexrobotics/pyagxrobots)
+- [github.com](https://github.com/agilexrobotics/ugv_gazebo_sim) · [archived copy](https://web.archive.org/web/20250430113624/https://github.com/agilexrobotics/ugv_gazebo_sim)
 
 ---
 

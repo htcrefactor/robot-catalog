@@ -80,9 +80,10 @@
   },
   "queue_length": 1051,
   "dead_source": 0,
+  "dead_source_archived": 0,
   "dead_after": 2,
-  "order": "Work queue, not a ranking: records with no last_verified date come first (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
-  "note": "last_verified records the date a record was checked against a maker source. It is never backfilled: a record without a date has simply not been dated yet. dead_source marks a record whose own link has been dead on two checks in a row (data/link_health.json); the link is shown, never replaced here."
+  "order": "Work queue, not a ranking: records whose live source answered 404/410 and already have a Wayback snapshot come first (issue #263: the evidence is kept and the dead link needs fixing), then records with no last_verified date (they have never been dated), then the oldest check date; ties are broken by id so the file is stable. No score and no rating.",
+  "note": "last_verified records the date a record was checked against a maker source. It is never backfilled: a record without a date has simply not been dated yet. dead_source marks a record whose own link has been dead on two checks in a row (data/link_health.json); the link is shown, never replaced here. A 404/410 dead link with a Wayback snapshot in data/archive.json is listed first with archived_snapshot and the snapshot URL."
  },
  "queue": [
   {

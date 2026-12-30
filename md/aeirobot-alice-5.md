@@ -73,7 +73,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Documents
 
-- [AeiROBOT ALICE 5 product page (maker)](http://www.arobot4all.com/51)
+- [AeiROBOT ALICE 5 product page (maker)](http://www.arobot4all.com/51) · [archived copy](https://web.archive.org/web/20261215093657/http://www.arobot4all.com/51)
 
 ## Notes
 
@@ -81,8 +81,8 @@ Added 2026-12-18 from the maker page (arobot4all.com/51), which carries two spec
 
 ## Sources
 
-- Official page: [arobot4all.com](http://www.arobot4all.com/51)
-- [arobot4all.com](http://www.arobot4all.com/)
+- Official page: [arobot4all.com](http://www.arobot4all.com/51) · [archived copy](https://web.archive.org/web/20261215093657/http://www.arobot4all.com/51)
+- [arobot4all.com](http://www.arobot4all.com/) · [archived copy](https://web.archive.org/web/20261120113911/http://www.arobot4all.com/)
 
 ---
 

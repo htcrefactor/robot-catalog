@@ -33,7 +33,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Official downloads
 
-- urdf · en — [ANYmal B URDF (anymal_b_simple_description)](https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf)
+- urdf · en — [ANYmal B URDF (anymal_b_simple_description)](https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf) · [archived copy](https://web.archive.org/web/20251212202556/https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf)
 
 Only documents the maker publishes on its own site, documentation site or repository are listed here. A mirror, reseller or community copy is never linked, and a robot whose maker publishes none has no list rather than a guessed link.
 
@@ -57,7 +57,7 @@ No Gen B product page remains on anybotics.com (the current ANYmal page is Gen D
 
 - [anybotics.com](https://www.anybotics.com/hazardex_december_2018.pdf) · [archived copy](https://web.archive.org/web/20261208074207/https://www.anybotics.com/hazardex_december_2018.pdf)
 - [github.com](https://github.com/ANYbotics/anymal_b_simple_description) · [archived copy](https://web.archive.org/web/20260424075355/https://github.com/ANYbotics/anymal_b_simple_description)
-- [github.com](https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf)
+- [github.com](https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf) · [archived copy](https://web.archive.org/web/20251212202556/https://github.com/ANYbotics/anymal_b_simple_description/blob/master/urdf/anymal.urdf)
 
 Listed by these directories (discovery only, never used as a spec source):
 
