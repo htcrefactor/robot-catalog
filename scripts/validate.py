@@ -1816,6 +1816,26 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_scale_panel.py: check could not run ({_e})")
+# Shortlist (issue #269): a star button on index cards, mega-table rows and robot.html, a
+# localStorage list of up to 50 ids in starred order, and shortlist.html / shortlist.ko.html — a
+# plain table with Export CSV (data/robots.csv column names, empty stays empty), Copy share link
+# (?ids=a,b,c, read-only, no localStorage) and Clear. No diff, score or ranking (#34).
+# scripts/test_shortlist.py holds the whole check: page wiring, EN/KO i18n parity, and the shipped
+# assets/shortlist.js run through quickjs (else Node.js) over the real records — storage and the
+# 50 limit, share-link parsing and unknown ids, CSV cells, table order, star buttons.
+try:
+    import test_shortlist  # noqa: E402
+    _sl_quiet = test_shortlist.QUIET
+    test_shortlist.QUIET = True
+    try:
+        _sl_err, _sl_info = test_shortlist.check(root)
+    finally:
+        test_shortlist.QUIET = _sl_quiet
+    for _e in _sl_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_shortlist.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

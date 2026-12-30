@@ -1171,3 +1171,60 @@ python3 scripts/test_scale_panel.py
 python3 scripts/check_a11y.py
 python3 scripts/validate.py
 ```
+
+## 27. Shortlist (`assets/shortlist.js`, `shortlist.html`, issue #269)
+
+A buyer narrows the catalogue to a handful of candidates over several visits; Compare (#34) is
+owner-deferred, and a plain shortlist is a smaller, different feature. A star button on each index
+card, mega-table row and robot page adds a robot id to the list this browser keeps in localStorage
+(no account, no tracking of the list, **max 50 ids**, in the order the user starred them). Rows are
+never sorted, scored, ranked or diffed.
+
+- **Storage.** `localStorage["shortlist"]` is one JSON array of ids in starred order, at most 50.
+  `shortlistToggle(id)` appends (or removes) and refuses a 51st id as full without touching the
+  stored list; `shortlistLoad()` drops duplicates, non-string ids and anything past 50;
+  `shortlistClear()` stores `[]`. Nothing leaves the browser.
+- **Star buttons.** `shortlistStarHTML(id, name, withText, cls)` writes a
+  `<button class="star" data-star data-lt="shortlist_star" aria-pressed aria-label>` (★/☆, or the
+  text label on robot.html). One click listener in `assets/shortlist.js` toggles the id, syncs
+  every star button on the page, shows the full notice and sends the `shortlist_star` analytics
+  event.
+  - `index.html` — the card is a `<div class="card">` with the star at its top right and the
+    robot link as `<a class="cardmain">` beside it (a button is never nested in the link).
+  - `table.html` — first column `_star` (not sortable: its `<th>` has no `data-k`); the mega
+    table CSV export leaves `_star` out.
+  - `robot.html` — a text star button under the title.
+- **`shortlist.html` / `shortlist.ko.html`.** Hand-written twins (head with GTM-N5QZLXVX, meta
+  description, canonical and en/ko/x-default alternates, `nav("shortlist.html")`): with no `?ids=`
+  the list comes from localStorage; with `?ids=a,b,c` the page renders that link read-only
+  (`shortlistIdsFromQuery`, `shortlistResolve`) — no localStorage read, no star toggles, Clear
+  hidden. Unknown ids are left out with a visible note; a link over 50 known ids shows the first 50
+  and says how many were left out. Rows stay in the starred (or link) order.
+- **Columns and CSV.** `SL_COLUMNS` is the shortlist's core catalogue columns, in
+  `data/robots.csv` order and under its column names: `name, manufacturer, category, release_year,
+  status, length_mm, width_mm, height_mm, weight_kg, payload_kg, max_speed_mps, runtime_h,
+  battery_wh, ip_rating, api_support, sdk_available, onboard_compute, ros_support, sensors,
+  price_usd, price_note, official_url`. The CSV header repeats those names; a value the record
+  does not carry stays an empty cell, booleans are true/false and lists join with `; ` (the rules
+  of `scripts/catalog_data.py`), and the file starts with a UTF-8 BOM. The page shows an em dash
+  for a missing value; the CSV never does.
+- **Copy share link** copies `<page>?ids=<ids in order>` (the KO page keeps its file name);
+  **Clear** asks first and empties this browser's list.
+- **Strings.** Every new string is in `assets/i18n.js` in EN and KO (`sl_*` 25 keys plus
+  `nav_shortlist`, exact key parity; the nav lists `shortlist.html`).
+
+**Checks.** `scripts/validate.py` imports `scripts/test_shortlist.py`: page wiring and house head,
+`data/robots.csv` column names/order, EN/KO key parity and placeholders, and the shipped
+`assets/shortlist.js` run through quickjs (else Node.js) over the real records — storage and the 50
+limit, share-link parsing, unknown ids and the 50 cap, CSV cells and quoting, table order, star
+buttons in EN and KO, plus no `check_a11y.py` finding on the two pages.
+
+**To change:** edit `assets/shortlist.js`, `assets/style.css` (shortlist block), `assets/i18n.js`
+(both languages), `index.html`, `table.html`, `robot.html` and the two shortlist pages; then run
+
+```
+python3 scripts/test_shortlist.py
+python3 scripts/check_a11y.py
+python3 scripts/build_sitemap.py
+python3 scripts/validate.py
+```
