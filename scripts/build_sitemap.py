@@ -33,6 +33,7 @@ urls = [(BASE, "1.0"), (BASE + "chips.html", "0.8"), (BASE + "korea.html", "0.8"
         (BASE + "sitefit.html", "0.8"), (BASE + "pipeline.html", "0.8"),
         (BASE + "launches.html", "0.8"), (BASE + "launches.ko.html", "0.6"),
         (BASE + "shortlist.html", "0.8"), (BASE + "shortlist.ko.html", "0.6"),
+        (BASE + "worksheet.html", "0.8"), (BASE + "worksheet.ko.html", "0.6"),
         (BASE + "data.html", "0.8"), (BASE + "freshness.html", "0.6"),
         (BASE + "makers-gaps.html", "0.8"), (BASE + "makers-gaps.ko.html", "0.6"),
         (BASE + "dashboard.html", "0.6"), (BASE + "changelog.html", "0.6")]

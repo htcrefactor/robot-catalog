@@ -675,6 +675,11 @@ def build_llms(data, specs):
       "by category, with an accessible point table. A robot missing either value is counted as "
       "missing, never estimated; points are neutral — no scoring, no ranking and no trend line — "
       "Korean: %sexplore.ko.html" % (BASE, BASE))
+    a("- [Owner cost worksheet](%sworksheet.html): enter your own ownership assumptions (years, "
+      "shifts per day, electricity price, service contract %%, battery replacement interval) over "
+      "ONE robot's published dated price, runtime and battery values; a plain arithmetic table "
+      "with CSV export. A value the record lacks stays blank and is never imputed; no scoring, no "
+      "ranking, no comparison between robots — Korean: %sworksheet.ko.html" % (BASE, BASE))
     a("- [Maker spec gaps](%smakers-gaps.html): every maker, alphabetically, with the 10 tracked core "
       "buyer fields (length, width, height, weight, payload, max speed, runtime, battery, IP rating, "
       "price) that are still empty on its records, the models missing each value, and an EN/KO "
