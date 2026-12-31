@@ -145,4 +145,4 @@ Specs come from Zebra/Fetch Freight500/1500 documents (copyright Zebra, hosted b
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-30). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-31). Source repository: https://github.com/htcrefactor/robot-catalog*

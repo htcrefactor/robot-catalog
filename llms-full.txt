@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1051) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1052) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-30. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2026-12-31. No scoring, no ranking.
 
 ## AMR (112)
 
@@ -10162,7 +10162,7 @@
 - Specs: Width 625 mm; Payload 20 kg; Max speed 2.5 m/s (9.0 km/h); Status Commercial; Price KIRIA outdoor certification: max mass 106.5 kg incl. 20 kg payload, 9 km/h, 15 deg grade (width 625.3 mm)
 - Sources: https://robot.baemin.com, https://www.kiria.org/portal/cert/portalCertEstiStats.do, https://www.mk.co.kr/news/business/10547977
 
-## Mobile platform (54)
+## Mobile platform (55)
 
 ### AgileX Robotics BUNKER PRO 2.0
 
@@ -10692,6 +10692,16 @@
 - Summary: Mobile bimanual teleoperation and data-collection workstation with four WidowX AI arms for robot learning research.
 - Specs: API yes; SDK yes; SDK name Trossen Data Collection SDK; Sensors 3x RGB-D cameras (Intel RealSense D405)
 - Sources: https://www.trossenrobotics.com/mobile-ai, https://start.trossenrobotics.com/academic, https://www.trossenrobotics.com/post/aloha-is-now-trossen-ai-the-evolution-of-affordable-ai-research-hardware, https://docs.trossenrobotics.com/trossen_arm/main/specifications/systems.html
+
+### Vulcan Robotics Sourccey
+
+- id: `vulcan-robotics-sourccey`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=vulcan-robotics-sourccey
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/vulcan-robotics-sourccey.md
+- Mobile platform · Wheeled · Commercial · released 2026
+- Summary: Open-source developer mobile manipulator: a four-mecanum-wheel base with two 6-DoF arms for teleoperation, data capture and imitation learning.
+- Specs: Width 414 mm; Wheel diameter 96 mm; Wheels 4; Released 2026; Status Commercial; SDK yes; SDK name LeRobot-Vulcan; Compute Raspberry Pi 5; Sensors 2 head cameras, 2 wrist cameras, 360° 2D LiDAR
+- Sources: https://sourccey.com, https://sourccey.com/specs, https://sourccey.com/faq
 
 ### Yahboom ROSMASTER A1
 

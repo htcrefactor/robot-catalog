@@ -1,0 +1,236 @@
+{
+ "id": "vulcan-robotics-sourccey",
+ "checked": "2026-12-31",
+ "documents": [
+  {
+   "title": "Sourccey Specifications",
+   "url": "https://sourccey.com/specs"
+  },
+  {
+   "title": "Sourccey home",
+   "url": "https://sourccey.com"
+  },
+  {
+   "title": "Sourccey FAQ",
+   "url": "https://sourccey.com/faq"
+  }
+ ],
+ "specs": [
+  {
+   "group": "Identity",
+   "key": "model_name",
+   "label": "Model",
+   "value": "Sourccey",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "drive_type",
+   "label": "Drive type",
+   "value": "Four mecanum wheels",
+   "unit": "",
+   "note": "Strafing capable",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "wheel_count",
+   "label": "Wheel count",
+   "value": 4,
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "wheel_diameter",
+   "label": "Wheel diameter",
+   "value": 96,
+   "unit": "mm",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "max_wheel_speed",
+   "label": "Wheel max speed",
+   "value": 60,
+   "unit": "rpm",
+   "note": "12 kg-cm torque per wheel; open-loop PWM, no encoders",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "footprint_diameter",
+   "label": "Footprint diameter",
+   "value": 414,
+   "unit": "mm",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Manipulation",
+   "key": "dof_per_arm",
+   "label": "DoF per arm",
+   "value": 6,
+   "unit": "",
+   "note": "including the gripper",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Manipulation",
+   "key": "gripper_type",
+   "label": "End effector",
+   "value": "Single actuated gripper, PLA structure with 5% TPE pad",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Actuation & Joints",
+   "key": "actuator_type",
+   "label": "Arm actuator",
+   "value": "Feetech STS3215 and STS3250 smart serial servos",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "computer",
+   "label": "Main processor",
+   "value": "Raspberry Pi 5",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Connectivity & Interfaces",
+   "key": "wifi",
+   "label": "Networking",
+   "value": "Local Wi-Fi or direct-to-Pi access point",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "camera_count",
+   "label": "Cameras",
+   "value": 4,
+   "unit": "",
+   "note": "two head cameras (20° down, 15° outward) and one per wrist",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "camera_model",
+   "label": "Camera model",
+   "value": "Innomaker U20CAM-720p, USB 2.0",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "camera_fov",
+   "label": "Camera FOV",
+   "value": 120,
+   "unit": "°",
+   "note": "diagonal, per camera",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "camera_frame_rate",
+   "label": "Camera frame rate",
+   "value": 30,
+   "unit": "fps",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "lidar_type",
+   "label": "LiDAR",
+   "value": "360° 2D LiDAR",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "lidar_range",
+   "label": "LiDAR range",
+   "value": 12,
+   "unit": "m",
+   "note": "white objects, 70% reflectivity",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_chemistry",
+   "label": "Battery chemistry",
+   "value": "LiFePO4",
+   "unit": "",
+   "note": "approx 5000 cycles",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_voltage",
+   "label": "Battery voltage",
+   "value": 12,
+   "unit": "V",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_capacity_ah",
+   "label": "Battery capacity",
+   "value": 10,
+   "unit": "Ah",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "max_power_consumption",
+   "label": "Power consumption (max)",
+   "value": 128,
+   "unit": "W",
+   "note": "typically under 100 W",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Controls & Operation",
+   "key": "display",
+   "label": "On-robot display",
+   "value": "7-inch 1024x600 touchscreen",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "software_stack",
+   "label": "Software stack",
+   "value": "Vulcan Studio and LeRobot-Vulcan; open-source hardware, electrical and software",
+   "unit": "",
+   "note": "",
+   "source": "https://sourccey.com/specs"
+  },
+  {
+   "group": "Commercial",
+   "key": "price",
+   "label": "Price",
+   "value": 1999,
+   "unit": "USD",
+   "note": "first batch limited to 50 robots, shipping from Dec 2026 (maker home page)",
+   "source": "https://sourccey.com/specs"
+  }
+ ]
+}

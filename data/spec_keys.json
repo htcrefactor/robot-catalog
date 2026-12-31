@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30",
- "robots_with_specs": 227,
+ "updated": "2026-12-31",
+ "robots_with_specs": 228,
  "keys": [
   {
    "key": "dof_per_arm",
@@ -10,8 +10,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 27,
-   "numeric": 27
+   "robots": 28,
+   "numeric": 28
   },
   {
    "key": "max_joint_torque",
@@ -43,7 +43,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 18,
+   "robots": 19,
    "numeric": 0
   },
   {
@@ -289,6 +289,17 @@
    "numeric": 1
   },
   {
+   "key": "max_wheel_speed",
+   "group": "Actuation & Joints",
+   "label": "Maximum wheel speed",
+   "unit": "rad/s",
+   "dim": "angvel",
+   "base": "°/s",
+   "f2b": 57.29577951,
+   "robots": 2,
+   "numeric": 1
+  },
+  {
    "key": "motor_type",
    "group": "Actuation & Joints",
    "label": "Motor",
@@ -509,17 +520,6 @@
    "numeric": 2
   },
   {
-   "key": "max_wheel_speed",
-   "group": "Actuation & Joints",
-   "label": "Maximum wheel speed",
-   "unit": "rad/s",
-   "dim": "angvel",
-   "base": "°/s",
-   "f2b": 57.29577951,
-   "robots": 1,
-   "numeric": 1
-  },
-  {
    "key": "max_wheel_torque",
    "group": "Actuation & Joints",
    "label": "Maximum wheel torque",
@@ -659,7 +659,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 31,
+   "robots": 32,
    "numeric": 0
   },
   {
@@ -1550,8 +1550,8 @@
    "dim": "",
    "base": "USD",
    "f2b": 1,
-   "robots": 93,
-   "numeric": 70
+   "robots": 94,
+   "numeric": 71
   },
   {
    "key": "documented_uses",
@@ -1994,6 +1994,17 @@
    "numeric": 0
   },
   {
+   "key": "computer",
+   "group": "Compute & Software",
+   "label": "Computer",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 4,
+   "numeric": 0
+  },
+  {
    "key": "computer_form_factor",
    "group": "Compute & Software",
    "label": "Computer",
@@ -2019,17 +2030,6 @@
    "key": "cpu_cache",
    "group": "Compute & Software",
    "label": "Cache",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 3,
-   "numeric": 0
-  },
-  {
-   "key": "computer",
-   "group": "Compute & Software",
-   "label": "Computer",
    "unit": "",
    "dim": "",
    "base": "",
@@ -2096,6 +2096,17 @@
    "key": "hosting",
    "group": "Compute & Software",
    "label": "Hosting",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 0
+  },
+  {
+   "key": "software_stack",
+   "group": "Compute & Software",
+   "label": "Software stack",
    "unit": "",
    "dim": "",
    "base": "",
@@ -2368,17 +2379,6 @@
    "numeric": 0
   },
   {
-   "key": "software_stack",
-   "group": "Compute & Software",
-   "label": "Software stack",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
    "key": "software_support_policy",
    "group": "Compute & Software",
    "label": "Software support policy",
@@ -2441,7 +2441,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 44,
+   "robots": 45,
    "numeric": 0
   },
   {
@@ -3809,6 +3809,17 @@
    "numeric": 15
   },
   {
+   "key": "wheel_diameter",
+   "group": "Dimensions & Mass",
+   "label": "Wheel diameter",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 14,
+   "numeric": 14
+  },
+  {
    "key": "body_material",
    "group": "Dimensions & Mass",
    "label": "Material",
@@ -3818,17 +3829,6 @@
    "f2b": 1,
    "robots": 13,
    "numeric": 0
-  },
-  {
-   "key": "wheel_diameter",
-   "group": "Dimensions & Mass",
-   "label": "Wheel diameter",
-   "unit": "mm",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 1,
-   "robots": 13,
-   "numeric": 13
   },
   {
    "key": "leg_length",
@@ -4098,6 +4098,17 @@
    "key": "foot_radius",
    "group": "Dimensions & Mass",
    "label": "Foot radius",
+   "unit": "mm",
+   "dim": "length",
+   "base": "mm",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 1
+  },
+  {
+   "key": "footprint_diameter",
+   "group": "Dimensions & Mass",
+   "label": "Footprint diameter",
    "unit": "mm",
    "dim": "length",
    "base": "mm",
@@ -4766,6 +4777,17 @@
    "numeric": 0
   },
   {
+   "key": "model_name",
+   "group": "Identity",
+   "label": "Model",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
+  },
+  {
    "key": "model_name_meaning",
    "group": "Identity",
    "label": "Model name",
@@ -4872,7 +4894,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 8,
+   "robots": 9,
    "numeric": 0
   },
   {
@@ -5301,7 +5323,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 13,
+   "robots": 14,
    "numeric": 0
   },
   {
@@ -5323,8 +5345,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 11,
-   "numeric": 8
+   "robots": 12,
+   "numeric": 9
   },
   {
    "key": "drive_train",
@@ -6896,8 +6918,8 @@
    "dim": "volt",
    "base": "V",
    "f2b": 1,
-   "robots": 57,
-   "numeric": 55
+   "robots": 58,
+   "numeric": 56
   },
   {
    "key": "battery_capacity",
@@ -6918,7 +6940,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 44,
+   "robots": 45,
    "numeric": 0
   },
   {
@@ -6929,8 +6951,8 @@
    "dim": "charge",
    "base": "Ah",
    "f2b": 1,
-   "robots": 42,
-   "numeric": 44
+   "robots": 43,
+   "numeric": 45
   },
   {
    "key": "battery_swappable",
@@ -7365,6 +7387,17 @@
    "key": "nominal_power_draw",
    "group": "Power & Battery",
    "label": "Nominal power draw",
+   "unit": "W",
+   "dim": "power",
+   "base": "W",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 1
+  },
+  {
+   "key": "max_power_consumption",
+   "group": "Power & Battery",
+   "label": "Power consumption (max)",
    "unit": "W",
    "dim": "power",
    "base": "W",
@@ -8480,7 +8513,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 37,
+   "robots": 38,
    "numeric": 1
   },
   {
@@ -8524,8 +8557,8 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 17,
-   "numeric": 16
+   "robots": 18,
+   "numeric": 17
   },
   {
    "key": "lidar_fov",
@@ -8552,13 +8585,13 @@
   {
    "key": "lidar_range",
    "group": "Sensors & Perception",
-   "label": "LiDAR minimum detection distance",
+   "label": "LiDAR range",
    "unit": "m",
    "dim": "length",
    "base": "mm",
    "f2b": 1000,
-   "robots": 14,
-   "numeric": 14
+   "robots": 15,
+   "numeric": 15
   },
   {
    "key": "safety_scanner",
@@ -8590,8 +8623,8 @@
    "dim": "angle",
    "base": "°",
    "f2b": 1,
-   "robots": 8,
-   "numeric": 4
+   "robots": 9,
+   "numeric": 5
   },
   {
    "key": "depth_camera_model",
@@ -8847,6 +8880,17 @@
    "numeric": 0
   },
   {
+   "key": "camera_frame_rate",
+   "group": "Sensors & Perception",
+   "label": "Zoom camera max frame rate",
+   "unit": "fps",
+   "dim": "",
+   "base": "fps",
+   "f2b": 1,
+   "robots": 3,
+   "numeric": 2
+  },
+  {
    "key": "zoom_camera_optical_zoom",
    "group": "Sensors & Perception",
    "label": "Zoom camera optical zoom",
@@ -8957,17 +9001,6 @@
    "numeric": 0
   },
   {
-   "key": "camera_frame_rate",
-   "group": "Sensors & Perception",
-   "label": "Zoom camera max frame rate",
-   "unit": "fps",
-   "dim": "",
-   "base": "fps",
-   "f2b": 1,
-   "robots": 2,
-   "numeric": 1
-  },
-  {
    "key": "zoom_camera_resolution",
    "group": "Sensors & Perception",
    "label": "Zoom camera resolution",
@@ -9076,6 +9109,17 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 1
+  },
+  {
+   "key": "camera_model",
+   "group": "Sensors & Perception",
+   "label": "Camera model",
+   "unit": "",
+   "dim": "",
+   "base": "",
+   "f2b": 1,
+   "robots": 1,
+   "numeric": 0
   },
   {
    "key": "camera_operating_temperature",

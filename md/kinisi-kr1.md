@@ -83,4 +83,4 @@ Maker page (bearrobotics.ai/kinisi): wheeled humanoid mobile manipulator, up to 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-30). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2026-12-31). Source repository: https://github.com/htcrefactor/robot-catalog*
