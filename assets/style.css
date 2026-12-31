@@ -23,7 +23,10 @@ input[type=search],select{padding:9px 12px;border:1px solid var(--line);border-r
 .chip{border:1px solid var(--line);background:var(--input);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:13px}
 .chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px;color:inherit}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:8px;color:inherit;position:relative}
+.card .cardmain{display:flex;flex-direction:column;gap:8px;color:inherit;flex:1}
+.card .cardmain:hover{text-decoration:none}
+.card .cardmain .mk{padding-right:28px}
 .card:hover{border-color:var(--accent);text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.05)}
 .card .mk{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
 .card .nm{font-weight:650;font-size:17px}
@@ -249,3 +252,19 @@ details.glsingle>summary{cursor:pointer;font-size:13px;font-weight:600}
 .exswatch{display:inline-block;width:11px;height:11px;border-radius:3px;border:1px solid var(--line)}
 .extip{position:absolute;pointer-events:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.18);z-index:20;max-width:230px}
 .extip[hidden]{display:none}
+
+/* Shortlist (issue #269): a star button on cards, table rows and robot pages, and a plain
+   shortlist table in starred order (no score, no rank, no diff). Colours come from the theme
+   tokens so both themes stay readable. */
+.star{border:1px solid var(--line);background:var(--input);color:var(--muted);border-radius:8px;padding:2px 7px;cursor:pointer;font:inherit;font-size:15px;line-height:1.35}
+.star:hover{border-color:var(--accent);color:var(--accent)}
+.star[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.star.starwith{padding:5px 11px;font-size:13px}
+.card .cardstar{position:absolute;top:8px;right:8px}
+.starcol{width:46px;text-align:center;white-space:nowrap}
+.sltable{border-collapse:collapse;width:100%;font-size:13px;background:var(--card)}
+.sltable th,.sltable td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap;vertical-align:top}
+.sltable th{background:var(--th);color:var(--ink);position:sticky;top:0;z-index:2}
+.sltable td.num{text-align:right;font-variant-numeric:tabular-nums}
+.sltoast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 14px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .15s;z-index:50}
+.sltoast.on{opacity:1}

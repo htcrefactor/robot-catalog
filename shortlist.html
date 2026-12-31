@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><link rel="alternate" hreflang="en" href="https://htcrefactor.github.io/robot-catalog/shortlist.html"><link rel="alternate" hreflang="ko" href="https://htcrefactor.github.io/robot-catalog/shortlist.ko.html"><link rel="alternate" hreflang="x-default" href="https://htcrefactor.github.io/robot-catalog/shortlist.html"><script src="assets/i18n.js"></script><script src="assets/app.js"></script><script src="assets/shortlist.js"></script><meta name="description" content="Robots you starred in Robot Catalog, kept in this browser only: a plain table in starred order with Export CSV, a shareable ?ids= link and Clear. No scoring or ranking."><title>Shortlist — Robot Catalog</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/shortlist.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="Shortlist — Robot Catalog"><meta property="og:description" content="Robots you starred in Robot Catalog, kept in this browser only: a plain table in starred order with Export CSV, a shareable ?ids= link and Clear. No scoring or ranking."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/shortlist.html"><meta name="twitter:card" content="summary"></head>
+<body><script>LANG="en";document.documentElement.lang="en";function setLang(l){location.href=l==="ko"?"shortlist.ko.html":"shortlist.html";}nav("shortlist.html");</script>
+<main>
+<h1 data-i18n="sl_title"></h1>
+<p class="muted" data-i18n="sl_sub"></p>
+<div class="controls"><button type="button" class="btn" id="slExport" data-i18n="sl_export" data-lt="shortlist_export"></button><button type="button" class="btn" id="slCopy" data-i18n="sl_copy" data-lt="shortlist_share"></button><button type="button" class="btn" id="slClear" data-i18n="sl_clear" data-lt="shortlist_clear"></button><span class="small muted" id="slCount"></span></div>
+<p class="small" id="slNote" role="status"></p>
+<p class="small muted" id="slEmpty" hidden></p>
+<p class="small"><a href="index.html" data-i18n="sl_back"></a></p>
+<div class="tablewrap" id="slWrap" hidden><table class="sltable" id="slTable"></table></div>
+<p class="small muted" data-i18n="sl_note"></p>
+</main>
+<script>
+(async()=>{
+const d=await loadData();const robots=d.robots;
+const qIds=shortlistIdsFromQuery(location.search);
+const shared=qIds!==null; // ids in the address: read-only list from the link, never from localStorage
+let res=shortlistResolve(shared?qIds:shortlistLoad(),robots);
+const table=document.getElementById("slTable"),wrap=document.getElementById("slWrap"),note=document.getElementById("slNote"),count=document.getElementById("slCount"),empty=document.getElementById("slEmpty");
+const exp=document.getElementById("slExport"),copy=document.getElementById("slCopy"),clear=document.getElementById("slClear");
+const ga=(n,o)=>{if(typeof gtag==="function")gtag("event",n,o);};
+function render(){
+ const rows=res.rows;
+ table.innerHTML=rows.length?shortlistTableHTML(rows,{star:!shared}):"";
+ wrap.hidden=!rows.length;
+ const bits=[shared?t("sl_shared_note"):t("sl_note_local")];
+ if(shared&&res.unknown.length)bits.push(t("sl_unknown",{n:res.unknown.length,ids:res.unknown.join(", ")}));
+ if(shared&&res.over.length)bits.push(t("sl_over",{max:SL_MAX,n:res.over.length}));
+ note.textContent=bits.join(" ");
+ note.className=shared&&(res.unknown.length||res.over.length)?"small":"small muted";
+ count.textContent=t("sl_count",{n:rows.length,max:SL_MAX});
+ empty.hidden=rows.length>0;
+ empty.textContent=shared?t("sl_empty_shared"):t("sl_empty");
+ exp.disabled=!rows.length;copy.disabled=!rows.length;
+ clear.hidden=shared;clear.disabled=shared||!shortlistLoad().length;
+}
+render();
+exp.onclick=()=>{if(!res.rows.length)return;
+ const out=shortlistCSV(res.rows);const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([out],{type:"text/csv"}));a.download="robot-catalog-shortlist.csv";a.click();
+ ga("shortlist_action",{action:"export_csv",list_size:res.rows.length,shared:shared});};
+copy.onclick=async()=>{if(!res.rows.length)return;
+ const url=shared?location.href:shortlistShareURL(location.href.split(/[?#]/)[0],res.rows.map(r=>r.id));
+ try{await navigator.clipboard.writeText(url);copy.textContent=t("sl_copied");}
+ catch(_){copy.textContent=t("sl_copy_fail");note.textContent=t("sl_copy_fail_t",{url:url});note.className="small";}
+ ga("shortlist_action",{action:"copy_share_link",list_size:res.rows.length,shared:shared});
+ setTimeout(()=>{copy.textContent=t("sl_copy");},2200);};
+clear.onclick=()=>{if(shared)return;
+ if(typeof confirm==="function"&&!confirm(t("sl_clear_confirm")))return;
+ shortlistClear();res=shortlistResolve(shortlistLoad(),robots);render();shortlistSync();
+ ga("shortlist_action",{action:"clear",list_size:0,shared:false});};
+document.addEventListener("shortlistchange",()=>{if(shared)return;res=shortlistResolve(shortlistLoad(),robots);render();});
+document.addEventListener("click",e=>{const el=e.target&&e.target.closest?e.target.closest("[data-lt]"):null;if(!el||el.dataset.lt==="shortlist_star")return;
+ ga("shortlist_action",{action:el.dataset.lt,list_size:res.rows.length,shared:shared});});
+})();
+</script></body></html>
