@@ -17,15 +17,6 @@
  ],
  "specs": [
   {
-   "group": "Identity",
-   "key": "model_name",
-   "label": "Model",
-   "value": "Sourccey",
-   "unit": "",
-   "note": "",
-   "source": "https://sourccey.com/specs"
-  },
-  {
    "group": "Mobility & Performance",
    "key": "drive_type",
    "label": "Drive type",
@@ -63,8 +54,8 @@
   },
   {
    "group": "Dimensions & Mass",
-   "key": "footprint_diameter",
-   "label": "Footprint diameter",
+   "key": "width",
+   "label": "Width (footprint diameter)",
    "value": 414,
    "unit": "mm",
    "note": "",
@@ -126,7 +117,7 @@
   },
   {
    "group": "Sensors & Perception",
-   "key": "camera_model",
+   "key": "camera_type",
    "label": "Camera model",
    "value": "Innomaker U20CAM-720p, USB 2.0",
    "unit": "",
@@ -198,11 +189,11 @@
   },
   {
    "group": "Power & Battery",
-   "key": "max_power_consumption",
-   "label": "Power consumption (max)",
-   "value": 128,
-   "unit": "W",
-   "note": "typically under 100 W",
+   "key": "nominal_power_draw",
+   "label": "Power consumption",
+   "value": "128 W maximum; typically under 100 W",
+   "unit": "",
+   "note": "",
    "source": "https://sourccey.com/specs"
   },
   {

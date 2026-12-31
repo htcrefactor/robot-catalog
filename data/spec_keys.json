@@ -3750,8 +3750,8 @@
    "dim": "length",
    "base": "mm",
    "f2b": 1,
-   "robots": 77,
-   "numeric": 87
+   "robots": 78,
+   "numeric": 88
   },
   {
    "key": "length",
@@ -4098,17 +4098,6 @@
    "key": "foot_radius",
    "group": "Dimensions & Mass",
    "label": "Foot radius",
-   "unit": "mm",
-   "dim": "length",
-   "base": "mm",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 1
-  },
-  {
-   "key": "footprint_diameter",
-   "group": "Dimensions & Mass",
-   "label": "Footprint diameter",
    "unit": "mm",
    "dim": "length",
    "base": "mm",
@@ -4769,17 +4758,6 @@
    "key": "label_part_number",
    "group": "Identity",
    "label": "Label part number",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
-  },
-  {
-   "key": "model_name",
-   "group": "Identity",
-   "label": "Model",
    "unit": "",
    "dim": "",
    "base": "",
@@ -7164,6 +7142,17 @@
    "numeric": 2
   },
   {
+   "key": "nominal_power_draw",
+   "group": "Power & Battery",
+   "label": "Nominal power draw",
+   "unit": "W",
+   "dim": "power",
+   "base": "W",
+   "f2b": 1,
+   "robots": 2,
+   "numeric": 1
+  },
+  {
    "key": "rated_power",
    "group": "Power & Battery",
    "label": "Rated power",
@@ -7379,28 +7368,6 @@
    "unit": "A",
    "dim": "",
    "base": "A",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 1
-  },
-  {
-   "key": "nominal_power_draw",
-   "group": "Power & Battery",
-   "label": "Nominal power draw",
-   "unit": "W",
-   "dim": "power",
-   "base": "W",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 1
-  },
-  {
-   "key": "max_power_consumption",
-   "group": "Power & Battery",
-   "label": "Power consumption (max)",
-   "unit": "W",
-   "dim": "power",
-   "base": "W",
    "f2b": 1,
    "robots": 1,
    "numeric": 1
@@ -8502,7 +8469,7 @@
    "dim": "",
    "base": "",
    "f2b": 1,
-   "robots": 41,
+   "robots": 42,
    "numeric": 1
   },
   {
@@ -9109,17 +9076,6 @@
    "f2b": 1,
    "robots": 1,
    "numeric": 1
-  },
-  {
-   "key": "camera_model",
-   "group": "Sensors & Perception",
-   "label": "Camera model",
-   "unit": "",
-   "dim": "",
-   "base": "",
-   "f2b": 1,
-   "robots": 1,
-   "numeric": 0
   },
   {
    "key": "camera_operating_temperature",

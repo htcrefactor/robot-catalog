@@ -27,20 +27,14 @@ Fields the maker does not publish are left out here — the catalog never fills 
 
 ## Full spec sheet
 
-24 values from 3 documents, checked against maker sources on 2026-12-31.
-
-### Identity
-
-| Spec | Value | Note | Source |
-|---|---|---|---|
-| Model | Sourccey |  | [sourccey.com](https://sourccey.com/specs) |
+23 values from 3 documents, checked against maker sources on 2026-12-31.
 
 ### Dimensions & Mass
 
 | Spec | Value | Note | Source |
 |---|---|---|---|
 | Wheel diameter | 96 mm |  | [sourccey.com](https://sourccey.com/specs) |
-| Footprint diameter | 414 mm |  | [sourccey.com](https://sourccey.com/specs) |
+| Width (footprint diameter) | 414 mm |  | [sourccey.com](https://sourccey.com/specs) |
 
 ### Mobility & Performance
 
@@ -57,7 +51,7 @@ Fields the maker does not publish are left out here — the catalog never fills 
 | Battery chemistry | LiFePO4 | approx 5000 cycles | [sourccey.com](https://sourccey.com/specs) |
 | Battery voltage | 12 V |  | [sourccey.com](https://sourccey.com/specs) |
 | Battery capacity | 10 Ah |  | [sourccey.com](https://sourccey.com/specs) |
-| Power consumption (max) | 128 W | typically under 100 W | [sourccey.com](https://sourccey.com/specs) |
+| Power consumption | 128 W maximum; typically under 100 W |  | [sourccey.com](https://sourccey.com/specs) |
 
 ### Sensors & Perception
 
