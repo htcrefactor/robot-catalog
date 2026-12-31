@@ -106,6 +106,34 @@ print(len(robots), cat["count"])</pre>
 </div>
 
 <div class="panel">
+<h2 data-i18n="data_schema_h"></h2><p class="small muted" data-i18n="data_schema_sub"></p>
+<div class="dlgrid" id="schema"></div>
+<h3 class="lbl" data-i18n="data_schema_validate"></h3>
+<pre class="code" id="schemaValidate">import json, urllib.request
+import jsonschema   # pip install jsonschema — for validation only; the client below needs the standard library only
+
+schema = json.load(urllib.request.urlopen(
+    "https://htcrefactor.github.io/robot-catalog/data/schema/robot.schema.json"))
+robots = json.load(urllib.request.urlopen(
+    "https://htcrefactor.github.io/robot-catalog/data/robots.json"))["robots"]
+
+# every record validates; a value left null is valid (empty stays allowed)
+jsonschema.validate(robots[0], schema)
+print(schema["x-catalog-version"], len(robots), "records valid")</pre>
+<h3 class="lbl" data-i18n="data_schema_py"></h3>
+<pre class="code" id="schemaClient">from robotcatalog import load, get, filter
+
+robots = load()                        # every record from the static JSON API
+print(len(robots))
+
+quad = filter(category="Quadruped", min_payload_kg=10)
+print(len(quad), [r["id"] for r in quad[:3]])
+
+print(get("boston-dynamics-spot")["name"])</pre>
+<p class="small muted" data-i18n="data_schema_note"></p>
+</div>
+
+<div class="panel">
 <h2 data-i18n="data_parquet_h"></h2><p class="small muted" data-i18n="data_parquet_sub"></p>
 <div class="dlgrid" id="parquet"></div>
 <h3 class="lbl" data-i18n="data_parquet_py"></h3>
@@ -139,6 +167,7 @@ document.getElementById("stats").innerHTML=[[robots.length,t("robots")],[makers,
 
 // Downloads.
 const files=[["data/robots.csv","data_file_csv",t("data_rows_cols",{r:m.count??robots.length,c:DATA_FIELDS.length})," download"],
+ ["data/schema/robot.schema.json","data_file_jsonschema","JSON Schema 2020-12"," download"],
  ["data/robots.json","data_file_json",`${m.count??robots.length}${LANG==="ko"?"":" "}${t("robots")}`," download"],
  ["data/CHANGELOG.json","data_file_changelog","JSON",""],
  ["data/SCHEMA.md","data_file_schema","Markdown",""],
@@ -215,6 +244,12 @@ const api=[["data/api/index.json","data_api_index","JSON"],
  ["data/api/categories/humanoid-p1.json","data_api_cat_page","JSON"],
  ["data/api/fields/weight.json","data_api_field","JSON"]];
 document.getElementById("api").innerHTML=api.map(([href,k,note])=>`<a class="dl" href="${href}"><span class="f">${href.split("/").pop()}</span><b>${t(k)}</b><span class="small">${esc(note)}</span></a>`).join("");
+
+// JSON Schema and Python client (issue #272).
+const schemaFiles=[["data/schema/robot.schema.json","data_schema_file","JSON Schema 2020-12"],
+ ["data/schema/README.md","data_schema_readme","Markdown"],
+ ["clients/python/robotcatalog.py","data_schema_client","Python"]];
+document.getElementById("schema").innerHTML=schemaFiles.map(([href,k,note])=>`<a class="dl" href="${href}"><span class="f">${href.split("/").pop()}</span><b>${t(k)}</b><span class="small">${esc(note)}</span></a>`).join("");
 
 // Parquet export and Hugging Face dataset card (issue #202).
 const parquet=[["data/export/robots.parquet","data_parquet_robots","Parquet"],

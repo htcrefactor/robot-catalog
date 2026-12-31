@@ -1857,6 +1857,25 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_shortlist.py: check could not run ({_e})")
+# Published JSON Schema and Python client (issue #272): data/schema/robot.schema.json (JSON Schema
+# draft 2020-12, built by scripts/build_schema.py) validates every record and lists every field in
+# data/api/fields with unit and EN/KO label; clients/python/robotcatalog.py is the stdlib-only
+# client over the static JSON API; data.html carries the validation guide and examples.
+# scripts/test_schema.py holds the whole check: fresh build, field count, labels, the stdlib schema
+# validator over every record and spec row, vocabularies vs validate.py, and the client run.
+try:
+    import test_schema  # noqa: E402
+    _ts_quiet = test_schema.QUIET
+    test_schema.QUIET = True
+    try:
+        _ts_err, _ts_info = test_schema.check(root)
+    finally:
+        test_schema.QUIET = _ts_quiet
+    for _e in _ts_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_schema.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
