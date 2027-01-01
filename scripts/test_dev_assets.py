@@ -22,7 +22,10 @@ import csv
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 from urllib.parse import urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -45,6 +48,34 @@ TWO_LEVEL = {"co.kr", "co.jp", "com.cn", "com.au", "co.uk", "com.br", "com.tw", 
 
 QUIET = False
 fails = []
+
+
+def js_eval(src):
+    """Run a JavaScript expression and return its JSON value: quickjs when installed, else Node.js
+    (present on GitHub Actions runners, the same fallback scripts/test_explore.py uses)."""
+    try:
+        import quickjs  # type: ignore
+    except ImportError:
+        quickjs = None
+    if quickjs is not None:
+        return json.loads(quickjs.Context().eval(src))
+    node = shutil.which("node")
+    if not node:
+        raise RuntimeError("no JS engine (quickjs not installed, node not found)")
+    with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as fh:
+        fh.write("const __r = (0, eval)(%s); process.stdout.write(typeof __r === 'string' ? __r : JSON.stringify(__r));\n"
+                 % json.dumps(src))
+        path = fh.name
+    try:
+        p = subprocess.run([node, path], capture_output=True, text=True, timeout=120)
+        if p.returncode != 0:
+            raise RuntimeError("node failed: %s" % p.stderr.strip()[:300])
+        return json.loads(p.stdout.strip().splitlines()[-1])
+    finally:
+        try:
+            os.unlink(path)
+        except OSError:
+            pass
 
 
 def ok(cond, label, detail=""):
@@ -194,7 +225,6 @@ def check(root=ROOT):
                   r"function hasRos2Package\(r\)\{[^\n]*\}\nfunction devAssetMatch\(r,v\)\{[^\n]*\})", app)
     ok(bool(m), "app.js: DEV_ASSET_TYPES, daTypeKey/daTypeLabel and the dev-asset helpers are there")
     if m:
-        import quickjs
         sample = [
             {"id": "a", "dev_assets": [
                 {"type": "urdf", "url": "https://a/1.urdf", "source_url": "https://a/"},
@@ -210,7 +240,7 @@ def check(root=ROOT):
         src = (pre + m.group(0) + "const S=%s;JSON.stringify(S.map(r=>({ty:devAssetTypes(r),"
                "l:devAssetTypes(r).map(daTypeLabel),sim:hasOfficialSimModel(r),ros:hasRos2Package(r),"
                "m:['sim','urdf','ros2','docs','sdk'].map(v=>devAssetMatch(r,v))})))" % json.dumps(sample))
-        out = json.loads(quickjs.Context().eval(src))
+        out = js_eval(src)
         ok(out[0]["ty"] == ["urdf", "ros2", "docs"] and out[0]["l"] == ["URDF", "ROS 2", "Docs"]
            and out[0]["sim"] is True and out[0]["ros"] is True,
            "helpers: devAssetTypes/list keep schema order and labels", str(out[0]))
@@ -223,7 +253,7 @@ def check(root=ROOT):
         # sweep the whole catalog: Python's independent view of the same filters
         src2 = (pre + m.group(0) + "const S=%s;JSON.stringify(S.map(r=>({ty:devAssetTypes(r),"
                 "a:hasOfficialSimModel(r),b:hasRos2Package(r)})))" % json.dumps(robots))
-        sweep = json.loads(quickjs.Context().eval(src2))
+        sweep = js_eval(src2)
         mismatch = []
         for r, got in zip(robots, sweep):
             da = [d for d in (r.get("dev_assets") or []) if isinstance(d, dict) and d.get("url")]
