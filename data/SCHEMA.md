@@ -413,6 +413,55 @@ the list as stored; `data/export/robots.parquet` carries the same three columns;
 adds one `PropertyValue` per download; `md/<id>.md`, `llms-full.txt` and the glossary define them.
 Every UI string is in `assets/i18n.js` in both languages.
 
+## Simulation and developer assets (`dev_assets`, issue #277)
+
+A developer choosing a platform needs the maker's own simulation models and developer links in one
+place: URDF, MJCF and USD models, ROS 2 packages, SDK repositories and developer documentation.
+Each record may carry one optional `dev_assets` list; a record with none omits the key entirely.
+
+```json
+"dev_assets": [
+  {"type": "urdf", "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_description/urdf/h1.urdf",
+   "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"},
+  {"type": "ros2", "url": "https://github.com/unitreerobotics/unitree_ros2",
+   "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"},
+  {"type": "docs", "url": "https://support.unitree.com/home/en/H1_developer/About_H1",
+   "source_url": "https://www.unitree.com/h1/"}
+]
+```
+
+- **`type`** is one of `urdf`, `mjcf`, `usd`, `ros2`, `sdk`, `docs`. `urdf`, `mjcf` and `usd` are
+  simulation model formats, `ros2` a maker-published ROS 2 package or driver, `sdk` an SDK
+  repository or SDK download page, `docs` the maker's developer documentation.
+- **`url`** is the https address of the model file, package, repository or documentation page on
+  the maker's own official site, documentation site or GitHub organisation; **`source_url`** is the
+  maker page or document that states the asset (the developer documentation page or the product
+  page). Both URLs are also listed in the record's `sources`.
+- **Official maker sources only.** A community port, mirror, reseller, third-party aggregator or
+  converter is never listed; a record with no maker asset omits the field. Both URLs must be on
+  the maker's own domain (the `official_url` domain or a domain of the maker-published developer
+  fields `sdk`, `sim_models`, `open_source_repos`, `ros2_url`, `ros_source`, `api_source`) or in
+  the maker's own GitHub organisation / GitHub Pages account cited by those fields.
+- Entries are kept in the schema's `type` order (`urdf`, `mjcf`, `usd`, `ros2`, `sdk`, `docs`) and
+  then by `url`, with no duplicate `type` + `url`. Nothing here is scored or ranked, and
+  `verification` is unchanged: an `unconfirmed` record stays `unconfirmed`.
+- **Coverage.** The first batch fills `dev_assets` for 40 representative platforms (Unitree,
+  DEEP Robotics, Booster, Boston Dynamics, AgileX, Clearpath, Fourier, PAL Robotics, ANYbotics,
+  Hello Robot, Robotnik, Franka, Kinova, UBTECH and AgiBot); the remaining records stay empty
+  until a maker asset is checked.
+- `scripts/validate.py` checks the shape: non-empty list, exact keys, allowed `type`, https URLs,
+  both URLs in `sources`, maker-owned hosts, no duplicates and the schema order. A URL that
+  answered other than 2xx/3xx on the link check is not copied in.
+
+**Where it shows.** `robot.html` adds a "Developer assets" panel (EN/KO); `table.html` adds a
+Developer assets column and a shareable `?da=sim|urdf|mjcf|usd|ros2|sdk|docs` filter, where `sim`
+means has an official simulation model (`urdf`, `mjcf` or `usd`, also the older `sim_models` field)
+and `ros2` means has a ROS 2 package (`ros2`, also `ros2_support`); `data/robots.csv` gains
+`has_dev_assets`, `dev_asset_types` and `dev_assets` (each entry `type|url|source_url`); the
+static JSON API carries the list as stored; `data/export/robots.parquet` carries the same three
+columns; `data/schema/robot.schema.json` declares the field. Every UI string is in
+`assets/i18n.js` in both languages.
+
 ## Product lineage (`product_family`, `predecessor_ids`, `successor_ids`, issue #235)
 
 Buyers ask what came before or after a robot. Each record may carry the maker's own product family

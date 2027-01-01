@@ -2,7 +2,7 @@
  "id": "unitree-go2-edu",
  "name": "Go2 EDU",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-12",
@@ -191,6 +191,39 @@
      "field": "product_family",
      "from": null,
      "to": "Go2"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://www.unitree.com/go2",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+       "source_url": "https://www.unitree.com/go2"
+      },
+      {
+       "type": "usd",
+       "url": "https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd",
+       "source_url": "https://www.unitree.com/go2"
+      },
+      {
+       "type": "ros2",
+       "url": "https://github.com/unitreerobotics/unitree_ros2",
+       "source_url": "https://www.unitree.com/go2"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "source_url": "https://www.unitree.com/go2"
+      }
+     ]
     }
    ]
   }

@@ -273,7 +273,8 @@ ANYmal technical specifications (V.1 May 2022) and the Apr 2024 sheet: 930x530x8
 - Official page: [anybotics.com](https://www.anybotics.com/robotics/anymal/) · [archived copy](https://web.archive.org/web/20261126051211/https://www.anybotics.com/robotics/anymal/)
 - [anybotics.com](https://www.anybotics.com/anymal-technical-specifications.pdf) · [archived copy](https://web.archive.org/web/20261201181817/https://www.anybotics.com/anymal-technical-specifications.pdf)
 - [github.com](https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf)
+- [github.com](https://github.com/ANYbotics/anymal_d_simple_description)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2027-01-01). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2027-01-02). Source repository: https://github.com/htcrefactor/robot-catalog*

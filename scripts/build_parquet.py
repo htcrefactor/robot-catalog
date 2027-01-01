@@ -63,6 +63,7 @@ CORE_COLUMNS = [
     ("compute_memory_gb", "float"), ("ros_support", "bool_text"), ("ros2_support", "bool"),
     ("api_access", "string"),
     ("has_downloads", "bool"), ("download_types", "list"), ("downloads", "list"),
+    ("has_dev_assets", "bool"), ("dev_asset_types", "list"), ("dev_assets", "list"),
     ("product_family", "string"), ("predecessor_ids", "list"), ("successor_ids", "list"),
     ("lineage_source", "string"),
     ("wikidata_qid", "string"), ("maker_wikidata_qid", "string"),
@@ -187,6 +188,18 @@ def value_text(v):
 
 
 DOWNLOAD_TYPES = ["datasheet", "manual", "cad", "urdf", "mjcf", "sdk", "other"]
+DEV_ASSET_TYPES = ["urdf", "mjcf", "usd", "ros2", "sdk", "docs"]
+
+
+def dev_assets_values(r):
+    """The `dev_assets` list (issue #277) flattened for the core columns: whether the record carries
+    any maker-official simulation model or developer asset, the asset kinds in the schema's order,
+    and one `type|url|source_url` string per asset. A record without the list gives false and nulls."""
+    das = [d for d in (r.get("dev_assets") or []) if isinstance(d, dict) and d.get("url")]
+    types = [t for t in DEV_ASSET_TYPES if any(d.get("type") == t for d in das)]
+    entries = ["%s|%s|%s" % (d.get("type", ""), d.get("url", ""), d.get("source_url", "")) for d in das]
+    return {"has_dev_assets": bool(das), "dev_asset_types": types or None, "dev_assets": entries or None}
+
 
 
 def download_values(r):
@@ -226,6 +239,7 @@ def core_rows(robots, maker_qids=None):
         rid = r.get("id")
         row = {}
         derived = download_values(r)
+        derived.update(dev_assets_values(r))
         derived["maker_wikidata_qid"] = maker_qids.get(r.get("manufacturer"))
         for column, kind in CORE_COLUMNS:
             value = derived[column] if column in derived else r.get(column)

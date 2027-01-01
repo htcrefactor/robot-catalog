@@ -2,7 +2,7 @@
  "id": "unitree-h1-2",
  "name": "H1-2",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-17",
@@ -117,6 +117,34 @@
      "field": "product_family",
      "from": null,
      "to": "H1"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://www.unitree.com/h1/",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.urdf",
+       "source_url": "https://www.unitree.com/h1/"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.xml",
+       "source_url": "https://www.unitree.com/h1/"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "source_url": "https://www.unitree.com/h1/"
+      }
+     ]
     }
    ]
   }

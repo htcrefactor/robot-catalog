@@ -2,7 +2,7 @@
  "id": "fourier-gr-3",
  "name": "GR-3",
  "manufacturer": "Fourier",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-12",
@@ -158,6 +158,39 @@
      "field": "product_family",
      "from": null,
      "to": "GR"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://support.fftai.com/en/gr3/getting-started/general-information",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf",
+       "source_url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml",
+       "source_url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/FFTAI/fourier-grx-client",
+       "source_url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+      },
+      {
+       "type": "docs",
+       "url": "https://support.fftai.com/en/gr3/getting-started/general-information",
+       "source_url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+      }
+     ]
     }
    ]
   }

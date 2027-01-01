@@ -2,7 +2,7 @@
  "id": "agibot-x2",
  "name": "X2 Neo",
  "manufacturer": "AgiBot",
- "updated": "2026-12-19",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-19",
@@ -23,6 +23,56 @@
      "field": "charge_time_full_min",
      "from": null,
      "to": 90
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://www.agibot.com.cn/products/X2",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/AgibotTech/agibot_x2_urdf",
+       "source_url": "https://x2-aimdk.agibot.com/en/latest/index.html"
+      },
+      {
+       "type": "docs",
+       "url": "https://x2-aimdk.agibot.com/en/latest/index.html",
+       "source_url": "https://www.agibot.com.cn/products/X2"
+      }
+     ]
+    },
+    {
+     "field": "open_source_repos",
+     "from": null,
+     "to": [
+      {
+       "name": "agibot_x2_urdf",
+       "url": "https://github.com/AgibotTech/agibot_x2_urdf",
+       "license": "MulanPSL-2.0"
+      }
+     ]
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.agibot.com.cn/products/X2",
+      "https://humanoidstore.co/robots/agibot-x2",
+      "https://store.agibot.com/products/x2"
+     ],
+     "to": [
+      "https://www.agibot.com.cn/products/X2",
+      "https://humanoidstore.co/robots/agibot-x2",
+      "https://store.agibot.com/products/x2",
+      "https://x2-aimdk.agibot.com/en/latest/index.html",
+      "https://x2-aimdk.agibot.com/en/latest/get_sdk/index.html",
+      "https://github.com/AgibotTech/agibot_x2_urdf"
+     ]
     }
    ]
   }

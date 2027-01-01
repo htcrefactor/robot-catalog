@@ -124,4 +124,4 @@ PAL's TALOS page and datasheet (checked 2026-11-17): 175 cm, 95 kg, 32 DoF (6 pe
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2027-01-01). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2027-01-02). Source repository: https://github.com/htcrefactor/robot-catalog*

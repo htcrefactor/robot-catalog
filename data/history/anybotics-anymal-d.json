@@ -2,7 +2,7 @@
  "id": "anybotics-anymal-d",
  "name": "ANYmal (Gen D)",
  "manufacturer": "ANYbotics",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-12",
@@ -124,6 +124,38 @@
      "field": "product_family",
      "from": null,
      "to": "ANYmal"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://www.anybotics.com/robotics/anymal/",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+       "source_url": "https://github.com/ANYbotics/anymal_d_simple_description"
+      }
+     ]
+    },
+    {
+     "field": "sources",
+     "from": [
+      "https://www.anybotics.com/robotics/anymal/",
+      "https://www.anybotics.com/anymal-technical-specifications.pdf",
+      "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf"
+     ],
+     "to": [
+      "https://www.anybotics.com/robotics/anymal/",
+      "https://www.anybotics.com/anymal-technical-specifications.pdf",
+      "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+      "https://github.com/ANYbotics/anymal_d_simple_description"
+     ]
     }
    ]
   }

@@ -67,6 +67,12 @@ const ioPanel=(()=>{if(!io)return "";
 const dlPanel=(()=>{const dls=downloadList(r);if(!dls.length)return "";
  const typeChip=d=>`<a class="tag plain" href="table.html?dl=${encodeURIComponent(d.type)}" title="${esc(t("dl_filter"))}">${esc(dlTypeLabel(d.type))}</a>`;
  return `<div class="panel"><h2>${glLink(t("dl_title"),"f-downloads")}</h2><table>${dls.map(d=>`<tr><td>${typeChip(d)}${d.lang?` <span class="small muted">${esc(d.lang)}</span>`:""}</td><td><a data-lt="download" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label||d.url)}</a></td></tr>`).join("")}</table><p class="small muted">${t("dl_note")}</p></div>`;})();
+// Simulation and developer assets (issue #277): maker-official URDF/MJCF/USD models, ROS 2 packages,
+// SDK repositories and developer documentation. The list is shown as stored (nothing is inferred),
+// each type links to the same filter in the mega table, and every link is also in the record's sources.
+const daPanel=()=>{const das=devAssetList(r);if(!das.length)return "";
+ const typeChip=d=>`<a class="tag plain" href="table.html?da=${encodeURIComponent(d.type)}" title="${esc(t("da_filter_see",{t:daTypeLabel(d.type)}))}">${esc(daTypeLabel(d.type))}</a>`;
+ return `<div class="panel" id="dev-assets"><h2>${t("da_title")}</h2><table>${das.map(d=>`<tr><td>${typeChip(d)}</td><td><a data-lt="dev_asset" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(short(d.url))}</a>${d.source_url?` <span class="small muted">· <a data-lt="dev_asset_source" href="${esc(d.source_url)}" target="_blank" rel="noopener">${esc(t("da_src"))} ↗</a></span>`:""}</td></tr>`).join("")}</table><p class="small muted">${t("da_note")}</p></div>`;};
 // Product lineage (issue #235): the maker's own product family name and, where the maker's page states
 // it, the previous / next model in the line. Shown only when the record carries a lineage value; a
 // predecessor/successor links to its robot page, and the family links to the same filter in the mega
@@ -195,6 +201,7 @@ ${krPanel}
 ${avPanel}
 ${ioPanel}
 ${dlPanel}
+${daPanel()}
 ${r.misc_reason?`<div class="panel small"><b>${t("misc_why")}</b> ${esc(r.misc_reason)}</div>`:""}${(r.variants||[]).length?`<div class="panel"><h2>${t("variants")}</h2><ul class="small">${r.variants.map(v=>`<li><b>${esc(v.name)}</b> — ${esc(LANG==="ko"&&v.note_ko?v.note_ko:v.note)}${v.url?` <a data-lt="variant" href="${esc(v.url)}" target="_blank" rel="noopener">↗</a>`:""}</li>`).join("")}</ul></div>`:""}
 <div id="full"></div>
 <div id="printSheet" class="printsheet"></div>

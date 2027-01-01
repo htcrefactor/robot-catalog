@@ -150,7 +150,10 @@ Only battery and charging values the maker states are recorded here. Capacity is
 - Official page: [agibot.com.cn](https://www.agibot.com.cn/products/X2) · [archived copy](https://web.archive.org/web/20261008222811/https://www.agibot.com.cn/products/X2)
 - [humanoidstore.co](https://humanoidstore.co/robots/agibot-x2) · [archived copy](https://web.archive.org/web/20261026204535/https://humanoidstore.co/robots/agibot-x2)
 - [store.agibot.com](https://store.agibot.com/products/x2) · [archived copy](https://web.archive.org/web/20261207235618/https://store.agibot.com/products/x2)
+- [x2-aimdk.agibot.com](https://x2-aimdk.agibot.com/en/latest/index.html)
+- [x2-aimdk.agibot.com](https://x2-aimdk.agibot.com/en/latest/get_sdk/index.html)
+- [github.com](https://github.com/AgibotTech/agibot_x2_urdf)
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2027-01-01). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2027-01-02). Source repository: https://github.com/htcrefactor/robot-catalog*

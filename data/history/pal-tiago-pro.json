@@ -2,7 +2,7 @@
  "id": "pal-tiago-pro",
  "name": "TIAGo Pro",
  "manufacturer": "PAL Robotics",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-15",
@@ -107,6 +107,29 @@
      "field": "product_family",
      "from": null,
      "to": "TIAGo"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://pal-robotics.com/robot/tiago-pro/",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro",
+       "source_url": "https://pal-robotics.com/robot/tiago-pro/"
+      },
+      {
+       "type": "ros2",
+       "url": "https://github.com/pal-robotics/tiago_pro_robot",
+       "source_url": "https://pal-robotics.com/robot/tiago-pro/"
+      }
+     ]
     }
    ]
   }

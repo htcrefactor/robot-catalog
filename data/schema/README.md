@@ -7,7 +7,7 @@ merge (`scripts/merge.py`), and checked by `scripts/validate.py` and `scripts/te
 
 | file | holds |
 | --- | --- |
-| `data/schema/robot.schema.json` | the schema: the 101 record fields in `properties`, all 944 full-spec keys in `x-spec-fields`, and the full-spec sheet row shape in `x-spec-sheet` |
+| `data/schema/robot.schema.json` | the schema: the 102 record fields in `properties`, all 944 full-spec keys in `x-spec-fields`, and the full-spec sheet row shape in `x-spec-sheet` |
 | `data/schema/README.md` | this guide |
 | `clients/python/robotcatalog.py` | the standard-library Python client for the static JSON API |
 

@@ -46,7 +46,7 @@ VALIDATE_CONSTANTS = [
     "CATS", "KINDS", "PRECISIONS", "ORDER_MODES", "AVAIL_KEYS", "DIST_KEYS", "INTEROP_KEYS",
     "INTEROP_CATS", "FLEET_PROTOCOLS", "INTERFACES", "DOWNLOAD_TYPES", "DOWNLOAD_KEYS",
     "BATTERY_KEYS", "DOCK_TYPES", "BATTERY_CERTS", "TERRAIN_NUM", "TERRAIN_STAIRS", "SDK_KEYS",
-    "SDK_LANGS", "ROS_DISTROS", "API_ACCESS", "KR_KINDS", "SIM_KEYS",
+    "SDK_LANGS", "ROS_DISTROS", "API_ACCESS", "KR_KINDS", "SIM_KEYS", "DEV_ASSET_TYPES", "DEV_ASSET_KEYS",
 ]
 
 # Labels (EN/KO) for record fields the site's FIELD_LABEL map does not name. Short UI labels.
@@ -75,6 +75,7 @@ LABEL_OVERRIDE = {
     "compute_memory_gb": ("Compute memory (GB)", "컴퓨팅 메모리(GB)"),
     "compute_source": ("Compute source", "컴퓨팅 출처"),
     "sdk": ("SDK facts", "SDK 정보"),
+    "dev_assets": ("Developer assets", "개발용 자산"),
     "open_source_repos": ("Open-source repositories", "오픈소스 저장소"),
     "kr_distributors": ("Korean sales channels", "국내 구매·유통"),
     "kr_note": ("Korean market note", "국내 시장 메모"),
@@ -160,6 +161,8 @@ DESC_OVERRIDE = {
                 "제조사가 밝힌 플릿 상호운용: fleet_protocols, integration_interfaces, note, 제조사 출처. AMR·AGV·배송·모바일 플랫폼 레코드에만 기록합니다."),
     "downloads": ("Maker-official documents the record links: type, lang, label and url of each.",
                   "레코드가 연결한 제조사 공식 문서: 각 항목의 type, lang, label, url."),
+    "dev_assets": ("Maker-official simulation models and developer assets the record links: type (urdf, mjcf, usd, ros2, sdk or docs), url and the maker source_url behind it; both URLs are also in the record's sources.",
+                   "레코드가 연결한 제조사 공식 시뮬레이션 모델·개발용 자산: 각 항목의 type(urdf, mjcf, usd, ros2, sdk, docs), url, 그리고 이를 밝힌 제조사 source_url. 두 URL 모두 레코드의 sources에 들어 있습니다."),
     "sim_models": ("Official simulation model formats the record carries (urdf, mjcf, usd, isaac, mujoco, gazebo): url and license of each.",
                    "레코드가 담은 공식 시뮬레이션 모델 형식(urdf, mjcf, usd, isaac, mujoco, gazebo): 각 항목의 url과 license."),
     "api_access": ("How a developer obtains the SDK or API: open, gated or none; null when the maker states nothing.",
@@ -415,6 +418,14 @@ def record_fields(v):
                                  "url": {"type": "string", "pattern": "^https?://"},
                                  "label": {"type": "string", "minLength": 1, "maxLength": 160},
                                  "lang": {"type": _t("string", "null"), "pattern": "^[a-z]{2,3}$"}}}},
+        group="software")
+    add("dev_assets", {
+        "type": _t("array", "null"), "minItems": 1,
+        "items": {"type": "object", "additionalProperties": False,
+                  "required": ["type", "url", "source_url"],
+                  "properties": {"type": {"type": "string", "enum": _vals(v["DEV_ASSET_TYPES"])},
+                                 "url": {"type": "string", "pattern": "^https?://"},
+                                 "source_url": {"type": "string", "pattern": "^https?://"}}}},
         group="software")
     add("sensors", str_list, group="software")
     # Price

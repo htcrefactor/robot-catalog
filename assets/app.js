@@ -157,6 +157,21 @@ const dlTypeLabel=v=>t(dlTypeKey(v));
 function downloadList(r){return (r&&Array.isArray(r.downloads))?r.downloads.filter(d=>d&&d.url):[];}
 function hasDownloads(r){return downloadList(r).length>0;}
 function downloadTypes(r){const have=new Set(downloadList(r).map(d=>d.type));return DOWNLOAD_TYPES.filter(x=>have.has(x));}
+// ---- simulation and developer assets (issue #277) ----
+// A record's `dev_assets` list holds maker-official developer links only: a simulation model
+// (urdf, mjcf, usd), a ROS 2 package (ros2), an SDK repository (sdk) or developer documentation
+// (docs), each as {type, url, source_url}. Nothing is inferred, and a record without the list
+// shows no panel and matches no dev_assets filter. The sim-model and ROS 2 filters also count the
+// older maker fields they overlap (sim_models, ros2_support), so a record keeps matching either way.
+const DEV_ASSET_TYPES=["urdf","mjcf","usd","ros2","sdk","docs"];
+const daTypeKey=v=>"da_type_"+String(v||"").toLowerCase().replace(/[^a-z0-9]+/g,"_");
+const daTypeLabel=v=>t(daTypeKey(v));
+function devAssetList(r){return (r&&Array.isArray(r.dev_assets))?r.dev_assets.filter(d=>d&&d.url):[];}
+function devAssetTypes(r){const have=new Set(devAssetList(r).map(d=>d.type));return DEV_ASSET_TYPES.filter(x=>have.has(x));}
+function hasDevAsset(r,ty){return devAssetList(r).some(d=>d.type===ty);}
+function hasOfficialSimModel(r){return hasDevAsset(r,"urdf")||hasDevAsset(r,"mjcf")||hasDevAsset(r,"usd")||!!(r&&r.sim_models&&Object.keys(r.sim_models).some(k=>SIMK.indexOf(k)>=0));}
+function hasRos2Package(r){return hasDevAsset(r,"ros2")||(r&&r.ros2_support===true);}
+function devAssetMatch(r,v){if(!v)return true;if(v==="sim")return hasOfficialSimModel(r);if(v==="ros2")return hasRos2Package(r);return hasDevAsset(r,v);}
 // ---- product lineage (issue #235) ----
 // A record's optional lineage values: the maker's own product family name, and the catalog ids the
 // maker's page states as the previous / next model in that line. Nothing is inferred: a record

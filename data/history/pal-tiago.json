@@ -2,7 +2,7 @@
  "id": "pal-tiago",
  "name": "TIAGo",
  "manufacturer": "PAL Robotics",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-15",
@@ -89,6 +89,34 @@
      "field": "product_family",
      "from": null,
      "to": "TIAGo"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://pal-robotics.com/robot/tiago",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro",
+       "source_url": "https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html"
+      },
+      {
+       "type": "ros2",
+       "url": "https://github.com/pal-robotics/tiago_robot",
+       "source_url": "https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html"
+      },
+      {
+       "type": "docs",
+       "url": "https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html",
+       "source_url": "https://pal-robotics.com/robot/tiago"
+      }
+     ]
     }
    ]
   }
