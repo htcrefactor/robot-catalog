@@ -1,0 +1,48 @@
+<!doctype html><html lang="ko"><head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5QZLXVX"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="assets/style.css"><link rel="alternate" type="application/atom+xml" title="Robot Catalog changes" href="feed.xml"><link rel="alternate" hreflang="en" href="https://htcrefactor.github.io/robot-catalog/worksheet.html"><link rel="alternate" hreflang="ko" href="https://htcrefactor.github.io/robot-catalog/worksheet.ko.html"><link rel="alternate" hreflang="x-default" href="https://htcrefactor.github.io/robot-catalog/worksheet.html"><script src="assets/i18n.js"></script><script src="assets/specs-i18n.js"></script><script src="assets/app.js"></script><script src="assets/price.js"></script><script src="assets/worksheet.js"></script><meta name="description" content="소유 비용 워크시트: 보유 기간, 하루 교대 수, 전기 요금, 서비스 계약 %, 배터리 교체 주기 같은 가정을 한 로봇이 공개한 날짜 있는 가격·구동 시간·배터리 값에 얹어 단순한 산술 표로 보여줍니다. CSV 내보내기를 지원하며 추정하거나 점수·순위를 매기지 않습니다."><title>비용 워크시트 — 로봇 카탈로그</title><link rel="canonical" href="https://htcrefactor.github.io/robot-catalog/worksheet.ko.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Robot Catalog"><meta property="og:title" content="비용 워크시트 — 로봇 카탈로그"><meta property="og:description" content="소유 비용 워크시트: 보유 기간, 하루 교대 수, 전기 요금, 서비스 계약 %, 배터리 교체 주기 같은 가정을 한 로봇이 공개한 날짜 있는 가격·구동 시간·배터리 값에 얹어 단순한 산술 표로 보여줍니다. CSV 내보내기를 지원하며 추정하거나 점수·순위를 매기지 않습니다."><meta property="og:url" content="https://htcrefactor.github.io/robot-catalog/worksheet.ko.html"><meta name="twitter:card" content="summary"></head>
+<body><script>LANG="ko";document.documentElement.lang="ko";function setLang(l){location.href=l==="en"?"worksheet.html":"worksheet.ko.html";}nav("worksheet.html");</script>
+<main>
+<h1 data-i18n="ws_title"></h1>
+<p class="muted" data-i18n="ws_sub"></p>
+<div class="controls wsinputs">
+<label class="small"><span data-i18n="ws_robot"></span> <input id="wsRobot" type="text" list="wsRobots" autocomplete="off" data-i18n-ph="ws_robot_ph"></label>
+<datalist id="wsRobots"></datalist>
+<button type="button" class="btn" id="wsCopy" data-i18n="ws_copy" data-lt="worksheet_share"></button>
+<button type="button" class="btn" id="wsExport" data-i18n="ws_export" data-lt="worksheet_export" disabled></button>
+</div>
+<p class="small" id="wsStatus" role="status"></p>
+<p class="small" id="wsRobotLine"></p>
+<div class="panel">
+<h2 data-i18n="ws_catalog_h"></h2>
+<p class="small muted" data-i18n="ws_catalog_sub"></p>
+<div class="tablewrap"><table class="mega wscat" id="wsCatalog"></table></div>
+<p class="small muted" data-i18n="ws_date_note"></p>
+<p class="small muted" id="wsSnapshot"></p>
+</div>
+<div class="panel">
+<h2 data-i18n="ws_assume_h"></h2>
+<p class="small muted" data-i18n="ws_assume_sub"></p>
+<div class="controls wsinputs" id="wsInputs">
+<label class="small"><span data-i18n="ws_a_years"></span> <span class="muted" data-i18n="ws_u_years"></span> <input id="wsYears" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="small"><span data-i18n="ws_a_shifts"></span> <span class="muted" data-i18n="ws_u_shifts"></span> <input id="wsShifts" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="small"><span data-i18n="ws_a_hours"></span> <span class="muted" data-i18n="ws_u_hours"></span> <input id="wsHours" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="small"><span data-i18n="ws_a_days"></span> <span class="muted" data-i18n="ws_u_days"></span> <input id="wsDays" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="small"><span data-i18n="ws_a_elec"></span> <span class="muted" data-i18n="ws_u_elec"></span> <input id="wsElec" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="small"><span data-i18n="ws_a_service"></span> <span class="muted" data-i18n="ws_u_service"></span> <input id="wsService" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="small"><span data-i18n="ws_a_batt_years"></span> <span class="muted" data-i18n="ws_u_batt_years"></span> <input id="wsBattYears" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="small"><span data-i18n="ws_a_batt_cost"></span> <span class="muted" data-i18n="ws_u_batt_cost"></span> <input id="wsBattCost" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="small"><span data-i18n="ws_a_cur"></span> <select id="wsCur" data-i18n-aria="ws_a_cur"><option value="USD">USD</option><option value="KRW">KRW</option></select></label>
+</div>
+<p class="small muted" data-i18n="ws_assume_note"></p>
+</div>
+<div class="panel">
+<h2 data-i18n="ws_lines_h"></h2>
+<p class="small muted" data-i18n="ws_lines_sub"></p>
+<div class="tablewrap"><table class="mega wslines" id="wsLines"></table></div>
+</div>
+<p class="small muted" data-i18n="ws_note"></p>
+</main><div id="foot"></div>
+<script>
+document.title=t("ws_title")+" — "+t("brand");
+wsInit();
+</script>
+</body></html>

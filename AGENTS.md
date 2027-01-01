@@ -1314,3 +1314,73 @@ against `validate.py`, the `data.html` examples (the client example is executed 
 
 **To check:** `python3 scripts/build_schema.py` · `python3 scripts/test_schema.py` ·
 `python3 scripts/validate.py`
+## 29. Owner cost worksheet (`worksheet.html`, `assets/worksheet.js`, issue #273)
+
+A buyer types their own ownership assumptions and reads a plain arithmetic breakdown for **one**
+robot, built only from what that record publishes. `worksheet.html` (English) and
+`worksheet.ko.html` (Korean) are hand-written twins; `robot.html` loads `assets/worksheet.js`
+(after `assets/price.js`) and renders its entry panel `worksheetEntryHTML(r)` beside the price
+panel, linking `worksheet.html?id=<id>` (or `worksheet.ko.html?id=<id>` in Korean). No data file
+changes (robot count unchanged), no build step, no site estimate, score, ranking or "best value"
+label, and no comparison between robots.
+
+- **Catalog values (read-only).** The headline **dated purchase observation**: the latest
+  `date` among `price_observations`, and on that date `from` before `list` before `edu` then the
+  lower `amount`. A `rental` rate is not a purchase price: a record whose only dated price is a
+  rental shows `price not published` and names the rental observation; an undated legacy
+  `price_usd` / `price_note` is not used either. Records with no dated purchase price show
+  exactly **“price not published”** (`ws_price_none`) and a blank box for the user's own quoted
+  price. Also read: `runtime_h`, battery capacity (`battery_wh`, else `battery_capacity_wh`),
+  `charge_time_full_min`, `battery_swappable`, `warranty_period` (text, shown when a record
+  carries it — PR #248 is not merged yet, so today it is blank), and the existing FX table
+  `data/fx.json` (ECB reference rates, base KRW). Each used value carries the shared provenance
+  badge (`pvBadge(r, field)`) and its date: the observation date for the price, the FX table's
+  `date` for conversions, and for other record fields `last_verified` when the record has one —
+  otherwise an explicit “not dated in the record” (`ws_undated`). A date is never backfilled.
+- **What the record lacks stays blank.** Runtime per charge, battery capacity and a purchase
+  price the record does not carry are blank `<input>` boxes in the catalog table for the user to
+  fill in; a value the record lacks is never imputed, interpolated or read from another field.
+  Nothing is pre-filled with a default: every assumption box starts empty.
+- **Assumptions (user-supplied).** `years`, `shifts` (shifts/day), `hours` (h/shift), `days`
+  (operating days/year), `elec` (electricity price per kWh), `cur` (`USD` or `KRW`, the currency
+  of the amounts the user types, default USD), `service` (% of purchase price per year),
+  `batt_years` (battery replacement interval), `batt_cost` (cost per battery), plus fallbacks
+  `price`, `runtime`, `battery` when the record lacks the value.
+- **Arithmetic (plain lines, `wsCalc`).** `charges/day = shifts × hours ÷ runtime`;
+  `energy/charge = battery Wh ÷ 1000`; `energy/year = charges/day × days × energy/charge`;
+  `energy over ownership = energy/year × years`; `electricity = energy × price per kWh × FX`;
+  `service = purchase × % × years`; `battery = floor(years ÷ interval) × cost × FX`;
+  `total = purchase + electricity + service + battery`, shown only when all four cost lines have a
+  value; `average/year = total ÷ years`. A line whose inputs are blank stays blank (“—”) and its
+  basis column lists what to enter; no zero or guessed figure is shown in its place. KRW figures
+  use the existing FX table and show the rate date (`fxNote`); without the FX table, quantity
+  lines still compute and KRW amounts stay blank with the reason. Output is a plain table
+  (`wsLinesHTML`, `wsCatalogHTML`) and a CSV export (`wsCSV`, UTF-8 BOM, same rows, empty cells
+  for blank values, proper quoting).
+- **URL state.** `?id=<id>&years=…&shifts=…&hours=…&days=…&elec=…&service=…&batt_years=…&batt_cost=…`
+  (`cur` only when not USD; `&price=&runtime=&battery=` for user-filled fallbacks) — `wsState` /
+  `wsQuery` round-trip and the page writes it with `history.replaceState`; **Copy link** copies the
+  address. Invalid or negative values read as blank. The robot is picked by id or “Maker Name”
+  (`wsPickRobot`); no picker match shows a message and guesses nothing.
+- **Strings, head and links.** Every string is in `assets/i18n.js` in EN and KO (`ws_*` plus
+  `nav_worksheet`, exact key parity; `assets/app.js` nav links `worksheet.html`); both pages keep
+  the GTM-N5QZLXVX snippet, meta description, canonical and the EN/KO/x-default alternates;
+  `scripts/build_sitemap.py` lists both pages and `scripts/build_llms.py` lists `worksheet.html`
+  under “Pages”.
+
+**Checks.** `scripts/validate.py` imports `scripts/test_worksheet.py`: pages and house head,
+robot.html entry and nav link, sitemap/llms listing, EN/KO key parity and placeholders, and the
+shipped `assets/worksheet.js` run through quickjs (else Node.js) over all records plus synthetic
+cases — every arithmetic line recomputed in Python, dated price vs “price not published”
+(rental-only and undated legacy included), provenance badge and date on each value, FX rate date
+and missing-FX behaviour, blank boxes staying blank, user-filled fallbacks, URL state round-trip,
+table and CSV cells/quoting, the Korean render, and a sweep over all records.
+
+**To change:** edit `assets/worksheet.js`, `assets/style.css` (worksheet block), the `ws_*`
+strings in `assets/i18n.js` (both languages), `robot.html` and the two worksheet pages; then run
+
+```
+python3 scripts/test_worksheet.py
+python3 scripts/check_a11y.py
+python3 scripts/validate.py
+```

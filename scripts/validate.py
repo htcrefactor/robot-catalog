@@ -1876,6 +1876,29 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_schema.py: check could not run ({_e})")
+# Owner cost worksheet (issue #273): worksheet.html / worksheet.ko.html and assets/worksheet.js lay
+# the user's own assumptions (years, shifts per day, electricity price, service contract %, battery
+# replacement interval) over ONE robot's published catalog values — its dated price observation,
+# runtime, battery capacity, charge time and warranty — as a plain arithmetic table with CSV export
+# and shareable URL state ?id=&years=&…. A value the record lacks stays blank for the user and is
+# never imputed; KRW uses the existing FX table with its rate date; no scoring, ranking or comparison
+# between robots. scripts/test_worksheet.py holds the whole check: page wiring and house head,
+# robot.html entry, sitemap/llms listing, EN/KO i18n parity, the arithmetic recomputed in Python,
+# dated price vs "price not published", provenance badges and dates, URL state, CSV, and the sweep
+# over every record through quickjs (else Node.js on CI).
+try:
+    import test_worksheet  # noqa: E402
+    _ws_quiet = test_worksheet.QUIET
+    test_worksheet.QUIET = True
+    try:
+        _ws_err, _ws_info = test_worksheet.check(root)
+    finally:
+        test_worksheet.QUIET = _ws_quiet
+    for _e in _ws_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_worksheet.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")
