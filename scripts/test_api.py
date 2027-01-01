@@ -148,10 +148,12 @@ def main():
     n_makers = len({r["manufacturer"] for r in robots})
     n_cats = len({r["category"] for r in robots})
     n_fields = sum(1 for rel in expected if rel.startswith("fields/"))
+    n_aliases = len(build_api.load_id_aliases(ROOT))
     ok(index["count"] == len(robots) == robots_data["meta"]["count"],
        "index.json count equals robots.json", "%r vs %d" % (index["count"], len(robots)))
-    ok(index["counts"] == {"makers": n_makers, "categories": n_cats, "fields": n_fields},
-       "index.json counts match makers, categories and field files", repr(index["counts"]))
+    ok(index["counts"] == {"makers": n_makers, "categories": n_cats, "fields": n_fields,
+                           "aliases": n_aliases},
+       "index.json counts match makers, categories, field files and aliases", repr(index["counts"]))
     ep = index["endpoints"]
     ok(ep["makers"]["count"] == len(ep["makers"]["items"]) == n_makers and
        len({i["slug"] for i in ep["makers"]["items"]}) == n_makers, "index lists every maker once")
@@ -159,6 +161,12 @@ def main():
        len({i["slug"] for i in ep["categories"]["items"]}) == n_cats, "index lists every category once")
     ok(ep["fields"]["count"] == len(ep["fields"]["items"]) == n_fields and
        len({i["key"] for i in ep["fields"]["items"]}) == n_fields, "index lists every spec field once")
+    ok(ep["aliases"]["count"] == len(ep["aliases"]["items"]) == n_aliases and
+       ep["aliases"]["url"] == build_api.API_BASE + "aliases.json",
+       "index lists the alias endpoint with its count and URL")
+    ok("aliases.json" in docs and docs["aliases.json"]["count"] == n_aliases and
+       docs["aliases.json"]["aliases"] == build_api.load_id_aliases(ROOT),
+       "data/api/aliases.json carries the same old_id -> current_id map as data/aliases.json")
     listed = {i["url"] for i in ep["makers"]["items"]} | {i["url"] for i in ep["categories"]["items"]} | \
              {i["url"] for i in ep["fields"]["items"]} | \
              {u for i in ep["categories"]["items"] for u in (i.get("pages") or [])}
@@ -262,7 +270,7 @@ def main():
        "openapi.json is an OpenAPI 3 document with component schemas")
     for p in ("/data/api/index.json", "/data/api/makers/{slug}.json", "/data/api/categories/{slug}.json",
               "/data/api/categories/{slug}-p{page}.json",
-              "/data/api/fields/{key}.json", "/data/api/openapi.json"):
+              "/data/api/fields/{key}.json", "/data/api/aliases.json", "/data/api/openapi.json"):
         ok(p in (oa.get("paths") or {}), "openapi.json describes %s" % p)
     schemas = (oa.get("components") or {}).get("schemas") or {}
     ok(all(k in schemas for k in ("CategoryFile", "CategoryIndexFile", "CategoryPageFile", "CategoryPageRef")),
@@ -284,7 +292,8 @@ def main():
        "assets/i18n.js carries every data_api_* key in both languages")
     llms = open(os.path.join(ROOT, "llms.txt"), encoding="utf-8").read()
     ok(all(x in llms for x in ("## Static JSON API", "data/api/index.json", "data/api/openapi.json",
-                               "data/api/makers/", "data/api/categories/", "data/api/fields/")),
+                               "data/api/makers/", "data/api/categories/", "data/api/fields/",
+                               "data/api/aliases.json")),
        "llms.txt links every API endpoint")
     errs = build_api.check(ROOT)
     ok(not errs, "build_api.check reports no problem", "; ".join(errs[:3]))

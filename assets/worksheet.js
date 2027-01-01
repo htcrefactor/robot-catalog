@@ -75,11 +75,16 @@ function wsQuery(st) {
 }
 
 // ---- robot picker ----
-function wsPickRobot(text, robots) {
+// An old id in data/aliases.json (issue #276) picks the record it was merged into.
+function wsPickRobot(text, robots, aliases) {
   var q = String(text || "").trim().toLowerCase();
   if (!q) return null;
   var i, r;
   for (i = 0; i < robots.length; i++) { r = robots[i]; if (String(r.id).toLowerCase() === q) return r; }
+  if (aliases) {
+    var ah = aliasResolve(String(text || "").trim(), aliases);
+    if (ah.movedFrom) { for (i = 0; i < robots.length; i++) { r = robots[i]; if (r.id === ah.id) return r; } }
+  }
   for (i = 0; i < robots.length; i++) {
     r = robots[i];
     if ((String(r.manufacturer || "") + " " + String(r.name || "")).toLowerCase() === q) return r;
@@ -456,7 +461,7 @@ function wsInit() {
   var MONEY_IDS = { years: "wsYears", shifts: "wsShifts", hours: "wsHours", days: "wsDays", elec: "wsElec",
     service: "wsService", batt_years: "wsBattYears", batt_cost: "wsBattCost" };
   var curEl = byId("wsCur");
-  var robot = null, meta = null, fx = null;
+  var robot = null, meta = null, fx = null, aliases = null, aliasFrom = null;
   var st = wsState(location.search);
 
   function readInputs() {
@@ -494,7 +499,8 @@ function wsInit() {
     if (lineEl) {
       var nm = (LANG === "ko" && robot.name_ko) ? robot.name_ko : robot.name;
       var mk = (LANG === "ko" && robot.manufacturer_ko) ? robot.manufacturer_ko : (robot.manufacturer || "");
-      lineEl.innerHTML = `<a href="robot.html?id=${encodeURIComponent(robot.id)}">${esc(mk)} ${esc(nm)} ↗</a>`;
+      lineEl.innerHTML = `<a href="robot.html?id=${encodeURIComponent(robot.id)}">${esc(mk)} ${esc(nm)} ↗</a>`
+        + (aliasFrom ? ` ${aliasNoticeHTML(aliasFrom, robot.id)}` : "");
     }
     if (rebuild) {
       byId("wsCatalog").innerHTML = wsCatalogHTML(robot, fx, st);
@@ -505,9 +511,10 @@ function wsInit() {
     if (snapEl) snapEl.textContent = t("ws_snapshot", { d: (meta && meta.updated) ? meta.updated : "—" });
     if (expEl) expEl.disabled = false;
   }
-  function setRobot(r, nameText) {
+  function setRobot(r, nameText, from) {
     robot = r;
     st.id = r ? r.id : null;
+    aliasFrom = r && from ? from : null;
     st.price = null; st.runtime = null; st.battery = null;
     if (robotEl) robotEl.value = r ? (String(r.manufacturer || "") + " " + String(r.name || "")).trim() : (nameText || "");
     render(true);
@@ -516,7 +523,7 @@ function wsInit() {
   loadData().then(function (d) {
     meta = d.meta;
     var robots = d.robots;
-    return loadFx().then(function (f) { fx = f; return { robots: robots }; });
+    return Promise.all([loadFx(), aliasLoad()]).then(function (pair) { fx = pair[0]; aliases = pair[1]; return { robots: robots }; });
   }).then(function (o) {
     var robots = o.robots;
     var dl = byId("wsRobots");
@@ -535,8 +542,15 @@ function wsInit() {
     if (st.id) {
       var found = null;
       for (var j = 0; j < robots.length; j++) if (robots[j].id === st.id) found = robots[j];
+      if (!found && aliases) {
+        var ah = aliasResolve(st.id, aliases);
+        if (ah.movedFrom) {
+          for (var j2 = 0; j2 < robots.length; j2++) if (robots[j2].id === ah.id) { found = robots[j2]; aliasFrom = ah.movedFrom; break; }
+        }
+      }
       if (found) {
         robot = found;
+        st.id = found.id;
         if (robotEl) robotEl.value = (String(found.manufacturer || "") + " " + String(found.name || "")).trim();
         render(true);
       } else {
@@ -554,8 +568,11 @@ function wsInit() {
     if (robotEl) robotEl.onchange = function () {
       var txt = robotEl.value;
       if (!String(txt || "").trim()) { setRobot(null, ""); return; }
-      var r2 = wsPickRobot(txt, robots);
-      if (r2) setRobot(r2, txt);
+      var r2 = wsPickRobot(txt, robots, aliases);
+      if (r2) {
+        var ah2 = aliases ? aliasResolve(String(txt || "").trim(), aliases) : { movedFrom: null };
+        setRobot(r2, txt, ah2.movedFrom ? txt.trim() : null);
+      }
       else {
         var statusEl = byId("wsStatus");
         if (statusEl) { statusEl.textContent = t("ws_notfound"); statusEl.className = "small"; }

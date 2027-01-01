@@ -100,7 +100,21 @@ function exQuery(st){
   const parts=["x="+encodeURIComponent(st.x),"y="+encodeURIComponent(st.y)];
   if(st.cat)parts.push("cat="+encodeURIComponent(st.cat));
   if(st.log)parts.push("log=1");
+  if(st.focus)parts.push("focus="+encodeURIComponent(st.focus));
   return "?"+parts.join("&");
+}
+// Focus (issue #276): ?focus=<id> highlights one robot's point and table row. An old id in
+// data/aliases.json resolves to its current record; an id that is neither is ignored.
+function exFocus(search){
+  const v=exParam(search,"focus");
+  return v!==null&&v.trim()?v.trim():"";
+}
+function exFocusTarget(focus,robots,aliases){
+  const raw=String(focus||"").trim();
+  if(!raw)return {id:"",from:null};
+  const ah=aliases?aliasResolve(raw,aliases):{id:raw,movedFrom:null};
+  for(let i=0;i<(robots||[]).length;i++)if(robots[i].id===ah.id)return {id:ah.id,from:ah.movedFrom||null};
+  return {id:"",from:null};
 }
 
 // ---- selection: only robots with both values are plotted ----
@@ -205,7 +219,8 @@ function exScatter(sel,st,fx,fy){
     const p=pts[i],r=p.r,cx=X(p.x).toFixed(1),cy=Y(p.y).toFixed(1);
     const col=CAT_COLORS[r.category]||CAT_COLORS.Misc;
     const title=r.name+" — "+(r.manufacturer||"")+" · "+xl+" "+exFmt(p.x)+" · "+yl+" "+exFmt(p.y);
-    parts.push("<a class=\"exptlink\" href=\"robot.html?id="+encodeURIComponent(r.id)+"\"><circle class=\"expt\" data-id=\""+esc(r.id)+"\" cx=\""+cx+"\" cy=\""+cy+"\" r=\"4.5\" fill=\""+esc(col)+"\"><title>"+esc(title)+"</title></circle></a>");
+    const foc=st.focus===r.id;
+    parts.push("<a class=\"exptlink\" href=\"robot.html?id="+encodeURIComponent(r.id)+"\"><circle class=\"expt"+(foc?" exfocus":"")+"\" data-id=\""+esc(r.id)+"\" cx=\""+cx+"\" cy=\""+cy+"\" r=\""+(foc?"7":"4.5")+"\" fill=\""+esc(col)+"\"><title>"+esc(title)+"</title></circle></a>");
   }
   return "<svg class=\"exscatter\" viewBox=\"0 0 "+EX_W+" "+EX_H+"\" width=\""+EX_W+"\" height=\""+EX_H+"\" role=\"img\" aria-label=\""+esc(aria)+"\"><title>"+esc(aria)+"</title>"+parts.join("")+"</svg>";
 }
@@ -240,7 +255,7 @@ function exTable(sel,st,fx,fy){
   let body="";
   for(let i=0;i<rows.length;i++){
     const p=rows[i],r=p.r;
-    body+="<tr><td><a href=\"robot.html?id="+encodeURIComponent(r.id)+"\">"+esc(r.name)+"</a></td><td class=\"small\">"+esc(r.manufacturer||"—")+"</td><td class=\"small\">"+esc(tv(r.category||""))+"</td><td class=\"num\">"+esc(exFmt(p.x))+pvBadge(r,st.x)+"</td><td class=\"num\">"+esc(exFmt(p.y))+pvBadge(r,st.y)+"</td></tr>";
+    body+="<tr"+(st.focus===r.id?' class="exfocus"':"")+"><td><a href=\"robot.html?id="+encodeURIComponent(r.id)+"\">"+esc(r.name)+"</a></td><td class=\"small\">"+esc(r.manufacturer||"—")+"</td><td class=\"small\">"+esc(tv(r.category||""))+"</td><td class=\"num\">"+esc(exFmt(p.x))+pvBadge(r,st.x)+"</td><td class=\"num\">"+esc(exFmt(p.y))+pvBadge(r,st.y)+"</td></tr>";
   }
   return head+"<tbody>"+body+"</tbody>";
 }
@@ -262,9 +277,18 @@ function exTipHTML(p,fx,fy){
 function exView(robots,st,fields){
   const fx=exField(fields,st.x),fy=exField(fields,st.y);
   const sel=exSelect(robots,st);
+  let counts=exCountsHTML(sel,st,fx,fy);
+  if(st.focus){
+    let fr=null;
+    for(let i=0;i<robots.length;i++)if(robots[i].id===st.focus){fr=robots[i];break;}
+    if(fr){
+      const fn=LANG==="ko"&&fr.name_ko?fr.name_ko:fr.name;
+      counts+=" <span class=\"exfocusnote\">"+esc(t("ex_focus_note",{name:fn,id:fr.id}))+(st.focusFrom?" · "+esc(t("alias_moved_from",{old:st.focusFrom,id:fr.id})):"")+"</span>";
+    }
+  }
   return {
     state:st,fx:fx,fy:fy,sel:sel,
-    counts:exCountsHTML(sel,st,fx,fy),
+    counts:counts,
     legend:exLegend(sel),
     chart:sel.plotted?exScatter(sel,st,fx,fy):"<p class=\"muted\">"+esc(t("ex_none"))+"</p>",
     table:exTable(sel,st,fx,fy)
@@ -300,16 +324,18 @@ function exBindTip(wrap,tip,points,st,fx,fy){
 function exInit(){
   const byId=function(id){return document.getElementById(id);};
   if(!byId||!byId("exx")||!byId("exchart"))return;
-  loadData().then(function(d){
+  loadData().then(function(d){return aliasLoad().then(function(al){return {d:d,al:al};});}).then(function(o){
+    const d=o.d,al=o.al;
     const robots=d.robots,fields=exFields(robots);
     const sx=byId("exx"),sy=byId("exy"),sc=byId("excat"),lg=byId("exlog");
     sx.innerHTML=exFieldOptions(fields);
     sy.innerHTML=exFieldOptions(fields);
     sc.innerHTML=exCatOptions(robots);
     const st0=exState(location.search,fields);
+    const ft=exFocusTarget(exFocus(location.search),robots,al);
     sx.value=st0.x;sy.value=st0.y;sc.value=st0.cat||"";lg.checked=!!st0.log;
     function render(){
-      const st={x:sx.value,y:sy.value,cat:sc.value,log:!!lg.checked};
+      const st={x:sx.value,y:sy.value,cat:sc.value,log:!!lg.checked,focus:ft.id,focusFrom:ft.from};
       try{history.replaceState(null,"",location.pathname+exQuery(st));}catch(e){}
       const v=exView(robots,st,fields);
       byId("excount").innerHTML=v.counts;

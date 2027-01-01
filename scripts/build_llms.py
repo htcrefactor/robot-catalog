@@ -729,6 +729,30 @@ def build_llms(data, specs):
       "scored or ranked. Validation guide: %sdata/schema/README.md · Python client (standard library "
       "only): %sclients/python/robotcatalog.py — load(), get(id), filter(category=, min_payload_kg=)."
       % (BASE, BASE, BASE))
+    a("- [ID aliases](%sdata/api/aliases.json) (also %sdata/aliases.json): old_id -> current_id for "
+      "record ids that were renamed or merged into another record, so an old robot.html?id=, md/ or "
+      "API link still opens the current record (with a moved-from notice). Open data/aliases.json "
+      "in a browser to read the same map." % (BASE, BASE))
+    a("")
+    a("## ID aliases")
+    a("")
+    a("A record id that was renamed, merged into another record or kept as a variant now resolves "
+      "to the current record: robot.html?id=<old_id> opens the current robot with a moved-from "
+      "notice, and the shortlist, worksheet and scatter explorer resolve the same map. An id that "
+      "is neither a record nor listed here still shows the not-found state. The map lives in "
+      "%sdata/aliases.json and is published as %sdata/api/aliases.json." % (BASE, BASE))
+    a("")
+    _aliases_path = os.path.join(ROOT, "data", "aliases.json")
+    try:
+        _aliases = json.load(open(_aliases_path, encoding="utf-8")) if os.path.exists(_aliases_path) else {}
+    except Exception:
+        _aliases = {}
+    if isinstance(_aliases, dict) and _aliases:
+        for _old in sorted(_aliases):
+            _new = _aliases[_old]
+            a("- %s -> %s (%srobot.html?id=%s)" % (_old, _new, BASE, _new))
+    else:
+        a("- No aliases yet.")
     a("")
     a("## Parquet export")
     a("")

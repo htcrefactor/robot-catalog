@@ -277,3 +277,10 @@ details.glsingle>summary{cursor:pointer;font-size:13px;font-weight:600}
 .wsfall{width:110px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px;background:var(--input);color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
 table.wscat td,table.wslines td{white-space:normal;vertical-align:top}
 table.wscat td:first-child,table.wslines td:first-child{white-space:nowrap}
+
+/* ID aliases (issue #276): the "moved from <old_id>" notice on a robot, worksheet or shortlist page
+   and the focused point/row of the scatter explorer's ?focus= link. Theme tokens only. */
+.aliasnote{display:block;margin:8px 0;padding:8px 12px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;background:var(--card);color:var(--ink);font-size:13px}
+.exscatter .expt.exfocus{fill-opacity:1;stroke:var(--ink);stroke-width:2}
+.exfocusnote{color:var(--ink)}
+tr.exfocus td{background:var(--th)}

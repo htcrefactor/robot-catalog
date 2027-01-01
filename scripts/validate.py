@@ -1309,6 +1309,26 @@ else:
 # data.html and llms.txt must link the endpoints with EN/KO strings.
 import build_api  # noqa: E402
 err += build_api.check(root)
+# Permalink stability (issue #276): data/aliases.json maps an old record id to the current record that
+# absorbed or replaced it. Every target must be a current record, no old id may still be a record,
+# and no id seen in an earlier release/snapshot may disappear silently: it must still be a record or
+# an alias key. The history comes from git (when available and not shallow) plus the committed
+# baselines data/CHANGELOG.json and data/history/*.json, so the check still runs in a shallow CI.
+import id_aliases as _id_aliases  # noqa: E402
+_alias_file = os.path.join(root, "data", "aliases.json")
+if not os.path.exists(_alias_file):
+    err.append("data/aliases.json is missing: add the old_id -> current_id map (issue #276)")
+else:
+    try:
+        _aliases = json.load(open(_alias_file, encoding="utf-8"))
+    except Exception as _e:
+        _aliases = None
+        err.append(f"data/aliases.json is not valid JSON ({_e})")
+    if isinstance(_aliases, dict):
+        err += _id_aliases.check_structure(_aliases, ids)
+        err += _id_aliases.no_loss_errors(root, ids, _aliases)
+    elif _aliases is not None:
+        err += _id_aliases.check_structure(_aliases, ids)
 # Parquet export and Hugging Face dataset card (issue #202): data/export/*.parquet are built by
 # scripts/build_parquet.py from data/robots.json and data/specs/*.json (scripts/merge.py calls it on
 # every build). The check reads the Parquet footer without PyArrow, so CI keeps working without the
@@ -1899,6 +1919,24 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_worksheet.py: check could not run ({_e})")
+# ID aliases (issue #276): data/aliases.json, data/api/aliases.json, the llms.txt alias list and the
+# client resolution (robot.html notice, shortlist, worksheet, scatter explorer ?focus=).
+# scripts/test_aliases.py holds the whole check: the map and its targets, the seed from git history,
+# merge.py carry-forward, the API endpoint, the no-silent-id-loss rule, i18n parity, and the shipped
+# assets/app.js + page scripts run through quickjs (else Node.js on CI).
+try:
+    import test_aliases  # noqa: E402
+    _al_quiet = test_aliases.QUIET
+    test_aliases.QUIET = True
+    try:
+        _al_err, _al_info = test_aliases.check(root)
+    finally:
+        test_aliases.QUIET = _al_quiet
+    for _e in _al_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_aliases.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

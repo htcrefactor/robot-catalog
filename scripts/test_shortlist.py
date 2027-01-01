@@ -52,7 +52,7 @@ REQUIRED_KEYS = [
     "sl_col_star", "sl_star_add", "sl_star_remove", "sl_star_add_n", "sl_star_remove_n",
     "sl_in_list", "sl_full", "sl_count", "sl_export", "sl_copy", "sl_copied", "sl_copy_fail",
     "sl_copy_fail_t", "sl_clear", "sl_clear_confirm", "sl_empty", "sl_empty_shared",
-    "sl_unknown", "sl_over", "sl_back",
+    "sl_unknown", "sl_over", "sl_back", "sl_alias",
 ]
 
 fails = []
@@ -390,6 +390,7 @@ def check(root):
         ph = {k: v for k, v in tbl_i.items() if (k.startswith("sl_") or k == "nav_shortlist") and re.search(r"\{[a-z]+\}", v)}
         allowed = {"sl_star_add_n": {"{name}"}, "sl_star_remove_n": {"{name}"}, "sl_full": {"{max}"},
                    "sl_count": {"{n}", "{max}"}, "sl_copy_fail_t": {"{url}"}, "sl_unknown": {"{n}", "{ids}"},
+                   "sl_alias": {"{n}", "{ids}"},
                    "sl_over": {"{max}", "{n}"}}
         for k, v in ph.items():
             ok(set(re.findall(r"\{[a-z]+\}", v)) <= allowed.get(k, set()),
@@ -544,7 +545,7 @@ def check(root):
             ok(ko_named[0]["name_ko"] in tko, "table KO: a robot with name_ko is shown by its Korean name")
         ok("Length (mm)" not in tko and "길이" in tko, "table KO: column labels are Korean")
         for key, val in list(out["sl"]["en"].items()) + list(out["sl"]["ko"].items()):
-            if key in ("sl_star_add_n", "sl_star_remove_n", "sl_full", "sl_count", "sl_copy_fail_t", "sl_unknown", "sl_over"):
+            if key in ("sl_star_add_n", "sl_star_remove_n", "sl_full", "sl_count", "sl_copy_fail_t", "sl_unknown", "sl_over", "sl_alias"):
                 continue
             ok("{" not in val, "i18n: %s has no placeholder" % key, val)
         # star buttons

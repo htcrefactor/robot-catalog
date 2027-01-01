@@ -19,6 +19,7 @@ HISTORY_LIMIT = 100
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from catalog_data import CSV_COLUMNS, csv_row, archive_url_count  # noqa: E402
+import id_aliases  # noqa: E402
 
 
 def load(path):
@@ -132,6 +133,18 @@ def main(argv):
     }
     # history first: it diffs against the previous data/robots.json
     changed = record_changes(robots, previous, date)
+    # ID aliases (issue #276): when a record id disappears between snapshots and a record keeps it
+    # in its `variants` list, carry the alias old_id -> current_id in data/aliases.json. An
+    # existing alias is kept; a removed id with no variant target is reported, never guessed.
+    _aliases_old = id_aliases.load(ROOT)
+    _aliases, _alias_added, _alias_unresolved = id_aliases.from_merge(
+        list(previous.keys()), list(robots.values()), _aliases_old)
+    if _aliases != _aliases_old:
+        id_aliases.write(ROOT, _aliases)
+    for _old, _new in _alias_added:
+        print(f"data/aliases.json: {_old} -> {_new}")
+    for _old in _alias_unresolved:
+        print(f"WARNING: record id {_old} disappeared with no variant target: add an alias to data/aliases.json", file=sys.stderr)
     with open(os.path.join(ROOT, "data", "robots.json"), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
     # CSV: UTF-8, comma separated, header row, one row per robot, sorted by id so a
@@ -191,6 +204,7 @@ def main(argv):
         print(f"WARNING: data/export/*.parquet not rebuilt: {e}", file=sys.stderr)
     print(f"feeds/: feed.xml + {feed['scoped']} scoped feeds ({feed['makers']} maker, {feed['categories']} category) + feeds/index.json, largest {feed['largest']} ({feed['largest_bytes']} bytes)")
     print(f"changes.html + changes.ko.html: {chg['weeks']} week(s) with changes, {chg['added']} added, {chg['fields']} field changes, {chg['status']} status changes, {chg['moved']} removed or moved")
+    print(f"data/aliases.json: {len(_aliases)} alias(es)" + (f", +{len(_alias_added)} added" if _alias_added else ""))
 
 
 if __name__ == "__main__":

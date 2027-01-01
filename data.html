@@ -242,7 +242,8 @@ const api=[["data/api/index.json","data_api_index","JSON"],
  ["data/api/makers/boston-dynamics.json","data_api_makers","JSON"],
  ["data/api/categories/humanoid.json","data_api_cat","JSON"],
  ["data/api/categories/humanoid-p1.json","data_api_cat_page","JSON"],
- ["data/api/fields/weight.json","data_api_field","JSON"]];
+ ["data/api/fields/weight.json","data_api_field","JSON"],
+ ["data/api/aliases.json","data_api_aliases","JSON"]];
 document.getElementById("api").innerHTML=api.map(([href,k,note])=>`<a class="dl" href="${href}"><span class="f">${href.split("/").pop()}</span><b>${t(k)}</b><span class="small">${esc(note)}</span></a>`).join("");
 
 // JSON Schema and Python client (issue #272).
