@@ -717,6 +717,13 @@ def build_llms(data, specs):
       "still empty across that maker's records, the models missing each, and a prefilled EN/KO "
       "confirmation request; %sdata/api/maker-gaps/index.json lists every maker alphabetically. "
       "Empty means the maker publishes no value." % (BASE, BASE))
+    a("- [JSON Schema for a robot record](%sdata/schema/robot.schema.json): JSON Schema draft 2020-12 "
+      "generated from the field registry — every record field and every full-spec key (the same keys "
+      "as data/api/fields/) with type, unit, enum where the catalog has one, category applicability, and "
+      "EN/KO label. Empty stays allowed on every field and unconfirmed records are valid; nothing is "
+      "scored or ranked. Validation guide: %sdata/schema/README.md · Python client (standard library "
+      "only): %sclients/python/robotcatalog.py — load(), get(id), filter(category=, min_payload_kg=)."
+      % (BASE, BASE, BASE))
     a("")
     a("## Parquet export")
     a("")
