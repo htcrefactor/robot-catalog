@@ -22,7 +22,7 @@ CSV_COLUMNS = [
     "api_support", "sdk_available", "sdk_name", "onboard_compute",
     "compute_detail", "ros_support", "ros2_support", "ros_distros", "ros_source",
     "sdk_languages", "sdk_url", "sim_models", "api_access", "api_source",
-    "has_downloads", "download_types", "downloads", "sensors",
+    "has_downloads", "download_types", "downloads", "has_dev_assets", "dev_asset_types", "dev_assets", "sensors",
     "product_family", "predecessor_ids", "successor_ids", "lineage_source",
     "wikidata_qid",
     "announced_date", "preorder_open_date", "first_delivery_date", "ship_window",
@@ -94,6 +94,21 @@ def software_cells(record):
 
 
 DOWNLOAD_TYPES = ["datasheet", "manual", "cad", "urdf", "mjcf", "sdk", "other"]
+DEV_ASSET_TYPES = ["urdf", "mjcf", "usd", "ros2", "sdk", "docs"]
+
+
+def dev_assets_cells(record):
+    """The `dev_assets` list (issue #277) flattened into CSV columns: whether the record carries any
+    maker-official simulation model or developer asset, the asset kinds in the schema's order, and
+    one `type|url|source_url` entry per asset."""
+    das = [d for d in (record.get("dev_assets") or []) if isinstance(d, dict) and d.get("url")]
+    types = [t for t in DEV_ASSET_TYPES if any(d.get("type") == t for d in das)]
+    entries = ["%s|%s|%s" % (d.get("type", ""), d.get("url", ""), d.get("source_url", "")) for d in das]
+    return {
+        "has_dev_assets": "true" if das else "false",
+        "dev_asset_types": csv_cell(types or None),
+        "dev_assets": csv_cell(entries or None),
+    }
 
 
 def downloads_cells(record):
@@ -130,10 +145,12 @@ def csv_row(record, archive_count=None):
     soft = software_cells(record)
     interop = interop_cells(record)
     dls = downloads_cells(record)
+    das = dev_assets_cells(record)
     cells = dict(avail)
     cells.update(soft)
     cells.update(interop)
     cells.update(dls)
+    cells.update(das)
     row = [cells[k] if k in cells else csv_cell(record.get(k)) for k in CSV_COLUMNS if k != "archive_url_count"]
     row.append(csv_cell(archive_count or 0))
     return row

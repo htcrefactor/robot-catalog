@@ -2,7 +2,7 @@
  "id": "unitree-b2",
  "name": "B2",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-25",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-12",
@@ -278,6 +278,44 @@
        "note": "Explosion-proof variant of B2 for mining and hazardous areas: chassis 1085×685×710 mm, approx. 130 kg, 12 DoF, 60 Ah (3,072 Wh) battery, ≥7 h endurance, 40 kg walking payload (70 kg maximum), 0–1 m/s, 45° slope, 20–25 cm stairs, IP66, Ex db mb IIB T4 Gb. Inspection-solution version 1320×685×965 mm, approx. 170 kg, ≥4 h with 40 kg payload, Ex db eb ib mb IIB T4 Gb.",
        "note_ko": "B2의 방폭 변형(광산·위험 지역용): 섀시 1085×685×710 mm, 약 130 kg, 12 DoF, 60 Ah(3,072 Wh) 배터리, ≥7 h, 보행 하중 40 kg(최대 70 kg), 0–1 m/s, 경사 45°, 계단 20–25 cm, IP66, Ex db mb IIB T4 Gb. 점검 솔루션 사양은 1320×685×965 mm, 약 170 kg, 40 kg 적재 시 ≥4 h, Ex db eb ib mb IIB T4 Gb.",
        "url": "https://www.unitree.com/B2-Ex"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://www.unitree.com/b2",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+       "source_url": "https://www.unitree.com/b2"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+       "source_url": "https://www.unitree.com/b2"
+      },
+      {
+       "type": "usd",
+       "url": "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+       "source_url": "https://www.unitree.com/b2"
+      },
+      {
+       "type": "ros2",
+       "url": "https://github.com/unitreerobotics/unitree_ros2",
+       "source_url": "https://www.unitree.com/b2"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "source_url": "https://www.unitree.com/b2"
       }
      ]
     }

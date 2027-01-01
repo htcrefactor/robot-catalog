@@ -2,7 +2,7 @@
  "id": "unitree-r1",
  "name": "R1",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-22",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-17",
@@ -102,6 +102,34 @@
        "url": "https://github.com/unitreerobotics/unitree_sdk2",
        "label": "unitree_sdk2 (C++/Python SDK)",
        "lang": "en"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://www.unitree.com/R1/",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/r1_description/R1.urdf",
+       "source_url": "https://www.unitree.com/R1/"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml",
+       "source_url": "https://www.unitree.com/R1/"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "source_url": "https://www.unitree.com/R1/"
       }
      ]
     }

@@ -1384,3 +1384,64 @@ python3 scripts/test_worksheet.py
 python3 scripts/check_a11y.py
 python3 scripts/validate.py
 ```
+
+## 30. Simulation and developer assets (`dev_assets`, issue #277)
+
+A developer choosing a platform needs the maker's own URDF/MJCF/USD models, ROS 2 packages, SDK
+repositories and developer documentation in one place. Each record may carry one optional
+`dev_assets` list; a record with none omits the key entirely. The first batch fills 40
+representative platforms; the remaining records stay empty until a maker asset is checked.
+
+- **Shape.** `dev_assets` is a non-empty list of `{type, url, source_url}` objects, kept in the
+  schema's `type` order (`urdf`, `mjcf`, `usd`, `ros2`, `sdk`, `docs`) and then by `url`, with no
+  duplicate `type` + `url`. Every entry has all three keys and no others.
+- **Official maker sources only.** `url` is the model file, package, repository or documentation
+  page on the maker's own official site, documentation site or GitHub organisation; `source_url`
+  is the maker page or document that states the asset (developer documentation or product page).
+  Both URLs are also listed in the record's `sources`, and both must be on the maker's own domain
+  (`official_url` domain or a domain of the existing maker developer fields `sdk`, `sim_models`,
+  `open_source_repos`, `ros2_url`, `ros_source`, `api_source`) or in the maker's own GitHub
+  organisation / GitHub Pages account cited by those fields. `scripts/validate.py` derives the
+  maker's domains and orgs from those older fields, never from `dev_assets` itself, so a
+  community port, mirror or third-party converter fails. Nothing is scored or ranked.
+- **Coverage and checking.** `scripts/validate.py` (`check_dev_assets`) fails on a non-list or
+  empty list, unknown keys, a type outside the six, a non-https URL, a URL missing from `sources`,
+  a host outside the maker's own domain or GitHub org, a duplicate, or entries out of schema
+  order. Before adding an entry, open both URLs and keep only links that answer 2xx/3xx: on
+  2027-01-02, 131 distinct URLs were checked and all answered 200 (the recorded `pal-talos` URDF
+  path `…/talos_full_v2.urdf.xacro` answered 404, so the repository's real
+  `…/talos_full_common.urdf.xacro` is linked instead; `ANYbotics` product pages answer 403 to a
+  script, so its GitHub repository page is the `source_url`).
+- **Where it shows.** `robot.html` renders the "Developer assets" panel (`#dev-assets`,
+  `daPanel()`), one row per asset with its type chip linking to the same filter in the mega
+  table; `table.html` has a Developer assets column (`_da`, `col_devassets`) and a shareable
+  `?da=sim|urdf|mjcf|usd|ros2|sdk|docs` filter where `sim` = has an official simulation model
+  (`urdf`/`mjcf`/`usd`, also the older `sim_models` field) and `ros2` = has a ROS 2 package
+  (`ros2`, also `ros2_support`). The helpers live in `assets/app.js`: `DEV_ASSET_TYPES`,
+  `daTypeKey`, `daTypeLabel`, `devAssetList`, `devAssetTypes`, `hasDevAsset`,
+  `hasOfficialSimModel`, `hasRos2Package`, `devAssetMatch`.
+- **Exports.** `data/robots.csv` gains `has_dev_assets`, `dev_asset_types` and `dev_assets`
+  (each entry `type|url|source_url`), `scripts/catalog_data.py` `dev_assets_cells()` flattens
+  them; `scripts/build_parquet.py` writes the same three columns in `robots.parquet`; the static
+  JSON API carries the list as stored; `scripts/build_schema.py` declares `dev_assets` in
+  `data/schema/robot.schema.json`; `data/SCHEMA.md` documents it; `assets/data-i18n.js` adds the
+  three CSV columns and `data_dev_assets_note` for data.html; `assets/i18n.js` carries every
+  `da_*` string in EN and KO (`da_title`, `da_note`, `da_src`, `da_filter`, `da_all`, `da_sim`,
+  `da_ros2`, `da_type_*`, `col_devassets`, `da_filter_see`, `da_empty`).
+
+**Checks.** `scripts/validate.py` imports `scripts/test_dev_assets.py`: data rules (40 records,
+126 assets, https URLs both in `sources`, maker-owned, sorted), the shipped helpers through
+quickjs over synthetic records and all 1,053 records, EN/KO key parity for the strings the pages
+use, the robot.html panel and table.html column/`?da=` filter, the schema property, the CSV cells
+for every row, the Parquet columns and the stdlib Python client reading `dev_assets` as stored.
+
+**To change:** edit `data/parts/*.json` (the `dev_assets` list and `sources`), then run
+
+```
+python3 scripts/merge.py --date YYYY-MM-DD
+python3 scripts/build_jsonld.py && python3 scripts/build_makers.py && python3 scripts/build_usecases.py
+python3 scripts/build_sitemap.py && python3 scripts/build_llms.py
+python3 scripts/test_dev_assets.py
+python3 scripts/check_a11y.py
+python3 scripts/validate.py
+```

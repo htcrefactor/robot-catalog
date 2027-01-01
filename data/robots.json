@@ -1,7 +1,7 @@
 {
  "meta": {
-  "version": "2027.01.01",
-  "updated": "2027-01-01",
+  "version": "2027.01.02",
+  "updated": "2027-01-02",
   "count": 1053,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
@@ -9605,7 +9605,10 @@
    "sources": [
     "https://www.agibot.com.cn/products/X2",
     "https://humanoidstore.co/robots/agibot-x2",
-    "https://store.agibot.com/products/x2"
+    "https://store.agibot.com/products/x2",
+    "https://x2-aimdk.agibot.com/en/latest/index.html",
+    "https://x2-aimdk.agibot.com/en/latest/get_sdk/index.html",
+    "https://github.com/AgibotTech/agibot_x2_urdf"
    ],
    "summary": "Mid-size humanoid from AgiBot; shipping now, anyone can order.",
    "verification": "official",
@@ -9622,7 +9625,26 @@
    ],
    "charge_time_full_min": 90,
    "battery_swappable": true,
-   "battery_capacity_wh": 500
+   "battery_capacity_wh": 500,
+   "open_source_repos": [
+    {
+     "name": "agibot_x2_urdf",
+     "url": "https://github.com/AgibotTech/agibot_x2_urdf",
+     "license": "MulanPSL-2.0"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/AgibotTech/agibot_x2_urdf",
+     "source_url": "https://x2-aimdk.agibot.com/en/latest/index.html"
+    },
+    {
+     "type": "docs",
+     "url": "https://x2-aimdk.agibot.com/en/latest/index.html",
+     "source_url": "https://www.agibot.com.cn/products/X2"
+    }
+   ]
   },
   {
    "id": "agibot-nora",
@@ -11677,6 +11699,33 @@
      "label": "K1 product manual — specifications (docs.booster.tech)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.urdf",
+     "source_url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/K1/K1_22dof.xml",
+     "source_url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+     "source_url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk",
+     "source_url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications",
+     "source_url": "https://www.booster.tech/booster-k1"
+    }
    ]
   },
   {
@@ -11795,6 +11844,33 @@
      "label": "T1 product manual — specifications (docs.booster.tech)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.urdf",
+     "source_url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T1/T1_23dof.xml",
+     "source_url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+     "source_url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk",
+     "source_url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/quick-start/",
+     "source_url": "https://docs.booster.tech/docs/product-manual/t1/getting-started/specifications/"
+    }
    ]
   },
   {
@@ -11894,6 +11970,33 @@
      "url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications",
      "label": "T2 제품 매뉴얼 — 사양 (docs.booster.tech)",
      "lang": "zh"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.urdf",
+     "source_url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/BoosterRobotics/booster_assets/blob/main/robots/T2/T2_31dof/T2_31dof.xml",
+     "source_url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk_ros2",
+     "source_url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/BoosterRobotics/booster_robotics_sdk",
+     "source_url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.booster.tech/zh-CN/docs/product-manual/t2/getting-started/specifications",
+     "source_url": "https://www.booster.tech/booster-t2/"
     }
    ]
   },
@@ -13587,6 +13690,33 @@
      "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
      "label": "DEEP Robotics SDK (sdk_deploy)",
      "lang": "en"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/urdf/standard/DR02-std.urdf",
+     "source_url": "https://www.deeprobotics.cn/en/products/detail/5.html"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/mjcf/standard/DR02_std.xml",
+     "source_url": "https://www.deeprobotics.cn/en/products/detail/5.html"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/DR02/usd/standard/DR02-std.usd",
+     "source_url": "https://www.deeprobotics.cn/en/products/detail/5.html"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/DeepRoboticsLab/deep-robotics-sdk2",
+     "source_url": "https://www.deeprobotics.cn/en/products/detail/5.html"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+     "source_url": "https://www.deeprobotics.cn/en/products/detail/5.html"
     }
    ]
   },
@@ -16080,6 +16210,23 @@
    "lineage_source": "https://fftai.github.io/fourier-grx-GR1/",
    "successor_ids": [
     "fourier-intelligence-gr-2"
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR1/gr1t1/urdf/gr1t1_fourier_hand_6dof.urdf",
+     "source_url": "https://fftai.github.io/fourier-grx-GR1/"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/FFTAI/fourier-grx-client",
+     "source_url": "https://fftai.github.io/fourier-grx-GR1/"
+    },
+    {
+     "type": "docs",
+     "url": "https://fftai.github.io/fourier-grx-GR1/",
+     "source_url": "https://fftai.github.io/fourier-grx-GR1/"
+    }
    ]
   },
   {
@@ -16309,7 +16456,29 @@
     }
    ],
    "product_family": "GR",
-   "lineage_source": "https://support.fftai.com/en/gr3/getting-started/general-information"
+   "lineage_source": "https://support.fftai.com/en/gr3/getting-started/general-information",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/basic_urdf/gr3v2_1_1.urdf",
+     "source_url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/GRX/GR3/gr3v2_1_1/mjcf/gr3v2_1_1.xml",
+     "source_url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/FFTAI/fourier-grx-client",
+     "source_url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+    },
+    {
+     "type": "docs",
+     "url": "https://support.fftai.com/en/gr3/getting-started/general-information",
+     "source_url": "https://support.fftai.com/en/gr3/getting-started/general-information"
+    }
+   ]
   },
   {
    "id": "fourier-n1",
@@ -16413,6 +16582,28 @@
      "url": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
      "label": "N1 documentation — introduction (Fourier Support)",
      "lang": "en"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/urdf/N1_rotor.urdf",
+     "source_url": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/FFTAI/Wiki-GRx-Models/blob/master/N1/usd/N1_rotor.usd",
+     "source_url": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/FFTAI/fourier-grx-client",
+     "source_url": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
+    },
+    {
+     "type": "docs",
+     "url": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/",
+     "source_url": "https://support-old.fftai.com/en/docs/GR-X-Humanoid-Robot/Fouriern1/N1_Introduction/"
     }
    ]
   },
@@ -21478,7 +21669,19 @@
    "compute_memory_gb": null,
    "compute_source": "https://kinovarobotics.github.io/kinova-movo/Concepts/c_movo_hardware_overview.html",
    "compute_tops": null,
-   "compute_soc": "Intel NUC"
+   "compute_soc": "Intel NUC",
+   "dev_assets": [
+    {
+     "type": "sdk",
+     "url": "https://github.com/Kinovarobotics/kinova-movo",
+     "source_url": "https://kinovarobotics.github.io/kinova-movo/Concepts/c_movo_hardware_overview.html"
+    },
+    {
+     "type": "docs",
+     "url": "https://kinovarobotics.github.io/kinova-movo/Concepts/c_movo_hardware_overview.html",
+     "source_url": "https://github.com/Kinovarobotics/kinova-movo"
+    }
+   ]
   },
   {
    "id": "knowin-ai-knowin-x1",
@@ -25666,6 +25869,18 @@
      "label": "TALOS Gazebo simulation (talos_simulation)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/pal-robotics/talos_robot/blob/humble-devel/talos_description/urdf/talos_full_common.urdf.xacro",
+     "source_url": "https://pal-robotics.com/robot/talos/"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/pal-robotics/talos_robot",
+     "source_url": "https://pal-robotics.com/robot/talos/"
+    }
    ]
   },
   {
@@ -25785,7 +26000,19 @@
     }
    ],
    "product_family": "TIAGo",
-   "lineage_source": "https://pal-robotics.com/robot/tiago-pro/"
+   "lineage_source": "https://pal-robotics.com/robot/tiago-pro/",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/pal-robotics/tiago_pro_robot/blob/humble-devel/tiago_pro_description/robots/tiago_pro.urdf.xacro",
+     "source_url": "https://pal-robotics.com/robot/tiago-pro/"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/pal-robotics/tiago_pro_robot",
+     "source_url": "https://pal-robotics.com/robot/tiago-pro/"
+    }
+   ]
   },
   {
    "id": "phybot-c1",
@@ -31778,6 +32005,13 @@
      "label": "UBTECH developer portal (SDK)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "docs",
+     "url": "https://developer.ubtrobot.com/",
+     "source_url": "https://developer.ubtrobot.com/"
+    }
    ]
   },
   {
@@ -32936,7 +33170,34 @@
     }
    ],
    "product_family": "G1",
-   "lineage_source": "https://www.unitree.com/g1/"
+   "lineage_source": "https://www.unitree.com/g1/",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.urdf",
+     "source_url": "https://support.unitree.com/home/en/G1_developer/about_G1"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/g1_description/g1_29dof.xml",
+     "source_url": "https://support.unitree.com/home/en/G1_developer/about_G1"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/unitreerobotics/unitree_model/blob/main/G1/29dof/usd/g1_29dof_rev_1_0/g1_29dof_rev_1_0.usd",
+     "source_url": "https://support.unitree.com/home/en/G1_developer/about_G1"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "source_url": "https://support.unitree.com/home/en/G1_developer/about_G1"
+    },
+    {
+     "type": "docs",
+     "url": "https://support.unitree.com/home/en/G1_developer/about_G1",
+     "source_url": "https://www.unitree.com/g1/"
+    }
+   ]
   },
   {
    "id": "unitree-g1-d",
@@ -33206,7 +33467,39 @@
     }
    ],
    "product_family": "H1",
-   "lineage_source": "https://www.unitree.com/h1/"
+   "lineage_source": "https://www.unitree.com/h1/",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_description/urdf/h1.urdf",
+     "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h1/h1.xml",
+     "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/unitreerobotics/unitree_model/blob/main/H1/h1/usd/h1.usd",
+     "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/unitreerobotics/unitree_ros2",
+     "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+    },
+    {
+     "type": "docs",
+     "url": "https://support.unitree.com/home/en/H1_developer/About_H1",
+     "source_url": "https://www.unitree.com/h1/"
+    }
+   ]
   },
   {
    "id": "unitree-h1-2",
@@ -33305,7 +33598,24 @@
     }
    ],
    "product_family": "H1",
-   "lineage_source": "https://www.unitree.com/h1/"
+   "lineage_source": "https://www.unitree.com/h1/",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.urdf",
+     "source_url": "https://www.unitree.com/h1/"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_2_description/h1_2.xml",
+     "source_url": "https://www.unitree.com/h1/"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "source_url": "https://www.unitree.com/h1/"
+    }
+   ]
   },
   {
    "id": "unitree-h2",
@@ -33452,7 +33762,34 @@
     }
    ],
    "product_family": "H2",
-   "lineage_source": "https://www.unitree.com/H2/"
+   "lineage_source": "https://www.unitree.com/H2/",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h2_description/H2.urdf",
+     "source_url": "https://support.unitree.com/home/en/H2_developer/About_H2"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h2/h2_mujoco.xml",
+     "source_url": "https://support.unitree.com/home/en/H2_developer/About_H2"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/unitreerobotics/unitree_model/blob/main/H2/H2_dae.usd",
+     "source_url": "https://support.unitree.com/home/en/H2_developer/About_H2"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "source_url": "https://support.unitree.com/home/en/H2_developer/About_H2"
+    },
+    {
+     "type": "docs",
+     "url": "https://support.unitree.com/home/en/H2_developer/About_H2",
+     "source_url": "https://www.unitree.com/H2/"
+    }
+   ]
   },
   {
    "id": "unitree-h2-d",
@@ -33785,6 +34122,23 @@
      "url": "https://github.com/unitreerobotics/unitree_sdk2",
      "label": "unitree_sdk2 (C++/Python SDK)",
      "lang": "en"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/r1_description/R1.urdf",
+     "source_url": "https://www.unitree.com/R1/"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/r1/R1_C++.xml",
+     "source_url": "https://www.unitree.com/R1/"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "source_url": "https://www.unitree.com/R1/"
     }
    ]
   },
@@ -41339,6 +41693,18 @@
      "label": "BUNKER ROS 2 packages (bunker_ros2)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "ros2",
+     "url": "https://github.com/agilexrobotics/bunker_ros2",
+     "source_url": "https://global.agilex.ai/products/bunker-pro"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "source_url": "https://global.agilex.ai/products/bunker-pro"
+    }
    ]
   },
   {
@@ -41489,6 +41855,18 @@
      "label": "RANGER ROS 2 packages (ranger_ros2)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "ros2",
+     "url": "https://github.com/agilexrobotics/ranger_ros2",
+     "source_url": "https://global.agilex.ai/products/ranger-mini-3"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "source_url": "https://global.agilex.ai/products/ranger-mini-3"
+    }
    ]
   },
   {
@@ -41605,7 +41983,24 @@
     }
    ],
    "product_family": "SCOUT",
-   "lineage_source": "https://global.agilex.ai/products/scout-2-0"
+   "lineage_source": "https://global.agilex.ai/products/scout-2-0",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/agilexrobotics/scout_ros2/blob/humble/scout_description/urdf/scout_v2.urdf",
+     "source_url": "https://global.agilex.ai/products/scout-2-0"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/agilexrobotics/scout_ros2",
+     "source_url": "https://global.agilex.ai/products/scout-2-0"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "source_url": "https://global.agilex.ai/products/scout-2-0"
+    }
+   ]
   },
   {
    "id": "agilex-scout-mini",
@@ -41789,6 +42184,18 @@
      "url": "https://github.com/agilexrobotics/tracer_ros2",
      "label": "TRACER ROS 2 packages (tracer_ros2)",
      "lang": "en"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "ros2",
+     "url": "https://github.com/agilexrobotics/tracer_ros2",
+     "source_url": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/agilexrobotics/ugv_sdk",
+     "source_url": "https://global.agilex.ai/products/tracer-2-0-150kg-payload-indoor-mobile-robot"
     }
    ]
   },
@@ -41991,6 +42398,23 @@
      "label": "Clearpath robot packages (clearpath_robot)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "ros2",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "source_url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "source_url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/dingo/user_manual_dingo",
+     "source_url": "https://clearpathrobotics.com/dingo-indoor-mobile-robot/"
+    }
    ]
   },
   {
@@ -42108,6 +42532,23 @@
      "label": "Clearpath robot packages (clearpath_robot)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "ros2",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "source_url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "source_url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/husky/a300/user_manual_husky",
+     "source_url": "https://clearpathrobotics.com/husky-a300-unmanned-ground-vehicle-robot/"
+    }
    ]
   },
   {
@@ -42210,6 +42651,23 @@
      "label": "Clearpath robot packages (clearpath_robot)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "ros2",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "source_url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "source_url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.clearpathrobotics.com/docs_robots/outdoor_robots/jackal/user_manual_jackal",
+     "source_url": "https://clearpathrobotics.com/jackal-small-unmanned-ground-vehicle/"
+    }
    ]
   },
   {
@@ -42301,6 +42759,23 @@
      "url": "https://github.com/clearpathrobotics/clearpath_robot",
      "label": "Clearpath robot packages (clearpath_robot)",
      "lang": "en"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "ros2",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "source_url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/clearpathrobotics/clearpath_robot",
+     "source_url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.clearpathrobotics.com/docs_robots/indoor_robots/ridgeback/user_manual_ridgeback",
+     "source_url": "https://clearpathrobotics.com/ridgeback-indoor-robot-platform/"
     }
    ]
   },
@@ -42419,6 +42894,28 @@
      "url": "https://github.com/turtlebot/turtlebot4_simulator",
      "label": "TurtleBot 4 simulator (turtlebot4_simulator)",
      "lang": "en"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/turtlebot/turtlebot4/blob/jazzy/turtlebot4_description/urdf/standard/turtlebot4.urdf.xacro",
+     "source_url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/turtlebot/turtlebot4",
+     "source_url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/turtlebot/turtlebot4",
+     "source_url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html"
+    },
+    {
+     "type": "docs",
+     "url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html",
+     "source_url": "https://turtlebot.github.io/turtlebot4-user-manual/overview/features.html"
     }
    ]
   },
@@ -42919,7 +43416,19 @@
    "compute_memory_gb": null,
    "compute_source": "https://franka.de/mobile-fr3-duo",
    "compute_tops": null,
-   "compute_soc": "NVIDIA Jetson AGX Orin"
+   "compute_soc": "NVIDIA Jetson AGX Orin",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/frankarobotics/franka_description",
+     "source_url": "https://franka.de/mobile-fr3-duo"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/frankarobotics/franka_ros2",
+     "source_url": "https://franka.de/mobile-fr3-duo"
+    }
+   ]
   },
   {
    "id": "fraunhofer-ipa-rob-at-work-3",
@@ -43071,7 +43580,24 @@
    "api_source": "https://github.com/hello-robot/stretch_body",
    "dock_type": "charging dock",
    "product_family": "Stretch",
-   "lineage_source": "https://hello-stretch3.com/stretch-3-product"
+   "lineage_source": "https://hello-stretch3.com/stretch-3-product",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/hello-robot/stretch_urdf",
+     "source_url": "https://hello-stretch3.com/stretch-3-product"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/hello-robot/stretch_ros2",
+     "source_url": "https://hello-stretch3.com/stretch-3-product"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/hello-robot/stretch_body",
+     "source_url": "https://hello-stretch3.com/stretch-3-product"
+    }
+   ]
   },
   {
    "id": "hello-robot-stretch-4",
@@ -43177,7 +43703,29 @@
    "api_access": "open",
    "api_source": "https://github.com/hello-robot/stretch_body",
    "product_family": "Stretch",
-   "lineage_source": "https://hello-robot.com/stretch-4"
+   "lineage_source": "https://hello-robot.com/stretch-4",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/hello-robot/stretch4_urdf",
+     "source_url": "https://docs.hello-robot.com/stretch4_docs/guides/hardware-guide"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/hello-robot/stretch_ros2",
+     "source_url": "https://docs.hello-robot.com/stretch4_docs/guides/hardware-guide"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/hello-robot/stretch_body",
+     "source_url": "https://docs.hello-robot.com/stretch4_docs/guides/hardware-guide"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.hello-robot.com/stretch4_docs/guides/hardware-guide",
+     "source_url": "https://hello-robot.com/stretch-4"
+    }
+   ]
   },
   {
    "id": "kuka-kmr-iisy",
@@ -43712,7 +44260,24 @@
     }
    ],
    "product_family": "TIAGo",
-   "lineage_source": "https://pal-robotics.com/robot/tiago"
+   "lineage_source": "https://pal-robotics.com/robot/tiago",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/pal-robotics/tiago_robot/blob/humble-devel/tiago_description/robots/tiago.urdf.xacro",
+     "source_url": "https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/pal-robotics/tiago_robot",
+     "source_url": "https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html"
+    },
+    {
+     "type": "docs",
+     "url": "https://docs.pal-robotics.com/sdk/24.09/hardware/tiago/hardware-overview.html",
+     "source_url": "https://pal-robotics.com/robot/tiago"
+    }
+   ]
   },
   {
    "id": "pal-tiago-base",
@@ -44100,6 +44665,13 @@
      "label": "RB-KAIROS Gazebo simulation (rbkairos_sim)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/RobotnikAutomation/rbkairos_common/blob/melodic-devel/rbkairos_description/urdf/bases/rbkairos_base.urdf.xacro",
+     "source_url": "https://robotnik.eu/products/mobile-manipulators/rb-kairos/"
+    }
    ]
   },
   {
@@ -44303,6 +44875,13 @@
      "url": "https://github.com/RobotnikAutomation/rbvogui_sim",
      "label": "RB-VOGUI Gazebo simulation (rbvogui_sim)",
      "lang": "en"
+    }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/RobotnikAutomation/rbvogui_common/blob/noetic-devel/rbvogui_description/urdf/bases/rbvogui_base.urdf.xacro",
+     "source_url": "https://robotnik.eu/products/mobile-robots/rb-vogui+"
     }
    ]
   },
@@ -46133,7 +46712,8 @@
    "sources": [
     "https://www.anybotics.com/robotics/anymal/",
     "https://www.anybotics.com/anymal-technical-specifications.pdf",
-    "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf"
+    "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+    "https://github.com/ANYbotics/anymal_d_simple_description"
    ],
    "summary": "Autonomous IP67 legged robot for routine visual, thermal and acoustic inspection in industrial plants.",
    "verification": "official",
@@ -46178,7 +46758,14 @@
     }
    ],
    "product_family": "ANYmal",
-   "lineage_source": "https://www.anybotics.com/robotics/anymal/"
+   "lineage_source": "https://www.anybotics.com/robotics/anymal/",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/ANYbotics/anymal_d_simple_description/blob/master/urdf/anymal.urdf",
+     "source_url": "https://github.com/ANYbotics/anymal_d_simple_description"
+    }
+   ]
   },
   {
    "id": "anybotics-anymal-b",
@@ -46293,7 +46880,8 @@
     "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
     "https://www.anybotics.com/news/advancing-legged-robotics-research",
     "https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/ROS2021/lec5/ANYbotics_ROS_Case_Study_2021.pdf",
-    "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf"
+    "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+    "https://github.com/ANYbotics/anymal_c_simple_description"
    ],
    "summary": "ANYbotics' IP67 autonomous inspection quadruped with LiDAR and depth cameras, 10 kg payload and self-docking charging.",
    "image_url": null,
@@ -46327,7 +46915,14 @@
     "anybotics-anymal-b"
    ],
    "product_family": "ANYmal",
-   "lineage_source": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/"
+   "lineage_source": "https://www.anybotics.com/news/the-next-step-in-robotic-industrial-inspection/",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/ANYbotics/anymal_c_simple_description/blob/master/urdf/anymal.urdf",
+     "source_url": "https://github.com/ANYbotics/anymal_c_simple_description"
+    }
+   ]
   },
   {
    "id": "anybotics-anymal-x",
@@ -47451,7 +48046,19 @@
      "lang": "en"
     }
    ],
-   "wikidata_qid": "Q57334737"
+   "wikidata_qid": "Q57334737",
+   "dev_assets": [
+    {
+     "type": "sdk",
+     "url": "https://github.com/boston-dynamics/spot-sdk",
+     "source_url": "https://dev.bostondynamics.com/"
+    },
+    {
+     "type": "docs",
+     "url": "https://dev.bostondynamics.com/",
+     "source_url": "https://bostondynamics.com/products/spot/"
+    }
+   ]
   },
   {
    "id": "boston-dynamics-wildcat",
@@ -48205,6 +48812,33 @@
      "label": "Lite3 MotionSDK (GitHub)",
      "lang": "en"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/urdf/Lite3.urdf",
+     "source_url": "https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/mjcf/Lite3.xml",
+     "source_url": "https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/Lite3/usd/Lite3.usd",
+     "source_url": "https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/DeepRoboticsLab/Lite3_MotionSDK",
+     "source_url": "https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/"
+    },
+    {
+     "type": "docs",
+     "url": "https://developer.deeprobotics.cn/docs/lite3/guide/software/compute/",
+     "source_url": "https://www.deeprobotics.us/products/lite-3/"
+    }
    ]
   },
   {
@@ -48306,7 +48940,24 @@
     }
    ],
    "product_family": "Jueying X",
-   "lineage_source": "https://www.deeprobotics.cn/en/index/product3.html"
+   "lineage_source": "https://www.deeprobotics.cn/en/index/product3.html",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/urdf/X30.urdf",
+     "source_url": "https://www.deeprobotics.cn/en/index/product3.html"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/mjcf/X30.xml",
+     "source_url": "https://www.deeprobotics.cn/en/index/product3.html"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/X30/usd/X30.usd",
+     "source_url": "https://www.deeprobotics.cn/en/index/product3.html"
+    }
+   ]
   },
   {
    "id": "dfki-quad-b12",
@@ -53816,6 +54467,33 @@
      "note_ko": "B2의 방폭 변형(광산·위험 지역용): 섀시 1085×685×710 mm, 약 130 kg, 12 DoF, 60 Ah(3,072 Wh) 배터리, ≥7 h, 보행 하중 40 kg(최대 70 kg), 0–1 m/s, 경사 45°, 계단 20–25 cm, IP66, Ex db mb IIB T4 Gb. 점검 솔루션 사양은 1320×685×965 mm, 약 170 kg, 40 kg 적재 시 ≥4 h, Ex db eb ib mb IIB T4 Gb.",
      "url": "https://www.unitree.com/B2-Ex"
     }
+   ],
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/b2_description/urdf/b2_description.urdf",
+     "source_url": "https://www.unitree.com/b2"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/b2/b2.xml",
+     "source_url": "https://www.unitree.com/b2"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/unitreerobotics/unitree_model/blob/main/B2/usd/B2.usd",
+     "source_url": "https://www.unitree.com/b2"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/unitreerobotics/unitree_ros2",
+     "source_url": "https://www.unitree.com/b2"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "source_url": "https://www.unitree.com/b2"
+    }
    ]
   },
   {
@@ -54213,7 +54891,29 @@
     }
    ],
    "product_family": "Go2",
-   "lineage_source": "https://www.unitree.com/go2"
+   "lineage_source": "https://www.unitree.com/go2",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2_description/urdf/go2_description.urdf",
+     "source_url": "https://www.unitree.com/go2"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/unitreerobotics/unitree_model/blob/main/Go2/usd/go2.usd",
+     "source_url": "https://www.unitree.com/go2"
+    },
+    {
+     "type": "ros2",
+     "url": "https://github.com/unitreerobotics/unitree_ros2",
+     "source_url": "https://www.unitree.com/go2"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/unitreerobotics/unitree_sdk2",
+     "source_url": "https://www.unitree.com/go2"
+    }
+   ]
   },
   {
    "id": "unitree-go2-pro",
@@ -55583,7 +56283,29 @@
     }
    ],
    "product_family": "Lynx",
-   "lineage_source": "https://www.deeprobotics.cn/en/index/lynx.html"
+   "lineage_source": "https://www.deeprobotics.cn/en/index/lynx.html",
+   "dev_assets": [
+    {
+     "type": "urdf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/urdf/M20.urdf",
+     "source_url": "https://www.deeprobotics.cn/en/index/lynx.html"
+    },
+    {
+     "type": "mjcf",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/mjcf/M20.xml",
+     "source_url": "https://www.deeprobotics.cn/en/index/lynx.html"
+    },
+    {
+     "type": "usd",
+     "url": "https://github.com/DeepRoboticsLab/deep_robotics_model/blob/main/M20/usd/M20.usd",
+     "source_url": "https://www.deeprobotics.cn/en/index/lynx.html"
+    },
+    {
+     "type": "sdk",
+     "url": "https://github.com/DeepRoboticsLab/sdk_deploy",
+     "source_url": "https://www.deeprobotics.cn/en/index/lynx.html"
+    }
+   ]
   },
   {
    "id": "deep-robotics-lynx-p50",

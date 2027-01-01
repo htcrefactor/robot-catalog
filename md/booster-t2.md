@@ -157,4 +157,4 @@ Maker product page (booster.tech/booster-t2, Specifications tab): standing heigh
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2027-01-01). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2027-01-02). Source repository: https://github.com/htcrefactor/robot-catalog*

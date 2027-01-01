@@ -27,6 +27,10 @@ INTEROP_CATS = {"AMR", "AGV", "Indoor delivery", "Outdoor delivery", "Mobile pla
 # carry, and the two-level public suffixes used when comparing a download host with the maker's.
 DOWNLOAD_TYPES = ["datasheet", "manual", "cad", "urdf", "mjcf", "sdk", "other"]
 DOWNLOAD_KEYS = {"type", "url", "label", "lang"}
+# Simulation and developer assets (issue #277): the asset kinds a record may list, the keys one
+# entry carries, and their order in a record (urdf, mjcf, usd, ros2, sdk, docs).
+DEV_ASSET_TYPES = ["urdf", "mjcf", "usd", "ros2", "sdk", "docs"]
+DEV_ASSET_KEYS = {"type", "url", "source_url"}
 TWO_LEVEL_SUFFIXES = {
     "co.kr", "or.kr", "go.kr", "re.kr", "ne.kr", "ms.kr", "es.kr", "sc.kr", "ac.kr",
     "co.jp", "ne.jp", "or.jp", "ac.jp", "go.jp",
@@ -111,6 +115,7 @@ def check_dev(r, rid):
                 if not isinstance(o, dict) or not o.get("name") or not is_url(o.get("url")):
                     err.append(f"{rid}: every open_source_repos entry needs a name and an http(s) url")
                 elif set(o) - {"name", "url", "license"}: err.append(f"{rid}: open_source_repos entry has unknown keys {sorted(set(o) - {'name', 'url', 'license'})}")
+    check_dev_assets(r, rid)
 
 
 def check_software(r, rid):
@@ -438,6 +443,72 @@ def check_downloads(r, rid):
                 err.append(f"{at}: {host} is not on the maker's own domain (official_url or maker developer fields)")
 
 
+def _maker_url_ok(u, domains, labels, orgs):
+    """True when a URL is on the maker's own domain (official_url or a maker developer field) or
+    in the maker's own GitHub organisation / GitHub Pages account cited by those fields."""
+    host = (urlsplit(u).hostname or "").lower()
+    owner = _github_owner(u)
+    if owner is not None:
+        return owner in orgs
+    dom = _registrable_domain(host)
+    lbl = _host_label(host)
+    return dom in domains or (lbl in labels and lbl not in GENERIC_HOST_LABELS)
+
+
+def check_dev_assets(r, rid):
+    """A record's `dev_assets` list (issue #277): maker-official simulation models and developer
+    assets, one entry per asset as {type, url, source_url}. type is one of urdf, mjcf, usd, ros2,
+    sdk or docs; url and source_url are https URLs also listed in the record's `sources`; both are
+    on the maker's own domain or GitHub organisation (derived from official_url and the record's
+    existing developer fields, never from dev_assets itself). Entries are kept in the schema's
+    type order then by url. Community ports, mirrors and third-party aggregators fail."""
+    da = r.get("dev_assets")
+    if da is None:
+        return
+    if not isinstance(da, list) or not da:
+        err.append(f"{rid}: dev_assets must be a non-empty list — omit the field instead")
+        return
+    if not (r.get("sources") or []):
+        err.append(f"{rid}: dev_assets is set but the record has no source URL")
+    domains, labels = _maker_domains(r)
+    orgs = _maker_orgs(r)
+    srcs = r.get("sources") or []
+    seen = set()
+    prev_key = None
+    for n, d in enumerate(da):
+        at = f"{rid}: dev_assets[{n}]"
+        if not isinstance(d, dict):
+            err.append(f"{at} is not an object")
+            continue
+        extra = sorted(set(d) - DEV_ASSET_KEYS)
+        if extra:
+            err.append(f"{at} has unknown keys {extra}")
+        missing = sorted(DEV_ASSET_KEYS - set(d))
+        if missing:
+            err.append(f"{at} is missing {missing}")
+        ty = d.get("type")
+        if ty is not None and ty not in DEV_ASSET_TYPES:
+            err.append(f"{at}: type must be one of {DEV_ASSET_TYPES}, got {ty!r}")
+        for key in ("url", "source_url"):
+            u = d.get(key)
+            if not (isinstance(u, str) and u.startswith("https://")):
+                err.append(f"{at}: {key} must be an https URL, got {u!r}")
+                continue
+            if u not in srcs:
+                err.append(f"{at}: {key} {u} is not listed in the record's sources")
+            if not _maker_url_ok(u, domains, labels, orgs):
+                err.append(f"{at}: {key} {u} is not on the maker's own domain or GitHub organisation")
+        u = d.get("url")
+        if ty in DEV_ASSET_TYPES and isinstance(u, str):
+            key = (DEV_ASSET_TYPES.index(ty), u)
+            if (ty, u) in seen:
+                err.append(f"{at}: duplicate dev_assets entry {ty} {u}")
+            seen.add((ty, u))
+            if prev_key is not None and key < prev_key:
+                err.append(f"{at}: dev_assets must be sorted by type order {DEV_ASSET_TYPES} then url")
+            prev_key = key
+
+
 def check_battery(r, rid):
     """A record's battery and charging fields (issue #192): types, units (Wh, min), sane ranges,
     the dock-type and certification vocabularies, and a maker source behind any value. Empty is not
@@ -643,6 +714,7 @@ for f in sorted(glob.glob(os.path.join(root, "data/parts/*.json"))):
         check_interop(r, i)
         check_battery(r, i)
         check_downloads(r, i)
+        check_dev_assets(r, i)
         check_launch(r, i)
         # safety & certification fields (issue #30)
         for k in ("safety_standards", "certifications"):
@@ -1899,6 +1971,26 @@ try:
             err.append(_e)
 except Exception as _e:
     err.append(f"scripts/test_worksheet.py: check could not run ({_e})")
+# Simulation and developer assets (issue #277): optional `dev_assets` list of maker-official
+# simulation models and developer links per record (urdf, mjcf, usd, ros2, sdk, docs), shown as a
+# "Developer assets" panel on robot.html, a column and shareable ?da= filter on table.html, and
+# carried into data/robots.csv, data/export/robots.parquet and data/schema/robot.schema.json.
+# scripts/test_dev_assets.py holds the whole check: data rules (40 records, official-only URLs in
+# sources, schema type order), the shipped helpers through quickjs over synthetic records and the
+# whole catalog, EN/KO i18n parity, page wiring, schema, CSV, Parquet and the stdlib client.
+try:
+    import test_dev_assets  # noqa: E402
+    _da_quiet = test_dev_assets.QUIET
+    test_dev_assets.QUIET = True
+    try:
+        _da_err, _da_info = test_dev_assets.check(root)
+    finally:
+        test_dev_assets.QUIET = _da_quiet
+    for _e in _da_err:
+        if _e not in err:
+            err.append(_e)
+except Exception as _e:
+    err.append(f"scripts/test_dev_assets.py: check could not run ({_e})")
 base = os.environ.get("BASE_COUNT")
 if base and len(ids) < int(base) and os.environ.get("ALLOW_DROP") != "1":
     err.append(f"robot count dropped from {base} to {len(ids)}: explain in the PR and add the label count-drop-ok")

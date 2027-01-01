@@ -2,7 +2,7 @@
  "id": "hello-robot-stretch-4",
  "name": "Stretch 4",
  "manufacturer": "Hello Robot",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-17",
@@ -35,6 +35,39 @@
      "field": "product_family",
      "from": null,
      "to": "Stretch"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://hello-robot.com/stretch-4",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/hello-robot/stretch4_urdf",
+       "source_url": "https://docs.hello-robot.com/stretch4_docs/guides/hardware-guide"
+      },
+      {
+       "type": "ros2",
+       "url": "https://github.com/hello-robot/stretch_ros2",
+       "source_url": "https://docs.hello-robot.com/stretch4_docs/guides/hardware-guide"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/hello-robot/stretch_body",
+       "source_url": "https://docs.hello-robot.com/stretch4_docs/guides/hardware-guide"
+      },
+      {
+       "type": "docs",
+       "url": "https://docs.hello-robot.com/stretch4_docs/guides/hardware-guide",
+       "source_url": "https://hello-robot.com/stretch-4"
+      }
+     ]
     }
    ]
   }

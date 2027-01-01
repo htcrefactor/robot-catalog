@@ -2,7 +2,7 @@
  "id": "hello-robot-stretch-3",
  "name": "Stretch 3",
  "manufacturer": "Hello Robot",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-17",
@@ -47,6 +47,34 @@
      "field": "product_family",
      "from": null,
      "to": "Stretch"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://hello-stretch3.com/stretch-3-product",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/hello-robot/stretch_urdf",
+       "source_url": "https://hello-stretch3.com/stretch-3-product"
+      },
+      {
+       "type": "ros2",
+       "url": "https://github.com/hello-robot/stretch_ros2",
+       "source_url": "https://hello-stretch3.com/stretch-3-product"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/hello-robot/stretch_body",
+       "source_url": "https://hello-stretch3.com/stretch-3-product"
+      }
+     ]
     }
    ]
   }

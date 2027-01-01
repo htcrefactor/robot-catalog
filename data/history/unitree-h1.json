@@ -2,7 +2,7 @@
  "id": "unitree-h1",
  "name": "H1",
  "manufacturer": "Unitree Robotics",
- "updated": "2026-12-24",
+ "updated": "2027-01-02",
  "events": [
   {
    "date": "2026-12-17",
@@ -169,6 +169,49 @@
      "field": "product_family",
      "from": null,
      "to": "H1"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "type": "updated",
+   "source": "https://www.unitree.com/h1/",
+   "changes": [
+    {
+     "field": "dev_assets",
+     "from": null,
+     "to": [
+      {
+       "type": "urdf",
+       "url": "https://github.com/unitreerobotics/unitree_ros/blob/master/robots/h1_description/urdf/h1.urdf",
+       "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+      },
+      {
+       "type": "mjcf",
+       "url": "https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/h1/h1.xml",
+       "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+      },
+      {
+       "type": "usd",
+       "url": "https://github.com/unitreerobotics/unitree_model/blob/main/H1/h1/usd/h1.usd",
+       "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+      },
+      {
+       "type": "ros2",
+       "url": "https://github.com/unitreerobotics/unitree_ros2",
+       "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+      },
+      {
+       "type": "sdk",
+       "url": "https://github.com/unitreerobotics/unitree_sdk2",
+       "source_url": "https://support.unitree.com/home/en/H1_developer/About_H1"
+      },
+      {
+       "type": "docs",
+       "url": "https://support.unitree.com/home/en/H1_developer/About_H1",
+       "source_url": "https://www.unitree.com/h1/"
+      }
+     ]
     }
    ]
   }
