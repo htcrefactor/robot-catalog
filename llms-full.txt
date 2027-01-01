@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1052) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1053) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2026-12-31. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2027-01-01. No scoring, no ranking.
 
 ## AMR (112)
 
@@ -8955,7 +8955,7 @@
 - Summary: Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and reinforcement learning and carrying 9 mm, 5.56 mm or 7.62 mm small arms.
 - Sources: https://www.zentechnologies.com/prahasta.php
 
-## Wheel-legged (37)
+## Wheel-legged (38)
 
 ### AIROB (Seres) Brio
 
@@ -9348,6 +9348,16 @@
 - Specs: Length 700 mm; Width 430 mm; Height 500 mm; Weight 18 kg; Payload 8 kg; Max speed 2.5 m/s (9.0 km/h); Wheel diameter 178 mm; Wheels 4; Degrees of freedom 16; Max slope 35 °; Max step height 700 mm; Runtime 1.5 h; Status Commercial; API yes; SDK yes; SDK languages C++, Python; Simulation models URDF, MJCF; API access open; Compute 8-core high-performance CPU; optional expansion module (e.g. Orin NX); Sensors Super-wide-angle 3D LiDAR, HD wide-angle camera
 - Official downloads: urdf Go2-W URDF (unitree_ros) — https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2w_description/urdf/go2w_description.urdf; mjcf Go2-W MJCF model (unitree_mujoco) — https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/go2w/go2w.xml; sdk unitree_sdk2 (C++/Python SDK) — https://github.com/unitreerobotics/unitree_sdk2
 - Sources: https://www.unitree.com/go2-w, https://github.com/unitreerobotics/unitree_sdk2, https://github.com/unitreerobotics/unitree_ros/blob/master/robots/go2w_description/urdf/go2w_description.urdf, https://github.com/unitreerobotics/unitree_sdk2_python, https://github.com/unitreerobotics/unitree_ros, https://github.com/unitreerobotics/unitree_ros2, https://github.com/unitreerobotics/unitree_mujoco, https://www.younginmobility.com/, https://github.com/unitreerobotics/unitree_mujoco/blob/main/unitree_robots/go2w/go2w.xml
+
+### X Square Robot Quanxta Q1
+
+- id: `x-square-robot-quanxta-q1`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=x-square-robot-quanxta-q1
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/x-square-robot-quanxta-q1.md
+- Wheel-legged · Wheel-legged · Pilot · China · released 2026
+- Summary: Inspection-plus-operation wheel-legged quadruped from X Square Robot and DEEP Robotics: patrols autonomously, then opens cabinet doors, presses buttons and turns knobs on an operator's command.
+- Specs: Released 2026; Status Pilot
+- Sources: https://deeprobotics.cn/news/detail/42.html
 
 ### Yuejia Lingdong YJ30 W
 

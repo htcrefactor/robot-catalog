@@ -1,14 +1,14 @@
 # Robot Catalog
 
-> Open catalog of 1052 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
+> Open catalog of 1053 mobile robots in 9 categories — humanoids, quadrupeds, AMRs, AGVs, wheel-legged robots, delivery robots and development platforms — each with its published specs and the maker source behind every value.
 
 Robot Catalog is a static, bilingual (English/Korean) catalog of mobile robots by 469 makers. Every value comes from the maker's own page, datasheet, manual, press release or lab paper and is linked on the robot's page; where the maker states nothing the field stays empty rather than being estimated. The catalog records published specs only — there is no scoring, no rating and no ranking.
 
-- Robots: 1052. 918 records are verified against a maker source, 228 carry a full spec sheet.
+- Robots: 1053. 919 records are verified against a maker source, 228 carry a full spec sheet.
 - One page per robot: https://htcrefactor.github.io/robot-catalog/robot.html?id=<id>
 - One Markdown file per robot, with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
 - Structured data (schema.org JSON-LD): one Product per robot at https://htcrefactor.github.io/robot-catalog/jsonld/<id>.json — the same block the robot page injects, linked from the robot's Markdown file; a Dataset block on index.html and data.html; Organization and ItemList on each maker page.
-- Data last merged: 2026-12-31.
+- Data last merged: 2027-01-01.
 - Availability and where to buy: 70 records state the countries the maker sells the robot in (ISO 3166-1 alpha-2), how a buyer can order it and the distributors the maker lists, each taken from a maker page; the mega table filters on it with ?avail=<country code>. The other records leave it empty because the maker states nothing.
 - Fleet interoperability: 39 records state a standard fleet interface (VDA 5050, the MassRobotics AMR Interoperability Standard, OPC UA, Open-RMF) or the integration interfaces the maker publishes (REST API, MQTT, ROS 2, PLC I/O, a WMS connector), each taken from a maker page; the mega table filters on it with ?interop=<value> and interop.html groups the robots by protocol. A record whose maker states nothing keeps no block.
 - Battery and charging: 84 records state at least one maker-sourced battery or charging value (maker-stated capacity, chemistry, swappable pack, full-charge time, auto-dock, dock type, opportunity charging, battery certifications); the mega table filters on swappable with ?swappable=1|0 and auto-dock with ?auto-dock=1|0. A record whose maker states nothing keeps none.
@@ -54,7 +54,7 @@ Small read-only JSON files generated from the same records on every build (issue
 
 Two Apache Parquet files for pandas, Polars and notebooks, built from the same records by scripts/build_parquet.py on every merge — no key and no authentication (issue #202). Empty values are omitted rather than filled with placeholders; each spec row keeps its source URL, and `official` is true only where the record is verified against a maker source. No values are added, scored or ranked.
 
-- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1052 rows) with the core columns.
+- [robots.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robots.parquet): one row per robot (1053 rows) with the core columns.
 - [robot_specs.parquet](https://htcrefactor.github.io/robot-catalog/data/export/robot_specs.parquet): long-form full-spec-sheet rows — robot_id, key, value, unit, source_url, official.
 - [Hugging Face dataset card](https://htcrefactor.github.io/robot-catalog/data/export/README.md): schema, licence (CC BY 4.0), update cadence, data rules and the GitHub Action that pushes the files to Hugging Face.
 - pandas quickstart: [examples/load.py](https://github.com/htcrefactor/robot-catalogexamples/load.py) and [docs/notebook.ipynb](https://github.com/htcrefactor/robot-catalogdocs/notebook.ipynb).
@@ -275,7 +275,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Westwood Robotics](https://htcrefactor.github.io/robot-catalog/maker/westwood-robotics.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/westwood-robotics.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/westwood-robotics.ko.html
 - [Woowa Brothers](https://htcrefactor.github.io/robot-catalog/maker/woowa-brothers.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/woowa-brothers.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/woowa-brothers.ko.html
 - [Wuba Intelligent](https://htcrefactor.github.io/robot-catalog/maker/wuba-intelligent.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/wuba-intelligent.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/wuba-intelligent.ko.html
-- [X Square Robot](https://htcrefactor.github.io/robot-catalog/maker/x-square-robot.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/x-square-robot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/x-square-robot.ko.html
+- [X Square Robot](https://htcrefactor.github.io/robot-catalog/maker/x-square-robot.html): 4 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/x-square-robot.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/x-square-robot.ko.html
 - [Xiaomi](https://htcrefactor.github.io/robot-catalog/maker/xiaomi.html): 3 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/xiaomi.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/xiaomi.ko.html
 - [Xpeng](https://htcrefactor.github.io/robot-catalog/maker/xpeng.html): 2 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/xpeng.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/xpeng.ko.html
 - [Yahboom](https://htcrefactor.github.io/robot-catalog/maker/yahboom.html): 5 models — [Atom feed](https://htcrefactor.github.io/robot-catalog/feeds/maker/yahboom.xml) — Korean: https://htcrefactor.github.io/robot-catalog/maker/yahboom.ko.html
@@ -1181,7 +1181,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Yufan Intelligent Lingmao Cyvet](https://htcrefactor.github.io/robot-catalog/md/yufan-lingmao-cyvet.md): Uniubi AI's (宇泛智能) 15 kg quadruped developer platform with optional NVIDIA Jetson Orin compute, sold for…
 - [Zen Technologies Prahasta](https://htcrefactor.github.io/robot-catalog/md/zen-technologies-prahasta.md): Zen Technologies' four-legged robot for counter-insurgency and close-quarter defence work, using LiDAR and…
 
-### Wheel-legged (37)
+### Wheel-legged (38)
 
 - [AIROB (Seres) Brio](https://htcrefactor.github.io/robot-catalog/md/airob-brio.md): Consumer 'physical AI assistant' quadruped with wheels at the end of its legs, unveiled by Seres' AIROB brand…
 - [Ascento Ascento Guard](https://htcrefactor.github.io/robot-catalog/md/ascento-guard.md): Two-wheeled, legged self-balancing autonomous outdoor security patrol robot sold as RaaS, with autonomous…
@@ -1219,6 +1219,7 @@ One page per manufacturer, built from the catalog's own records: the models the 
 - [Unitree Robotics As2-W](https://htcrefactor.github.io/robot-catalog/md/unitree-as2-w.md): Compact wheel-legged quadruped with 7-inch wheels, side-follow mode and SDK/APIs for security, inspection and…
 - [Unitree Robotics B2-W](https://htcrefactor.github.io/robot-catalog/md/unitree-b2-w.md): Industrial wheel-legged quadruped (B2 with wheeled feet) for long-range inspection and patrol; >40 kg walking…
 - [Unitree Robotics Go2-W](https://htcrefactor.github.io/robot-catalog/md/unitree-go2-w.md): Consumer/education wheel-legged version of Go2 with 7-inch pneumatic in-wheel-motor tyres; runtime stated…
+- [X Square Robot Quanxta Q1](https://htcrefactor.github.io/robot-catalog/md/x-square-robot-quanxta-q1.md): Inspection-plus-operation wheel-legged quadruped from X Square Robot and DEEP Robotics: patrols autonomously…
 - [Yuejia Lingdong YJ30 W](https://htcrefactor.github.io/robot-catalog/md/yuejia-yj30-w.md): Wheel-legged
 
 ### Indoor delivery (59)

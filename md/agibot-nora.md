@@ -116,4 +116,4 @@ Unveiled 2026-12-29 (concept model; commercial version expected 2027; no price, 
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-31). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2027-01-01). Source repository: https://github.com/htcrefactor/robot-catalog*

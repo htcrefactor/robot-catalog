@@ -100,4 +100,4 @@ Maker product page and its own shop (shop.dexmate.ai): 'Vega 1 Pro' is a general
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2026-12-31). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2027-01-01). Source repository: https://github.com/htcrefactor/robot-catalog*
