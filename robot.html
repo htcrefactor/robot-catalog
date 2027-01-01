@@ -2,7 +2,12 @@
 <body><script>nav("")</script><main id="m"><p class="muted">…</p></main><div id="foot"></div>
 <script>
 (async()=>{const d=await loadData();const fx=await loadFx();const ar=await fetch("data/archive.json",{cache:"no-cache"}).then(x=>x.ok?x.json():{}).catch(()=>({}));const QS=new URLSearchParams(location.search);const id=QS.get("id");const PRINTMODE=QS.get("print")==="1";if(PRINTMODE)document.documentElement.classList.add("printview");
-const r=d.robots.find(x=>x.id===id)||d.robots.find(x=>(x.variants||[]).some(v=>v.id===id));const m=document.getElementById("m");document.getElementById("foot").innerHTML=footer(d.meta);
+// Permalink stability (issue #276): an old record id resolves through data/aliases.json to the record
+// that absorbed it (aliasResolve) and the page shows a moved-from notice; a variant id still opens its
+// record, and an id in neither stays not found.
+let r=d.robots.find(x=>x.id===id),MOVED_FROM=null;
+if(!r&&id){const AL=await aliasLoad();const AH=aliasResolve(id,AL);if(AH.movedFrom){const TR=d.robots.find(x=>x.id===AH.id);if(TR){r=TR;MOVED_FROM=AH.movedFrom;}}if(!r)r=d.robots.find(x=>(x.variants||[]).some(v=>v.id===id));}
+const m=document.getElementById("m");document.getElementById("foot").innerHTML=footer(d.meta);
 if(!r){m.innerHTML=`<h1>${t("not_found")}</h1><p><a href="index.html">${t("back")}</a></p>`;return;}
 document.title=`${r.manufacturer} ${r.name} — ${t("brand")}`;{const m=document.querySelector('meta[name="description"]');if(m)m.content=`${r.manufacturer} ${r.name} specs: every published value with sources — Robot Catalog`};
 // Structured data (issue #183): jsonld/<id>.json is the Product block scripts/build_jsonld.py wrote
@@ -168,6 +173,7 @@ ${row("compute",fmt(r.compute_detail),"compute_detail")}${r.compute_soc?row("com
 ${row("sensors",(r.sensors||[]).map(esc).join(", ")||"—","sensors")}
 </table><p class="small muted">${t("dev_note")}</p></div>`;
 m.innerHTML=`<p class="small"><a href="index.html">${t("back")}</a></p>
+${MOVED_FROM?aliasNoticeHTML(MOVED_FROM,r.id):""}
 <div class="muted" style="text-transform:uppercase;font-size:12px;letter-spacing:.5px">${makerHref?`<a href="${esc(makerHref)}" data-lt="maker">${esc(makerName)}</a>`:esc(makerName)}${makerSub?` · ${esc(makerSub)}`:""} · ${esc(tv(r.country))}</div>
 <h1>${esc(titleName)}${titleSub?` <span class="muted" style="font-size:.55em;letter-spacing:0">${esc(titleSub)}</span>`:""}</h1>
 <p style="margin:8px 0 0">${shortlistStarHTML(r.id,titleName,true)}</p>

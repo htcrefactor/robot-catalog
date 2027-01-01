@@ -12,10 +12,10 @@
 </main>
 <script>
 (async()=>{
-const d=await loadData();const robots=d.robots;
+const d=await loadData();const robots=d.robots;const al=await aliasLoad();
 const qIds=shortlistIdsFromQuery(location.search);
 const shared=qIds!==null; // ids in the address: read-only list from the link, never from localStorage
-let res=shortlistResolve(shared?qIds:shortlistLoad(),robots);
+let res=shortlistResolve(shared?qIds:shortlistLoad(),robots,al);
 const table=document.getElementById("slTable"),wrap=document.getElementById("slWrap"),note=document.getElementById("slNote"),count=document.getElementById("slCount"),empty=document.getElementById("slEmpty");
 const exp=document.getElementById("slExport"),copy=document.getElementById("slCopy"),clear=document.getElementById("slClear");
 const ga=(n,o)=>{if(typeof gtag==="function")gtag("event",n,o);};
@@ -25,6 +25,7 @@ function render(){
  wrap.hidden=!rows.length;
  const bits=[shared?t("sl_shared_note"):t("sl_note_local")];
  if(shared&&res.unknown.length)bits.push(t("sl_unknown",{n:res.unknown.length,ids:res.unknown.join(", ")}));
+ if(res.moved.length)bits.push(t("sl_alias",{n:res.moved.length,ids:res.moved.map(m=>m[0]+" → "+m[1]).join(", ")}));
  if(shared&&res.over.length)bits.push(t("sl_over",{max:SL_MAX,n:res.over.length}));
  note.textContent=bits.join(" ");
  note.className=shared&&(res.unknown.length||res.over.length)?"small":"small muted";
@@ -47,9 +48,9 @@ copy.onclick=async()=>{if(!res.rows.length)return;
  setTimeout(()=>{copy.textContent=t("sl_copy");},2200);};
 clear.onclick=()=>{if(shared)return;
  if(typeof confirm==="function"&&!confirm(t("sl_clear_confirm")))return;
- shortlistClear();res=shortlistResolve(shortlistLoad(),robots);render();shortlistSync();
+ shortlistClear();res=shortlistResolve(shortlistLoad(),robots,al);render();shortlistSync();
  ga("shortlist_action",{action:"clear",list_size:0,shared:false});};
-document.addEventListener("shortlistchange",()=>{if(shared)return;res=shortlistResolve(shortlistLoad(),robots);render();});
+document.addEventListener("shortlistchange",()=>{if(shared)return;res=shortlistResolve(shortlistLoad(),robots,al);render();});
 document.addEventListener("click",e=>{const el=e.target&&e.target.closest?e.target.closest("[data-lt]"):null;if(!el||el.dataset.lt==="shortlist_star")return;
  ga("shortlist_action",{action:el.dataset.lt,list_size:res.rows.length,shared:shared});});
 })();

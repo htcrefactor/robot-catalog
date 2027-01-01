@@ -10,6 +10,7 @@ data/robots.json that a developer can fetch and filter without downloading the w
                                      file would pass ~1 MB, a small index with `pages`
   data/api/categories/<slug>-p<N>.json  one page of a split category (issue #239)
   data/api/fields/<spec_key>.json    one row per stored spec value: id, value, unit, source
+  data/api/aliases.json              old_id -> current_id for ids that were renamed or merged (issue #276)
   data/api/openapi.json              OpenAPI 3.0.3 description of every file and field
 
 Every file carries `schema_version` (the API format), `version` (a content hash of the endpoint's
@@ -50,7 +51,7 @@ CATS = ["AMR", "AGV", "Humanoid", "Quadruped", "Wheel-legged",
 
 # Every string data.html needs for the API panel, in both languages (assets/i18n.js).
 REQUIRED_I18N = ["data_api_h", "data_api_sub", "data_api_index", "data_api_openapi",
-                 "data_api_makers", "data_api_cat", "data_api_cat_page", "data_api_field", "data_api_curl",
+                 "data_api_makers", "data_api_cat", "data_api_cat_page", "data_api_field", "data_api_aliases", "data_api_curl",
                  "data_api_py", "data_api_note"]
 
 
@@ -228,7 +229,19 @@ def load_inputs(root=ROOT):
     return robots_data, specs, spec_keys, aliases
 
 
-def _openapi(meta, robots, makers, cats, fields, robots_data):
+def load_id_aliases(root=ROOT):
+    """data/aliases.json (issue #276): old record id -> current record id, from the catalog root."""
+    p = os.path.join(root, "data", "aliases.json")
+    if not os.path.exists(p):
+        return {}
+    try:
+        d = json.load(open(p, encoding="utf-8"))
+    except Exception:
+        return {}
+    return d if isinstance(d, dict) else {}
+
+
+def _openapi(meta, robots, makers, cats, fields, robots_data, id_aliases=None):
     """The OpenAPI 3.0.3 description of the static files. The schema is a description only: the
     endpoints are plain files on GitHub Pages with no query parameters, so each path documents the
     file it names and the client filters after fetching it."""
@@ -346,6 +359,15 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
                 "values": {"type": "array", "items": {"$ref": "#/components/schemas/FieldValue"}, "description": "Only robots whose spec sheet stores the key, sorted by id; both rows are kept when a robot stores two values for the key."},
             }}]},
         "FieldValue": value_schema,
+        "AliasesFile": {"allOf": [{"$ref": "#/components/schemas/Meta"}, {
+            "type": "object",
+            "description": "Old record id -> current record id (issue #276), for ids that were renamed or merged into another record. The robot, shortlist, worksheet and scatter pages resolve an old id through this map and show a moved-from notice; an id in neither data/robots.json nor this map is still not found.",
+            "required": ["count", "aliases"],
+            "properties": {
+                "count": {"type": "integer", "description": "Number of aliases."},
+                "aliases": {"type": "object", "additionalProperties": {"type": "string"},
+                            "description": "old_id -> current_id; every current_id is a record id in data/robots.json."},
+            }}]},
         "IndexFile": {"allOf": [{"$ref": "#/components/schemas/Meta"}, {
             "type": "object",
             "required": ["name", "description", "license", "count", "counts", "endpoints"],
@@ -358,8 +380,9 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
                 "base_url": {"type": "string", "format": "uri"},
                 "count": {"type": "integer", "description": "Number of robot records, equal to data/robots.json meta.count."},
                 "counts": {"type": "object", "properties": {
-                    "makers": {"type": "integer"}, "categories": {"type": "integer"}, "fields": {"type": "integer"}}},
-                "endpoints": {"type": "object", "description": "Every maker, category and spec-field endpoint with its count and URL."},
+                    "makers": {"type": "integer"}, "categories": {"type": "integer"}, "fields": {"type": "integer"},
+                    "aliases": {"type": "integer"}}},
+                "endpoints": {"type": "object", "description": "Every maker, category, spec-field and alias endpoint with its count and URL."},
             }}]},
     }
     ok_resp = lambda ref: {"description": "The file, as generated.",
@@ -395,6 +418,10 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
             "parameters": [{"name": "key", "in": "path", "required": True, "schema": {"type": "string"},
                             "description": "Spec key, from index.json endpoints.fields.items[].key."}],
             "responses": {"200": ok_resp("FieldFile")}}},
+        "/data/api/aliases.json": {"get": {
+            "operationId": "getAliases", "summary": "Old id -> current id for renamed or merged records",
+            "description": "Maps an old record id to the current record that absorbed or replaced it (issue #276).",
+            "responses": {"200": ok_resp("AliasesFile")}}},
         "/data/api/openapi.json": {"get": {
             "operationId": "getOpenApi", "summary": "This schema description",
             "responses": {"200": {"description": "This OpenAPI 3.0.3 document."}}}},
@@ -425,7 +452,8 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
         "x-generated-date": meta["updated"],
         "x-data-version": meta["version"],
         "x-count": len(robots),
-        "x-counts": {"makers": len(makers), "categories": len(cats), "fields": len(fields)},
+        "x-counts": {"makers": len(makers), "categories": len(cats), "fields": len(fields),
+                     "aliases": len(id_aliases or {})},
         "x-base-url": API_BASE,
     }
     # The OpenAPI document's own content hash covers the definitions only, not the dates.
@@ -443,8 +471,15 @@ def _openapi(meta, robots, makers, cats, fields, robots_data):
     return doc
 
 
-def build_all(robots_data, specs, spec_keys, aliases):
-    """Every API file as {path relative to data/api/: text}."""
+def build_all(robots_data, specs, spec_keys, aliases, id_aliases=None):
+    """Every API file as {path relative to data/api/: text}.
+
+    `aliases` is the spec-key alias table (data/spec_key_aliases.json); `id_aliases` is the record
+    id alias map (data/aliases.json, issue #276), read from ROOT when not given.
+    """
+    if id_aliases is None:
+        id_aliases = load_id_aliases(ROOT)
+    id_aliases = {k: id_aliases[k] for k in sorted(id_aliases) if isinstance(k, str) and isinstance(id_aliases[k], str)}
     robots = robots_data["robots"]
     meta = robots_data["meta"]
     makers = maker_entries(robots)
@@ -521,17 +556,23 @@ def build_all(robots_data, specs, spec_keys, aliases):
         "homepage": meta.get("homepage", BASE + "data.html"),
         "base_url": API_BASE,
         "count": len(robots),
-        "counts": {"makers": len(makers), "categories": len(cats), "fields": len(fields)},
+        "counts": {"makers": len(makers), "categories": len(cats), "fields": len(fields),
+                   "aliases": len(id_aliases)},
         "endpoints": {
             "openapi": {"url": API_BASE + "openapi.json", "file": "openapi.json"},
             "makers": {"pattern": API_BASE + "makers/{slug}.json", "count": len(makers), "items": maker_items},
             "categories": {"pattern": API_BASE + "categories/{slug}.json", "count": len(cats), "items": cat_items},
             "fields": {"pattern": API_BASE + "fields/{key}.json", "count": len(fields), "items": field_items},
+            "aliases": {"url": API_BASE + "aliases.json", "file": "aliases.json", "count": len(id_aliases),
+                        "items": [{"old_id": k, "current_id": id_aliases[k]} for k in sorted(id_aliases)]},
         },
     }
     out["index.json"] = _file(meta, index_content)
 
-    oa = _openapi(meta, robots, makers, cats, fields, robots_data)
+    alias_content = {"count": len(id_aliases), "aliases": id_aliases}
+    out["aliases.json"] = _file(meta, alias_content)
+
+    oa = _openapi(meta, robots, makers, cats, fields, robots_data, id_aliases)
     out["openapi.json"] = _dump(oa) + "\n"
     return out
 
@@ -556,7 +597,7 @@ def owned_files(api_dir):
 def write_all(root=ROOT):
     """Write every API file and remove files the data no longer produces. Returns stats."""
     robots_data, specs, spec_keys, aliases = load_inputs(root)
-    files = build_all(robots_data, specs, spec_keys, aliases)
+    files = build_all(robots_data, specs, spec_keys, aliases, load_id_aliases(root))
     api_dir = os.path.join(root, "data", "api")
     os.makedirs(api_dir, exist_ok=True)
     removed = 0
@@ -594,7 +635,8 @@ def check(root=ROOT):
     robots = robots_data["robots"]
     meta = robots_data["meta"]
     ids = {r["id"] for r in robots}
-    expected = build_all(robots_data, specs, spec_keys, aliases)
+    id_aliases = load_id_aliases(root)
+    expected = build_all(robots_data, specs, spec_keys, aliases, id_aliases)
     disk = owned_files(api_dir)
     for rel in sorted(set(expected) - disk):
         err.append("data/api/%s is missing: run python3 scripts/build_api.py" % rel)
@@ -791,7 +833,9 @@ def check(root=ROOT):
         exp_makers = len({r.get("manufacturer") for r in robots if r.get("manufacturer")})
         exp_cats = len({r.get("category") for r in robots if r.get("category")})
         exp_fields = sum(1 for rel in expected if rel.startswith("fields/"))
-        for k, want in (("makers", exp_makers), ("categories", exp_cats), ("fields", exp_fields)):
+        exp_aliases = len(id_aliases)
+        for k, want in (("makers", exp_makers), ("categories", exp_cats), ("fields", exp_fields),
+                        ("aliases", exp_aliases)):
             if counts.get(k) != want:
                 err.append("data/api/index.json: counts.%s %r does not match %d" % (k, counts.get(k), want))
         for key in ("schema_version", "version", "generated_date", "data_version"):
@@ -834,7 +878,7 @@ def check(root=ROOT):
             err.append("data/api/openapi.json: x-count %r does not match robots.json (%d)" % (oa.get("x-count"), len(robots)))
         paths = oa.get("paths") or {}
         for p in ("/data/api/index.json", "/data/api/makers/{slug}.json", "/data/api/categories/{slug}.json",
-                  "/data/api/fields/{key}.json", "/data/api/openapi.json"):
+                  "/data/api/fields/{key}.json", "/data/api/aliases.json", "/data/api/openapi.json"):
             if p not in paths:
                 err.append("data/api/openapi.json does not describe %s" % p)
         if not (oa.get("components") or {}).get("schemas"):
@@ -853,9 +897,16 @@ def check(root=ROOT):
     llms_path = os.path.join(root, "llms.txt")
     llms_text = open(llms_path, encoding="utf-8").read() if os.path.exists(llms_path) else ""
     for needle in ("data/api/index.json", "data/api/openapi.json", "data/api/makers/",
-                   "data/api/categories/", "data/api/fields/"):
+                   "data/api/categories/", "data/api/fields/", "data/api/aliases.json"):
         if needle not in llms_text:
             err.append("llms.txt does not link %s: run python3 scripts/build_llms.py" % needle)
+    # Aliases (issue #276): every target is a current record id and no old id is still a record.
+    import id_aliases as _id_aliases
+    err += _id_aliases.check_structure(id_aliases, ids)
+    alias_doc = load_rel("aliases.json")
+    if isinstance(alias_doc, dict):
+        if alias_doc.get("count") != len(id_aliases) or alias_doc.get("aliases") != id_aliases:
+            err.append("data/api/aliases.json: count/aliases do not match data/aliases.json: run python3 scripts/build_api.py")
     try:
         import build_usecases
         strings, _ = build_usecases.load_strings()

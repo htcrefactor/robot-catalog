@@ -96,19 +96,25 @@ function shortlistShareURL(base,ids){
   return base+"?ids="+(ids||[]).map(id=>encodeURIComponent(id)).join(",");
 }
 // Known records in the order of `ids`, the ids that are not in the catalogue (ignored, reported
-// in a note), and any known ids past the 50-entry limit (also reported, not listed).
-function shortlistResolve(ids,robots){
+// in a note), and any known ids past the 50-entry limit (also reported, not listed). An old id in
+// data/aliases.json (issue #276) resolves to its current record and is listed in `moved` as
+// [old_id, current_id] so the page can say so; an id in neither stays unknown.
+function shortlistResolve(ids,robots,aliases){
   const by={};
   for(let i=0;i<(robots||[]).length;i++)by[robots[i].id]=robots[i];
-  const rows=[],unknown=[],over=[];
+  const rows=[],unknown=[],over=[],moved=[];
   for(let j=0;j<(ids||[]).length;j++){
-    const id=ids[j],r=by[id];
+    const id=ids[j];
+    let cur=id,was=null;
+    if(!by[id]&&aliases){const ah=aliasResolve(id,aliases);if(ah.movedFrom&&by[ah.id]){cur=ah.id;was=ah.movedFrom;}}
+    const r=by[cur];
     if(!r){unknown.push(id);continue;}
-    if(rows.some(function(x){return x.id===id;}))continue;
-    if(rows.length>=SL_MAX){over.push(id);continue;}
+    if(rows.some(function(x){return x.id===cur;}))continue;
+    if(rows.length>=SL_MAX){over.push(cur);continue;}
     rows.push(r);
+    if(was)moved.push([was,cur]);
   }
-  return {rows:rows,unknown:unknown,over:over};
+  return {rows:rows,unknown:unknown,over:over,moved:moved};
 }
 
 // ---- CSV: data/robots.csv column names, the same cell rules as scripts/catalog_data.py ----

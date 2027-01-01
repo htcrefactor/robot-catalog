@@ -51,6 +51,19 @@ Small read-only JSON files generated from the same records on every build (issue
 - Per spec field: https://htcrefactor.github.io/robot-catalog/data/api/fields/<spec_key>.json — robot id, value, unit and source URL for every robot whose spec sheet stores that key.
 - Per maker spec-gap report: https://htcrefactor.github.io/robot-catalog/data/api/maker-gaps/<slug>.json — the 10 tracked buyer fields still empty across that maker's records, the models missing each, and a prefilled EN/KO confirmation request; https://htcrefactor.github.io/robot-catalog/data/api/maker-gaps/index.json lists every maker alphabetically. Empty means the maker publishes no value.
 - [JSON Schema for a robot record](https://htcrefactor.github.io/robot-catalog/data/schema/robot.schema.json): JSON Schema draft 2020-12 generated from the field registry — every record field and every full-spec key (the same keys as data/api/fields/) with type, unit, enum where the catalog has one, category applicability, and EN/KO label. Empty stays allowed on every field and unconfirmed records are valid; nothing is scored or ranked. Validation guide: https://htcrefactor.github.io/robot-catalog/data/schema/README.md · Python client (standard library only): https://htcrefactor.github.io/robot-catalog/clients/python/robotcatalog.py — load(), get(id), filter(category=, min_payload_kg=).
+- [ID aliases](https://htcrefactor.github.io/robot-catalog/data/api/aliases.json) (also https://htcrefactor.github.io/robot-catalog/data/aliases.json): old_id -> current_id for record ids that were renamed or merged into another record, so an old robot.html?id=, md/ or API link still opens the current record (with a moved-from notice). Open data/aliases.json in a browser to read the same map.
+
+## ID aliases
+
+A record id that was renamed, merged into another record or kept as a variant now resolves to the current record: robot.html?id=<old_id> opens the current robot with a moved-from notice, and the shortlist, worksheet and scatter explorer resolve the same map. An id that is neither a record nor listed here still shows the not-found state. The map lives in https://htcrefactor.github.io/robot-catalog/data/aliases.json and is published as https://htcrefactor.github.io/robot-catalog/data/api/aliases.json.
+
+- atomrobot-skybot-ar-h1 -> atomrobot-tianbing-1 (https://htcrefactor.github.io/robot-catalog/robot.html?id=atomrobot-tianbing-1)
+- duatic-alpha -> duatic-dxtr (https://htcrefactor.github.io/robot-catalog/robot.html?id=duatic-dxtr)
+- faraday-future-fx-aegis-ultra -> faraday-future-fx-aegis (https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-fx-aegis)
+- faraday-future-fx-aegis-ultra-w -> faraday-future-fx-aegis (https://htcrefactor.github.io/robot-catalog/robot.html?id=faraday-future-fx-aegis)
+- ubtech-panda-robot -> ubtech-walker-x (https://htcrefactor.github.io/robot-catalog/robot.html?id=ubtech-walker-x)
+- unitree-b2-ex -> unitree-b2 (https://htcrefactor.github.io/robot-catalog/robot.html?id=unitree-b2)
+- xiaomi-tieda -> xiaomi-cyberone (https://htcrefactor.github.io/robot-catalog/robot.html?id=xiaomi-cyberone)
 
 ## Parquet export
 

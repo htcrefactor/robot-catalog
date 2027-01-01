@@ -178,3 +178,33 @@ function changeListHTML(events){
   (ev.length?`<ul class="small ch">${ev.slice().reverse().map(item).join("")}</ul>`:`<p class="small muted">${t("ch_none")}</p>`)+
   `<p class="small"><a href="feed.xml">${t("ch_feed")}</a> · <a href="changelog.html">${t("ch_all")}</a></p>`;
 }
+// ---- ID aliases (issue #276) ----
+// data/aliases.json maps an old record id to the current record id (old_id -> current_id), for ids
+// that were renamed or merged into another record. A robot page, a shortlist link, a worksheet
+// address and the scatter explorer's ?focus= resolve through this map and say "moved from <old>".
+// An id that is neither a record nor in the map keeps the page's not-found behaviour.
+function aliasMap(o){
+  const out={};
+  if(!o||typeof o!=="object")return out;
+  Object.keys(o).forEach(function(k){
+    if(typeof k==="string"&&k&&typeof o[k]==="string"&&o[k]&&o[k]!==k)out[k]=o[k];
+  });
+  return out;
+}
+function aliasResolve(id,aliases){
+  const m=aliasMap(aliases),orig=String(id==null?"":id);
+  let cur=orig,from=null;const seen={};
+  for(let i=0;i<8;i++){
+    if(!cur||!Object.prototype.hasOwnProperty.call(m,cur)||seen[cur])break;
+    seen[cur]=1;if(!from)from=cur;cur=m[cur];
+  }
+  if(seen[cur])return {id:orig,movedFrom:null,hops:0};
+  return {id:cur,movedFrom:from,hops:from?Object.keys(seen).length:0};
+}
+async function aliasLoad(){
+  try{const r=await fetch("data/aliases.json",{cache:"no-cache"});return r&&r.ok?aliasMap(await r.json()):{};}
+  catch(e){return {};}
+}
+function aliasNoticeHTML(oldId,newId){
+  return `<span class="aliasnote" role="status">${esc(t("alias_moved_from",{old:oldId||"",id:newId||""}))}</span>`;
+}

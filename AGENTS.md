@@ -1384,3 +1384,65 @@ python3 scripts/test_worksheet.py
 python3 scripts/check_a11y.py
 python3 scripts/validate.py
 ```
+
+## 30. Permalink stability: ID aliases (`data/aliases.json`, issue #276)
+
+An old record id must not break its links when the record is renamed, merged into another record
+or kept as a variant. `data/aliases.json` is a plain JSON object mapping **`old_id -> current_id`**,
+sorted by key (built and checked by `scripts/id_aliases.py`). Every target is a record id in
+`data/robots.json`; an id that is still a current record id is never an alias key, and there is no
+self map or chain. Today's seed has 7 entries: the 4 ids that disappeared from `data/robots.json`
+in git history (`duatic-alpha -> duatic-dxtr`, `xiaomi-tieda -> xiaomi-cyberone`,
+`faraday-future-fx-aegis-ultra-w -> faraday-future-fx-aegis`, `atomrobot-skybot-ar-h1 ->
+atomrobot-tianbing-1`) plus the 3 further variant ids (`faraday-future-fx-aegis-ultra`,
+`ubtech-panda-robot`, `unitree-b2-ex`), so every alternate id resolves the same way on every page.
+
+- **Maintenance in `scripts/merge.py`.** After `record_changes`, `id_aliases.from_merge()` looks
+  at every id that was in the previous `data/robots.json` and is gone now: an existing alias is
+  kept, an id a new record keeps in its `variants` list becomes `old_id -> that record`, and a
+  removed id with no variant target is printed as a warning and left unresolved (never guessed).
+  The file is rewritten only when the map changes.
+- **Client resolution (`assets/app.js`).** `aliasLoad()` fetches `data/aliases.json` (missing file
+  reads as `{}`), `aliasResolve(id, aliases)` returns `{id, movedFrom, hops}` (plain current id:
+  `movedFrom: null`; cycle: unresolved) and `aliasNoticeHTML(oldId, newId)` prints the shared
+  `alias_moved_from` notice in EN and KO.
+  - `robot.html` — an unknown `?id=` is resolved through the alias map **before** the variant
+    lookup; the current record renders with the "moved from <old_id>" notice. An id in neither
+    the catalog nor the map keeps the `not_found` state.
+  - `shortlist.html` / `shortlist.ko.html` — `shortlistResolve(ids, robots, aliases)` maps an old
+    id to its current record, collapses old+current duplicates to one row and reports the
+    resolved ids in the `sl_alias` note; an id in neither stays in the unknown note.
+  - `worksheet.html` / `worksheet.ko.html` — `?id=<old_id>` and the picker (`wsPickRobot(text,
+    robots, aliases)`) resolve through the map, rewrite the address to the current id and show the
+    moved-from notice.
+  - `explore.html` / `explore.ko.html` — `?focus=<id>` highlights one robot's point and table row
+    (`exFocus`, `exFocusTarget`); an old focus id resolves to its current record and the count line
+    shows `ex_focus_note` plus the moved-from notice. `exQuery` keeps `focus=` only when set.
+- **Published API and docs.** `scripts/build_api.py` writes `data/api/aliases.json`
+  (`count`, `aliases`, plus the usual metadata), adds `endpoints.aliases` and `counts.aliases` to
+  `data/api/index.json`, and describes the file in `data/api/openapi.json` (`AliasesFile`).
+  `data.html` links it (`data_api_aliases`), and `scripts/build_llms.py` lists the map under
+  "ID aliases" in `llms.txt` with one `old -> current` line per alias.
+- **No silent id loss (`scripts/validate.py`).** `id_aliases.no_loss_errors()` fails when an id
+  seen in an earlier release/snapshot is neither a current record nor an alias key, and
+  `check_structure()` fails on a missing target, a self map, a chain, or an old id that is still
+  a record. The historical ids come from the git history of `data/robots.json` (skipped cleanly
+  when git is unavailable or shallow) plus the committed baselines `data/CHANGELOG.json` and
+  `data/history/*.json`, so the rule still runs in a shallow CI checkout.
+
+**Checks.** `scripts/validate.py` runs the structure and no-silent-id-loss rules directly and
+imports `scripts/test_aliases.py`: the map and its seed, `from_merge` carry-forward,
+`data/api/aliases.json` and the index/OpenAPI entries, `llms.txt` lines, EN/KO i18n parity, page
+wiring, and the shipped `assets/app.js`, `assets/shortlist.js`, `assets/worksheet.js` and
+`assets/explore.js` run through quickjs (else Node.js) over the real records — alias resolution,
+notice text in EN and KO, shortlist rows/unknown/moved, picker, `?focus=` highlight and note.
+
+**To change:** edit `data/aliases.json` (or let `merge.py` add one), then run
+
+```
+python3 scripts/build_api.py
+python3 scripts/build_llms.py
+python3 scripts/test_aliases.py
+python3 scripts/check_a11y.py
+python3 scripts/validate.py
+```
