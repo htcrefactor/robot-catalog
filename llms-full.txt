@@ -1,11 +1,11 @@
 # Robot Catalog — full catalog
 
-> Every robot in Robot Catalog (1053) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
+> Every robot in Robot Catalog (1054) with its core specs and sources, in one file. Values are as the maker publishes them; fields the maker does not publish are left out rather than estimated.
 
 - Canonical site: https://htcrefactor.github.io/robot-catalog/
 - Index for agents: https://htcrefactor.github.io/robot-catalog/llms.txt
 - Per-robot Markdown with the full spec sheet and a source on every value: https://htcrefactor.github.io/robot-catalog/md/<id>.md
-- Generated from data/robots.json, last merged 2027-01-01. No scoring, no ranking.
+- Generated from data/robots.json, last merged 2027-01-02. No scoring, no ranking.
 
 ## AMR (112)
 
@@ -4933,8 +4933,8 @@
 - Markdown: https://htcrefactor.github.io/robot-catalog/md/omakase-robotics-d1.md
 - Humanoid · Wheeled · Commercial · Japan · released 2026
 - Summary: Compact dual-arm wheeled humanoid assembled in Japan for guidance, light transport and reception in hospitals, care homes and factories.
-- Specs: Length 555 mm; Width 480 mm; Height 1,293 mm; Weight 110 kg; Payload 5 kg; Max speed 1.2 m/s (4.3 km/h); Wheels 6; Degrees of freedom 21; Released 2026; Status Commercial; Price From JPY 5,000,000 per unit + monthly OS/support fee; Sensors LiDAR x2 (base), Depth camera x2 (head, base), Fisheye RGB x2, Wrist wide-angle RGB x2, Joint torque sensors (arms)
-- Sources: https://omakaserobotics.ai/en, https://omakaserobotics.ai/news/d1-launch-2026
+- Specs: Length 555 mm; Width 480 mm; Height 1,293 mm; Weight 110 kg; Payload 5 kg; Max speed 1.2 m/s (4.3 km/h); Wheels 6; Degrees of freedom 21; Runtime 8 h; Battery 2,688 Wh; Released 2026; Status Commercial; Sensors LiDAR x2 (base), Depth camera x2 (head, base), Fisheye RGB x2, Wrist wide-angle RGB x2, Joint torque sensors (arms)
+- Sources: https://omakaserobotics.ai/en, https://omakaserobotics.ai/news/d1-launch-2026, https://22robotics.com/en, https://prtimes.jp/main/html/rd/p/000000001.000197319.html
 
 ### OpenLoong (Shanghai Humanoid Robot Innovation Center) OpenLoong Qinglong
 
@@ -7280,7 +7280,7 @@
 - Summary: Wheeled humanoid for factory sorting, picking, handling and precision sub-assembly work.
 - Sources: https://www.zoomlion.com/content/details20_34088.html
 
-## Quadruped (161)
+## Quadruped (162)
 
 ### Addverb Technologies Trakr 20
 
@@ -8005,6 +8005,16 @@
 - Summary: Taiwan's ITRI-led domestic quadruped platform, built with Teco, Solomon, Compal and Inventec, in large and small prototypes.
 - Specs: Payload 20 kg; Max speed 2 m/s (7.2 km/h); Degrees of freedom 12; Status Research
 - Sources: https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=18_content&MGID=1345233517124301610&MmmID=1036452026061075714&SiteID=1, https://www.taipeitimes.com/News/biz/archives/2026/07/09/2003860433
+
+### INNOVATECH DOG ROBOT (LUCE ROBOTICS)
+
+- id: `innovatech-luce-dog-robot`
+- Page: https://htcrefactor.github.io/robot-catalog/robot.html?id=innovatech-luce-dog-robot
+- Markdown: https://htcrefactor.github.io/robot-catalog/md/innovatech-luce-dog-robot.md
+- Quadruped · Legged · Italy · released 2027
+- Summary: Four-legged conversational assistant that follows its user, with 360° LiDAR, 3D vision and autonomous navigation, built around INNOVATECH's LUCE BRAIN AI.
+- Specs: Payload 12 kg; Runtime 5 h; Released 2027; Sensors 360° LiDAR, 3D vision
+- Sources: https://www.innovatech.info/, https://www.einpresswire.com/article/966011551/italy-s-innovatech-to-debut-luce-robotics-line-with-robot-dog-and-ai-concierge-at-ces-2027
 
 ### Istituto Italiano di Tecnologia (IIT) HyQ
 

@@ -118,4 +118,4 @@ Maker spec table (English product page + RB-Y1 developer docs): 600 x 690 x 1,40
 
 ---
 
-*Robot Catalog — generated from data/robots.json (last merged 2027-01-01). Source repository: https://github.com/htcrefactor/robot-catalog*
+*Robot Catalog — generated from data/robots.json (last merged 2027-01-02). Source repository: https://github.com/htcrefactor/robot-catalog*

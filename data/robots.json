@@ -1,8 +1,8 @@
 {
  "meta": {
-  "version": "2027.01.01",
-  "updated": "2027-01-01",
-  "count": 1053,
+  "version": "2027.01.02",
+  "updated": "2027-01-02",
+  "count": 1054,
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "homepage": "https://htcrefactor.github.io/robot-catalog/data.html"
@@ -25181,8 +25181,8 @@
    "wheel_diameter_mm": null,
    "wheel_count": 6,
    "dof": 21,
-   "runtime_h": null,
-   "battery_wh": null,
+   "runtime_h": 8,
+   "battery_wh": 2688,
    "ip_rating": null,
    "api_support": null,
    "sdk_available": null,
@@ -25198,11 +25198,13 @@
     "Joint torque sensors (arms)"
    ],
    "price_usd": null,
-   "price_note": "From JPY 5,000,000 per unit + monthly OS/support fee",
+   "price_note": null,
    "official_url": "https://omakaserobotics.ai/en",
    "sources": [
     "https://omakaserobotics.ai/en",
-    "https://omakaserobotics.ai/news/d1-launch-2026"
+    "https://omakaserobotics.ai/news/d1-launch-2026",
+    "https://22robotics.com/en",
+    "https://prtimes.jp/main/html/rd/p/000000001.000197319.html"
    ],
    "summary": "Compact dual-arm wheeled humanoid assembled in Japan for guidance, light transport and reception in hospitals, care homes and factories.",
    "image_url": "https://framerusercontent.com/images/ilJdUMG2V9zhHbmFTsKGtF138.png",
@@ -25218,7 +25220,18 @@
     "https://embodied.guide/robots/omakase-robotics-d1/"
    ],
    "verification": "official",
-   "note": "Maker is ZEALS Co., Ltd. (Omakase Robotics), Tokyo. Wheeled semi-humanoid (6-wheel, 2WD base), not legged. Height adjustable 1293–1593 mm (min used). Price JPY 5M + monthly OS/support fees."
+   "note": "Maker is ZEALS Co., Ltd. (Omakase Robotics), Tokyo. Wheeled semi-humanoid (6-wheel, 2WD base), not legged. Height adjustable 1293–1593 mm (min used). Price JPY 5M + monthly OS/support fees. 2027-01-01: ZEALS' robotics business was taken over by 22 Robotics, Inc. (Urayasu, Chiba; Maihama Factory), which now sells D1 at 22robotics.com; shipping since 2026-10-01. Maker page: 129.3–159.3 cm height, 110 kg, 8 h typical runtime, 48 V / 56 Ah battery (2,688 Wh derived as V×Ah), 21 DoF, 1.2 m/s.",
+   "price_observations": [
+    {
+     "date": "2027-01-02",
+     "amount": 5000000,
+     "currency": "JPY",
+     "kind": "from",
+     "source": "https://22robotics.com/en",
+     "note": "Hardware from JPY 5,000,000 per unit; OS/support from JPY 200,000 per month per device (remote support, operation data log, voice conversation customisation)"
+    }
+   ],
+   "last_verified": "2027-01-02"
   },
   {
    "id": "openloong-qinglong",
@@ -49875,6 +49888,53 @@
    ],
    "verification": "official",
    "note": "Maker page for Proteo V0: 50 kg, max speed 1 m/s, max payload 10 kg, 1 kWh battery for up to 2 h, lidar and depth sensing, with a controller the maker says keeps balance on stairs and non-linear surfaces. The page now announces Proteo V1 as 'available soon', so these are V0 prototype figures."
+  },
+  {
+   "id": "innovatech-luce-dog-robot",
+   "name": "DOG ROBOT (LUCE ROBOTICS)",
+   "manufacturer": "INNOVATECH",
+   "country": "Italy",
+   "category": "Quadruped",
+   "locomotion": "Legged",
+   "release_year": 2027,
+   "status": null,
+   "length_mm": null,
+   "width_mm": null,
+   "height_mm": null,
+   "weight_kg": null,
+   "payload_kg": 12,
+   "max_speed_mps": null,
+   "min_speed_mps": null,
+   "wheel_diameter_mm": null,
+   "wheel_count": null,
+   "dof": null,
+   "runtime_h": 5,
+   "battery_wh": null,
+   "ip_rating": null,
+   "api_support": null,
+   "sdk_available": null,
+   "sdk_name": null,
+   "onboard_compute": null,
+   "compute_detail": null,
+   "ros_support": null,
+   "sensors": [
+    "360° LiDAR",
+    "3D vision"
+   ],
+   "price_usd": null,
+   "price_note": null,
+   "official_url": "https://www.innovatech.info/",
+   "sources": [
+    "https://www.einpresswire.com/article/966011551/italy-s-innovatech-to-debut-luce-robotics-line-with-robot-dog-and-ai-concierge-at-ces-2027"
+   ],
+   "summary": "Four-legged conversational assistant that follows its user, with 360° LiDAR, 3D vision and autonomous navigation, built around INNOVATECH's LUCE BRAIN AI.",
+   "image_url": null,
+   "image_source": null,
+   "videos": [],
+   "seen_on": [],
+   "verification": "official",
+   "last_verified": "2027-01-02",
+   "note": "Announced by INNOVATECH on 2027-01-01 for its CES 2027 debut (Italian Pavilion, Venetian Expo Hall G, booth 62000-C07). Maker's release: up to 5 h runtime, 12 kg carried, 100 kg towed, optional robotic arm; specifications vary with configuration. No dimensions, weight, speed, price or sales status published; the maker's site innovatech.info could not be read today. Sibling product BOB ROBOT is a static social robot (out of scope)."
   },
   {
    "id": "itri-quadruped",

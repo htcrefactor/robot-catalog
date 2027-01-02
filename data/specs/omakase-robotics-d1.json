@@ -1,0 +1,322 @@
+{
+ "id": "omakase-robotics-d1",
+ "checked": "2027-01-02",
+ "documents": [
+  {
+   "title": "22 Robotics D1 product page with full specs",
+   "url": "https://22robotics.com/en"
+  },
+  {
+   "title": "22 Robotics launch press release (PR TIMES, 2027-01-01)",
+   "url": "https://prtimes.jp/main/html/rd/p/000000001.000197319.html"
+  }
+ ],
+ "specs": [
+  {
+   "group": "Dimensions & Mass",
+   "key": "height_min",
+   "label": "Height (lowest)",
+   "value": 1293,
+   "unit": "mm",
+   "note": "Upper body lowered",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "height_max",
+   "label": "Height (highest)",
+   "value": 1593,
+   "unit": "mm",
+   "note": "Upper body raised by 300 mm",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "weight",
+   "label": "Total weight",
+   "value": 110,
+   "unit": "kg",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Manipulation",
+   "key": "arm_payload",
+   "label": "Arm payload (single arm)",
+   "value": 5,
+   "unit": "kg",
+   "note": "Rated",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Dimensions & Mass",
+   "key": "arm_length",
+   "label": "Arm length",
+   "value": 615,
+   "unit": "mm",
+   "note": "Shoulder to wrist",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Payload & Mounting",
+   "key": "lift_stroke",
+   "label": "Lifting stroke",
+   "value": 300,
+   "unit": "mm",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "degrees_of_freedom",
+   "label": "Degrees of freedom",
+   "value": 21,
+   "unit": "",
+   "note": "Neck 2, arms 7×2, grippers 1×2, lift 1, mobile base 2",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "drive_type",
+   "label": "Drive system",
+   "value": "Differential two-wheel drive with 4 auxiliary wheels",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "wheel_count",
+   "label": "Wheel count",
+   "value": 6,
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "max_speed",
+   "label": "Maximum speed",
+   "value": 1.2,
+   "unit": "m/s",
+   "note": "Page prints \"≈1.2/s\"",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Terrain & Navigation Limits",
+   "key": "min_corridor_width",
+   "label": "Minimum clearance width",
+   "value": 650,
+   "unit": "mm",
+   "note": "≈65 cm",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Mobility & Performance",
+   "key": "positioning_accuracy",
+   "label": "Positioning accuracy",
+   "value": "±50",
+   "unit": "mm",
+   "note": "Page states ±5 cm",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "lidar_count",
+   "label": "LiDAR count",
+   "value": 2,
+   "unit": "",
+   "note": "Mounted on the cart",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "depth_camera_count",
+   "label": "Depth cameras",
+   "value": 2,
+   "unit": "",
+   "note": "Head and dolly",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "camera_type",
+   "label": "RGB cameras",
+   "value": "Fisheye ×2 (front and rear of body), wide-angle ×2 (left and right wrists)",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "microphones",
+   "label": "Microphone array",
+   "value": "Directional microphone",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Sensors & Perception",
+   "key": "ultrasonic_sensors",
+   "label": "Ultrasonic sensors",
+   "value": 3,
+   "unit": "",
+   "note": "Cart",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "cpu",
+   "label": "Controller",
+   "value": "NVIDIA Jetson",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Audio, Lights & HMI",
+   "key": "speaker",
+   "label": "Speaker",
+   "value": 5,
+   "unit": "W",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Connectivity & Interfaces",
+   "key": "wifi",
+   "label": "Wireless",
+   "value": "Wi-Fi 2.4 / 5 GHz",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Connectivity & Interfaces",
+   "key": "external_ports",
+   "label": "Interfaces",
+   "value": "USB 3.0 / Ethernet / HDMI",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "runtime",
+   "label": "Typical operating time",
+   "value": 480,
+   "unit": "min",
+   "note": "8 hours",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Charging & Docking",
+   "key": "charge_time",
+   "label": "Charging time to 80%",
+   "value": "4–5",
+   "unit": "h",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_capacity",
+   "label": "Battery capacity",
+   "value": 2688,
+   "unit": "Wh",
+   "note": "Derived: 48 V × 56 Ah",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Power & Battery",
+   "key": "battery_voltage",
+   "label": "Battery voltage",
+   "value": 48,
+   "unit": "V",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Charging & Docking",
+   "key": "charging_method",
+   "label": "Charging method",
+   "value": "Automatic + manual",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Charging & Docking",
+   "key": "charger_input",
+   "label": "Input power",
+   "value": "100–240 V AC",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Environment & Protection",
+   "key": "operating_temperature",
+   "label": "Operating temperature",
+   "value": "0 to 40",
+   "unit": "°C",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Environment & Protection",
+   "key": "operating_humidity",
+   "label": "Operating humidity",
+   "value": "0 to 70",
+   "unit": "% RH",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "operating_system",
+   "label": "OS",
+   "value": "Ubuntu 22.04",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Compute & Software",
+   "key": "sdk",
+   "label": "SDK",
+   "value": "Consultation required",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Safety & Compliance",
+   "key": "emergency_stop",
+   "label": "Safety mechanism",
+   "value": "Emergency stop button / circuit breaker",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Safety & Compliance",
+   "key": "force_torque_sensors",
+   "label": "Joint torque sensing",
+   "value": "Torque sensors on all 7 arm joints, with a brake on each joint",
+   "unit": "",
+   "note": "",
+   "source": "https://22robotics.com/en"
+  },
+  {
+   "group": "Commercial",
+   "key": "price",
+   "label": "Hardware price (from)",
+   "value": 5000000,
+   "unit": "JPY",
+   "note": "Per unit, from; OS/support from JPY 200,000 per month per device",
+   "source": "https://22robotics.com/en"
+  }
+ ]
+}
